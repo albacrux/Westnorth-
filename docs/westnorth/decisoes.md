@@ -138,6 +138,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D72 | Revisão de estilo (`revisao-estilo-mobile.md`): tema Westnorth sem borda fora do mapa (câmera para na borda); botão **Perigo** (alcance inimigo, como o "Danger Area" do Fire Emblem Heroes) na borda direita; textos do HUD no piso de 18 px | Referências mobile e manual; o mapa parecia não ocupar a tela | Agente |
 | D73 | Contorno branco (1 px / 2 px @2x) nos sprites das classes; esfera de estado movida para a coluna das barras e coroa para o lado direito do hex | Pedido do dono: destacar a silhueta e tirar a coroa de cima da cabeça | Dono |
 | D74 | HUD do celular: a pílula do topo (turno, ouro, renda, aldeias, hora do dia) vira um chip grande só com o **ouro** (ícone 44 px, número 34 px; toque abre a Tabela de Estatísticas). Turno, renda líquida, aldeias e hora do dia aparecem no título da tela de Recrutar | Pedido do dono: informação técnica maior, escondida até o momento em que é usada (recrutar) | Dono |
+| D75 | Contorno das classes mais fino e suave: 1 px só na horizontal/vertical (sem diagonais) também na @2x, cor creme (235,228,210) a ~55% de opacidade, gerado a partir dos sprites originais (substitui o contorno branco sólido do D73) | Pedido do dono: o contorno ajudou, mas estava grosso e forte | Dono |
 
 ## Pendências do dono
 
