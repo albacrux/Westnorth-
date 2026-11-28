@@ -43,6 +43,7 @@ def save(im, path):
 
 hud = "images/westnorth/hud/"
 save(rounded((560, 52), 26, PANEL, BORDER), hud + "top-pill.png")
+save(rounded((220, 64), 32, PANEL, BORDER), hud + "gold-chip.png")
 save(rounded((440, 46), 23, PANEL, BORDER), hud + "chip.png")
 save(rounded((246, 150), 10, PANEL, BORDER), hud + "minimap-frame.png")
 
@@ -96,4 +97,5 @@ for suffix, alpha in (("", 0), ("-active", 0), ("-pressed", 28), ("-active-press
     save(rounded((640, 200), 12, (255, 255, 255, alpha), hilite=False), btn + "hud_card" + suffix + ".png")
     # Over the top pill (status table) and the terrain line (terrain description).
     save(rounded((560, 52), 26, (255, 255, 255, alpha), hilite=False), btn + "hud_pill" + suffix + ".png")
+    save(rounded((220, 64), 32, (255, 255, 255, alpha), hilite=False), btn + "hud_goldchip" + suffix + ".png")
     save(rounded((440, 46), 23, (255, 255, 255, alpha), hilite=False), btn + "hud_chip" + suffix + ".png")

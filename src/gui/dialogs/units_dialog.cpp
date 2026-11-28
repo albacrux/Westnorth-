@@ -36,6 +36,9 @@
 #include "replay_helper.hpp"
 #include "play_controller.hpp"
 #include "resources.hpp"
+#include "tod_manager.hpp"
+#include "map/map.hpp"
+#include "display_context.hpp"
 #include "serialization/markup.hpp"
 #include "serialization/string_utils.hpp"
 #include "synced_context.hpp"
@@ -602,7 +605,22 @@ std::unique_ptr<units_dialog> units_dialog::build_recruit_dialog(
 			+ unit_helper::format_cost_string(recruit->cost(), recruitable);
 	}, sort_type::generator);
 
-	dlg->set_title(_("Recruit Unit") + get_title_suffix(team.side()))
+	// Westnorth: the phone HUD only shows the gold; the rest of the side's
+	// situation is shown here, where it is used to decide what to recruit.
+	std::string situation;
+	if(resources::gameboard && resources::tod_manager) {
+		const team_data td(*resources::gameboard, team);
+		const tod_manager& tod = *resources::tod_manager;
+		const int turns = tod.number_of_turns();
+		situation = "   " + std::to_string(team.gold()) + " " + _("situation^gold")
+			+ "  ·  " + (td.net_income < 0 ? "" : "+") + std::to_string(td.net_income) + " " + _("situation^per turn")
+			+ "  ·  " + _("situation^villages") + " " + std::to_string(team.villages().size())
+			+ "/" + std::to_string(resources::gameboard->map().villages().size())
+			+ "  ·  " + _("situation^turn") + " " + std::to_string(tod.turn())
+			+ (turns > 0 ? "/" + std::to_string(turns) : "")
+			+ "  ·  " + tod.get_time_of_day().name.str();
+	}
+	dlg->set_title(_("Recruit Unit") + get_title_suffix(team.side()) + situation)
 		.set_ok_label(_("Recruit"))
 		.set_help_topic("recruit_and_recall")
 		.set_row_num(recruit_list.size());

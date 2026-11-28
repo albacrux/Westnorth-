@@ -10,4 +10,8 @@ T = {
 "recruit^melee and ranged": "corpo a corpo e à distância",
 "recruit^melee": "corpo a corpo",
 "recruit^ranged": "à distância",
+"situation^gold": "de ouro",
+"situation^per turn": "por turno",
+"situation^villages": "Aldeias",
+"situation^turn": "Turno",
 }
