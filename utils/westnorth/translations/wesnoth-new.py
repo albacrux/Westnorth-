@@ -11,6 +11,8 @@ T = {
 "Status Table": "Tabela de Estatísticas",
 "Recruit": "Recrutar",
 "Recruit a new unit": "Recrutar uma nova unidade",
+"button^Danger": "Perigo",
+"Show where the enemy can move and attack": "Mostrar onde o inimigo pode mover e atacar",
 "Full-screen map with floating cards, made for phones in landscape.": "Mapa em tela cheia com cartões flutuantes, feito para celular na horizontal.",
 "hex^Moves": "Mov.",
 "Touch: move without confirmation": "Toque: mover sem confirmação",

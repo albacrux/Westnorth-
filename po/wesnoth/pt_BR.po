@@ -19981,3 +19981,11 @@ msgstr "Recrutar"
 #. Westnorth: string added by the fork
 msgid "Recruit a new unit"
 msgstr "Recrutar uma nova unidade"
+
+#. Westnorth: string added by the fork
+msgid "button^Danger"
+msgstr "Perigo"
+
+#. Westnorth: string added by the fork
+msgid "Show where the enemy can move and attack"
+msgstr "Mostrar onde o inimigo pode mover e atacar"
