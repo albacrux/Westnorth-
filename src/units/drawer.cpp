@@ -109,7 +109,7 @@ struct energy_bar
 	// Westnorth: x 3 instead of 14. The fork's sprites fill more of the hex
 	// (figure from x~20), and the scaled bars at x 14 covered half the unit;
 	// at the hex's left edge they stay clear of it.
-	static constexpr point def_origin{3, 13};
+	static constexpr point def_origin{3, 14};
 
 	/** Default width for all bars. */
 	static constexpr int def_w = 6;
