@@ -405,6 +405,23 @@ REPORT_GENERATOR(unit_alignment, rc)
 	const map_location& hex = mouseover_hex.valid() ? mouseover_hex : displayed_unit_hex;
 	return unit_alignment(rc, u, hex);
 }
+// Westnorth: phone HUD card, only the time-of-day bonus (e.g. "+25%"),
+// colored; the alignment's name is in the tooltip and the unit's details.
+REPORT_GENERATOR(westnorth_alignment, rc)
+{
+	const unit *u = get_visible_unit(rc);
+	if (!u) return config();
+	const map_location& mouseover_hex = rc.screen().mouseover_hex();
+	const map_location& displayed_unit_hex = rc.screen().displayed_unit_hex();
+	const map_location& hex = mouseover_hex.valid() ? mouseover_hex : displayed_unit_hex;
+	const time_of_day effective_tod = get_visible_time_of_day_at(rc, hex);
+	const int cm = combat_modifier(effective_tod, u->alignment(), u->is_fearless());
+	const color_t color = cm == 0 ? font::weapon_color : (cm > 0 ? font::good_dmg_color : font::bad_dmg_color);
+	const std::string align = unit_type::alignment_description(u->alignment(), u->gender());
+	return text_report(span_color(color, utils::signed_percent(cm)),
+		_("Alignment:") + std::string(" ") + markup::bold(align) + "\n"
+		+ string_table[unit_alignments::get_string(u->alignment()) + "_description"], "time_of_day");
+}
 REPORT_GENERATOR(selected_unit_alignment, rc)
 {
 	const unit *u = get_selected_unit(rc);
@@ -1246,13 +1263,15 @@ static config unit_weapons(const reports::context& rc, const unit_const_ptr& att
  * Display the attacks of the displayed unit against the unit passed as argument.
  * 'hex' is the location the attacker will be at during combat.
  */
-static config unit_weapons(const reports::context& rc, const unit* u, const map_location& hex)
+// Westnorth: HEADLINE=false drops the "Attacks" line (phone HUD card).
+static config unit_weapons(const reports::context& rc, const unit* u, const map_location& hex, bool headline = true)
 {
 	config res;
 	if ((u != nullptr) && (!u->attacks().empty())) {
-		const std::string attack_headline = _n("Attack", "Attacks", u->attacks().size());
-
-		add_text(res, span_color(font::weapon_details_color, attack_headline) + "\n", "");
+		if(headline) {
+			const std::string attack_headline = _n("Attack", "Attacks", u->attacks().size());
+			add_text(res, span_color(font::weapon_details_color, attack_headline) + "\n", "");
+		}
 
 		const auto left = u->attacks_left(false), max = u->max_attacks();
 		if(max != 1) {
@@ -1280,6 +1299,17 @@ REPORT_GENERATOR(unit_weapons, rc)
 	if (!u) return config();
 
 	return unit_weapons(rc, u, hex);
+}
+// Westnorth: phone HUD card weapons, without the "Attacks" headline.
+REPORT_GENERATOR(westnorth_weapons, rc)
+{
+	const unit *u = get_visible_unit(rc);
+	const map_location& mouseover_hex = rc.screen().mouseover_hex();
+	const map_location& displayed_unit_hex = rc.screen().displayed_unit_hex();
+	const map_location& hex = mouseover_hex.valid() ? mouseover_hex : displayed_unit_hex;
+	if (!u) return config();
+
+	return unit_weapons(rc, u, hex, false);
 }
 REPORT_GENERATOR(highlighted_unit_weapons, rc)
 {
@@ -1821,18 +1851,19 @@ REPORT_GENERATOR(westnorth_hex, rc)
 		return config();
 	}
 
-	std::ostringstream str;
-	str << span_color(font::TITLE_COLOR, map.get_terrain_info(terrain).name());
-
+	// Westnorth: only what decides the move (owner's request: fewer texts).
+	// The terrain's name is one tap away (the line opens its description), and
+	// without a unit there is nothing to decide, so the line is hidden.
 	const unit *u = get_visible_unit(rc);
-	if(u && (displayed_unit_hex == hex || displayed_unit_hex == selected_hex)) {
-		const int defense = 100 - u->defense_modifier(terrain, hex);
-		const int move_cost = u->movement_cost(terrain);
-		str << "  ·  " << _("hex^Defense") << " "
-			<< markup::bold(span_color(font::weapon_color, defense, "%"));
-		if(move_cost < movetype::UNREACHABLE) {
-			str << "  ·  " << _("hex^Moves") << " " << markup::bold(span_color(font::weapon_color, move_cost));
-		}
+	if(!u || (displayed_unit_hex != hex && displayed_unit_hex != selected_hex)) {
+		return config();
+	}
+	std::ostringstream str;
+	const int defense = 100 - u->defense_modifier(terrain, hex);
+	const int move_cost = u->movement_cost(terrain);
+	str << _("hex^Defense") << " " << markup::bold(span_color(font::weapon_color, defense, "%"));
+	if(move_cost < movetype::UNREACHABLE) {
+		str << "  ·  " << _("hex^Moves") << " " << markup::bold(span_color(font::weapon_color, move_cost));
 	}
 	return text_report(str.str());
 }
