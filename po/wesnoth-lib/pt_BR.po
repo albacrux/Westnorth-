@@ -17277,3 +17277,19 @@ msgstr "corpo a corpo"
 #. Westnorth: string added by the fork
 msgid "recruit^ranged"
 msgstr "à distância"
+
+#. Westnorth: string added by the fork
+msgid "situation^gold"
+msgstr "de ouro"
+
+#. Westnorth: string added by the fork
+msgid "situation^per turn"
+msgstr "por turno"
+
+#. Westnorth: string added by the fork
+msgid "situation^villages"
+msgstr "Aldeias"
+
+#. Westnorth: string added by the fork
+msgid "situation^turn"
+msgstr "Turno"

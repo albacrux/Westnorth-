@@ -137,6 +137,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D71 | No Android o mapa começa uma vez em 108 (1,5×) e o nível 100 (×1,39) vira 108 na lista de zoom (`game_config.cfg`, `westnorth_initial_zoom`; preferência `westnorth_initial_zoom_done` para só aplicar no primeiro jogo e depois respeitar a pinça/±). O define `ANDROID` passa a valer em toda carga de configuração (antes só na primeira; ao iniciar a partida a recarga o perdia) | Recomendação do plano dos sprites, reversível (pinça ou −). Unidades 1,5× maiores no A06 | Agente |
 | D72 | Revisão de estilo (`revisao-estilo-mobile.md`): tema Westnorth sem borda fora do mapa (câmera para na borda); botão **Perigo** (alcance inimigo, como o "Danger Area" do Fire Emblem Heroes) na borda direita; textos do HUD no piso de 18 px | Referências mobile e manual; o mapa parecia não ocupar a tela | Agente |
 | D73 | Contorno branco (1 px / 2 px @2x) nos sprites das classes; esfera de estado movida para a coluna das barras e coroa para o lado direito do hex | Pedido do dono: destacar a silhueta e tirar a coroa de cima da cabeça | Dono |
+| D74 | HUD do celular: a pílula do topo (turno, ouro, renda, aldeias, hora do dia) vira um chip grande só com o **ouro** (ícone 44 px, número 34 px; toque abre a Tabela de Estatísticas). Turno, renda líquida, aldeias e hora do dia aparecem no título da tela de Recrutar | Pedido do dono: informação técnica maior, escondida até o momento em que é usada (recrutar) | Dono |
 
 ## Pendências do dono
 

@@ -57,6 +57,10 @@ do gênero (Fire Emblem Heroes, Into the Breach). Medidas em px do A06 (1600×72
 
 Capturas: `capturas/ui12-borda-mapa.jpg`, `ui12-perigo.jpg`, `ui12-contorno-coroa.jpg`.
 
+- **Barra do topo** (pedido do dono): virou um chip grande só com o ouro; o resto
+  (turno, renda, aldeias, hora do dia) aparece no título do Recrutar e na Tabela de
+  Estatísticas (toque no ouro). `capturas/ui13-ouro-recrutar.jpg`.
+
 ## 4. Recomendações (ainda não feitas)
 
 1. **Cartão da unidade mais compacto** quando o jogador está movendo (só tipo, HP e MP),
