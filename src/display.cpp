@@ -48,6 +48,7 @@
 #include "terrain/builder.hpp"
 #include "time_of_day.hpp"
 #include "tooltips.hpp"
+#include "units/types.hpp"
 #include "units/unit.hpp"
 #include "units/animation_component.hpp"
 #include "units/drawer.hpp"
@@ -3113,6 +3114,13 @@ void display::invalidate_animations()
 			new_inval |= u->anim_comp().invalidate(*this);
 		}
 	} while(new_inval);
+
+	// Westnorth: the selected unit's outline pulses (units/drawer.cpp), so its
+	// hex is redrawn every frame.
+	if(const auto u = context().units().find(selectedHex_); u.valid()
+		&& u->type().get_cfg()["westnorth_outline"].to_bool()) {
+		invalidate(selectedHex_);
+	}
 
 	halo_man_.update();
 }

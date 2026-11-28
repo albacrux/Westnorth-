@@ -176,6 +176,13 @@ regras do layout de celular). Documentos detalhados: `diagnostico-toque.md` (eve
 - `apply_translations.py`: remover uma entrada obsoleta (`#~`) desloca as linhas; o
   script relê o `.po` depois disso (antes dava `KeyError` em `spans[entry.linenum]`).
   Confira com `msgfmt -c -o /dev/null po/<domínio>/pt_BR.po`.
+- **`~OUTLINE(r,g,b[,a[,largura]])`** (fork): função de imagem que pinta, com a cor dada,
+  os pixels transparentes até `largura` passos (horizontal/vertical) da figura. Serve
+  em qualquer `image=` de WML, inclusive quadro a quadro em animações (ex.: um
+  `[frame]` com `image="units/westnorth/archer.png~OUTLINE(255,80,80,200)"` seguido de
+  outro com alfa 120 dá um piscar vermelho). Cada combinação vira uma entrada do cache.
+  Tipos com `westnorth_outline=yes` recebem o contorno padrão no `units/drawer.cpp`; não
+  some com outro `~OUTLINE` no quadro (somaria 2 px).
 - **Indicadores no mapa** (`units/drawer.cpp`): esfera, coroa e sobreposições são imagens
   72×72 desenhadas a partir do canto superior esquerdo do hex, ampliadas por
   `indicator_scale` (1,35) e **nunca espelhadas**; o sprite da unidade espelha quando ela

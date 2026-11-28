@@ -15,6 +15,9 @@
 
 #include "image_modifications.hpp"
 
+#include <algorithm>
+#include <vector>
+
 #include <utility>
 
 #include "color.hpp"
@@ -513,6 +516,46 @@ void background_modification::operator()(surface& src) const
 void swap_modification::operator()(surface& src) const
 {
 	swap_channels_image(src, red_, green_, blue_, alpha_);
+}
+
+void outline_modification::operator()(surface& src) const
+{
+	if(!src || width_ <= 0 || color_.a == 0) {
+		return;
+	}
+	surface_lock lock(src);
+	auto pixels = lock.pixel_span();
+	const int w = src->w, h = src->h;
+
+	// Pixels of the figure, then grow them WIDTH times through the 4 neighbours.
+	std::vector<uint8_t> inside(pixels.size()), grown;
+	for(std::size_t i = 0; i < pixels.size(); ++i) {
+		inside[i] = color_t::from_argb_bytes(pixels[i]).a != 0;
+	}
+	std::vector<uint8_t> mask = inside;
+	for(int step = 0; step < width_; ++step) {
+		grown = mask;
+		for(int y = 0; y < h; ++y) {
+			for(int x = 0; x < w; ++x) {
+				const std::size_t i = std::size_t(y) * w + x;
+				if(mask[i]) {
+					continue;
+				}
+				if((x > 0 && mask[i - 1]) || (x + 1 < w && mask[i + 1])
+					|| (y > 0 && mask[i - w]) || (y + 1 < h && mask[i + w])) {
+					grown[i] = 1;
+				}
+			}
+		}
+		mask.swap(grown);
+	}
+
+	const uint32_t outline = color_.to_argb_bytes();
+	for(std::size_t i = 0; i < pixels.size(); ++i) {
+		if(mask[i] && !inside[i]) {
+			pixels[i] = outline;
+		}
+	}
 }
 
 namespace {
@@ -1205,6 +1248,23 @@ REGISTER_MOD_PARSER(BG, args)
 	}
 
 	return std::make_unique<background_modification>(color_t(c[0], c[1], c[2], c[3]));
+}
+
+// Westnorth: outline, ~OUTLINE(r,g,b[,a[,width]])
+REGISTER_MOD_PARSER(OUTLINE, args)
+{
+	const auto params = utils::split_view(args, ',', utils::STRIP_SPACES);
+	if(params.size() < 3) {
+		ERR_DP << "~OUTLINE() needs at least 3 arguments (r,g,b)";
+		return nullptr;
+	}
+	int v[5] { 0, 0, 0, SDL_ALPHA_OPAQUE, 1 };
+	for(std::size_t i = 0; i < std::min<std::size_t>(params.size(), 5); ++i) {
+		v[i] = utils::from_chars<int>(params[i]).value_or(v[i]);
+	}
+	const auto channel = [](int c) { return static_cast<uint8_t>(std::clamp(c, 0, 255)); };
+	return std::make_unique<outline_modification>(
+		color_t(channel(v[0]), channel(v[1]), channel(v[2]), channel(v[3])), std::clamp(v[4], 1, 8));
 }
 
 // Channel swap

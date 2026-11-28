@@ -15,6 +15,9 @@
 
 #include "units/drawer.hpp"
 
+#include <chrono>
+#include <cmath>
+
 #include "color.hpp"
 #include "display.hpp"
 #include "display_context.hpp"
@@ -304,6 +307,21 @@ void unit_drawer::redraw_unit(const unit& u) const
 
 
 	if(u.incapacitated()) params.image_mod +="~GS()";
+
+	// Westnorth: outline drawn by code (~OUTLINE) on unit types that ask for it
+	// (westnorth_outline=yes, the fork's classes): a soft cream line that makes
+	// the figure stand out from the map, pulsing on the selected unit
+	// (display::invalidate_animations keeps that hex redrawing).
+	if(u.type().get_cfg()["westnorth_outline"].to_bool()) {
+		int alpha = 140;
+		if(loc == sel_hex) {
+			using namespace std::chrono;
+			const auto ms = duration_cast<milliseconds>(steady_clock::now().time_since_epoch()).count();
+			const double wave = 0.5 + 0.5 * std::sin(2.0 * M_PI * static_cast<double>(ms % 1200) / 1200.0);
+			alpha = 110 + 10 * static_cast<int>(std::lround(wave * 12.0)); // 110..230, 13 cached steps
+		}
+		params.image_mod += "~OUTLINE(235,228,210," + std::to_string(alpha) + ")";
+	}
 	params.primary_frame = true;
 
 

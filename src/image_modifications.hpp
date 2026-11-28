@@ -624,4 +624,21 @@ private:
 	channel alpha_;
 };
 
+/**
+ * Westnorth: outline (OUTLINE). Paints the transparent pixels within WIDTH
+ * steps (horizontal/vertical, no diagonals) of the figure with COLOR, so a
+ * unit stands out from the map. WML animations can vary color and alpha per
+ * frame (e.g. a pulsing outline on the selected unit).
+ * ~OUTLINE(r,g,b,a,width): a and width are optional (255, 1).
+ */
+class outline_modification : public modification
+{
+public:
+	outline_modification(const color_t& color, int width) : color_(color), width_(width) {}
+	virtual void operator()(surface& src) const override;
+private:
+	color_t color_;
+	int width_;
+};
+
 } /* end namespace image */
