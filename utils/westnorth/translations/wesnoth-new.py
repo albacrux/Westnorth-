@@ -9,6 +9,7 @@ T = {
 "button^Next unit": "Próxima\nunidade",
 "Next unit that can still move or attack": "Próxima unidade que ainda pode mover ou atacar",
 "Status Table": "Tabela de Estatísticas",
+"end turn^Don't ask again": "Terminar e não perguntar mais",
 "Recruit": "Recrutar",
 "Recruit a new unit": "Recrutar uma nova unidade",
 "button^Danger": "Perigo",

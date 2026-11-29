@@ -19989,3 +19989,7 @@ msgstr "Perigo"
 #. Westnorth: string added by the fork
 msgid "Show where the enemy can move and attack"
 msgstr "Mostrar onde o inimigo pode mover e atacar"
+
+#. Westnorth: string added by the fork
+msgid "end turn^Don't ask again"
+msgstr "Terminar e não perguntar mais"

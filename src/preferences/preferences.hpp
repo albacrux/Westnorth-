@@ -436,6 +436,8 @@ public:
 
 	// Ask for end turn confirmation
 	bool yellow_confirm();
+	/** Westnorth: "don't ask again" on the end-turn confirmation. */
+	void disable_end_turn_confirmation() { preferences_[prefs_list::confirm_end_turn] = "no"; }
 	bool green_confirm();
 	bool confirm_no_moves();
 

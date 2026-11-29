@@ -583,6 +583,34 @@ bool unmoved_units(
 
 } // end anon namespace
 
+namespace
+{
+/**
+ * Westnorth: the end-turn confirmation with a third choice, "end turn and
+ * don't ask again" (saved in the preferences): leaving units unmoved is
+ * often a deliberate choice (owner's A06 test).
+ */
+bool confirm_end_turn(const std::string& question)
+{
+	static constexpr int dont_ask_again = 100;
+	gui2::dialogs::message dlg("", question, false, false, false);
+	dlg.set_button_visible(gui2::dialogs::message::ok, gui2::widget::visibility::visible);
+	dlg.set_button_caption(gui2::dialogs::message::ok, _("End Turn"));
+	dlg.set_button_visible(gui2::dialogs::message::cancel, gui2::widget::visibility::visible);
+	dlg.set_button_caption(gui2::dialogs::message::cancel, _("Back"));
+	dlg.set_button_visible(gui2::dialogs::message::left_1, gui2::widget::visibility::visible);
+	dlg.set_button_caption(gui2::dialogs::message::left_1, _("end turn^Don't ask again"));
+	dlg.set_button_retval(gui2::dialogs::message::left_1, dont_ask_again);
+	dlg.show();
+	const int res = dlg.get_retval();
+	if(res == dont_ask_again) {
+		prefs::get().disable_end_turn_confirmation();
+		return true;
+	}
+	return res == gui2::retval::OK;
+}
+} // namespace
+
 bool menu_handler::end_turn(int side_num)
 {
 	if(!gamedata().allow_end_turn()) {
@@ -611,19 +639,13 @@ bool menu_handler::end_turn(int side_num)
 	}
 	// Ask for confirmation if units still have some movement left.
 	else if(prefs::get().yellow_confirm() && partmoved_units(side_num, pc_.get_units(), board(), pc_.get_whiteboard())) {
-		const int res = gui2::show_message("",
-				_("Some units have movement left. Do you really want to end your turn?"),
-				message::yes_no_buttons);
-		if(res == gui2::retval::CANCEL) {
+		if(!confirm_end_turn(_("Some units have movement left. Do you really want to end your turn?"))) {
 			return false;
 		}
 	}
 	// Ask for confirmation if units still have all movement left.
 	else if(prefs::get().green_confirm() && unmoved_units(side_num, pc_.get_units(), board(), pc_.get_whiteboard())) {
-		const int res = gui2::show_message("",
-				_("Some units have not moved. Do you really want to end your turn?"),
-				message::yes_no_buttons);
-		if(res == gui2::retval::CANCEL) {
+		if(!confirm_end_turn(_("Some units have not moved. Do you really want to end your turn?"))) {
 			return false;
 		}
 	}
