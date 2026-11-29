@@ -75,7 +75,8 @@ Especificação para o gerador/artista:
 | Escopo inicial | 6 classes × 2 níveis = 12 unidades (≈ 120 quadros) |
 | Retratos | Opcionais nesta fase (o jogo usa os do upstream) |
 
-Checklist do validador (antes de entrar no repositório):
+Checklist do validador (antes de entrar no repositório; automatizado em
+`utils/westnorth/validate_sprites.py`, que roda no CI):
 1. Tamanho exato 144×144 (e 72×72 na versão 1×); fundo transparente.
 2. Caixa da figura entre 70% e 82% da altura; pés na faixa y 112–122.
 3. Só a faixa magenta de TC muda com o time (testar com 2 cores).
