@@ -396,6 +396,13 @@ public:
 
 	/** Westnorth: whether @a p is on a visible theme button (they float over the map). */
 	bool point_in_hud_button(const point& p) const;
+
+	/**
+	 * Westnorth: hides or shows the phone HUD's action buttons on the right
+	 * (recruit, undo, next unit, danger, end turn), so the player can see the
+	 * units under them after selecting a terrain hex.
+	 */
+	void set_westnorth_hud_hidden(bool hidden);
 	std::shared_ptr<gui::button> find_menu_button(const std::string& id);
 
 	void create_buttons();
@@ -757,6 +764,7 @@ protected:
 	std::map<std::string, texture> reportSurfaces_;
 	std::map<std::string, config> reports_;
 	std::vector<std::shared_ptr<gui::button>> menu_buttons_, action_buttons_;
+	bool westnorth_hud_hidden_ = false; // Westnorth: see set_westnorth_hud_hidden
 	std::set<map_location> invalidated_;
 	// If we're transitioning from one time of day to the next,
 	// then we will use these two masks on top of all hexes when we blit.

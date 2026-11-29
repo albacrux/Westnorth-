@@ -141,6 +141,8 @@ game_display::~game_display()
 
 void game_display::new_turn()
 {
+	set_westnorth_hud_hidden(false); // Westnorth: a new turn starts with the HUD shown
+
 	if(!first_turn_) {
 		const time_of_day& tod = resources::tod_manager->get_time_of_day();
 		const time_of_day& old_tod = resources::tod_manager->get_previous_time_of_day();
@@ -167,11 +169,17 @@ void game_display::select_hex(map_location hex)
 	// Westnorth: the phone HUD's unit card shows only while a unit is selected;
 	// deselecting or selecting a terrain hex hides it (owner's A06 test). The
 	// desktop sidebar keeps upstream's behavior (the last unit stays shown).
-	if(prefs::get().theme() == "Westnorth"
-		&& !(hex.valid() && context().get_visible_unit(hex, viewing_team(), !dont_show_all_)))
-	{
-		displayedUnitHex_ = map_location::null_location();
-		invalidate_unit();
+	if(prefs::get().theme() == "Westnorth") {
+		const bool unit_there = hex.valid() && context().get_visible_unit(hex, viewing_team(), !dont_show_all_);
+		if(!unit_there) {
+			displayedUnitHex_ = map_location::null_location();
+			invalidate_unit();
+		}
+		// The buttons at the right edge get out of the way while the player
+		// looks at the terrain, and come back with a unit or a castle hex
+		// (recruiting) selected, or when nothing is selected.
+		set_westnorth_hud_hidden(hex.valid() && !unit_there
+			&& !context().map().is_castle(hex) && !context().map().is_keep(hex));
 	}
 }
 
