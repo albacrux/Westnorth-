@@ -163,6 +163,16 @@ void game_display::select_hex(map_location hex)
 	display::select_hex(hex);
 
 	display_unit_hex(hex);
+
+	// Westnorth: the phone HUD's unit card shows only while a unit is selected;
+	// deselecting or selecting a terrain hex hides it (owner's A06 test). The
+	// desktop sidebar keeps upstream's behavior (the last unit stays shown).
+	if(prefs::get().theme() == "Westnorth"
+		&& !(hex.valid() && context().get_visible_unit(hex, viewing_team(), !dont_show_all_)))
+	{
+		displayedUnitHex_ = map_location::null_location();
+		invalidate_unit();
+	}
 }
 
 void game_display::highlight_hex(map_location hex)
