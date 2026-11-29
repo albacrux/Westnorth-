@@ -464,7 +464,17 @@ bool display::is_blindfolded() const
 
 const rect& display::minimap_area() const
 {
+	// Westnorth: a collapsed minimap (phone HUD) takes no room and no taps.
+	static const rect none{};
+	if(westnorth_minimap_hidden()) {
+		return none;
+	}
 	return theme_.mini_map_location(video::game_canvas());
+}
+
+bool display::westnorth_minimap_hidden() const
+{
+	return prefs::get().westnorth_minimap_hidden() && prefs::get().theme() == "Westnorth";
 }
 
 const rect& display::palette_area() const
@@ -884,6 +894,13 @@ void display::create_buttons()
 		// its right-edge buttons are not created at all.
 		if(westnorth_hud_hidden_ && std::find(westnorth_right_buttons.begin(),
 			westnorth_right_buttons.end(), action.get_id()) != westnorth_right_buttons.end())
+		{
+			continue;
+		}
+		// Westnorth: the minimap's collapse button shows with the minimap, the
+		// small map button that brings it back shows without it.
+		if((action.get_id() == "button-westnorth-minimap-hide" && westnorth_minimap_hidden())
+			|| (action.get_id() == "button-westnorth-minimap-show" && !westnorth_minimap_hidden()))
 		{
 			continue;
 		}
@@ -1377,6 +1394,10 @@ bool display::draw_all_panels(const rect& region)
 	const rect game_canvas = video::game_canvas();
 
 	for(const auto& panel : theme_.panels()) {
+		// Westnorth: the minimap's frame goes with a collapsed minimap.
+		if(panel.get_id() == "wn-minimap-frame" && westnorth_minimap_hidden()) {
+			continue;
+		}
 		if(region.overlaps(panel.location(game_canvas))) {
 			draw_panel(panel);
 			drew = true;
@@ -1500,8 +1521,19 @@ void display::announce(const std::string& message, const color_t& color, const a
 	prevLabel = font::add_floating_label(flabel);
 }
 
+void display::refresh_westnorth_minimap()
+{
+	// Westnorth: collapsing/expanding the minimap swaps its buttons and frees
+	// or covers the map under it.
+	create_buttons();
+	invalidate_all();
+	draw_manager::invalidate_region(video::game_canvas());
+	recalculate_minimap();
+}
+
 void display::recalculate_minimap()
 {
+
 	if(video::headless()) {
 		return;
 	}

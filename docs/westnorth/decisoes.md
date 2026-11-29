@@ -148,6 +148,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D82 | Aviso de Terminar Turno com unidades que ainda podem agir ganha a opção "Terminar e não perguntar mais", salva nas preferências (`confirm_end_turn=no`); os botões viram "Terminar Turno" / "Voltar" em vez de Sim/Não | Teste do dono no A06: o aviso irritava, já que não usar todo o movimento costuma ser estratégia | Dono |
 | D83 | Tema Westnorth: (1) a câmera pode passar da borda do mapa (direita 320 px, baixo 220, esquerda 120, topo 80) para trazer as casas das bordas para fora dos botões e do cartão; (2) tocar num hex de terreno recolhe os botões da direita (Recrutar, Desfazer, Próxima, Perigo, Terminar Turno), que voltam ao selecionar uma unidade, um castelo ou no início do turno; (3) saem os botões ＋/− (a pinça basta) e Perigo sobe para o lugar deles | Teste do dono no A06: botões cobriam tropas | Dono |
 | D84 | Recrutar respeita o hex escolhido: tocar num castelo vazio o deixa selecionado, e o comando Recrutar (botão ou menu) usa o hex selecionado quando é castelo vazio; senão, o comportamento do upstream (último hex sob o cursor) | Teste do dono no A06: o botão Recrutar ignorava o hex, contrariando a alocação planejada | Dono |
+| D85 | Minimapa recolhível no tema Westnorth: botão "–" (44 px) no canto do minimapa o recolhe com a moldura; um botão de mapa (64 px) no topo direito o traz de volta. A escolha fica salva (`westnorth_minimap_hidden`). Comando novo `westnorth-minimap` | Pedido do dono | Dono |
 
 ## Pendências do dono
 

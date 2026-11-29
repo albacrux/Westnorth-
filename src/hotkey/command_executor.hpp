@@ -167,6 +167,7 @@ public:
 
 	virtual void set_button_state() {}
 	virtual void recalculate_minimap() {}
+	virtual void refresh_westnorth_minimap() { recalculate_minimap(); } // Westnorth
 
 	void surrender_game();
 	void execute_quit_command();
@@ -246,6 +247,7 @@ protected:
 public:
 	void set_button_state();
 	void recalculate_minimap();
+	void refresh_westnorth_minimap(); // Westnorth
 	void lua_console();
 	void zoom_in();
 	void zoom_out();
