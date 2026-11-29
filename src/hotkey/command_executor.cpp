@@ -382,6 +382,10 @@ bool command_executor::do_execute_command(const hotkey::ui_command& cmd, bool pr
 		prefs::get().set_minimap_draw_units(!prefs::get().minimap_draw_units());
 		recalculate_minimap();
 		break;
+	case HOTKEY_WESTNORTH_MINIMAP: // Westnorth
+		prefs::get().set_westnorth_minimap_hidden(!prefs::get().westnorth_minimap_hidden());
+		refresh_westnorth_minimap();
+		break;
 	case HOTKEY_MINIMAP_DRAW_VILLAGES:
 		prefs::get().set_minimap_draw_villages(!prefs::get().minimap_draw_villages());
 		recalculate_minimap();
@@ -839,6 +843,11 @@ void command_executor::execute_quit_command()
 void command_executor_default::recalculate_minimap()
 {
 	get_display().recalculate_minimap();
+}
+
+void command_executor_default::refresh_westnorth_minimap()
+{
+	get_display().refresh_westnorth_minimap();
 }
 
 void command_executor_default::lua_console()

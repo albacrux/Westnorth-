@@ -268,6 +268,8 @@ struct preferences_list_defines
 	ADDPREF(tile_size)
 	/** Westnorth: the phone's initial zoom (game_config westnorth_initial_zoom) was applied */
 	ADDPREF(westnorth_initial_zoom_done)
+	/** Westnorth: the phone HUD's minimap is collapsed */
+	ADDPREF(westnorth_minimap_hidden)
 	/** whether to enable accelerated animation speed */
 	ADDPREF(turbo)
 	/** how much to accelerate animation speed */
@@ -530,6 +532,7 @@ struct preferences_list_defines
 		theme,
 		tile_size,
 		westnorth_initial_zoom_done,
+		westnorth_minimap_hidden,
 		turbo,
 		turbo_speed,
 		turn_bell,

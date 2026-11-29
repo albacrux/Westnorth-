@@ -92,6 +92,28 @@ states("hud_endturn", (300, 92), 46, PRIMARY, PRIMARY_ACTIVE, BORDER_BRIGHT, 2)
 states("hud_round", (84, 84), 42, NORMAL, ACTIVE, BORDER, 1)
 states("hud_round64", (64, 64), 32, NORMAL, ACTIVE, BORDER, 1)
 
+
+def folded_map(im):
+    """A folded map (three panels), for the button that brings the minimap back."""
+    d = ImageDraw.Draw(im)
+    w, h = im.size
+    x0, x1, y0, y1 = w // 2 - 16, w // 2 + 16, h // 2 - 12, h // 2 + 12
+    xa, xb = x0 + 11, x1 - 11
+    d.polygon([(x0, y0 + 3), (xa, y0), (xa, y1 - 3), (x0, y1)], outline=TITLE, width=2)
+    d.polygon([(xa, y0), (xb, y0 + 3), (xb, y1), (xa, y1 - 3)], outline=TITLE, width=2)
+    d.polygon([(xb, y0 + 3), (x1, y0), (x1, y1 - 3), (xb, y1)], outline=TITLE, width=2)
+
+
+def minus(im):
+    d = ImageDraw.Draw(im)
+    w, h = im.size
+    d.rounded_rectangle([w // 2 - 9, h // 2 - 2, w // 2 + 9, h // 2 + 2], 2, fill=TITLE)
+
+
+# Minimap: collapse it (small, on its corner) and bring it back (map icon).
+states("hud_map", (64, 64), 32, NORMAL, ACTIVE, BORDER, 1, folded_map)
+states("hud_collapse", (44, 44), 22, NORMAL, ACTIVE, BORDER, 1, minus)
+
 # Invisible button over the unit card; a faint highlight while pressed.
 for suffix, alpha in (("", 0), ("-active", 0), ("-pressed", 28), ("-active-pressed", 28)):
     save(rounded((640, 200), 12, (255, 255, 255, alpha), hilite=False), btn + "hud_card" + suffix + ".png")

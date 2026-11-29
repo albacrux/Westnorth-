@@ -11,6 +11,7 @@ T = {
 "recruit^melee": "corpo a corpo",
 "recruit^ranged": "à distância",
 "situation^gold": "de ouro",
+"Show or Hide the Minimap": "Mostrar ou Recolher o Minimapa",
 "situation^per turn": "por turno",
 "situation^villages": "Aldeias",
 "situation^turn": "Turno",

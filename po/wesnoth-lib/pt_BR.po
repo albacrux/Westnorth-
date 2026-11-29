@@ -17293,3 +17293,7 @@ msgstr "Aldeias"
 #. Westnorth: string added by the fork
 msgid "situation^turn"
 msgstr "Turno"
+
+#. Westnorth: string added by the fork
+msgid "Show or Hide the Minimap"
+msgstr "Mostrar ou Recolher o Minimapa"

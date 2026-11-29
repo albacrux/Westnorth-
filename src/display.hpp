@@ -403,6 +403,11 @@ public:
 	 * units under them after selecting a terrain hex.
 	 */
 	void set_westnorth_hud_hidden(bool hidden);
+
+	/** Westnorth: the phone HUD's minimap is collapsed (preference). */
+	bool westnorth_minimap_hidden() const;
+	/** Westnorth: redraw after the minimap was collapsed or expanded. */
+	void refresh_westnorth_minimap();
 	std::shared_ptr<gui::button> find_menu_button(const std::string& id);
 
 	void create_buttons();
