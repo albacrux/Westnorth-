@@ -145,6 +145,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D79 | Dívida registrada: refazer os sprites de todas as ~328 unidades do jogo (não só as classes), em lotes por facção, começando pelas facções padrão do multijogador (`plano-sprites.md` seção 4) | Teste do dono no A06: unidades do upstream destoam das classes novas | Dono |
 | D80 | Fila do teste no A06 (2026-11-29), um PR cada: cartão só com unidade no hex; "não perguntar novamente" no aviso de Terminar Turno; recrutar no hex selecionado; HUD da direita não pode esconder tropas; tela de campanhas sem rolagem; tela de abertura/carregamento "versão mobile" | Pedidos do dono | Dono |
 | D81 | Tema Westnorth: o cartão da unidade só aparece com uma unidade selecionada; desmarcar ou tocar num hex de terreno o esconde (`game_display::select_hex`). Durante o planejamento de movimento (primeiro toque mostra o caminho) a unidade segue selecionada e o cartão fica. O tema de desktop mantém o comportamento do upstream | Teste do dono no A06 | Dono |
+| D82 | Aviso de Terminar Turno com unidades que ainda podem agir ganha a opção "Terminar e não perguntar mais", salva nas preferências (`confirm_end_turn=no`); os botões viram "Terminar Turno" / "Voltar" em vez de Sim/Não | Teste do dono no A06: o aviso irritava, já que não usar todo o movimento costuma ser estratégia | Dono |
 
 ## Pendências do dono
 
