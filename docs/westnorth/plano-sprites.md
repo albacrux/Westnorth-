@@ -101,7 +101,51 @@ Arquivos em `data/westnorth/images/units/` referenciados pelas classes
 (`data/westnorth/units/classes.cfg`, hoje com `[base_unit]` do upstream), capturas
 antes/depois e teste no A06.
 
-## 4. Decisões pendentes do dono
+## 4. Dívida: refazer TODOS os sprites do jogo (registrada em 2026-11-29)
+
+Teste do dono no A06: só as 12 classes do Westnorth têm arte nova. Todas as outras
+unidades (campanhas, multijogador, inimigos como o Montador de Lobos ou o líder Kapou'e)
+continuam com os sprites do upstream, pequenos (figura ~58% do hex) e num estilo
+diferente do das classes. Para o jogo ter uma cara só, **toda unidade precisa ser refeita**.
+
+Escopo medido no snapshot (`data/core/units`, `data/core/images/units`):
+
+| Raça / grupo | Tipos | Quadros no upstream |
+|---|---|---|
+| Humanos (leais, foras da lei, magos, camponeses) | 52 | ~1270 |
+| Monstros | 64 | ~870 |
+| Anões | 18 | ~910 |
+| Sáurios | 10 | ~870 |
+| Mortos-vivos (todos) | 27 | ~990 |
+| Dracos | 17 | ~490 |
+| Elfos | 22 | ~450 |
+| Orcs, goblins, trolls, ogros | 28 | ~570 |
+| Povo das dunas | 31 | ~200 |
+| Nagas, tritões | 27 | ~240 |
+| Barcos, morcegos, grifos, woses | 31 | ~330 |
+| **Total** | **~328 tipos** | **~7 200 quadros** |
+
+Mínimo por unidade (mesma especificação da etapa 3): parado, 2 de defesa, 3 por tipo de
+ataque, 1× e @2x, cor de time magenta, pés em y=58/72, aprovado no
+`utils/westnorth/validate_sprites.py`. Com 6 quadros por unidade são ~2 000 imagens novas
+(~4 000 com @2x), muito menos que os 7 200 do upstream: animações de ociosidade, morte e
+movimento passam a ser as padrão do motor, e o contorno (`~OUTLINE`) é desenhado pelo jogo.
+Retrato 400×400 por linhagem.
+
+Ordem recomendada (o que o jogador mais vê primeiro):
+1. **Facções padrão do multijogador** (Leais, Rebeldes, Nortistas, Mortos-vivos,
+   Knalgan, Draconianos, Povo das Dunas): ~100 tipos.
+2. **Unidades da campanha inicial** (Herdeiro do Trono e o tutorial) que não estão em 1.
+3. Monstros e o restante das campanhas, em lotes por raça.
+
+Integração: o mesmo caminho das classes (`[base_unit] inherit_animations=no` não serve
+para os tipos do upstream, que não são derivados). Para eles, a arte entra por
+**substituição de arquivo** em `data/westnorth/override/images/units/...` (D68) com os
+mesmos nomes do upstream, ou por um `[unit_type]` do fork que redefine as animações
+(arquivo por raça em `data/westnorth/units/upstream/`). A escolha depende de quantos
+quadros o gerador entregar por unidade; decidir no primeiro lote.
+
+## 5. Decisões pendentes do dono
 - [ ] Zoom inicial no celular: 100 (atual), **108 (recomendado)** ou 144.
 - [ ] Direção de arte das classes: proporção realista (como o Wesnoth) ou **estilo tático
       com cabeça maior (recomendado para leitura no celular)**.
