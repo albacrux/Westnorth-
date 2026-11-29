@@ -144,6 +144,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D78 | Validador de sprites versionado (`utils/westnorth/validate_sprites.py`, no CI): tamanho, alfa binário, linha dos pés, cor de time e pixels quase-magenta fora da paleta (corrigíveis com `--fix`). Aplicado na Rodada 1: 17 imagens do Atirador de Elite e do Cavaleiro Rúnico tinham pixels que ficavam rosa em qualquer time | Auditoria pedida pelo dono (`docs/westnorth/sprites/auditoria-rodada1.md`) | Agente |
 | D79 | Dívida registrada: refazer os sprites de todas as ~328 unidades do jogo (não só as classes), em lotes por facção, começando pelas facções padrão do multijogador (`plano-sprites.md` seção 4) | Teste do dono no A06: unidades do upstream destoam das classes novas | Dono |
 | D80 | Fila do teste no A06 (2026-11-29), um PR cada: cartão só com unidade no hex; "não perguntar novamente" no aviso de Terminar Turno; recrutar no hex selecionado; HUD da direita não pode esconder tropas; tela de campanhas sem rolagem; tela de abertura/carregamento "versão mobile" | Pedidos do dono | Dono |
+| D81 | Tema Westnorth: o cartão da unidade só aparece com uma unidade selecionada; desmarcar ou tocar num hex de terreno o esconde (`game_display::select_hex`). Durante o planejamento de movimento (primeiro toque mostra o caminho) a unidade segue selecionada e o cartão fica. O tema de desktop mantém o comportamento do upstream | Teste do dono no A06 | Dono |
 
 ## Pendências do dono
 
