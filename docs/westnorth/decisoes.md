@@ -149,6 +149,7 @@ entradas antigas (se mudar, criar nova entrada que substitui a anterior).
 | D83 | Tema Westnorth: (1) a câmera pode passar da borda do mapa (direita 320 px, baixo 220, esquerda 120, topo 80) para trazer as casas das bordas para fora dos botões e do cartão; (2) tocar num hex de terreno recolhe os botões da direita (Recrutar, Desfazer, Próxima, Perigo, Terminar Turno), que voltam ao selecionar uma unidade, um castelo ou no início do turno; (3) saem os botões ＋/− (a pinça basta) e Perigo sobe para o lugar deles | Teste do dono no A06: botões cobriam tropas | Dono |
 | D84 | Recrutar respeita o hex escolhido: tocar num castelo vazio o deixa selecionado, e o comando Recrutar (botão ou menu) usa o hex selecionado quando é castelo vazio; senão, o comportamento do upstream (último hex sob o cursor) | Teste do dono no A06: o botão Recrutar ignorava o hex, contrariando a alocação planejada | Dono |
 | D85 | Minimapa recolhível no tema Westnorth: botão "–" (44 px) no canto do minimapa o recolhe com a moldura; um botão de mapa (64 px) no topo direito o traz de volta. A escolha fica salva (`westnorth_minimap_hidden`). Comando novo `westnorth-minimap` | Pedido do dono | Dono |
+| D86 | No Android a tela de escolha de campanha ocupa a tela inteira (antes pedia até 750 px de altura num celular de 720 e cortava). A lista e a descrição continuam rolando por dentro (17 campanhas, textos longos) | Teste do dono no A06 | Dono |
 
 ## Pendências do dono
 
