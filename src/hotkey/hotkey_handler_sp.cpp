@@ -51,10 +51,20 @@ playsingle_controller::hotkey_handler::~hotkey_handler(){}
 bool playsingle_controller::hotkey_handler::is_observer() const { return playsingle_controller_.is_observer(); }
 
 void playsingle_controller::hotkey_handler::recruit(){
+	// Westnorth: recruit on the selected castle hex when there is one. On a
+	// phone the "last hex" is under the Recruit button the player just tapped,
+	// so the castle tile chosen first would be lost (owner's A06 test).
+	map_location target = mouse_handler_.get_last_hex();
+	const map_location selected = mouse_handler_.get_selected_hex();
+	if(selected.valid() && play_controller_.get_map().is_castle(selected)
+		&& play_controller_.get_units().find(selected) == play_controller_.get_units().end())
+	{
+		target = selected;
+	}
 	if (!browse())
-		menu_handler_.recruit(play_controller_.current_side(), mouse_handler_.get_last_hex());
+		menu_handler_.recruit(play_controller_.current_side(), target);
 	else if (whiteboard_manager_->is_active())
-		menu_handler_.recruit(gui()->viewing_team().side(), mouse_handler_.get_last_hex());
+		menu_handler_.recruit(gui()->viewing_team().side(), target);
 }
 
 void playsingle_controller::hotkey_handler::repeat_recruit(){

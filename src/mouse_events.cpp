@@ -1274,6 +1274,13 @@ void mouse_handler::touch_tap(int x, int y, const bool browse)
 		return;
 	}
 
+	// Westnorth: an empty castle hex stays selected, so the Recruit button puts
+	// the new unit there (hotkey_handler_sp.cpp).
+	if(!tapped_unit && (pc_.get_map().is_castle(hex) || pc_.get_map().is_keep(hex))) {
+		select_hex(hex, browse);
+		return;
+	}
+
 	deselect_hex();
 
 	// Westnorth: a tap on a terrain hex (not a castle, where the player recruits)
