@@ -1275,6 +1275,13 @@ void mouse_handler::touch_tap(int x, int y, const bool browse)
 	}
 
 	deselect_hex();
+
+	// Westnorth: a tap on a terrain hex (not a castle, where the player recruits)
+	// tucks the phone HUD's right-edge buttons away so the units under them can
+	// be seen; selecting a unit or a castle hex brings them back (owner's A06 test).
+	if(prefs::get().theme() == "Westnorth" && !pc_.get_map().is_castle(hex) && !pc_.get_map().is_keep(hex)) {
+		gui().set_westnorth_hud_hidden(true);
+	}
 }
 
 void mouse_handler::touch_drag_end(int x, int y, const bool browse)

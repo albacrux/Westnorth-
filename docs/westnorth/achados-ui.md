@@ -176,6 +176,17 @@ regras do layout de celular). Documentos detalhados: `diagnostico-toque.md` (eve
 - `apply_translations.py`: remover uma entrada obsoleta (`#~`) desloca as linhas; o
   script relê o `.po` depois disso (antes dava `KeyError` em `spans[entry.linenum]`).
   Confira com `msgfmt -c -o /dev/null po/<domínio>/pt_BR.po`.
+- **Toque e seleção** (`mouse_events.cpp`, `touch_tap`): tocar num hex vazio sem unidade
+  selecionada chama `deselect_hex()` (hex **inválido** em `game_display::select_hex`),
+  não `select_hex(hex)`. Regras "ao tocar no terreno" vão em `touch_tap`, não em
+  `select_hex`. O hex amarelo depois do toque é o realce do mouse, não a seleção.
+- **Botões do tema**: são recriados (`create_buttons`) e reabilitados em vários eventos;
+  `button->hide()` não se mantém. Para sumir com eles, não os crie
+  (`set_westnorth_hud_hidden`). No build de emulação de toque, arrastar o mapa deixa os
+  botões "fantasmas" (só o texto); no A06 não acontece (artefato do botão direito).
+- **Commits em segundo plano**: não rodar `git add -A` num comando em segundo plano
+  enquanto se edita o próximo objetivo (aconteceu duas vezes; o commit levou arquivos do
+  PR seguinte). Commitar antes de começar a editar.
 - **`~OUTLINE(r,g,b[,a[,largura]])`** (fork): função de imagem que pinta, com a cor dada,
   os pixels transparentes até `largura` passos (horizontal/vertical) da figura. Serve
   em qualquer `image=` de WML, inclusive quadro a quadro em animações (ex.: um

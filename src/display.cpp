@@ -835,6 +835,15 @@ gui::button::TYPE string_to_button_type(const std::string& type)
 }
 } // namespace
 
+namespace
+{
+/** Westnorth: the phone HUD's buttons at the right edge (data/themes/westnorth.cfg). */
+const std::array<std::string, 5> westnorth_right_buttons {
+	"button-westnorth-recruit", "button-westnorth-undo", "button-westnorth-next-unit",
+	"button-westnorth-danger", "button-endturn"
+};
+}
+
 void display::create_buttons()
 {
 	if(video::headless()) {
@@ -871,6 +880,13 @@ void display::create_buttons()
 
 	DBG_DP << "creating action buttons...";
 	for(const auto& action : theme_.actions()) {
+		// Westnorth: while the phone HUD is tucked away (set_westnorth_hud_hidden)
+		// its right-edge buttons are not created at all.
+		if(westnorth_hud_hidden_ && std::find(westnorth_right_buttons.begin(),
+			westnorth_right_buttons.end(), action.get_id()) != westnorth_right_buttons.end())
+		{
+			continue;
+		}
 		// Westnorth: the theme may set the label size (see theme::action::font_size).
 		auto b = std::make_shared<gui::button>(action.title(), string_to_button_type(action.type()),
 			action.image(), gui::button::DEFAULT_SPACE, true, action.overlay(),
@@ -946,6 +962,17 @@ void display::unhide_buttons()
 	}
 }
 
+
+void display::set_westnorth_hud_hidden(bool hidden)
+{
+	if(hidden == westnorth_hud_hidden_) {
+		return;
+	}
+	westnorth_hud_hidden_ = hidden;
+	create_buttons();
+	invalidate_all();
+	draw_manager::invalidate_region(video::game_canvas());
+}
 std::vector<texture> display::get_fog_shroud_images(const map_location& loc, image::TYPE image_type)
 {
 	std::vector<std::string> names;
@@ -2001,8 +2028,16 @@ void display::bounds_check_position(int& xpos, int& ypos) const
 	const int xend = static_cast<int>(tile_width * (context().map().w() + 2 * theme_.border().size) + tile_width / 3);
 	const int yend = static_cast<int>(zoom_ * (context().map().h() + 2 * theme_.border().size) + zoom_ / 2);
 
-	xpos = std::clamp(xpos, 0, xend - map_area().w);
-	ypos = std::clamp(ypos, 0, yend - map_area().h);
+	// Westnorth: on the phone HUD the camera may go a bit past the map's edges,
+	// so the hexes under the floating buttons and cards can be brought into
+	// view (owner's A06 test): right and bottom by the buttons' and the unit
+	// card's size, left and top by the menu and the gold.
+	int left = 0, top = 0, right = 0, bottom = 0;
+	if(prefs::get().theme() == "Westnorth") {
+		left = 120; top = 80; right = 320; bottom = 220;
+	}
+	xpos = std::clamp(xpos, -left, std::max(-left, xend - map_area().w + right));
+	ypos = std::clamp(ypos, -top, std::max(-top, yend - map_area().h + bottom));
 }
 
 double display::turbo_speed() const
