@@ -55,6 +55,7 @@ jobs:
           python3 -c "import PIL" 2>/dev/null || python3 -m pip install --break-system-packages pillow \
             || (apt-get update && apt-get install -y python3-pil)
           python3 utils/westnorth/validate_sprites.py
+          python3 utils/westnorth/validate_sprites.py data/westnorth/images/units/hd
 
   build-and-test:
     runs-on: ubuntu-latest

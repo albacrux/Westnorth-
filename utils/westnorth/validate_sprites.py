@@ -13,7 +13,8 @@
 #     reported as information (lunges and steps in attack poses are intended)
 #   - @2x: same feet line as its 1x frame (the box may differ: the art is
 #     redrawn at 2x, not scaled)
-# Usage: utils/westnorth/validate_sprites.py [--fix] [DIR]   (default: the classes' sprites)
+# Usage: utils/westnorth/validate_sprites.py [--fix] [DIR]   (default: the classes' sprites;
+#   subfolders are checked too, e.g. data/westnorth/images/units/hd for the upstream units)
 #   --fix snaps almost-magenta pixels to the nearest team-color palette entry
 #   (a mechanical fix for generator noise; rerun the check afterwards).
 # Exit status 1 when an error is found; warnings do not fail.
@@ -77,22 +78,25 @@ def snap_to_palette(path, palette):
     return changed
 
 
+def png_files(folder):
+    """Relative paths of every PNG under folder (the HD pack keeps one folder per race)."""
+    return sorted(os.path.relpath(os.path.join(dp, fn), folder)
+                  for dp, _, fns in os.walk(folder) for fn in fns if fn.endswith(".png"))
+
+
 def main():
     args = [a for a in sys.argv[1:] if a != "--fix"]
     folder = args[0] if args else DEFAULT_DIR
     palette = magenta_palette()
     if "--fix" in sys.argv:
-        for name in sorted(os.listdir(folder)):
-            if name.endswith(".png"):
-                n = snap_to_palette(os.path.join(folder, name), palette)
-                if n:
-                    print(f"fixed {name}: {n} pixel(s) snapped to the team-color palette")
+        for name in png_files(folder):
+            n = snap_to_palette(os.path.join(folder, name), palette)
+            if n:
+                print(f"fixed {name}: {n} pixel(s) snapped to the team-color palette")
     errors, warnings, infos = [], [], []
     frames = defaultdict(dict)  # stem -> {frame: (feet_y, feet_x)} at 1x
     boxes = {}
-    for name in sorted(os.listdir(folder)):
-        if not name.endswith(".png"):
-            continue
+    for name in png_files(folder):
         path = os.path.join(folder, name)
         scale = 2 if "@2x" in name else 4 if "@4x" in name else 1
         im = Image.open(path).convert("RGBA")
