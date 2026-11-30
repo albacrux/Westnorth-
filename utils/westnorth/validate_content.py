@@ -11,6 +11,8 @@
 #   - every Lua class level in data/westnorth/lua/classes.lua exists
 #   - map files are rectangular and have exactly the starting positions their scenario needs
 #   - basic balance sanity: level 1 cost 10..25, level 2 cost > level 1 of its class
+#   - data/westnorth/image-redirects.txt: each requested path is an upstream image, each
+#     replacement exists in data/westnorth/images, and no replacement is redirected again
 import glob
 import os
 import re
@@ -108,9 +110,28 @@ def main():
         if sorted(int(s) for s in starts) != list(range(1, sides + 1)):
             err(f"{map_file}: starting positions {sorted(starts)} do not match {sides} sides")
 
+    redirects = {}
+    redirect_file = os.path.join(ROOT, "data/westnorth/image-redirects.txt")
+    for n, line in enumerate(read(redirect_file).splitlines(), 1):
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split(" ")
+        if len(parts) != 2:
+            err(f"image-redirects.txt:{n}: expected '<path> <path>'")
+            continue
+        old, new = parts
+        redirects[old] = new
+        if not os.path.exists(os.path.join(ROOT, "data/core/images", old)):
+            err(f"image-redirects.txt:{n}: {old} is not an upstream image")
+        if not os.path.exists(os.path.join(ROOT, "data/westnorth/images", new)):
+            err(f"image-redirects.txt:{n}: replacement {new} does not exist")
+    for old, new in redirects.items():
+        if new in redirects:
+            err(f"image-redirects.txt: {old} -> {new} is redirected again")
+
     for e in errors:
         print("ERROR:", e)
-    print(f"validate_content: {len(fork)} unit types, {len(errors)} error(s)")
+    print(f"validate_content: {len(redirects)} image redirects, {len(fork)} unit types, {len(errors)} error(s)")
     return 1 if errors else 0
 
 

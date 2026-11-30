@@ -95,6 +95,12 @@ Checklist do validador (antes de entrar no repositório; automatizado em
 - Retratos da rodada 1 integrados (D64; nível 2 usa o do nível 1).
 - Selos de classe no mapa (D65, etapa 1.3 feita).
 - O motor ainda desenha a versão 72×72 (o @2x espera a etapa 2).
+- **Dívida do upstream (seção 4), primeira entrega integrada (2026-11-30, D87–D91):**
+  109 tipos de unidade com 6 quadros HD cada (7 facções padrão N1/N2, nível 3 blocos 1–6
+  e monstros bloco 1) e 44 retratos, em `data/westnorth/images/{units,portraits}/hd/`,
+  ligados às unidades do upstream pela tabela `data/westnorth/image-redirects.txt`
+  (`utils/westnorth/integrate_upstream_sprites.py`). Faltam os blocos N3-7..16 e
+  M-2..4 do Drive e as unidades listadas no D90.
 
 ### Etapa 4 — integração e teste
 Arquivos em `data/westnorth/images/units/` referenciados pelas classes
