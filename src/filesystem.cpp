@@ -1668,9 +1668,12 @@ static const std::map<std::string, std::string>& image_redirects()
 			if(line.empty() || line[0] == '#') {
 				continue;
 			}
+			if(line.back() == '\r') {
+				line.pop_back();
+			}
 			const auto sep = line.find(' ');
 			if(sep != std::string::npos) {
-				res.emplace(line.substr(0, sep), utils::trim(line.substr(sep + 1)));
+				res.emplace(line.substr(0, sep), line.substr(sep + 1));
 			}
 		}
 		return res;
