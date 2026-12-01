@@ -40,6 +40,11 @@ REDIRECTS = "data/westnorth/image-redirects.txt"
 ALIASES = {
     "orcs/crossbowman": "units/orcs/xbowman.png",
     "trolls/rocklobber": "units/trolls/lobber.png",
+    "undead/ghost": "units/undead-spirit/ghost-base.png",
+    "undead/shadow": "units/undead-spirit/shadow-s-2.png",
+    "undead/wraith": "units/undead-spirit/wraith-s.png",
+    "undead/spectre": "units/undead-spirit/spectre.png",
+    "undead/nightgaunt": "units/undead-spirit/nightgaunt.png",
 }
 
 # Pack portraits whose name differs from the upstream file: "race/name" -> "race/name".
@@ -49,6 +54,10 @@ PORTRAIT_ALIASES = {
     "undead/vampire-bat": "monsters/bat",
     "monsters/dragon": "monsters/fire-dragon",
     "monsters/spider": "monsters/giant-spider",
+    "monsters/seaserpent": "monsters/sea-serpent",
+    "monsters/wolf-great": "wolves/wolf-great",
+    "ogres/ogre": "monsters/ogre",
+    "ogres/young-ogre": "monsters/young-ogre",
 }
 
 FRAME_RE = re.compile(r"units/(?:[\w\-/.]|\[[^\]]*\])+?\.png")
