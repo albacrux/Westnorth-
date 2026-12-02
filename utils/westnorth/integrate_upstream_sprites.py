@@ -45,6 +45,15 @@ ALIASES = {
     "undead/wraith": "units/undead-spirit/wraith-s.png",
     "undead/spectre": "units/undead-spirit/spectre.png",
     "undead/nightgaunt": "units/undead-spirit/nightgaunt.png",
+    "drakes/thrasher": "units/drakes/slasher.png",
+    "undead/bat": "units/bats/bat-se-3.png",
+}
+
+# Units whose upstream .cfg builds the image names from a macro argument: pack "dir/stem" ->
+# (cfg file, base image, {macro argument: value}). The frames are read with the argument filled in.
+MACRO_UNITS = {
+    "undead/zombie": ("data/core/units/undead/Corpse_Walking.cfg", "units/undead/zombie.png",
+                      {"BASE_NAME": "zombie"}),
 }
 
 # Pack portraits whose name differs from the upstream file: "race/name" -> "race/name".
@@ -58,6 +67,7 @@ PORTRAIT_ALIASES = {
     "monsters/wolf-great": "wolves/wolf-great",
     "ogres/ogre": "monsters/ogre",
     "ogres/young-ogre": "monsters/young-ogre",
+    "monsters/ant-ant-queen": "monsters/ant-queen",
 }
 
 FRAME_RE = re.compile(r"units/(?:[\w\-/.]|\[[^\]]*\])+?\.png")
@@ -94,7 +104,7 @@ class Frame:
         self.plain = plain    # appears with no image modifier that edits geometry
 
 
-def scan_unit_cfg(path, data_images):
+def scan_unit_cfg(path, data_images, subst=None):
     """Return (base_image, {frame path: Frame}) for a unit_type .cfg file."""
     base = None
     frames = {}
@@ -104,6 +114,8 @@ def scan_unit_cfg(path, data_images):
     # Argument-less #define NAME ... #enddef (the dunefolk files keep their path prefix in one)
     for name, value in re.findall(r"#define (\w+)\n(.*?)\s*#enddef", text):
         text = text.replace("{" + name + "}", value.strip())
+    for name, value in (subst or {}).items():
+        text = text.replace("{" + name + "}", value)
     if True:
         for line in text.splitlines(keepends=True):
             s = line.strip()
@@ -123,7 +135,7 @@ def scan_unit_cfg(path, data_images):
             in_defend = "defend" in stack or "DEFENSE" in macro or "DEFEND" in macro
             in_death = "death" in stack or "DEATH" in macro
             role_line = "attack" if in_attack else "defend" if in_defend else "death" if in_death else "stand"
-            if base is None and re.match(r"\s*image=", line) and len(stack) == 1:
+            if base is None and re.match(r"\s*image=", line) and stack == ["unit_type"]:
                 m2 = FRAME_RE.search(line)
                 if m2:
                     base = m2.group(0)
@@ -177,6 +189,9 @@ def main():
     ap.add_argument("source")
     ap.add_argument("--repo-root", default=os.path.join(os.path.dirname(__file__), "..", ".."))
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--with-2x", action="store_true",
+                    help="also copy the @2x frames (the engine draws the 1x ones; @2x triples the size of "
+                         "the Android data patch, so they stay in the Drive until the engine uses them)")
     args = ap.parse_args()
     root = os.path.abspath(args.repo_root)
     src = os.path.join(args.source, "data/westnorth/override/images")
@@ -201,6 +216,11 @@ def main():
             if base:
                 scans[p] = (base, frames)
                 catalog[base].append(p)
+    for _, (cfg, base, subst) in MACRO_UNITS.items():
+        p = os.path.join(root, cfg)
+        _, frames = scan_unit_cfg(p, data_images, subst)
+        scans[p] = (base, frames)
+        catalog[base].append(p)
 
     # Pack units: <dir>/<stem>.png with their 5 frames
     pack = []
@@ -218,7 +238,7 @@ def main():
     for entry in sorted(pack):
         pdir, stem = os.path.split(entry)
         key = f"{pdir}/{stem}"
-        want = ALIASES.get(key)
+        want = ALIASES.get(key) or (MACRO_UNITS[key][1] if key in MACRO_UNITS else None)
         cands = [b for b in catalog if os.path.basename(b)[:-4] == os.path.basename(want)[:-4]] if want else []
         if want:
             cands = [b for b in catalog if b == want]
@@ -234,7 +254,7 @@ def main():
         # the new frame files
         new_stem = os.path.basename(base)[:-4]
         for suffix in ("", "-attack-1", "-attack-2", "-attack-3", "-defend-1", "-defend-2"):
-            for res in ("", "@2x"):
+            for res in (("", "@2x") if args.with_2x else ("",)):
                 f = os.path.join(unit_src, pdir, f"{stem}{suffix}{res}.png")
                 if os.path.exists(f):
                     copies.append((f, f"{new_dir}/{new_stem}{suffix}{res}.png"))

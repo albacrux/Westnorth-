@@ -100,8 +100,10 @@ Checklist do validador (antes de entrar no repositório; automatizado em
   e monstros bloco 1) e 44 retratos, em `data/westnorth/images/{units,portraits}/hd/`,
   ligados às unidades do upstream pela tabela `data/westnorth/image-redirects.txt`
   (`utils/westnorth/integrate_upstream_sprites.py`). Segunda entrega (2026-12-01, D92–D93): blocos N3-7..16 e M-2..4, totalizando
-  151 tipos e 52 retratos. Seguem de fora as unidades do D93 e o que o Gemini ainda
-  não gerou (N4, anões e demais monstros do `data/core/units`).
+  151 tipos e 52 retratos. Terceira entrega (2026-12-02, D95–D96): tudo o que faltava do jogo base,
+  fechando **316 tipos de unidade e 167 retratos** (sem @2× no repositório, D96). Falta
+  só a arte das unidades exclusivas de campanhas (P4, ~196 tipos, cuja tabela de caminhos
+  ainda não foi gerada) e a etapa 2 (@2× no motor).
 
 ### Etapa 4 — integração e teste
 Arquivos em `data/westnorth/images/units/` referenciados pelas classes
