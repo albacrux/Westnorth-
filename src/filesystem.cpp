@@ -1656,7 +1656,9 @@ static const std::map<std::string, std::string>& image_redirects()
 {
 	static const std::map<std::string, std::string> table = []() {
 		std::map<std::string, std::string> res;
-		if(game_config::path.empty()) {
+		// WESTNORTH_NO_REDIRECTS=1 shows the upstream art (A/B tests of the stress test).
+		const char* off = std::getenv("WESTNORTH_NO_REDIRECTS");
+		if(game_config::path.empty() || (off && *off && *off != '0')) {
 			return res;
 		}
 		const bfs::path file = bfs::path(game_config::path) / "data/westnorth/image-redirects.txt";
