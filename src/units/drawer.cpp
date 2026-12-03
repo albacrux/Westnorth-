@@ -42,6 +42,13 @@
 static lg::log_domain log_display("display");
 #define LOG_DP LOG_STREAM(info, log_display)
 
+// Westnorth: units hit in the last second, see unit_drawer::redraw_unit.
+std::unordered_map<std::size_t, std::chrono::steady_clock::time_point>& westnorth::unit_hit_until()
+{
+	static std::unordered_map<std::size_t, std::chrono::steady_clock::time_point> hits;
+	return hits;
+}
+
 namespace
 {
 /**
@@ -316,28 +323,34 @@ void unit_drawer::redraw_unit(const unit& u) const
 
 	// Westnorth: every unit gets an outline drawn by code (~OUTLINE): a soft cream line that
 	// makes the figure stand out from the map, pulsing on the selected unit (the unit type
-	// opts out with westnorth_outline=no). It also marks the hits: while the engine flashes
-	// the sprite red for a hit (the red blend of the defend animation, units/animation.cpp),
-	// the outline turns a hot red-orange, thicker and opaque, as an impact ring around the
-	// figure. display::invalidate_animations keeps the selected unit's hex redrawing for the
+	// opts out with westnorth_outline=no). It also marks the hits: when the defend animation's
+	// red flash (units/animation.cpp; no longer drawn on the sprite, units/frame.cpp) is seen,
+	// the outline turns a hot red-orange, thicker, for one second (fading in 3 steps) as an
+	// impact ring around the figure. display::invalidate_animations keeps the selected unit's hex redrawing for the
 	// pulse. The outline goes into params after get_current_params(): the animation frames
 	// merge it again in redraw().
 	if(u.type().get_cfg()["westnorth_outline"].to_bool(true)) {
 		int alpha = 140;
 		std::string color = "235,228,210";
 		std::string width;
-		const bool hit = adjusted_params.blend_with && adjusted_params.blend_with->r == 255
+		using namespace std::chrono;
+		const auto now = steady_clock::now();
+		const bool flashing = adjusted_params.blend_with && adjusted_params.blend_with->r == 255
 			&& adjusted_params.blend_with->g == 0 && adjusted_params.blend_with->b == 0
 			&& adjusted_params.blend_ratio > 0.05;
-		if(hit) {
-			// 0.5 is the flash's peak: 3 cached strengths
-			const int level = std::clamp(static_cast<int>(std::lround(adjusted_params.blend_ratio / 0.5 * 3.0)), 1, 3);
+		if(flashing) {
+			// The defend animation's red flash starts the second of red outline.
+			westnorth::unit_hit_until()[u.underlying_id()] = now + 1000ms;
+		}
+		const auto hit_it = westnorth::unit_hit_until().find(u.underlying_id());
+		if(hit_it != westnorth::unit_hit_until().end() && hit_it->second > now) {
+			// Red-orange, thick outline that fades in 3 cached steps over the second.
+			const auto left = duration_cast<milliseconds>(hit_it->second - now).count();
 			color = "255,80,50";
-			alpha = 150 + 35 * level; // 185, 220, 255
+			alpha = left > 650 ? 255 : (left > 300 ? 205 : 150);
 			width = ",2";
 		} else if(loc == sel_hex) {
-			using namespace std::chrono;
-			const auto ms = duration_cast<milliseconds>(steady_clock::now().time_since_epoch()).count();
+			const auto ms = duration_cast<milliseconds>(now.time_since_epoch()).count();
 			const double wave = 0.5 + 0.5 * std::sin(2.0 * M_PI * static_cast<double>(ms % 1200) / 1200.0);
 			alpha = 110 + 10 * static_cast<int>(std::lround(wave * 12.0)); // 110..230, 13 cached steps
 		}
