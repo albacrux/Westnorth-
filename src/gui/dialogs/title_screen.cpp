@@ -220,6 +220,13 @@ void title_screen::init_callbacks()
 	//
 	if(auto tip_pages = find_widget<multi_page>("tips", false, false)) {
 		for(const game_tip& tip : tip_of_the_day::shuffle(settings::tips))	{
+			// Westnorth: the phone's tip strip has room for one or two lines
+			// (game_config.cfg, westnorth_tip_max_length).
+			if(game_config::westnorth_tip_max_length != 0
+				&& tip.text.str().size() > game_config::westnorth_tip_max_length) {
+				continue;
+			}
+
 			tip_pages->add_page({
 				{ "tip", {
 					{ "use_markup", "true" },
