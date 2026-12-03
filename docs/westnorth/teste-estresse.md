@@ -158,9 +158,9 @@ tipos novos de uma vez.
 ## 7. Recomendações
 
 Para o celular (todas reversíveis, em ordem de custo):
-1. **Limitar a 30 quadros/s no Android** (`--max-fps`/`refresh_rate` do jogo, hoje o
-   padrão é a taxa da tela): corta o gasto de repouso pela metade sem mudar a jogabilidade
-   de um jogo por turnos. É a mudança mais barata e de maior efeito na bateria.
+1. **Limitar a 30 quadros/s no Android** — **feito (D99, 2026-12-03)**. Com 10 unidades em
+   repouso a CPU caiu de 59% para 27% neste PC; com 50, de 93% para 71%. O limitador do
+   motor só esperava quando nada era desenhado; agora espera também depois de desenhar.
 2. **Deixar o repouso barato também com muitas unidades** (hoje só é barato com poucas,
    6.1): investigar quais animações invalidam o hex sem necessidade (candidato: comparar a
    imagem do quadro antes de invalidar).

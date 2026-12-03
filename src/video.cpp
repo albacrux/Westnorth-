@@ -17,6 +17,7 @@
 
 #include "draw_manager.hpp"
 #include "font/text.hpp"
+#include "game_config.hpp"
 #include "log.hpp"
 #include "picture.hpp"
 #include "preferences/preferences.hpp"
@@ -497,6 +498,9 @@ int current_refresh_rate()
 	// TODO: this should be more clever, depending on usage
 	if(auto preferred = prefs::get().refresh_rate(); preferred > 0) {
 		return std::min(preferred, refresh_rate_);
+	} else if(game_config::westnorth_max_fps > 0) {
+		// Westnorth: on the phone the default is 30 fps (game_config.cfg), not the display's rate.
+		return std::min(static_cast<int>(game_config::westnorth_max_fps), refresh_rate_);
 	} else {
 		return refresh_rate_;
 	}
