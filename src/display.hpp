@@ -611,6 +611,9 @@ private:
 	  * This updates both render textures. */
 	void render_map_outside_area();
 
+	/** Westnorth: fill the part of the map area that lies beyond the map and its border hexes. */
+	void fill_beyond_map();
+
 	/** Perform rendering of invalidated items. */
 	void draw();
 
