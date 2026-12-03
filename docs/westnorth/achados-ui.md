@@ -259,3 +259,18 @@ regras do layout de celular). Documentos detalhados: `diagnostico-toque.md` (eve
   tem cache do Gradle e tenta o build 3 vezes; uma falha isolada desse tipo não é código.
 - Mudança só de WML/imagens chega ao A06 pelo pacote `patch` (sem APK novo); C++ exige
   o APK do `nightly`.
+
+## Ambiente de teste: desempenho e diálogos modais (2026-12-02)
+
+- O ambiente da nuvem **não tem GPU nem GLX** (`SDL_RENDER_DRIVER=opengl` falha com "Couldn't
+  find matching GLX visual" mesmo com `+extension GLX` no Xvfb): o SDL desenha por software e
+  escala sprites pela CPU. Quadros/s e % de CPU daqui **não valem para o A06**; o que vale é
+  o `render_ms` do `WESTNORTH_PERFLOG` (`teste-estresse.md`).
+- Um **diálogo modal aberto** (objetivos do cenário, "Derrota" de um lado sem líder) faz o
+  motor redesenhar o mapa a cada quadro e distorce medições de repouso. Em cenários de
+  teste, dê um líder a cada lado e feche o popup (Return via `xdotool`).
+- `xdotool` precisa estar instalado (`apt-get install xdotool`) para o `screenshot.sh`
+  mover a janela e para o `stress_test.py` fechar popups.
+- Dentro de blocos `[lua] code=<<...>>` os argumentos de macro WML (`{MODE}`) **não** são
+  expandidos e `io` não existe: passe valores por variável (`{VARIABLE nome valor}` e
+  `wml.variables["nome"]`) e imprima com `std_print`.
