@@ -3311,7 +3311,7 @@ void display::invalidate_animations()
 	// Westnorth: the selected unit's outline pulses (units/drawer.cpp), so its
 	// hex is redrawn every frame.
 	if(const auto u = context().units().find(selectedHex_); u.valid()
-		&& u->type().get_cfg()["westnorth_outline"].to_bool()) {
+		&& u->type().get_cfg()["westnorth_outline"].to_bool(true)) {
 		invalidate(selectedHex_);
 	}
 
