@@ -61,6 +61,7 @@ std::vector<unsigned int> zoom_levels {36, 72, 144};
 unsigned int westnorth_initial_zoom = 0;
 unsigned int westnorth_max_fps = 0;
 unsigned int westnorth_tip_max_length = 0;
+bool westnorth_phone_ui = false;
 
 //
 // Display scale constants
@@ -290,6 +291,7 @@ void load_config(const config &v)
 	westnorth_initial_zoom = v["westnorth_initial_zoom"].to_unsigned(0); // Westnorth
 	westnorth_max_fps = v["westnorth_max_fps"].to_unsigned(0); // Westnorth
 	westnorth_tip_max_length = v["westnorth_tip_max_length"].to_unsigned(0); // Westnorth
+	westnorth_phone_ui = v["westnorth_phone_ui"].to_bool(false); // Westnorth
 
 	std::vector<std::string> zoom_levels_str = utils::split(v["zoom_levels"]);
 	if(!zoom_levels_str.empty()) {
