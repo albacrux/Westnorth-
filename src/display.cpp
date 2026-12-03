@@ -3359,6 +3359,18 @@ void display::invalidate_animations()
 		invalidate(selectedHex_);
 	}
 
+	// Westnorth: a unit that was hit keeps a red outline for a second (units/drawer.cpp), so its
+	// hex is redrawn until then, and once more when the outline goes back to normal.
+	if(auto& hits = westnorth::unit_hit_until(); !hits.empty()) {
+		const auto now = std::chrono::steady_clock::now();
+		for(auto it = hits.begin(); it != hits.end();) {
+			if(const auto u = context().units().find(it->first); u.valid()) {
+				invalidate(u->get_location());
+			}
+			it = it->second <= now ? hits.erase(it) : std::next(it);
+		}
+	}
+
 	halo_man_.update();
 }
 

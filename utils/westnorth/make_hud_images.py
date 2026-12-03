@@ -107,12 +107,13 @@ def folded_map(im):
 def minus(im):
     d = ImageDraw.Draw(im)
     w, h = im.size
-    d.rounded_rectangle([w // 2 - 9, h // 2 - 2, w // 2 + 9, h // 2 + 2], 2, fill=TITLE)
+    d.rounded_rectangle([w // 2 - 12, h // 2 - 3, w // 2 + 12, h // 2 + 3], 3, fill=TITLE)
 
 
-# Minimap: collapse it (small, on its corner) and bring it back (map icon).
+# Minimap: collapse it (beside its frame, off the minimap so a thumb does not scroll the map instead)
+# and bring it back (map icon).
 states("hud_map", (64, 64), 32, NORMAL, ACTIVE, BORDER, 1, folded_map)
-states("hud_collapse", (44, 44), 22, NORMAL, ACTIVE, BORDER, 1, minus)
+states("hud_collapse", (56, 56), 28, NORMAL, ACTIVE, BORDER, 1, minus)
 
 # Invisible button over the unit card; a faint highlight while pressed.
 for suffix, alpha in (("", 0), ("-active", 0), ("-pressed", 28), ("-active-pressed", 28)):

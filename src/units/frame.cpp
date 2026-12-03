@@ -730,7 +730,9 @@ void unit_frame::redraw(const std::chrono::milliseconds& frame_time, bool on_sta
 				alpha,
 				brighten,
 				current_data.blend_with ? *current_data.blend_with : color_t(),
-				current_data.blend_ratio,
+				// Westnorth: the red hit flash no longer tints the whole sprite (owner's decision, D107);
+				// units/drawer.cpp turns the outline red for a second instead.
+				(current_data.blend_with && *current_data.blend_with == color_t(255, 0, 0)) ? 0.0 : current_data.blend_ratio,
 				current_data.submerge,
 				!facing_north
 			);

@@ -26,6 +26,9 @@
 
 #include "map/location.hpp"
 
+#include <chrono>
+#include <cstddef>
+#include <unordered_map>
 #include <vector>
 
 class display;
@@ -36,6 +39,13 @@ namespace halo { class manager; }
 class team;
 class unit;
 
+
+// Westnorth: units hit in the last second (underlying id -> end of their red outline),
+// filled by unit_drawer and read by display::invalidate_animations to keep redrawing them.
+namespace westnorth
+{
+std::unordered_map<std::size_t, std::chrono::steady_clock::time_point>& unit_hit_until();
+}
 
 class unit_drawer
 {

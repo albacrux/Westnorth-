@@ -15,4 +15,6 @@ T = {
 "situation^per turn": "por turno",
 "situation^villages": "Aldeias",
 "situation^turn": "Turno",
+# title screen (src/gui/dialogs/title_screen.cpp)
+"Mobile Version": "Versão Mobile",
 }

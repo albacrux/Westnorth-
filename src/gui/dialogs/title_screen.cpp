@@ -255,6 +255,12 @@ void title_screen::init_callbacks()
 		? widget::visibility::visible
 		: widget::visibility::hidden);
 
+	// Westnorth: the phone's title screen has no tip of the day (owner's decision, D107): the
+	// panel stays in the layout because the ids above are required, but takes no room.
+	if(game_config::westnorth_phone_ui) {
+		tip_panel.set_visible(widget::visibility::invisible);
+	}
+
 	if(auto toggle_tips = find_widget<button>("toggle_tip_panel", false, false)) {
 		connect_signal_mouse_left_click(*toggle_tips, [&tip_panel](auto&&...) {
 			const bool currently_hidden = tip_panel.get_visible() == widget::visibility::hidden;
@@ -404,7 +410,10 @@ void title_screen::update_static_labels()
 	//
 	// Version menu label
 	//
-	const std::string& version_string = VGETTEXT("Version $version", {{ "version", game_config::revision }});
+	// Westnorth: on the phone the version under the logo is a plain "Mobile Version" tag.
+	const std::string& version_string = game_config::westnorth_phone_ui
+		? std::string(_("Mobile Version"))
+		: VGETTEXT("Version $version", {{ "version", game_config::revision }});
 
 	if(label* version_label = find_widget<label>("revision_number", false, false)) {
 		version_label->set_label(version_string);
