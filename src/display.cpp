@@ -2488,6 +2488,7 @@ void display::render()
 
 	// render to the offscreen buffer
 	auto target_setter = draw::set_render_target(front_);
+	fill_beyond_map();
 	draw();
 
 	// update the minimap texture, if necessary
@@ -2607,6 +2608,49 @@ void display::update_render_textures()
 	render_map_outside_area();
 
 	queue_rerender();
+}
+
+void display::fill_beyond_map()
+{
+	// Westnorth: on the phone HUD the camera may pass the map's edges (bounds_check_position).
+	// Nothing draws there (only the map's hexes and its border are drawn), so the pixels of
+	// earlier frames stayed and the scrolling smeared them into streaks. Fill that part of the
+	// map area with a plain dark background every time the map is rendered.
+	if(prefs::get().theme() != "Westnorth") {
+		return;
+	}
+
+	const int b = theme_.border().size;
+	const int map_w = context().map().w();
+	const int map_h = context().map().h();
+
+	// Screen rectangle covered by the map and its border hexes. Columns alternate half a hex
+	// vertically, so look at two neighbouring columns at each end.
+	const rect tl_a = get_location_rect(map_location(-b, -b));
+	const rect tl_b = get_location_rect(map_location(-b + 1, -b));
+	const rect br_a = get_location_rect(map_location(map_w + b - 1, map_h + b - 1));
+	const rect br_b = get_location_rect(map_location(map_w + b - 2, map_h + b - 1));
+	const int left = tl_a.x;
+	const int top = std::min(tl_a.y, tl_b.y);
+	const int right = br_a.x + br_a.w;
+	const int bottom = std::max(br_a.y + br_a.h, br_b.y + br_b.h);
+
+	const rect area = map_area();
+	const auto clipper = draw::reduce_clip(area);
+	const color_t background{28, 36, 58, 255};
+
+	if(top > area.y) {
+		draw::fill(rect{area.x, area.y, area.w, top - area.y}, background);
+	}
+	if(bottom < area.y + area.h) {
+		draw::fill(rect{area.x, bottom, area.w, area.y + area.h - bottom}, background);
+	}
+	if(left > area.x) {
+		draw::fill(rect{area.x, area.y, left - area.x, area.h}, background);
+	}
+	if(right < area.x + area.w) {
+		draw::fill(rect{right, area.y, area.x + area.w - right, area.h}, background);
+	}
 }
 
 void display::render_map_outside_area()
