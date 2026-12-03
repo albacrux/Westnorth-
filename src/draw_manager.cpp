@@ -169,6 +169,12 @@ void sparkle()
 	if (drew_something) {
 		// We only need to flip the screen if something was drawn.
 		video::render_screen();
+		// Westnorth: the display's vsync paces the frames that were drawn, so a frame rate limit
+		// below the display's (the phone's default of 30 fps, or the player's own choice in the
+		// preferences) only worked while nothing was drawn. Wait for the rest of the frame here too.
+		if (video::current_refresh_rate() < video::native_refresh_rate()) {
+			wait_for_vsync();
+		}
 	} else {
 		wait_for_vsync();
 	}
