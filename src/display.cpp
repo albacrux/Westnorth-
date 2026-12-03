@@ -61,10 +61,18 @@
 
 #include <algorithm>
 #include <array>
+#include <chrono>
 #include <cmath>
+#include <cstdio>
+#include <cstdlib>
+#include <functional>
 #include <iomanip>
 #include <numeric>
 #include <utility>
+#include <vector>
+#ifndef _WIN32
+#include <sys/resource.h>
+#endif
 
 #ifdef _WIN32
 #include <windows.h>
@@ -2358,6 +2366,106 @@ void display::layout()
 	font::update_floating_labels();
 }
 
+namespace
+{
+// Westnorth: optional performance log (docs/westnorth/teste-estresse.md). With the
+// environment variable WESTNORTH_PERFLOG set (and not 0) every call of display::render()
+// is timed and one summary line per second is written to stderr, for the desktop stress
+// test (utils/westnorth/stress_test.py) and for adb logcat on the phone:
+//   WNPERF t=<s> frames=<renders> render_ms=<avg>/<p95>/<max> gap_ms=<avg>/<max>
+//          units=<on the map> visible=<in the viewport> zoom=<tile size> rss_mb=<n> cpu_pct=<n>
+// "frames" counts only real redraws (an idle screen draws nothing, so no line is written);
+// "render_ms" is the time spent drawing the map, "gap_ms" the time between two renders.
+class perf_log
+{
+public:
+	static bool enabled()
+	{
+		static const bool on = []() {
+			const char* v = std::getenv("WESTNORTH_PERFLOG");
+			return v && *v && *v != '0';
+		}();
+		return on;
+	}
+
+	void frame(std::chrono::steady_clock::time_point begin, std::chrono::steady_clock::time_point end,
+		const std::function<void(unsigned&, unsigned&, unsigned&)>& count_units)
+	{
+		using ms = std::chrono::duration<double, std::milli>;
+		if(window_start_ == std::chrono::steady_clock::time_point{}) {
+			window_start_ = begin;
+			start_ = begin;
+			cpu_start_ = cpu_seconds();
+		}
+		if(last_begin_ != std::chrono::steady_clock::time_point{}) {
+			gaps_.push_back(ms(begin - last_begin_).count());
+		}
+		last_begin_ = begin;
+		renders_.push_back(ms(end - begin).count());
+
+		if(end - window_start_ < std::chrono::seconds(1)) {
+			return;
+		}
+		const double wall = std::chrono::duration<double>(end - window_start_).count();
+		std::sort(renders_.begin(), renders_.end());
+		const double avg = std::accumulate(renders_.begin(), renders_.end(), 0.0) / renders_.size();
+		const double p95 = renders_[std::min(renders_.size() - 1, static_cast<std::size_t>(renders_.size() * 0.95))];
+		double gavg = 0, gmax = 0;
+		if(!gaps_.empty()) {
+			gavg = std::accumulate(gaps_.begin(), gaps_.end(), 0.0) / gaps_.size();
+			gmax = *std::max_element(gaps_.begin(), gaps_.end());
+		}
+		unsigned total = 0, visible = 0, zoom = 0;
+		count_units(total, visible, zoom);
+		const double cpu = cpu_seconds();
+		std::fprintf(stderr,
+			"WNPERF t=%.1f frames=%zu render_ms=%.2f/%.2f/%.2f gap_ms=%.1f/%.1f units=%u visible=%u zoom=%u rss_mb=%u cpu_pct=%.0f\n",
+			std::chrono::duration<double>(end - start_).count(), renders_.size(), avg, p95, renders_.back(),
+			gavg, gmax, total, visible, zoom, rss_mb(), 100.0 * (cpu - cpu_start_) / wall);
+		std::fflush(stderr);
+		renders_.clear();
+		gaps_.clear();
+		window_start_ = end;
+		cpu_start_ = cpu;
+	}
+
+private:
+	static double cpu_seconds()
+	{
+#ifndef _WIN32
+		struct rusage ru;
+		if(getrusage(RUSAGE_SELF, &ru) == 0) {
+			return ru.ru_utime.tv_sec + ru.ru_stime.tv_sec + (ru.ru_utime.tv_usec + ru.ru_stime.tv_usec) / 1e6;
+		}
+#endif
+		return 0;
+	}
+
+	static unsigned rss_mb()
+	{
+#ifdef __linux__
+		// Linux and Android: VmRSS of /proc/self/status, in kB.
+		if(std::FILE* f = std::fopen("/proc/self/status", "r")) {
+			char line[256];
+			unsigned kb = 0;
+			while(std::fgets(line, sizeof line, f)) {
+				if(std::sscanf(line, "VmRSS: %u kB", &kb) == 1) {
+					break;
+				}
+			}
+			std::fclose(f);
+			return kb / 1024;
+		}
+#endif
+		return 0;
+	}
+
+	std::vector<double> renders_, gaps_;
+	std::chrono::steady_clock::time_point start_{}, window_start_{}, last_begin_{};
+	double cpu_start_ = 0;
+};
+} // namespace
+
 void display::render()
 {
 	// This should render the game map and units.
@@ -2373,6 +2481,11 @@ void display::render()
 	// Update our frametime values
 	tracked_drawable::update_count();
 
+	// Westnorth: time the rendering when WESTNORTH_PERFLOG is set.
+	static perf_log perf;
+	const bool perf_on = perf_log::enabled();
+	const auto perf_begin = perf_on ? std::chrono::steady_clock::now() : std::chrono::steady_clock::time_point{};
+
 	// render to the offscreen buffer
 	auto target_setter = draw::set_render_target(front_);
 	draw();
@@ -2382,6 +2495,19 @@ void display::render()
 	const rect& area = minimap_area();
 	if(!area.empty() && !minimap_renderer_) {
 		recalculate_minimap();
+	}
+
+	if(perf_on) {
+		perf.frame(perf_begin, std::chrono::steady_clock::now(), [this](unsigned& total, unsigned& visible, unsigned& zoom) {
+			const rect view = map_area();
+			for(const unit& u : context().units()) {
+				++total;
+				if(view.overlaps(get_location_rect(u.get_location()))) {
+					++visible;
+				}
+			}
+			zoom = zoom_;
+		});
 	}
 }
 
