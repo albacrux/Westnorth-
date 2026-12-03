@@ -18,6 +18,7 @@
 #include "gui/dialogs/story_viewer.hpp"
 
 #include "display.hpp"
+#include "game_config.hpp"
 #include "formula/variant.hpp"
 #include "sdl/point.hpp"
 #include "gui/core/timer.hpp"
@@ -46,7 +47,9 @@ static config get_title_area_decor_config()
 	cfg["y"] = 0;
 	cfg["w"] = "(screen_width)";
 	cfg["h"] = "(image_original_height * 2)";
-	cfg["name"] = "dialogs/story_title_decor.png~O(75%)";
+	// Westnorth: a stronger veil behind the title on the phone (game_config.cfg, westnorth_phone_ui).
+	cfg["name"] = game_config::westnorth_phone_ui ? "dialogs/story_title_decor.png~O(92%)"
+	                                              : "dialogs/story_title_decor.png~O(75%)";
 
 	return cfg;
 }
@@ -129,6 +132,15 @@ void story_viewer::display_part()
 	static const int VOICE_SOUND_SOURCE_ID = 255;
 	// Update Back button state. Doing this here so it gets called in pre_show too.
 	find_widget<button>("prev").set_active(part_index_ != 0);
+
+	// Westnorth: progress dots between the buttons (the phone layout has the label; the default one does not).
+	if(label* progress = find_widget<label>("part_progress", false, false)) {
+		std::string dots;
+		for(int i = 0; i < controller_.max_parts(); ++i) {
+			dots += (i == part_index_) ? "\u25CF " : "\u25CB ";
+		}
+		progress->set_label(dots);
+	}
 
 	//
 	// Music and sound
@@ -242,8 +254,11 @@ void story_viewer::display_part()
 			"h", "(text_height)",
 			"maximum_width", "(text_width)",
 			"font_family", "script",
-			"font_size", 32,
-			"color", "([215, 215, 215, title_alpha])",
+			// Westnorth: on the phone the title is bigger, cream and outlined, to read over the art.
+			"font_size", game_config::westnorth_phone_ui ? 38 : 32,
+			"color", game_config::westnorth_phone_ui ? "([255, 244, 214, title_alpha])"
+			                                         : "([215, 215, 215, title_alpha])",
+			"outline", game_config::westnorth_phone_ui,
 			"text", title_text,
 			"text_markup", true,
 			"text_alignment", current_part_->title_text_alignment(),

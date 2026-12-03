@@ -47,6 +47,7 @@ namespace game_config
 	extern std::vector<unsigned int> zoom_levels;
 	/** Westnorth: zoom the map starts at once on a device (0: tile_size). */
 	extern unsigned int westnorth_initial_zoom;
+	extern bool westnorth_phone_ui; // Westnorth: phone-only tweaks of C++ dialogs (story screen)
 	extern unsigned int westnorth_tip_max_length; // Westnorth: longest tip of the day the title screen shows (0 = all)
 	extern unsigned int westnorth_max_fps; // Westnorth: default frame rate limit (0 = the display's)
 
