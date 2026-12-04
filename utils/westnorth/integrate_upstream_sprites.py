@@ -121,8 +121,9 @@ EXTRA_BY_NAME = [
 ]
 
 # Upstream frames that share a name prefix with an EXTRA_BY_NAME unit but are another unit
-# (the goblin-drawn Wagon is not the Caravan): left with the original art.
-EXTRA_EXCLUDE = {"units/caravan/caravan_goblin.png"}
+# (the goblin-drawn Wagon is not the Caravan; a sword swoosh is an effect, not the unit): left with the original art.
+EXTRA_EXCLUDE = {"units/caravan/caravan_goblin.png",
+                 "units/sea-orc-swoosh.png"}   # a blade trail, not the orc: keep the original effect
 
 SUPERSEDED = {
     "undead-skeletal/deathsquire": "undead-skeletal/death-squire",   # p4_ei_bloco4-v2
