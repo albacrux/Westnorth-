@@ -145,6 +145,11 @@ PADDED_BASES = {
     "units/owaec/L4/owaec-L4.png": (100, 100, 14, 14),
 }
 
+# Upstream frames that stay as they are even though the unit's pack covers them: a variation the
+# scenario switches to that must look different (Possessed Garak is a corrupted elf; at the end of
+# 03_Stirring_in_the_Night he is set to variation=defeated, the same unit without the possession).
+LEAVE_ALONE = {"units/quenoth/corrupted-elf-defeated.png"}
+
 FRAME_PREFIX = {
     "units/undead/corpses-unit.png": "corpses-unit",
     "units/undead/soulless-bat-se-3.png": "soulless-bat",
@@ -239,6 +244,10 @@ def scan_unit_cfg(path, data_images, subst=None):
                 # there. (image_icon crops are only the sidebar portrait: they survive on 72x72.)
                 plain = (line.lstrip().startswith("image_icon")
                          or not re.match(r"~(CROP|SCALE|SCALE_SHARP|ROTATE)\(", line[m3.end():]))
+                # an overlay_frame is a part drawn over the unit (a rune, a glow), not the unit:
+                # the new full sprite there would be drawn twice
+                if "overlay_frame" in stack:
+                    plain = False
                 names = expand(raw)
                 for i, name in enumerate(names):
                     if name not in data_images:
@@ -414,6 +423,9 @@ def main():
                 target = pick_new(new_stem, name, fr)
                 if os.path.dirname(name) != os.path.dirname(base):
                     # frame lives in another directory (shared art): keep it as is
+                    skipped += 1
+                    continue
+                if name in LEAVE_ALONE:
                     skipped += 1
                     continue
                 if base in FRAME_PREFIX and not os.path.basename(name).startswith(FRAME_PREFIX[base]):
