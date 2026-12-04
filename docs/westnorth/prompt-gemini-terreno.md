@@ -49,10 +49,12 @@ mosaico. Há três causas, todas de geometria e não de estilo:
   flat 2,9 + sand 1,2 + frozen 0,4 + cave 1,2 + hills 0,5 + swamp 0,6). A versão nova, em 72×72,
   fica na mesma ordem; como o patch do Android é cumulativo (D96), é um download único de
   ~7 MB a mais.
-- **Suposição ainda não validada**: que o alfa do upstream + um recorte de textura dá uma
-  transição sem emenda visível. É o primeiro teste do gerador (uma textura qualquer, grama,
-  nos temas default e celes, 1600×720) e se falhar este documento muda antes de se pedir o
-  resto ao Gemini.
+- **Suposição validada em 2026-12-04 (D113)** com o lote T1-1 (grama, terra, estrada, neve): o
+  alfa do upstream + um recorte da textura **não deixa emenda visível** entre hexágonos do mesmo
+  terreno nem nas transições (simulação com a geometria real em
+  `capturas/m6-terreno-t1-1-simulacao.jpg`; a validação no jogo, nos temas default e celes, é
+  do dono no A06). O que mudou é o **olhar**, não a técnica: a grama nova é bem mais pálida e
+  calma que a do upstream, como o prompt pedia.
 
 ### Tamanho de referência (medido no upstream)
 
