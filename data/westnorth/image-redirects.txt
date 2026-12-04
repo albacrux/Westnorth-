@@ -5292,7 +5292,6 @@ units/sea-orc-defend1.png units/hd/sea-orc-defend-1.png
 units/sea-orc-defend2.png units/hd/sea-orc-defend-2.png
 units/sea-orc-swim1.png units/hd/sea-orc.png
 units/sea-orc-swim2.png units/hd/sea-orc.png
-units/sea-orc-swoosh.png units/hd/sea-orc.png
 units/sea-orc.png units/hd/sea-orc.png
 units/sea-orc/sea-orc-attack1.png units/hd/sea-orc/sea-orc-attack-1.png
 units/sea-orc/sea-orc-attack2.png units/hd/sea-orc/sea-orc-attack-2.png

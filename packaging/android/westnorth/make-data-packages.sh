@@ -90,6 +90,13 @@ patch)
 	(cd "$work/base" && find . -type f -print0) | while IFS= read -r -d '' f; do
 		[ -e "$work/head/$f" ] || echo "${f#./}" >> "$work/patch/delete.list"
 	done
+	# Files shipped by an earlier nightly and removed since (the core snapshot never had them).
+	retired="$repo/packaging/android/westnorth/retired-files.txt"
+	if [ -f "$retired" ]; then
+		grep -v -e '^#' -e '^$' "$retired" | while IFS= read -r f; do
+			[ -e "$work/head/$f" ] || echo "$f" >> "$work/patch/delete.list"
+		done
+	fi
 	echo "patch: $(find "$work/patch" -type f | wc -l) files, $(wc -l < "$work/patch/delete.list") deletions"
 	(cd "$work/patch" && zip -q -r -X "$out/patch.zip" .)
 	ls -la "$out/patch.zip"

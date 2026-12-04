@@ -75,18 +75,21 @@ def rgb_to_lab(rgb):
 
 def check_profile(name, tid, a, errors, info):
     """Same visual pattern as the upstream terrain: colour, spread, saturation, detail."""
+    if tid not in gen_terrain.TERRAINS:
+        errors.append(f"{name}: unknown terrain id {tid!r} (see gen_terrain.TERRAINS)")
+        return
     ref = upstream_profile(tid)
     if not ref:
         return
-    lum = lstar(a)
-    # what one hex shows: the texture reduced by gen_terrain.SCALE
+    # what one hex shows: the texture reduced by gen_terrain.SCALE (fine detail that the box
+    # filter averages away must not count towards the contrast)
     small = gen_terrain.reduced(Image.fromarray(a))
     sl = lstar(small)
     grad = float((np.abs(np.diff(sl, axis=0))[:, :-1] + np.abs(np.diff(sl, axis=1))[:-1, :]).mean())
     hsv = np.asarray(Image.fromarray(a).convert("HSV")).reshape(-1, 3)
     sat = float(hsv[:, 1].mean() / 255 * 100)
     de = float(np.linalg.norm(rgb_to_lab(a.reshape(-1, 3).mean(axis=0)) - rgb_to_lab(ref["mean"])))
-    ratio = float(lum.std() / ref["lstd"])
+    ratio = float(sl.std() / ref["lstd"])
     gratio = grad / ref["grad"]
     if de > 10:
         errors.append(f"{name}: mean colour is {de:.1f} CIELAB units from the upstream's "
