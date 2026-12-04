@@ -105,6 +105,12 @@ Checklist do validador (antes de entrar no repositório; automatizado em
   só a arte das unidades exclusivas de campanhas (P4, ~196 tipos, cuja tabela de caminhos
   ainda não foi gerada) e a etapa 2 (@2× no motor).
 
+- **Atualização 2026-12-04 (D109):** o Gemini concluiu a geração (inclusive as ~196 unidades
+  de campanha, pasta `13_Campanhas_P4`) e a revisão de qualidade: 459 de 517 unidades
+  conformes, 58 em reconstrução (`-v2.zip`; falhas típicas: arma que some ou duplica entre
+  poses, resíduo de chroma, corte na borda). A integração da P4 espera os v2 e a tabela de
+  caminhos. Terrenos: novo caminho em `prompt-gemini-terreno.md` (D108).
+
 ### Etapa 4 — integração e teste
 Arquivos em `data/westnorth/images/units/` referenciados pelas classes
 (`data/westnorth/units/classes.cfg`, hoje com `[base_unit]` do upstream), capturas
