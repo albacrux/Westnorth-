@@ -46,6 +46,9 @@ as unidades de campanha (P4) ficavam sem par. Agora ele:
    pasta;
 4. mantém a extensão do retrato original (`.webp` no core, `.png` em algumas campanhas).
 
+O `validate_content.py` (job `checks` do CI) também aceitava só `data/core/images` como "imagem do
+upstream" nos redirecionamentos; agora aceita também `data/campaigns/*/images`.
+
 ## Ainda sem par (75 unidades e 8 retratos)
 
 Pacotes entregues, mas sem arquivo do upstream com esse nome. Precisam da **tabela de caminhos**

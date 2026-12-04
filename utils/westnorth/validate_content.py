@@ -110,6 +110,8 @@ def main():
         if sorted(int(s) for s in starts) != list(range(1, sides + 1)):
             err(f"{map_file}: starting positions {sorted(starts)} do not match {sides} sides")
 
+    upstream_image_roots = [os.path.join(ROOT, "data/core/images")] + sorted(
+        glob.glob(os.path.join(ROOT, "data/campaigns/*/images")))
     redirects = {}
     redirect_file = os.path.join(ROOT, "data/westnorth/image-redirects.txt")
     for n, line in enumerate(read(redirect_file).splitlines(), 1):
@@ -121,7 +123,8 @@ def main():
             continue
         old, new = parts
         redirects[old] = new
-        if not os.path.exists(os.path.join(ROOT, "data/core/images", old)):
+        # Westnorth: upstream images live in data/core/images and in each campaign's images/
+        if not any(os.path.exists(os.path.join(r, old)) for r in upstream_image_roots):
             err(f"image-redirects.txt:{n}: {old} is not an upstream image")
         if not os.path.exists(os.path.join(ROOT, "data/westnorth/images", new)):
             err(f"image-redirects.txt:{n}: replacement {new} does not exist")
