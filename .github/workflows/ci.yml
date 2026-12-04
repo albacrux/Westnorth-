@@ -56,6 +56,12 @@ jobs:
             || (apt-get update && apt-get install -y python3-pil)
           python3 utils/westnorth/validate_sprites.py
           python3 utils/westnorth/validate_sprites.py data/westnorth/images/units/hd
+      - name: Westnorth terrain validation
+        if: success() || failure()
+        run: |
+          python3 -c "import PIL, numpy" 2>/dev/null || python3 -m pip install --break-system-packages pillow numpy \
+            || (apt-get update && apt-get install -y python3-pil python3-numpy)
+          python3 utils/westnorth/validate_terrain.py
 
   build-and-test:
     runs-on: ubuntu-latest
