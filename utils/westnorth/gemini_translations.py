@@ -130,6 +130,10 @@ def import_answers(domain, manifest_path, answers):
         lead = msgid[: len(msgid) - len(msgid.lstrip("\n"))]
         trail = msgid[len(msgid.rstrip("\n")):]
         dst = got[ident]
+        # Answers copied through a Google Doc come back with every blank line doubled: when the
+        # original has no run of 3+ newlines, collapse the ones in the answer (nothing is lost).
+        if "\n\n\n" not in msgid:
+            dst = re.sub(r"\n{3,}", "\n\n", dst)
         problems = check(msgid.strip("\n"), dst)
         if problems:
             bad.append((ident, msgid, "; ".join(problems)))
