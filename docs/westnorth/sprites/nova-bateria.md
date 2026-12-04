@@ -4,16 +4,17 @@ Criado em 2026-12-04, depois da verificação independente da integração HD (`
 Marca o que **não** pôde ser identificado como arte entregue pelo Gemini e ligada ao jogo, para a
 próxima rodada de geração. Três grupos, do mais urgente ao menos:
 
-## 1. Reprovados da auditoria (D109) cuja versão corrigida **não** está no jogo (3)
+## 1. Reprovados da auditoria (D109) cuja versão corrigida **não** está no jogo (3) — resolvidos na D115
 
-A versão `-v2` existe no Drive, mas o nome do pacote não corresponde a nenhuma imagem que o jogo leia,
-e a unidade não herda arte do core. **Refazer informando o caminho real do upstream.**
+O dono não conhece todos os personagens das campanhas, então a dúvida foi resolvida **comparando a arte
+do upstream com o quadro do pacote** e lendo o `.cfg` da campanha (folhas de comparação feitas na
+sessão; critério: o pacote tem de mostrar o mesmo objeto/unidade, mesmo que o desenho HD seja outro).
 
-| Unidade (nome no pacote) | Pacote | Por que não entrou | Pedir ao Gemini |
-|---|---|---|---|
-| `necro-sacrifice` | `p4_sota_bloco1-v2` | o jogo usa `units/rastabahn-on-altar.png` (um prisioneiro no altar); o pacote desenha um necromante com adaga | decidir: refazer como o prisioneiro no altar, ou deixar o original |
-| `outlaw-princess` | `p4_trow_bloco2-v2` | a Rise of Wesnoth não tem imagem com esse nome (`neutral-outlaw-princess` é da Descent into Darkness, outra personagem, e já entrou) | o dono diz qual unidade da TRoW é; se for a Wesfolk, usar o caminho `units/wesfolk-*` |
-| `humans/elyssa` | `p4_utbs_bloco1-heroes-v2` | a Under the Burning Suns só tem o retrato; a unidade usa o sprite de outra personagem | o dono diz qual sprite da UtBS a Elyssa usa |
+| Unidade (nome no pacote) | Conclusão | Ação |
+|---|---|---|
+| `outlaw-princess` (TRoW) | A Rise of Wesnoth não tem unidade com esse nome: a "Lady Outlaw" é o **Wesfolk Leader** (`type=$wesfolk_leader_store.type`, cenário 02), que já está com arte HD (`wesfolk-leader`). O pacote é um desenho a mais | nenhuma |
+| `humans/elyssa` (UtBS) | A Elyssa da Under the Burning Suns é um **Red Mage** do core (`type=Red Mage`, cenário 02), já com arte HD. Só o retrato é dela | nenhuma |
+| `necro-sacrifice` (SotA) | O jogo desenha `units/rastabahn-on-altar.png`: **um altar de pedra com um prisioneiro/esqueleto**; o pacote desenha um necromante de pé. Não é o mesmo objeto | **gerar**: altar de pedra com o prisioneiro (referência no pacote de referências); ou deixar o original |
 
 ## 2. Reprovados corrigidos que ficam **sem efeito de propósito** (4)
 
@@ -35,7 +36,7 @@ nesta rodada com `SUPERSEDED` no integrador).
 ## 3. Unidades do jogo que ainda desenham a arte original
 
 Varredura de todos os `[unit_type]` de `data/core`, `data/campaigns` e `data/internal`: 655 tipos, 428
-com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaixo) e 137 cuja imagem
+com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaixo; a D115 ligou 18 deles, 1 era falso positivo, e o resto está marcado como *gerar* ou *não ligar*) e 137 cuja imagem
 é montada por macro (não dá para verificar por leitura; conferir no jogo). A coluna *Ação* separa:
 
 - **ligar** — o pacote do Gemini existe, falta só o caminho (tarefa do agente, sem geração);
@@ -46,8 +47,8 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Great Stone Golem | `units/golem.png` | ligar — pacote `monsters/great-stone-golem` (o jogo usa o mesmo `golem.png` para as duas) |
-| Stone Golem | `units/golem.png` | ligar — pacote `monsters/stone-golem` (idem) |
+| Great Stone Golem | `units/golem.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Stone Golem | `units/golem.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 
 ### Eastern_Invasion
 
@@ -58,7 +59,7 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Mounted Fighter | `units/owaec/L2/owaec-L2.png` | gerar |
 | Naga Centurion | `units/naga/centurion.png` | gerar |
 | Great Ogre | `units/ogres/great-ogre.png` | gerar |
-| Dark Shape | `units/undead-ravanal/dark-shape.png` | ligar — pacote `undead/dark_shape` |
+| Dark Shape | `units/undead-ravanal/dark-shape.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 
 ### Heir_To_The_Throne
 
@@ -70,26 +71,26 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Bound Princess | `units/lisar/human-princess-unarmed.png` | gerar |
 | Mage | `units/shackled-mage.png` | gerar |
 | Warrior of Light | `units/moremirmu/warrior-of-light.png` | gerar |
-| Caravan | `units/caravan/caravan.png` | ligar — pacote `caravan` (ligado só ao da Sceptre of Fire) |
+| Caravan | `units/caravan/caravan.png` | **ligado (D115)** — carroça coberta com cavalo, o mesmo conceito (o Wagon com goblins continua original) |
 | Granite Golem | `units/mechanical/granite-golem.png` | gerar |
-| Quintain | `items/dummy.png` | ligar — pacote `quintain` |
+| Quintain | `items/dummy.png` | gerar — ícone de cenário (`PLACE_IMAGE`), não é a unidade; baixa prioridade |
 | Wagon | `units/caravan/caravan_goblin.png` | gerar |
 | Cave Wall | `misc/blank-hex.png` | gerar |
 | Orcish Sorceress | `units/orcs/sorceress.png` | gerar |
-| Vampire Lady | `units/vampire-lady/undead-vampirelady.png` | ligar — pacote `vampire-lady` (ligado só ao da Rise of Wesnoth) |
+| Vampire Lady | `units/vampire-lady/undead-vampirelady.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 
 ### Heir_To_The_Throne_Classic
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Sea Orc | `units/sea-orc.png` | ligar — pacote `orcs/sea-orc` (ligado só ao da HttT) |
+| Sea Orc | `units/sea-orc.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Sleeping Gryphon | `units/gryphon-sleeping.png` | gerar |
 
 ### Of_Pearls_and_Pirates
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Cage | `items/cage.png` | ligar — pacote `caged-slave` |
+| Cage | `items/cage.png` | gerar — o pacote `caged-slave` desenha uma jaula **com prisioneiro**; o jogo usa a jaula vazia |
 | Bowman Thea | `units/thea1/bowman.png` | gerar |
 | Longbowman Thea | `units/thea2/longbowman.png` | gerar |
 | Master Bowman Thea | `units/thea3/masterbowman.png` | gerar |
@@ -120,9 +121,9 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 |---|---|---|
 | Cave Entrance | `misc/blank-hex.png` | gerar |
 | Queen | `units/asheviere/asheviere.png` | gerar |
-| Hunker Eldred | `units/eldred-hunker/eldred.png` | ligar — pacote `eldred/eldred` |
-| King Eldred | `units/eldred-magic/eldred.png` | ligar — pacote `eldred/eldred` |
-| Unarmed Eldred | `units/eldred-unarmed/eldred.png` | ligar — pacote `eldred/eldred` |
+| Hunker Eldred | `units/eldred-hunker/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| King Eldred | `units/eldred-magic/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Unarmed Eldred | `units/eldred-unarmed/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Giant Crab | `units/crab/crab.png` | gerar |
 | Orcish Sorceress | `units/orcs/sorceress.png` | gerar |
 | Beacon | `units/beacon/beacon.png` | gerar |
@@ -134,15 +135,15 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
 | Dwarvish Masked Berserker | `units/masked_berserker.png` | gerar |
-| Dwarvish Masked Dragonguard | `units/masked_dragonguard.png` | ligar — pacote `dwarves/masked-dragonguard` |
+| Dwarvish Masked Dragonguard | `units/masked_dragonguard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Fighter | `units/masked_fighter.png` | gerar |
-| Dwarvish Masked Guardsman | `units/masked_guard.png` | ligar — pacote `dwarves/masked-guardsman` |
-| Dwarvish Masked Lord | `units/masked_lord.png` | ligar — pacote `dwarves/masked-lord` |
-| Dwarvish Masked Sentinel | `units/masked_sentinel.png` | ligar — pacote `dwarves/masked-sentinel` |
-| Dwarvish Masked Stalwart | `units/masked_stalwart.png` | ligar — pacote `dwarves/masked-stalwart` |
-| Dwarvish Masked Steelclad | `units/masked_steelclad.png` | ligar — pacote `dwarves/masked-steelclad` |
-| Dwarvish Masked Thunderer | `units/masked_thunderer.png` | ligar — pacote `dwarves/masked-thunderer` |
-| Dwarvish Masked Thunderguard | `units/masked_thunderguard.png` | ligar — pacote `dwarves/masked-thunderguard` |
+| Dwarvish Masked Guardsman | `units/masked_guard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Lord | `units/masked_lord.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Sentinel | `units/masked_sentinel.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Stalwart | `units/masked_stalwart.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Steelclad | `units/masked_steelclad.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Thunderer | `units/masked_thunderer.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
+| Dwarvish Masked Thunderguard | `units/masked_thunderguard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Ulfserker | `units/masked_ulfserker.png` | gerar |
 | Grounded Gryphon | `units/gryphon-sleeping.png` | gerar |
 
@@ -164,9 +165,9 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Cavalier Commander | `units/deoran3/deoran.png` | gerar |
 | Veteran Infantryman | `units/infantry-lieutenant.png` | gerar |
 | Master Infantryman | `units/infantry-commander.png` | gerar |
-| Cage | `misc/blank-hex.png` | ligar — pacote `caged-slave` |
-| Quintain | `units/quintain/quintain.png` | ligar — pacote `quintain` |
-| Statue | `misc/blank-hex.png` | ligar — pacote `mech-statue` |
+| Cage | `misc/blank-hex.png` | gerar — o pacote `caged-slave` desenha uma jaula **com prisioneiro**; o jogo usa a jaula vazia |
+| Quintain | `units/quintain/quintain.png` | **ligado (D115)** — boneco de treino com escudo |
+| Statue | `misc/blank-hex.png` | gerar — a imagem do jogo é um espaço em branco (a estátua vem de outra camada); referência não disponível |
 | Trapdoor | `misc/blank-hex.png` | gerar |
 
 ### Under_the_Burning_Suns
@@ -175,7 +176,7 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 |---|---|---|
 | Crab Man | `units/monsters/crab.png` | gerar |
 | Ixthala Demon | `units/monsters/demon.png` | gerar |
-| Orcish Shaman | `data/campaigns/Son_Of_The_Black_Eye/images/units/orcish-shaman.png` | ligar — pacote `orcish-shaman` |
+| Orcish Shaman | `data/campaigns/Son_Of_The_Black_Eye/images/units/orcish-shaman.png` | já estava ligado (`units/orcish-shaman.png` está em `image-redirects.txt`); a varredura procurou pelo caminho da campanha |
 | Corrupted Quenoth Elf | `units/quenoth/corrupted-elf.png` | gerar |
 | Quenoth Dustbok | `units/quenoth/dustbok.png` | gerar |
 | Tauroch | `units/quenoth/tauroch/tauroch.png` | gerar |
@@ -184,23 +185,31 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Gate | `data/core/images/scenery/gate-rusty-sw.png` | ligar — pacote `gate` |
+| Gate | `data/core/images/scenery/gate-rusty-sw.png` | gerar — upstream é uma grade de madeira; o pacote `gate` é um portão de castelo de pedra (outro objeto) |
 | Storm Wisp | `units/storm-1.png` | gerar |
 
 ### core
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Fireship | `halo/transport/fireship-back-glow.png` | ligar — pacote `transport/fireship` |
+| Fireship | `halo/transport/fireship-back-glow.png` | não ligar: o navio é montado em camadas (halo + chamas animadas); só vale gerar junto com o tratamento das camadas |
 | Boat | `scenery/boat.png` | gerar |
-| Galleon | `scenery/galleon.png` | ligar — pacote `transport/*-galleon` |
-| Pirate Galleon | `scenery/pirate-galleon.png` | ligar — pacote `transport/pirate-galleon` |
-| Transport Galleon | `scenery/transport-galleon.png` | ligar — pacote `transport/transport-galleon` |
+| Galleon | `scenery/galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
+| Pirate Galleon | `scenery/pirate-galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
+| Transport Galleon | `scenery/transport-galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
 | Fog Clearer | `misc/blank-hex.png` | gerar |
 | Goblin Pillager | `units/goblins/pillager-base1.png` | gerar |
 | Fire Ant Egg | `misc/blank-hex.png` | gerar |
 | Great Seahorse | `units/monsters/seahorse.png` | gerar |
 | Tentacle of the Deep | `units/monsters/deep-tentacle.png` | gerar |
+
+## Referências do upstream (D115)
+
+Como o dono não conhece todas as unidades das campanhas, cada linha *gerar* tem a **imagem original do
+jogo** (3×, fundo neutro) no pacote `westnorth-sprites-referencia-upstream.zip` (Drive, pasta M6; gerado
+por `utils/westnorth/sprite_reference_pack.py`, com `indice.md` ligando tipo, caminho e arquivo). O Gemini
+deve **redesenhar o personagem da referência** (mesma pose, objeto e papel), no estilo HD das outras
+unidades. Linhas com imagem `misc/blank-hex.png` não têm referência (a arte vem de outra camada).
 
 ## Como pedir
 

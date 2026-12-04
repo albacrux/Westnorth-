@@ -96,6 +96,34 @@ MACRO_UNITS = {
 
 # Old pack units that a corrected pack replaced under ANOTHER spelling of the same unit: "old" is
 # skipped, otherwise both land on the same upstream file and the old one wins (it sorts later).
+# One pack unit that also stands in for a SECOND upstream image (same unit under another file name
+# or another campaign), by visual comparison of the upstream art with the pack frame (D115, nova-bateria.md):
+# "pack dir/stem" -> upstream base images. Handled like the by-name units below, so the pack frame
+# also stands in for the attack/defend frames that sit next to the base image.
+EXTRA_BY_NAME = [
+    ("monsters/stone-golem", "units/golem.png"),                 # Dusk of Dawn: Stone Golem and Great Stone Golem
+    ("undead/dark_shape", "units/undead-ravanal/dark-shape.png"),
+    ("caravan", "units/caravan/caravan.png"),                    # Heir to the Throne
+    ("quintain", "units/quintain/quintain.png"),
+    ("vampire-lady", "units/vampire-lady/undead-vampirelady.png"),
+    ("orcs/sea-orc", "units/sea-orc.png"),
+    ("eldred/eldred", "units/eldred-hunker/eldred.png"),
+    ("eldred/eldred", "units/eldred-magic/eldred.png"),
+    ("eldred/eldred", "units/eldred-unarmed/eldred.png"),
+    ("dwarves/masked-dragonguard", "units/masked_dragonguard.png"),   # The Hammer of Thursagan
+    ("dwarves/masked-guardsman", "units/masked_guard.png"),
+    ("dwarves/masked-lord", "units/masked_lord.png"),
+    ("dwarves/masked-sentinel", "units/masked_sentinel.png"),
+    ("dwarves/masked-stalwart", "units/masked_stalwart.png"),
+    ("dwarves/masked-steelclad", "units/masked_steelclad.png"),
+    ("dwarves/masked-thunderer", "units/masked_thunderer.png"),
+    ("dwarves/masked-thunderguard", "units/masked_thunderguard.png"),
+]
+
+# Upstream frames that share a name prefix with an EXTRA_BY_NAME unit but are another unit
+# (the goblin-drawn Wagon is not the Caravan): left with the original art.
+EXTRA_EXCLUDE = {"units/caravan/caravan_goblin.png"}
+
 SUPERSEDED = {
     "undead-skeletal/deathsquire": "undead-skeletal/death-squire",   # p4_ei_bloco4-v2
 }
@@ -372,6 +400,14 @@ def main():
     # Units that no unit_type reads (scenario-defined, or the image name is built by a macro): the
     # upstream frames are the files of the same folder named after the base image, and the role of
     # each comes from its name (attack-N, defend-N, death...), since there is no animation to read.
+    pack_set = set(pack)
+    for entry, base in EXTRA_BY_NAME:
+        if entry in pack_set and base in data_images and (entry, base) not in by_name:
+            by_name.append((entry, base))
+        else:
+            print(f"EXTRA_BY_NAME not applied: {entry} -> {base}")
+    wired = {e for e, _ in by_name}
+    unmatched = [u for u in unmatched if u[0] not in wired]
     stems_by_dir = defaultdict(list)
     for entry, base in by_name:
         stems_by_dir[os.path.dirname(base)].append(os.path.basename(base)[:-4])
@@ -394,7 +430,7 @@ def main():
             fn = os.path.basename(name)[:-4]
             owner = max((t for t in stems_by_dir[os.path.dirname(base)]
                          if fn == t or re.match(re.escape(t) + r"[-_\d]", fn)), key=len, default=None)
-            if owner == ustem:
+            if owner == ustem and name not in EXTRA_EXCLUDE:
                 mine[name] = fn
         attacks = [fn for fn in mine.values() if "attack" in fn[len(ustem):]]
         n_attack = max([int((re.findall(r"\d+", fn[len(ustem):]) or ["1"])[0]) for fn in attacks] or [1])

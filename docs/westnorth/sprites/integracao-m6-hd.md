@@ -102,5 +102,5 @@ Retratos sem par (8): `drakes/flare`, `dunefolk/burner|rider|skirmisher|soldier|
 
 `integrate_upstream_sprites.py PASTA_EXTRAIDA` regrava `units/hd`, `portraits/hd` e a tabela do zero, então
 a pasta extraída precisa ter **todos** os pacotes (v1 → v2 → v3). Depois: `validate_sprites.py --fix
-data/westnorth/images/units/hd` e `validate_content.py`. O integrador mostra `UNMATCHED`, `CONFLICT` e
+data/westnorth/images/units/hd` e `validate_content.py` (**com o diretório**: sem ele o validador só confere 12 unidades de amostra e o `spearthrower-attack-2` volta a reprovar no CI, o que aconteceu na D115). O integrador mostra `UNMATCHED`, `CONFLICT` e
 `COPY CONFLICT`: olhar os três antes de commitar.
