@@ -9,7 +9,7 @@
 # so copying the pack over the upstream files would leave old and new art mixed.
 # Instead this tool:
 #   1. copies the new frames (1x and @2x) to data/westnorth/images/units/hd/<dir>/,
-#      the portraits (as lossless WebP, like the upstream ones) to
+#      the portraits (as WebP q92 with lossless alpha, like the upstream ones) to
 #      data/westnorth/images/portraits/hd/<race>/;
 #   2. reads every upstream unit_type that the pack covers, finds every frame file
 #      it references and decides which new frame stands in for it (by the animation
@@ -23,6 +23,7 @@
 #   SOURCE_DIR: the folder where the zips were extracted (it must contain
 #   data/westnorth/override/images/{units,portraits}/...).
 import argparse
+import filecmp
 import itertools
 import os
 import re
@@ -47,6 +48,43 @@ ALIASES = {
     "undead/nightgaunt": "units/undead-spirit/nightgaunt.png",
     "drakes/thrasher": "units/drakes/slasher.png",
     "undead/bat": "units/bats/bat-se-3.png",
+    # Campaign units (the pack name is the Gemini one; the value is the base image of the
+    # unit_type, or, when no unit_type reads it, the image the scenario uses). "/name" = no folder.
+    "/stymphalian": "units/stymphalian-1.png",
+    "/pirate-skiff": "units/pirate-skiff/skiff.png",
+    "/pirate-flagship": "units/pirate-flagship/pirate-galleon.png",
+    "/snow-imp": "units/monsters/snowcreep.png",
+    "/mari2": "units/mari2/mari.png",
+    "/mari3": "units/mari3/mari.png",
+    "/gerrick2": "units/infantry-lieutenant.png",
+    "/gerrick3": "units/infantry-commander.png",
+    "/cave-goblin": "units/monsters/cave-imp.png",
+    "/cave-wyrm": "units/monsters/wyrm-se-3.png",
+    "/cave-wyrmlet": "units/monsters/wyrmlet-se-3.png",
+    "/wyrm": "units/wyrm-se-3.png",
+    "/gray-bogeyman": "units/monsters/cave-bogeyman.png",
+    "/caravan": "units/dwarves/caravan.png",
+    "/vampire-lady": "units/undead-vampirelady.png",
+    "/trow-lich-lord": "units/jevyan/jevyan.png",
+    "/sota-ancient-lich": "units/ancient-lich/ancient-lich.png",
+    "/sota-noble": "units/noble.png",
+    "/npc-arand": "units/arand/arand.png",
+    "/npc-garard": "units/garard/garard.png",
+    "saurians/wild-saurian": "units/saurians/wild.png",
+    "saurians/beast-saurian": "units/saurians/beast.png",
+    "undead-skeletal/death-squire": "units/undead-skeletal/deathsquire.png",
+    "orcs/sea-orc": "units/sea-orc/sea-orc.png",
+    "monsters/darawf": "units/monsters/dawarf.png",
+    "monsters/alien-spire": "units/alien/spire.png",
+    "monsters/alien-body": "units/alien/core-compact.png",
+    "monsters/alien-minion": "units/alien/orb-small.png",
+    "other/dark-assassin-cloaked": "units/other/dark-assassin.png",
+    "dwarves/witness": "units/witness.png",
+    "dwarves/annalist": "units/annalist.png",
+    "dwarves/loremaster": "units/loremaster.png",
+    "shadow-mage/rogue-mage": "units/rogue-mage/rogue-mage.png",
+    "shadow-mage/shadow-lord": "units/rogue-mage/shadow-lord.png",
+    "shadow-mage/shadow-mage": "units/rogue-mage/shadow-mage.png",
 }
 
 # Units whose upstream .cfg builds the image names from a macro argument: pack "dir/stem" ->
@@ -54,6 +92,12 @@ ALIASES = {
 MACRO_UNITS = {
     "undead/zombie": ("data/core/units/undead/Corpse_Walking.cfg", "units/undead/zombie.png",
                       {"BASE_NAME": "zombie"}),
+}
+
+# Old pack units that a corrected pack replaced under ANOTHER spelling of the same unit: "old" is
+# skipped, otherwise both land on the same upstream file and the old one wins (it sorts later).
+SUPERSEDED = {
+    "undead-skeletal/deathsquire": "undead-skeletal/death-squire",   # p4_ei_bloco4-v2
 }
 
 # Pack portraits whose name differs from the upstream file: "race/name" -> "race/name".
@@ -203,6 +247,10 @@ def main():
     for name in sorted(os.listdir(campaigns)):
         if os.path.isdir(os.path.join(campaigns, name, "images")):
             image_roots.append(os.path.join(campaigns, name, "images"))
+    internal = os.path.join(root, "data/internal")
+    for name in sorted(os.listdir(internal)):
+        if os.path.isdir(os.path.join(internal, name, "images")):
+            image_roots.append(os.path.join(internal, name, "images"))
 
     def upstream_image(rel):
         """Is `rel` (e.g. portraits/humans/x.webp) one of the upstream images?"""
@@ -221,6 +269,9 @@ def main():
     for name in sorted(os.listdir(campaigns)):
         if os.path.isdir(os.path.join(campaigns, name, "units")):
             cfg_dirs.append(os.path.join(campaigns, name, "units"))
+    for name in sorted(os.listdir(internal)):
+        if os.path.isdir(os.path.join(internal, name, "units")):
+            cfg_dirs.append(os.path.join(internal, name, "units"))
     scans = {}
     for cfg_dir in cfg_dirs:
         for dp, _, fns in os.walk(cfg_dir):
@@ -247,7 +298,17 @@ def main():
                 rel = os.path.relpath(os.path.join(dp, fn), unit_src)
                 pack.append(rel[:-4])
 
-    redirects = {}
+    class Redirects(dict):
+        """Remembers when two pack units redirect the same upstream frame (the last one wins)."""
+        conflicts = []
+
+        def __setitem__(self, k, v):
+            if k in self and self[k] != v:
+                self.conflicts.append((k, self[k], v))
+            super().__setitem__(k, v)
+
+    pack = [e for e in pack if e not in SUPERSEDED]
+    redirects = Redirects()
     copies = []          # (source file, destination relative to data/westnorth/images)
     report = []
     unmatched = []
@@ -259,6 +320,9 @@ def main():
         cands = [b for b in catalog if os.path.basename(b)[:-4] == os.path.basename(want)[:-4]] if want else []
         if want:
             cands = [b for b in catalog if b == want]
+            if not cands and want in data_images:
+                by_name.append((entry, want))    # an alias to an image no unit_type reads
+                continue
         else:
             prefix = f"units/{pdir}/" if pdir else "units/"
             cands = [b for b in catalog if os.path.basename(b) == stem + ".png" and b.startswith(prefix)]
@@ -323,18 +387,19 @@ def main():
                 elif res == "":
                     report.append(f"missing {f}")
         mine = {}
+        ustem = os.path.basename(base)[:-4]    # the upstream name (the pack's may differ: an alias)
         for name in data_images:
             if os.path.dirname(name) != os.path.dirname(base):
                 continue
             fn = os.path.basename(name)[:-4]
             owner = max((t for t in stems_by_dir[os.path.dirname(base)]
                          if fn == t or re.match(re.escape(t) + r"[-_\d]", fn)), key=len, default=None)
-            if owner == stem:
+            if owner == ustem:
                 mine[name] = fn
-        attacks = [fn for fn in mine.values() if "attack" in fn[len(stem):]]
-        n_attack = max([int((re.findall(r"\d+", fn[len(stem):]) or ["1"])[0]) for fn in attacks] or [1])
+        attacks = [fn for fn in mine.values() if "attack" in fn[len(ustem):]]
+        n_attack = max([int((re.findall(r"\d+", fn[len(ustem):]) or ["1"])[0]) for fn in attacks] or [1])
         for name, fn in mine.items():
-            rest = fn[len(stem):]
+            rest = fn[len(ustem):]
             if "attack" in rest:
                 idx = int((re.findall(r"\d+", rest) or ["1"])[0]) - 1
                 k = 2 if n_attack == 1 else min(2, idx * 3 // n_attack) + 1
@@ -365,12 +430,25 @@ def main():
                 no_portrait.append(rel)
 
     print("\n".join(report))
+    for k, a, b in redirects.conflicts:
+        print(f"CONFLICT {k}: {a} replaced by {b}")
     print(f"\n{len(pack) - len(unmatched)}/{len(pack)} units matched, {len(redirects)} redirects, "
           f"{len(copies)} sprite files, {len(portraits)} portraits")
     for key, c in unmatched:
         print(f"UNMATCHED unit {key} {c}")
     for rel in no_portrait:
         print(f"UNMATCHED portrait {rel}")
+    # Two pack units that land on the same file: the last copy wins, silently. This is how an old
+    # "deathsquire" pack buried the corrected "death-squire" (same upstream unit, two spellings).
+    # Drop the old name from the source folder, or list it in SUPERSEDED, and rerun.
+    first = {}
+    clashes = 0
+    for f, rel in copies:
+        if rel in first and not filecmp.cmp(first[rel], f, shallow=False):
+            clashes += 1
+            print(f"COPY CONFLICT {rel}: {os.path.relpath(first[rel], src)} replaced by {os.path.relpath(f, src)}")
+        first[rel] = f
+    print(f"{clashes} copy conflicts")
     if args.dry_run:
         return
 

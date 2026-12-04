@@ -111,7 +111,8 @@ def main():
             err(f"{map_file}: starting positions {sorted(starts)} do not match {sides} sides")
 
     upstream_image_roots = [os.path.join(ROOT, "data/core/images")] + sorted(
-        glob.glob(os.path.join(ROOT, "data/campaigns/*/images")))
+        glob.glob(os.path.join(ROOT, "data/campaigns/*/images"))
+        + glob.glob(os.path.join(ROOT, "data/internal/*/images")))
     redirects = {}
     redirect_file = os.path.join(ROOT, "data/westnorth/image-redirects.txt")
     for n, line in enumerate(read(redirect_file).splitlines(), 1):
