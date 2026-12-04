@@ -101,6 +101,8 @@ Retratos sem par (8): `drakes/flare`, `dunefolk/burner|rider|skirmisher|soldier|
 ## Como refazer
 
 `integrate_upstream_sprites.py PASTA_EXTRAIDA` regrava `units/hd`, `portraits/hd` e a tabela do zero, então
-a pasta extraída precisa ter **todos** os pacotes (v1 → v2 → v3). Depois: `validate_sprites.py --fix
+a pasta extraída precisa ter **todos** os pacotes (v1 → v2 → v3 → Nova Bateria, D119). Depois: `validate_sprites.py --fix
 data/westnorth/images/units/hd` e `validate_content.py` (**com o diretório**: sem ele o validador só confere 12 unidades de amostra e o `spearthrower-attack-2` volta a reprovar no CI, o que aconteceu na D115). O integrador mostra `UNMATCHED`, `CONFLICT` e
 `COPY CONFLICT`: olhar os três antes de commitar.
+
+Itens fora de `units/` (cenário e itens, ex. `scenery/boat`, `items/cage`) não passam pelo integrador: o pacote tem a mesma imagem 72×72 do upstream e vai direto para `data/westnorth/override/images/<pasta>/`. Imagens-base desenhadas com `~CROP` de um quadro maior (Owaec) usam `PADDED_BASES` no integrador (cópia com margem em `units/hd-padded`).

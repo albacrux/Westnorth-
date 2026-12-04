@@ -35,6 +35,7 @@ from PIL import Image
 
 UNIT_DIR_NEW = "units/hd"
 PORTRAIT_DIR_NEW = "portraits/hd"
+PADDED_DIR_NEW = "units/hd-padded"
 REDIRECTS = "data/westnorth/image-redirects.txt"
 
 # Pack names that differ from the upstream image names: "pack dir/stem" -> upstream base image.
@@ -56,8 +57,6 @@ ALIASES = {
     "/snow-imp": "units/monsters/snowcreep.png",
     "/mari2": "units/mari2/mari.png",
     "/mari3": "units/mari3/mari.png",
-    "/gerrick2": "units/infantry-lieutenant.png",
-    "/gerrick3": "units/infantry-commander.png",
     "/cave-goblin": "units/monsters/cave-imp.png",
     "/cave-wyrm": "units/monsters/wyrm-se-3.png",
     "/cave-wyrmlet": "units/monsters/wyrmlet-se-3.png",
@@ -127,6 +126,28 @@ EXTRA_EXCLUDE = {"units/caravan/caravan_goblin.png",
 
 SUPERSEDED = {
     "undead-skeletal/deathsquire": "undead-skeletal/death-squire",   # p4_ei_bloco4-v2
+    # the Gerrick lieutenant/commander of the first packs: the nova-bateria packs draw the same
+    # upstream units (infantry-lieutenant / infantry-commander) properly
+    "gerrick2": "infantry-lieutenant",
+    "gerrick3": "infantry-commander",
+}
+
+# A .cfg that defines several unit types (SotA_Corpses.cfg: walking corpse + zombie bat) would
+# hand all its frames to whichever unit is matched first. For these bases only the frames whose
+# file name starts with the given prefix are redirected; the rest stays with the other units.
+# Bases that the .cfg draws with ~CROP(x,y,72,72) out of a bigger canvas (the old art is 100x100): a
+# 72x72 HD sprite would be cropped to nothing, so the redirect points to a copy of the HD stand image
+# pasted at (x, y) of a transparent canvas of that size, which the crop then gives back unchanged.
+# base image -> (canvas width, canvas height, x, y). Copies go to PADDED_DIR_NEW.
+PADDED_BASES = {
+    "units/owaec/L2/owaec-L2.png": (100, 100, 14, 14),
+    "units/owaec/L3/owaec-L3.png": (100, 100, 14, 14),
+    "units/owaec/L4/owaec-L4.png": (100, 100, 14, 14),
+}
+
+FRAME_PREFIX = {
+    "units/undead/corpses-unit.png": "corpses-unit",
+    "units/undead/soulless-bat-se-3.png": "soulless-bat",
 }
 
 # Pack portraits whose name differs from the upstream file: "race/name" -> "race/name".
@@ -339,6 +360,7 @@ def main():
     pack = [e for e in pack if e not in SUPERSEDED]
     redirects = Redirects()
     copies = []          # (source file, destination relative to data/westnorth/images)
+    pads = []            # (source file, destination, (canvas w, canvas h, x, y)): see PADDED_BASES
     report = []
     unmatched = []
     by_name = []         # (pack entry, upstream base image) for units no unit_type .cfg reads
@@ -394,8 +416,17 @@ def main():
                     # frame lives in another directory (shared art): keep it as is
                     skipped += 1
                     continue
+                if base in FRAME_PREFIX and not os.path.basename(name).startswith(FRAME_PREFIX[base]):
+                    skipped += 1
+                    continue
                 redirects[name] = f"{new_dir}/{target}.png"
                 n_frames += 1
+        if base in PADDED_BASES:
+            f = os.path.join(unit_src, pdir, f"{stem}.png")
+            dest = f"{PADDED_DIR_NEW}/{up_dir}/{new_stem}.png"
+            pads.append((f, dest, PADDED_BASES[base]))
+            redirects[base] = dest
+            n_frames += 1
         report.append(f"{key:34} -> {base:42} {n_frames:3} frames redirected, {skipped} left alone")
 
     # Units that no unit_type reads (scenario-defined, or the image name is built by a macro): the
@@ -490,12 +521,18 @@ def main():
         return
 
     out = os.path.join(root, "data/westnorth/images")
-    for d in (UNIT_DIR_NEW, PORTRAIT_DIR_NEW):
+    for d in (UNIT_DIR_NEW, PORTRAIT_DIR_NEW, PADDED_DIR_NEW):
         shutil.rmtree(os.path.join(out, d), ignore_errors=True)
     for f, rel in copies:
         dest = os.path.join(out, rel)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         shutil.copyfile(f, dest)
+    for f, rel, (cw, ch, x, y) in pads:
+        dest = os.path.join(out, rel)
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        canvas = Image.new("RGBA", (cw, ch), (0, 0, 0, 0))
+        canvas.paste(Image.open(f).convert("RGBA"), (x, y))
+        canvas.save(dest, "PNG", optimize=True)
     for f, rel, ext in portraits:
         dest = os.path.join(out, PORTRAIT_DIR_NEW, f"{rel}.{ext}")
         os.makedirs(os.path.dirname(dest), exist_ok=True)

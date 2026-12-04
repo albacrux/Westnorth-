@@ -1,8 +1,9 @@
 # Nova bateria de geração de sprites (M6) — o que o Gemini não entregou ou não casou com o jogo
 
 Criado em 2026-12-04, depois da verificação independente da integração HD (`integracao-m6-hd.md`).
-Marca o que **não** pôde ser identificado como arte entregue pelo Gemini e ligada ao jogo, para a
-próxima rodada de geração. Três grupos, do mais urgente ao menos:
+Marcou o que **não** pôde ser identificado como arte entregue pelo Gemini e ligada ao jogo, para a
+rodada de geração seguinte. **Em 2026-12-04 o Gemini entregou a Nova Bateria (57 itens, 19 pacotes) e a
+D119 a ligou: só restam as 12 exclusões de propósito da seção 3.** Três grupos, do mais urgente ao menos:
 
 ## 1. Reprovados da auditoria (D109) cuja versão corrigida **não** está no jogo (3) — resolvidos na D115
 
@@ -14,7 +15,7 @@ sessão; critério: o pacote tem de mostrar o mesmo objeto/unidade, mesmo que o 
 |---|---|---|
 | `outlaw-princess` (TRoW) | A Rise of Wesnoth não tem unidade com esse nome: a "Lady Outlaw" é o **Wesfolk Leader** (`type=$wesfolk_leader_store.type`, cenário 02), que já está com arte HD (`wesfolk-leader`). O pacote é um desenho a mais | nenhuma |
 | `humans/elyssa` (UtBS) | A Elyssa da Under the Burning Suns é um **Red Mage** do core (`type=Red Mage`, cenário 02), já com arte HD. Só o retrato é dela | nenhuma |
-| `necro-sacrifice` (SotA) | O jogo desenha `units/rastabahn-on-altar.png`: **um altar de pedra com um prisioneiro/esqueleto**; o pacote desenha um necromante de pé. Não é o mesmo objeto | **gerar**: altar de pedra com o prisioneiro (referência no pacote de referências); ou deixar o original |
+| `necro-sacrifice` (SotA) | O jogo desenha `units/rastabahn-on-altar.png`: **um altar de pedra com um prisioneiro/esqueleto**; o pacote desenha um necromante de pé. Não é o mesmo objeto | **gerado e ligado (D119)**: a Nova Bateria entregou o altar (`rastabahn-on-altar`, NB-16) |
 
 ## 2. Reprovados corrigidos que ficam **sem efeito de propósito** (4)
 
@@ -33,11 +34,19 @@ unidade do core; a da pasta certa (P1–P3) é a que está no jogo. `elder-mage`
 seguem a mesma regra. O `death-squire` corrigido venceu a versão antiga (era o caso errado, corrigido
 nesta rodada com `SUPERSEDED` no integrador).
 
-## 3. Unidades do jogo que ainda desenham a arte original
+## 3. Unidades do jogo que ainda desenhavam a arte original — **fechado na D119**
 
-Varredura de todos os `[unit_type]` de `data/core`, `data/campaigns` e `data/internal`: 655 tipos, 428
-com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaixo; a D115 ligou 18 deles, 1 era falso positivo, e o resto está marcado como *gerar* ou *não ligar*) e 137 cuja imagem
-é montada por macro (não dá para verificar por leitura; conferir no jogo). A coluna *Ação* separa:
+Varredura de todos os `[unit_type]` de `data/core`, `data/campaigns` e `data/internal`: 90 tipos sem
+redirecionamento. A D115 ligou 18; a **D119 ligou os 59 restantes com a Nova Bateria do Gemini** (57
+itens: 53 unidades, 4 de cenário/itens em `override/images/{items,scenery}`). Sobram **12 de propósito**:
+
+- **8 tipos invisíveis** (`misc/blank-hex.png`: Cave Wall, Dummy, Cave Entrance, Cage, Statue, Trapdoor,
+  Fog Clearer, Fire Ant Egg): a imagem do jogo é um espaço em branco, a arte vem de outra camada;
+- **4 navios** (Fireship e os 3 Galleons): montados em camadas/animação, tipos legados.
+
+Mais 137 tipos têm a imagem montada por macro (não dá para verificar por leitura; conferir no jogo).
+Os blocos abaixo ficam como registro da decisão de cada tipo (*ligado (D115)* = comparação visual;
+*ligado (D119)* = entregue na Nova Bateria).
 
 - **ligar** — o pacote do Gemini existe, falta só o caminho (tarefa do agente, sem geração);
 - **gerar** — não há pacote: entra na nova bateria. Props e cenário (muralha, jaula, alçapão, farol)
@@ -54,29 +63,29 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Mounted Warrior | `units/owaec/L3/owaec-L3.png` | gerar |
-| Horse Lord | `units/owaec/L4/owaec-L4.png` | gerar |
-| Mounted Fighter | `units/owaec/L2/owaec-L2.png` | gerar |
-| Naga Centurion | `units/naga/centurion.png` | gerar |
-| Great Ogre | `units/ogres/great-ogre.png` | gerar |
+| Mounted Warrior | `units/owaec/L3/owaec-L3.png` | **ligado (D119)** — Nova Bateria; a imagem-base usa `~CROP` de um quadro 100×100, então aponta para uma cópia com margem (`units/hd-padded`) |
+| Horse Lord | `units/owaec/L4/owaec-L4.png` | **ligado (D119)** — Nova Bateria; a imagem-base usa `~CROP` de um quadro 100×100, então aponta para uma cópia com margem (`units/hd-padded`) |
+| Mounted Fighter | `units/owaec/L2/owaec-L2.png` | **ligado (D119)** — Nova Bateria; a imagem-base usa `~CROP` de um quadro 100×100, então aponta para uma cópia com margem (`units/hd-padded`) |
+| Naga Centurion | `units/naga/centurion.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Great Ogre | `units/ogres/great-ogre.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Dark Shape | `units/undead-ravanal/dark-shape.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 
 ### Heir_To_The_Throne
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Elvish Civilian | `units/elvish-civilian/elf.png` | gerar |
-| Sleeping_Fighter | `units/konrad/konrad-fighter-sleeping.png` | gerar |
-| Unarmed_Fighter | `units/konrad/konrad-fighter-unarmed.png` | gerar |
-| Bound Princess | `units/lisar/human-princess-unarmed.png` | gerar |
-| Mage | `units/shackled-mage.png` | gerar |
-| Warrior of Light | `units/moremirmu/warrior-of-light.png` | gerar |
+| Elvish Civilian | `units/elvish-civilian/elf.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Sleeping_Fighter | `units/konrad/konrad-fighter-sleeping.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Unarmed_Fighter | `units/konrad/konrad-fighter-unarmed.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Bound Princess | `units/lisar/human-princess-unarmed.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Mage | `units/shackled-mage.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Warrior of Light | `units/moremirmu/warrior-of-light.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Caravan | `units/caravan/caravan.png` | **ligado (D115)** — carroça coberta com cavalo, o mesmo conceito (o Wagon com goblins continua original) |
-| Granite Golem | `units/mechanical/granite-golem.png` | gerar |
-| Quintain | `items/dummy.png` | gerar — ícone de cenário (`PLACE_IMAGE`), não é a unidade; baixa prioridade |
-| Wagon | `units/caravan/caravan_goblin.png` | gerar |
+| Granite Golem | `units/mechanical/granite-golem.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Quintain | `items/dummy.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Wagon | `units/caravan/caravan_goblin.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Cave Wall | `misc/blank-hex.png` | gerar |
-| Orcish Sorceress | `units/orcs/sorceress.png` | gerar |
+| Orcish Sorceress | `units/orcs/sorceress.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Vampire Lady | `units/vampire-lady/undead-vampirelady.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 
 ### Heir_To_The_Throne_Classic
@@ -84,59 +93,59 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
 | Sea Orc | `units/sea-orc.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
-| Sleeping Gryphon | `units/gryphon-sleeping.png` | gerar |
+| Sleeping Gryphon | `units/gryphon-sleeping.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### Of_Pearls_and_Pirates
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Cage | `items/cage.png` | gerar — o pacote `caged-slave` desenha uma jaula **com prisioneiro**; o jogo usa a jaula vazia |
-| Bowman Thea | `units/thea1/bowman.png` | gerar |
-| Longbowman Thea | `units/thea2/longbowman.png` | gerar |
-| Master Bowman Thea | `units/thea3/masterbowman.png` | gerar |
+| Cage | `items/cage.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Bowman Thea | `units/thea1/bowman.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Longbowman Thea | `units/thea2/longbowman.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Master Bowman Thea | `units/thea3/masterbowman.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### Rogue_Mage
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Arcane Enforcer | `units/rogue-mage/arcane-enforcer.png` | gerar |
+| Arcane Enforcer | `units/rogue-mage/arcane-enforcer.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### Secrets_of_the_Ancients
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Bone Bird | `units/bone-bird.png` | gerar |
-| Bone Captain | `units/sea-captain-undead.png` | gerar |
-| Walking Corpse Shynal | `units/delinquent/zombie-shynal.png` | gerar |
-| Delinquent | `units/delinquent/delinquent.png` | gerar |
+| Bone Bird | `units/bone-bird.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Bone Captain | `units/sea-captain-undead.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Walking Corpse Shynal | `units/delinquent/zombie-shynal.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Delinquent | `units/delinquent/delinquent.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Dummy | `misc/blank-hex.png` | gerar |
-| Dunefolk | `units/dunefolk.png` | gerar |
-| Sacrifice | `units/rastabahn-on-altar.png` | gerar |
-| SotA Walking Corpse_Dummy | `units/undead/corpses-unit.png` | gerar |
-| SotA Soulless_Bat | `units/undead/soulless-bat-se-3.png` | gerar |
+| Dunefolk | `units/dunefolk.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Sacrifice | `units/rastabahn-on-altar.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| SotA Walking Corpse_Dummy | `units/undead/corpses-unit.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| SotA Soulless_Bat | `units/undead/soulless-bat-se-3.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### The_Deceivers_Gambit
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
 | Cave Entrance | `misc/blank-hex.png` | gerar |
-| Queen | `units/asheviere/asheviere.png` | gerar |
+| Queen | `units/asheviere/asheviere.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Hunker Eldred | `units/eldred-hunker/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | King Eldred | `units/eldred-magic/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Unarmed Eldred | `units/eldred-unarmed/eldred.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
-| Giant Crab | `units/crab/crab.png` | gerar |
-| Orcish Sorceress | `units/orcs/sorceress.png` | gerar |
-| Beacon | `units/beacon/beacon.png` | gerar |
-| Saurian Juvenile | `units/saurian-juvenile/juvenile.png` | gerar |
-| Saurian Spike | `units/saurian-young-spear/young_spear.png` | gerar |
+| Giant Crab | `units/crab/crab.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Orcish Sorceress | `units/orcs/sorceress.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Beacon | `units/beacon/beacon.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Saurian Juvenile | `units/saurian-juvenile/juvenile.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Saurian Spike | `units/saurian-young-spear/young_spear.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### The_Hammer_of_Thursagan
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Dwarvish Masked Berserker | `units/masked_berserker.png` | gerar |
+| Dwarvish Masked Berserker | `units/masked_berserker.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Dwarvish Masked Dragonguard | `units/masked_dragonguard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
-| Dwarvish Masked Fighter | `units/masked_fighter.png` | gerar |
+| Dwarvish Masked Fighter | `units/masked_fighter.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Dwarvish Masked Guardsman | `units/masked_guard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Lord | `units/masked_lord.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Sentinel | `units/masked_sentinel.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
@@ -144,27 +153,27 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 | Dwarvish Masked Steelclad | `units/masked_steelclad.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Thunderer | `units/masked_thunderer.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
 | Dwarvish Masked Thunderguard | `units/masked_thunderguard.png` | **ligado (D115)** — comparação visual: mesma unidade/função que o pacote |
-| Dwarvish Masked Ulfserker | `units/masked_ulfserker.png` | gerar |
-| Grounded Gryphon | `units/gryphon-sleeping.png` | gerar |
+| Dwarvish Masked Ulfserker | `units/masked_ulfserker.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Grounded Gryphon | `units/gryphon-sleeping.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### The_Rise_Of_Wesnoth
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Autumn Shyde | `units/autumn-shyde.png` | gerar |
-| Familiar | `units/familiar-3.png` | gerar |
-| Jevyan Cloaked | `units/jevyan/jevyan-cloaked.png` | gerar |
-| Elvish Champion Kalian | `units/kalian-elvish-champion.png` | gerar |
+| Autumn Shyde | `units/autumn-shyde.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Familiar | `units/familiar-3.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Jevyan Cloaked | `units/jevyan/jevyan-cloaked.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Elvish Champion Kalian | `units/kalian-elvish-champion.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### The_South_Guard
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Cavalryman Commander | `units/deoran1/deoran.png` | gerar |
-| Dragoon Commander | `units/deoran2/deoran.png` | gerar |
-| Cavalier Commander | `units/deoran3/deoran.png` | gerar |
-| Veteran Infantryman | `units/infantry-lieutenant.png` | gerar |
-| Master Infantryman | `units/infantry-commander.png` | gerar |
+| Cavalryman Commander | `units/deoran1/deoran.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Dragoon Commander | `units/deoran2/deoran.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Cavalier Commander | `units/deoran3/deoran.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Veteran Infantryman | `units/infantry-lieutenant.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Master Infantryman | `units/infantry-commander.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Cage | `misc/blank-hex.png` | gerar — o pacote `caged-slave` desenha uma jaula **com prisioneiro**; o jogo usa a jaula vazia |
 | Quintain | `units/quintain/quintain.png` | **ligado (D115)** — boneco de treino com escudo |
 | Statue | `misc/blank-hex.png` | gerar — a imagem do jogo é um espaço em branco (a estátua vem de outra camada); referência não disponível |
@@ -174,34 +183,34 @@ com a imagem-base redirecionada para arte HD, **90 sem redirecionamento** (abaix
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Crab Man | `units/monsters/crab.png` | gerar |
-| Ixthala Demon | `units/monsters/demon.png` | gerar |
+| Crab Man | `units/monsters/crab.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Ixthala Demon | `units/monsters/demon.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Orcish Shaman | `data/campaigns/Son_Of_The_Black_Eye/images/units/orcish-shaman.png` | já estava ligado (`units/orcish-shaman.png` está em `image-redirects.txt`); a varredura procurou pelo caminho da campanha |
-| Corrupted Quenoth Elf | `units/quenoth/corrupted-elf.png` | gerar |
-| Quenoth Dustbok | `units/quenoth/dustbok.png` | gerar |
-| Tauroch | `units/quenoth/tauroch/tauroch.png` | gerar |
+| Corrupted Quenoth Elf | `units/quenoth/corrupted-elf.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Quenoth Dustbok | `units/quenoth/dustbok.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Tauroch | `units/quenoth/tauroch/tauroch.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### Winds_of_Fate
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Gate | `data/core/images/scenery/gate-rusty-sw.png` | gerar — upstream é uma grade de madeira; o pacote `gate` é um portão de castelo de pedra (outro objeto) |
-| Storm Wisp | `units/storm-1.png` | gerar |
+| Gate | `data/core/images/scenery/gate-rusty-sw.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Storm Wisp | `units/storm-1.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### core
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
 | Fireship | `halo/transport/fireship-back-glow.png` | não ligar: o navio é montado em camadas (halo + chamas animadas); só vale gerar junto com o tratamento das camadas |
-| Boat | `scenery/boat.png` | gerar |
+| Boat | `scenery/boat.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Galleon | `scenery/galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
 | Pirate Galleon | `scenery/pirate-galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
 | Transport Galleon | `scenery/transport-galleon.png` | não ligar: tipo legado (`Legacy_*`) com imagem de cenário e ~25 quadros de balanço/bandeira; baixa prioridade |
 | Fog Clearer | `misc/blank-hex.png` | gerar |
-| Goblin Pillager | `units/goblins/pillager-base1.png` | gerar |
+| Goblin Pillager | `units/goblins/pillager-base1.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 | Fire Ant Egg | `misc/blank-hex.png` | gerar |
-| Great Seahorse | `units/monsters/seahorse.png` | gerar |
-| Tentacle of the Deep | `units/monsters/deep-tentacle.png` | gerar |
+| Great Seahorse | `units/monsters/seahorse.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Tentacle of the Deep | `units/monsters/deep-tentacle.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ## Referências do upstream (D115)
 
