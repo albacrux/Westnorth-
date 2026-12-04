@@ -3,6 +3,9 @@
 > Como usar: cole tudo a partir de "## PROMPT" numa conversa nova do Gemini (com acesso ao
 > Drive). Peça **um lote de cada vez** (a seção 6 diz a ordem). A análise abaixo explica por
 > que o pedido é diferente do que foi feito nos blocos 13 e 19; o Gemini não precisa dela.
+> **Atenção (D114): o contraste baixo e o "mais calmo" deste documento foram a causa do visual
+> pálido do lote T1-1. A seção 4 (itens 3 e 5) e a seção 5 (contraste) estão SUBSTITUÍDAS por
+> `prompt-gemini-terreno-retrabalho.md`, que usa o perfil medido do upstream como alvo.**
 > Escrito em 2026-12-04 (D108). Os números de aceite da seção 5 são limites iniciais:
 > se o primeiro lote mostrar que estão apertados ou frouxos, ajustar aqui e no validador.
 
@@ -53,8 +56,9 @@ mosaico. Há três causas, todas de geometria e não de estilo:
   alfa do upstream + um recorte da textura **não deixa emenda visível** entre hexágonos do mesmo
   terreno nem nas transições (simulação com a geometria real em
   `capturas/m6-terreno-t1-1-simulacao.jpg`; a validação no jogo, nos temas default e celes, é
-  do dono no A06). O que mudou é o **olhar**, não a técnica: a grama nova é bem mais pálida e
-  calma que a do upstream, como o prompt pedia.
+  do dono no A06). O **olhar**, porém, saiu errado: a grama nova é bem mais pálida e calma que a do
+  upstream, porque o prompt pedia isso; o dono quer o mesmo padrão visual do jogo, então o T1-1
+  será refeito (D114, `prompt-gemini-terreno-retrabalho.md`).
 
 ### Tamanho de referência (medido no upstream)
 
