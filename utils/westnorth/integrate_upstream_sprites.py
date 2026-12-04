@@ -195,27 +195,43 @@ def main():
     args = ap.parse_args()
     root = os.path.abspath(args.repo_root)
     src = os.path.join(args.source, "data/westnorth/override/images")
-    core_images = os.path.join(root, "data/core/images")
+    # Westnorth: the upstream art lives in data/core/images and in each campaign's images/ (the
+    # campaign units: Delfador, Konrad, the Quenoth...). Both are looked up by the same logical
+    # "units/..." path, so the redirects do not care which one holds the file.
+    image_roots = [os.path.join(root, "data/core/images")]
+    campaigns = os.path.join(root, "data/campaigns")
+    for name in sorted(os.listdir(campaigns)):
+        if os.path.isdir(os.path.join(campaigns, name, "images")):
+            image_roots.append(os.path.join(campaigns, name, "images"))
+
+    def upstream_image(rel):
+        """Is `rel` (e.g. portraits/humans/x.webp) one of the upstream images?"""
+        return any(os.path.exists(os.path.join(r, rel)) for r in image_roots)
 
     data_images = set()
-    for dp, _, fns in os.walk(os.path.join(core_images, "units")):
-        for fn in fns:
-            if fn.endswith(".png"):
-                data_images.add(os.path.relpath(os.path.join(dp, fn), core_images))
+    for r in image_roots:
+        for dp, _, fns in os.walk(os.path.join(r, "units")):
+            for fn in fns:
+                if fn.endswith(".png"):
+                    data_images.add(os.path.relpath(os.path.join(dp, fn), r))
 
     # Catalog of upstream unit types: base image -> cfg path
     catalog = defaultdict(list)
-    cfg_dir = os.path.join(root, "data/core/units")
+    cfg_dirs = [os.path.join(root, "data/core/units")]
+    for name in sorted(os.listdir(campaigns)):
+        if os.path.isdir(os.path.join(campaigns, name, "units")):
+            cfg_dirs.append(os.path.join(campaigns, name, "units"))
     scans = {}
-    for dp, _, fns in os.walk(cfg_dir):
-        for fn in sorted(fns):
-            if not fn.endswith(".cfg"):
-                continue
-            p = os.path.join(dp, fn)
-            base, frames = scan_unit_cfg(p, data_images)
-            if base:
-                scans[p] = (base, frames)
-                catalog[base].append(p)
+    for cfg_dir in cfg_dirs:
+        for dp, _, fns in os.walk(cfg_dir):
+            for fn in sorted(fns):
+                if not fn.endswith(".cfg"):
+                    continue
+                p = os.path.join(dp, fn)
+                base, frames = scan_unit_cfg(p, data_images)
+                if base:
+                    scans[p] = (base, frames)
+                    catalog[base].append(p)
     for _, (cfg, base, subst) in MACRO_UNITS.items():
         p = os.path.join(root, cfg)
         _, frames = scan_unit_cfg(p, data_images, subst)
@@ -235,6 +251,7 @@ def main():
     copies = []          # (source file, destination relative to data/westnorth/images)
     report = []
     unmatched = []
+    by_name = []         # (pack entry, upstream base image) for units no unit_type .cfg reads
     for entry in sorted(pack):
         pdir, stem = os.path.split(entry)
         key = f"{pdir}/{stem}"
@@ -243,14 +260,26 @@ def main():
         if want:
             cands = [b for b in catalog if b == want]
         else:
-            cands = [b for b in catalog
-                     if os.path.basename(b) == stem + ".png" and b.startswith(f"units/{pdir}/")]
+            prefix = f"units/{pdir}/" if pdir else "units/"
+            cands = [b for b in catalog if os.path.basename(b) == stem + ".png" and b.startswith(prefix)]
+            if len(cands) > 1:
+                # the same name in a parent and a child folder: the exact folder wins
+                cands = [b for b in cands if os.path.dirname(b) == prefix.rstrip("/")] or cands
         if len(cands) != 1:
-            unmatched.append((key, cands))
+            guess = f"units/{pdir}/{stem}.png" if pdir else f"units/{stem}.png"
+            if not cands and guess not in data_images:
+                # the pack folder is not the upstream one (units/eyestalk/ vs monsters/): a file with
+                # that name in a single other folder is the same unit
+                same = [i for i in data_images if os.path.basename(i) == stem + ".png"]
+                guess = same[0] if len(same) == 1 else guess
+            if not cands and guess in data_images:
+                by_name.append((entry, guess))   # no unit_type reads it: matched by file name below
+            else:
+                unmatched.append((key, cands))
             continue
         base = cands[0]
         up_dir = os.path.dirname(base)[len("units/"):]
-        new_dir = f"{UNIT_DIR_NEW}/{up_dir}"
+        new_dir = f"{UNIT_DIR_NEW}/{up_dir}".rstrip("/")
         # the new frame files
         new_stem = os.path.basename(base)[:-4]
         for suffix in ("", "-attack-1", "-attack-2", "-attack-3", "-defend-1", "-defend-2"):
@@ -276,6 +305,47 @@ def main():
                 n_frames += 1
         report.append(f"{key:34} -> {base:42} {n_frames:3} frames redirected, {skipped} left alone")
 
+    # Units that no unit_type reads (scenario-defined, or the image name is built by a macro): the
+    # upstream frames are the files of the same folder named after the base image, and the role of
+    # each comes from its name (attack-N, defend-N, death...), since there is no animation to read.
+    stems_by_dir = defaultdict(list)
+    for entry, base in by_name:
+        stems_by_dir[os.path.dirname(base)].append(os.path.basename(base)[:-4])
+    for entry, base in sorted(by_name):
+        pdir, stem = os.path.split(entry)
+        up_dir = os.path.dirname(base)[len("units/"):]
+        new_dir = f"{UNIT_DIR_NEW}/{up_dir}".rstrip("/")
+        for suffix in ("", "-attack-1", "-attack-2", "-attack-3", "-defend-1", "-defend-2"):
+            for res in (("", "@2x") if args.with_2x else ("",)):
+                f = os.path.join(unit_src, pdir, f"{stem}{suffix}{res}.png")
+                if os.path.exists(f):
+                    copies.append((f, f"{new_dir}/{stem}{suffix}{res}.png"))
+                elif res == "":
+                    report.append(f"missing {f}")
+        mine = {}
+        for name in data_images:
+            if os.path.dirname(name) != os.path.dirname(base):
+                continue
+            fn = os.path.basename(name)[:-4]
+            owner = max((t for t in stems_by_dir[os.path.dirname(base)]
+                         if fn == t or re.match(re.escape(t) + r"[-_\d]", fn)), key=len, default=None)
+            if owner == stem:
+                mine[name] = fn
+        attacks = [fn for fn in mine.values() if "attack" in fn[len(stem):]]
+        n_attack = max([int((re.findall(r"\d+", fn[len(stem):]) or ["1"])[0]) for fn in attacks] or [1])
+        for name, fn in mine.items():
+            rest = fn[len(stem):]
+            if "attack" in rest:
+                idx = int((re.findall(r"\d+", rest) or ["1"])[0]) - 1
+                k = 2 if n_attack == 1 else min(2, idx * 3 // n_attack) + 1
+                target = f"{stem}-attack-{k}"
+            elif "defend" in rest or "death" in rest:
+                target = f"{stem}-defend-2" if re.search(r"defend-?2|death", rest) else f"{stem}-defend-1"
+            else:
+                target = stem
+            redirects[name] = f"{new_dir}/{target}.png"
+        report.append(f"{entry:34} -> {base:42} {len(mine):3} frames redirected (by file name)")
+
     # Portraits
     portrait_src = os.path.join(src, "portraits")
     portraits = []
@@ -285,11 +355,12 @@ def main():
             if not fn.endswith(".png"):
                 continue
             rel = os.path.relpath(os.path.join(dp, fn), portrait_src)
-            up = f"portraits/{PORTRAIT_ALIASES.get(rel[:-4], rel[:-4])}.webp"
-            if os.path.exists(os.path.join(core_images, up)):
-                new_rel = up[len("portraits/"):-5]
-                portraits.append((os.path.join(dp, fn), new_rel))
-                redirects[up] = f"{PORTRAIT_DIR_NEW}/{new_rel}.webp"
+            name = PORTRAIT_ALIASES.get(rel[:-4], rel[:-4])
+            # the upstream portraits are .webp (core) or .png (some campaigns): keep its extension
+            ext = next((e for e in ("webp", "png") if upstream_image(f"portraits/{name}.{e}")), None)
+            if ext:
+                portraits.append((os.path.join(dp, fn), name, ext))
+                redirects[f"portraits/{name}.{ext}"] = f"{PORTRAIT_DIR_NEW}/{name}.{ext}"
             else:
                 no_portrait.append(rel)
 
@@ -310,10 +381,14 @@ def main():
         dest = os.path.join(out, rel)
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         shutil.copyfile(f, dest)
-    for f, rel in portraits:
-        dest = os.path.join(out, PORTRAIT_DIR_NEW, rel + ".webp")
+    for f, rel, ext in portraits:
+        dest = os.path.join(out, PORTRAIT_DIR_NEW, f"{rel}.{ext}")
         os.makedirs(os.path.dirname(dest), exist_ok=True)
-        Image.open(f).convert("RGBA").save(dest, "WEBP", quality=92, alpha_quality=100, method=6)
+        img = Image.open(f).convert("RGBA")
+        if ext == "webp":
+            img.save(dest, "WEBP", quality=92, alpha_quality=100, method=6)
+        else:
+            img.save(dest, "PNG", optimize=True)
     with open(os.path.join(root, REDIRECTS), "w", encoding="utf-8") as fh:
         fh.write("# Westnorth: image redirects, generated by utils/westnorth/integrate_upstream_sprites.py.\n"
                  "# \"<requested path> <replacement path>\" (paths relative to images/), applied by\n"
