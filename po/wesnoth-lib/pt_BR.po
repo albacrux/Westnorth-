@@ -17297,3 +17297,7 @@ msgstr "Turno"
 #. Westnorth: string added by the fork
 msgid "Show or Hide the Minimap"
 msgstr "Mostrar ou Recolher o Minimapa"
+
+#. Westnorth: string added by the fork
+msgid "Mobile Version"
+msgstr "Versão Mobile"
