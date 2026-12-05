@@ -1,0 +1,20 @@
+{
+ "ED001": "Urban Jungle (Internal)",
+ "ED002": "Unit",
+ "ED003": "Add-on Files",
+ "ED004": "Opening files is not supported, contact your packager",
+ "ED005": "<span color='#66ff00'><span face='DejaVuSans'>✔</span> $msg</span>",
+ "ED006": "<span color='red'><span face='DejaVuSans'>✘</span> $msg</span>",
+ "ED007": "Load Map or Scenario",
+ "ED008": "Do you really want to save a map in the scenarios folder?",
+ "ED009": "Do you really want to save a scenario in the maps folder?",
+ "ED010": "Map saved",
+ "ED011": "File does not have .map, .cfg, or .mask extension",
+ "ED012": "Failed to load the scenario: $error\n\nAttempting to load only the map.",
+ "ED013": "The file looks like a scenario, but the map_data attribute does not point to an existing file",
+ "ED014": "The file looks like a scenario, but the map_file attribute does not point to an existing file",
+ "ED015": "Confirm",
+ "ED016": "Could not save time schedule: $msg",
+ "ED017": "Time schedule saved.",
+ "ED018": "Left-click: Place item $item | Right-click to remove"
+}
