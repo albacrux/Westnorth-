@@ -2709,9 +2709,6 @@ units/human-loyalists/spearman-stand-s-4.png units/hd/human-loyalists/spearman.p
 units/human-loyalists/spearman-stand-s-5.png units/hd/human-loyalists/spearman.png
 units/human-loyalists/spearman-stand-s-6.png units/hd/human-loyalists/spearman.png
 units/human-loyalists/spearman-stand-s-7.png units/hd/human-loyalists/spearman.png
-units/human-loyalists/spearman-swoosh-ne.png units/hd/human-loyalists/spearman-attack-2.png
-units/human-loyalists/spearman-swoosh-s.png units/hd/human-loyalists/spearman-attack-2.png
-units/human-loyalists/spearman-swoosh-se.png units/hd/human-loyalists/spearman-attack-2.png
 units/human-loyalists/spearman.png units/hd/human-loyalists/spearman.png
 units/human-loyalists/swordsman-attack-se-1.png units/hd/human-loyalists/swordsman-attack-1.png
 units/human-loyalists/swordsman-attack-se-2.png units/hd/human-loyalists/swordsman-attack-1.png
@@ -3900,7 +3897,6 @@ units/monsters/flesh-golem-attack-b1.png units/hd/monsters/flesh-golem-attack-1.
 units/monsters/flesh-golem-attack-b2.png units/hd/monsters/flesh-golem-attack-1.png
 units/monsters/flesh-golem-attack-b3.png units/hd/monsters/flesh-golem-attack-2.png
 units/monsters/flesh-golem-defend.png units/hd/monsters/flesh-golem-defend-2.png
-units/monsters/flesh-golem-swoosh-b.png units/hd/monsters/flesh-golem-attack-2.png
 units/monsters/flesh-golem.png units/hd/monsters/flesh-golem.png
 units/monsters/giant-mudcrawler-attack1.png units/hd/monsters/giant-mudcrawler-attack-1.png
 units/monsters/giant-mudcrawler-attack10.png units/hd/monsters/giant-mudcrawler-attack-3.png
@@ -6342,12 +6338,6 @@ units/undead/soulless-bat-se-2.png units/hd/undead/soulless-bat-se-3.png
 units/undead/soulless-bat-se-3.png units/hd/undead/soulless-bat-se-3.png
 units/undead/soulless-bat-se-4.png units/hd/undead/soulless-bat-se-3-defend-2.png
 units/undead/soulless-bat-se-5.png units/hd/undead/soulless-bat-se-3.png
-units/undead/soulless-die-10.png units/hd/undead/zombie-defend-2.png
-units/undead/soulless-die-5.png units/hd/undead/zombie-defend-2.png
-units/undead/soulless-die-6.png units/hd/undead/zombie-defend-2.png
-units/undead/soulless-die-7.png units/hd/undead/zombie-defend-2.png
-units/undead/soulless-die-8.png units/hd/undead/zombie-defend-2.png
-units/undead/soulless-die-9.png units/hd/undead/zombie-defend-2.png
 units/undead/spider-lich-defend.png units/hd/undead/spider-lich-defend-2.png
 units/undead/spider-lich-magic-1.png units/hd/undead/spider-lich-attack-1.png
 units/undead/spider-lich-magic-2.png units/hd/undead/spider-lich-attack-2.png
