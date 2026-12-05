@@ -51,6 +51,12 @@ def parse_blocks(text):
     lines = [ln for ln in text.replace("\r\n", "\n").split("\n") if not FENCE_RE.match(ln)]
     blocks, cur, buf = {}, None, []
     for ln in lines:
+        # The prompt lets Gemini end the answer with "DÚVIDAS: ..." or "CONTINUA": that is not part of
+        # the last translation.
+        if cur is not None and re.match(r"^(DÚVIDAS:|CONTINUA\s*$)", ln):
+            blocks[cur] = "\n".join(buf).strip("\n")
+            cur, buf = None, []
+            continue
         m = re.match(r"^###\s+([A-Za-z]+\d+)\s*$", ln)
         if m:
             if cur is not None:
