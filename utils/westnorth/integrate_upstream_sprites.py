@@ -154,7 +154,10 @@ LEAVE_ALONE = {"units/quenoth/corrupted-elf-defeated.png"}
 # falcon variations (a flying creature must not become the walking zombie). They keep the original art
 # until the variations get their own sprites (sprites/nova-bateria.md, group "corpos").
 FRAME_DENY = {
-    "units/undead/zombie.png": ("zombie-bat", "zombie-falcon"),
+    # soulless-die-5..10 are the shared disintegration frames that the SotA bat variation also uses as the last
+    # frames of its death; redirected, a dying bat would end as a human zombie (Devin review of #101).
+    "units/undead/zombie.png": ("zombie-bat", "zombie-falcon", "soulless-die-5", "soulless-die-6", "soulless-die-7",
+                                "soulless-die-8", "soulless-die-9", "soulless-die-10"),
 }
 
 FRAME_PREFIX = {
@@ -202,7 +205,7 @@ def expand(path):
     return ["".join(c) for c in itertools.product(*options)]
 
 
-AUX_IMAGE_RE = re.compile(r"[-_](shadow|mask|flame|glow|backglow|halo|swoosh|fog|dust)[-_\d\[\]~,]*\.png$")
+AUX_IMAGE_RE = re.compile(r"[-_](shadow|mask|flame|glow|backglow|halo|swoosh|fog|dust)(?:[-_\d\[\]~,]|ne|nw|se|sw|n|s|b)*\.png$")
 
 
 class Frame:

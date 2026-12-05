@@ -1689,7 +1689,16 @@ utils::optional<std::string> get_binary_file_location(const std::string& type, c
 	// like any other image (it is not redirected again).
 	if(type == "images") {
 		const auto& table = image_redirects();
-		const auto it = table.find(filename);
+		auto it = table.find(filename);
+		// Westnorth: campaign macros such as {PATH}/name.png with PATH ending in a slash produce
+		// "units/x//name.png"; the table keys use single slashes, so retry with them collapsed.
+		if(it == table.end() && filename.find("//") != std::string::npos) {
+			std::string collapsed = filename;
+			for(std::string::size_type pos; (pos = collapsed.find("//")) != std::string::npos;) {
+				collapsed.erase(pos, 1);
+			}
+			it = table.find(collapsed);
+		}
 		if(it != table.end()) {
 			return get_binary_file_location(type, it->second);
 		}
