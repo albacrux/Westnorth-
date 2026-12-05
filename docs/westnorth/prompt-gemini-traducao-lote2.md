@@ -3,7 +3,7 @@
 > Como usar: cole tudo a partir de "## PROMPT" numa conversa **nova** do Gemini e anexe, **um
 > por vez**, os arquivos de entrada da pasta do Drive `17_Pacote_Gemini_Lote4/traducao/`:
 > `wesnoth-units-lote-01.txt` … `-05.txt` (descrições de unidades, 169 textos) e
-> `extras-lote-01.txt`, `extras-lote-02.txt` (124 textos curtos: editor, multijogador, tutorial,
+> `extras-lote-01.txt`, `extras-lote-02.txt` (122 textos curtos: editor, multijogador, tutorial,
 > e restos de campanhas já quase traduzidas). Anexe também `glossario-unidades-pt_BR.tsv` na
 > primeira vez. Salve cada resposta como `<arquivo-de-entrada>-resposta.txt` na mesma pasta.
 > O agente importa com `utils/westnorth/gemini_translations.py import` (ver

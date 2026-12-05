@@ -9,7 +9,7 @@ Ordem sugerida por impacto no jogo: **1 → 2 → 3**.
 |---|---|---|---|---|---|
 | 1 | **Sprites lote 4**: 79 imagens que o jogo ainda mostra com a arte original (27 femininas, 46 corpos de Soulless/Walking Corpse, 6 avulsos) | `prompt-gemini-sprites-lote4.md` | `westnorth-m6-referencias-lote4.zip` (referências, 79 imagens + `indice.md`) | 27 zips `westnorth-m6-hd-lote4-<grupo>-bloco<N>-….zip` + `preview_*.png` | `18_Lote4_Sprites/` (o Gemini cria) |
 | 2 | **Terreno T1-2 a T1-5**: 17 texturas (grama seca/semisseca/folhas, terra escura, estrada limpa, lajes, areia, gelo, lama, 3 de caverna, 4 colinas) | `prompt-gemini-terreno-lotes-t1-2-a-5.md` | `westnorth-terreno-referencia-upstream.zip` (já está em `14_Terrenos_Texturas`) | 4 zips `westnorth-m6-hd-terreno-lote-T1-<N>.zip` | `14_Terrenos_Texturas/` |
-| 3 | **Tradução pt-BR, lote 2**: 169 descrições de unidades + 124 textos curtos (editor, multijogador, tutorial, restos de campanhas) | `prompt-gemini-traducao-lote2.md` | `traducao/wesnoth-units-lote-01..05.txt`, `traducao/extras-lote-01..02.txt`, `glossario-unidades-pt_BR.tsv` (um arquivo de entrada por vez) | um `…-resposta.txt` por arquivo | `traducao/` |
+| 3 | **Tradução pt-BR, lote 2**: 169 descrições de unidades + 122 textos curtos (editor, multijogador, tutorial, restos de campanhas) | `prompt-gemini-traducao-lote2.md` | `traducao/wesnoth-units-lote-01..05.txt`, `traducao/extras-lote-01..02.txt`, `glossario-unidades-pt_BR.tsv` (um arquivo de entrada por vez) | um `…-resposta.txt` por arquivo | `traducao/` |
 
 ## Depois que o Gemini entregar (o que o agente faz)
 

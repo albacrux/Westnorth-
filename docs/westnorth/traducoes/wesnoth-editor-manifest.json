@@ -3,8 +3,6 @@
  "ED002": "Unit",
  "ED003": "Add-on Files",
  "ED004": "Opening files is not supported, contact your packager",
- "ED005": "<span color='#66ff00'><span face='DejaVuSans'>✔</span> $msg</span>",
- "ED006": "<span color='red'><span face='DejaVuSans'>✘</span> $msg</span>",
  "ED007": "Load Map or Scenario",
  "ED008": "Do you really want to save a map in the scenarios folder?",
  "ED009": "Do you really want to save a scenario in the maps folder?",
