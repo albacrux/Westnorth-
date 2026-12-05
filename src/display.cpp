@@ -2615,7 +2615,7 @@ void display::fill_beyond_map()
 	// Westnorth: on the phone HUD the camera may pass the map's edges (bounds_check_position).
 	// Nothing draws there (only the map's hexes and its border are drawn), so the pixels of
 	// earlier frames stayed and the scrolling smeared them into streaks. Fill that part of the
-	// map area with a plain dark background every time the map is rendered.
+	// map area with a plain dark background (the colour of the off-map hexes, so no crenellated seam) every time the map is rendered.
 	if(prefs::get().theme() != "Westnorth") {
 		return;
 	}
@@ -2637,7 +2637,7 @@ void display::fill_beyond_map()
 
 	const rect area = map_area();
 	const auto clipper = draw::reduce_clip(area);
-	const color_t background{28, 36, 58, 255};
+	const color_t background{35, 32, 31, 255}; // same as the off-map hexes and the HUD background
 
 	if(top > area.y) {
 		draw::fill(rect{area.x, area.y, area.w, top - area.y}, background);
