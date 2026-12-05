@@ -5061,7 +5061,6 @@ units/quenoth/archer.png units/hd/quenoth/archer.png
 units/quenoth/champion-defend1.png units/hd/quenoth/champion-defend-1.png
 units/quenoth/champion-defend2.png units/hd/quenoth/champion-defend-2.png
 units/quenoth/champion.png units/hd/quenoth/champion.png
-units/quenoth/corrupted-elf-defeated.png units/hd/quenoth/corrupted-elf.png
 units/quenoth/corrupted-elf.png units/hd/quenoth/corrupted-elf.png
 units/quenoth/druid-defend1.png units/hd/quenoth/druid-defend-1.png
 units/quenoth/druid-defend2.png units/hd/quenoth/druid-defend-2.png
@@ -5207,7 +5206,6 @@ units/rogue-mage/arcane-enforcer-melee1.png units/hd/rogue-mage/arcane-enforcer-
 units/rogue-mage/arcane-enforcer-melee2.png units/hd/rogue-mage/arcane-enforcer-attack-1.png
 units/rogue-mage/arcane-enforcer-melee3.png units/hd/rogue-mage/arcane-enforcer-attack-2.png
 units/rogue-mage/arcane-enforcer-melee4.png units/hd/rogue-mage/arcane-enforcer-attack-3.png
-units/rogue-mage/arcane-enforcer-rune.png units/hd/rogue-mage/arcane-enforcer.png
 units/rogue-mage/arcane-enforcer-spell1.png units/hd/rogue-mage/arcane-enforcer-attack-2.png
 units/rogue-mage/arcane-enforcer.png units/hd/rogue-mage/arcane-enforcer.png
 units/rogue-mage/rogue-mage-defend1.png units/hd/rogue-mage/rogue-mage-defend-1.png
@@ -5225,7 +5223,6 @@ units/rogue-mage/shadow-lord-5.png units/hd/rogue-mage/shadow-lord.png
 units/rogue-mage/shadow-lord-6.png units/hd/rogue-mage/shadow-lord.png
 units/rogue-mage/shadow-lord-7.png units/hd/rogue-mage/shadow-lord.png
 units/rogue-mage/shadow-lord-defend1.png units/hd/rogue-mage/shadow-lord-defend-1.png
-units/rogue-mage/shadow-lord-defend2-outline.png units/hd/rogue-mage/shadow-lord-defend-2.png
 units/rogue-mage/shadow-lord-defend2.png units/hd/rogue-mage/shadow-lord-defend-2.png
 units/rogue-mage/shadow-lord.png units/hd/rogue-mage/shadow-lord.png
 units/rogue-mage/shadow-mage-1.png units/hd/rogue-mage/shadow-mage.png
@@ -5234,7 +5231,6 @@ units/rogue-mage/shadow-mage-3.png units/hd/rogue-mage/shadow-mage.png
 units/rogue-mage/shadow-mage-4.png units/hd/rogue-mage/shadow-mage.png
 units/rogue-mage/shadow-mage-5.png units/hd/rogue-mage/shadow-mage.png
 units/rogue-mage/shadow-mage-defend1.png units/hd/rogue-mage/shadow-mage-defend-1.png
-units/rogue-mage/shadow-mage-defend2-outline.png units/hd/rogue-mage/shadow-mage-defend-2.png
 units/rogue-mage/shadow-mage-defend2.png units/hd/rogue-mage/shadow-mage-defend-2.png
 units/rogue-mage/shadow-mage.png units/hd/rogue-mage/shadow-mage.png
 units/royal-warrior/royal-warrior-unarmed.png units/hd/royal-warrior/royal-warrior-unarmed.png

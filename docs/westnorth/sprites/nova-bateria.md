@@ -194,7 +194,7 @@ Os blocos abaixo ficam como registro da decisão de cada tipo (*ligado (D115)* =
 
 | Tipo | Imagem do jogo | Ação |
 |---|---|---|
-| Gate | `data/core/images/scenery/gate-rusty-sw.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
+| Gate | `data/core/images/scenery/gate-rusty-sw.png` | **ligado (D119/D120)** — Nova Bateria; o `Gate.cfg` passou a pedir `scenery/gate-rusty-sw.png` para a substituição ser achada |
 | Storm Wisp | `units/storm-1.png` | **ligado (D119)** — Nova Bateria entregue pelo Gemini |
 
 ### core
