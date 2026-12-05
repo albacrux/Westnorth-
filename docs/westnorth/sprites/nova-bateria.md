@@ -226,3 +226,5 @@ Mesmo formato dos blocos de 3 (`prompt-gemini-sprites-restantes.md`, D94), mas c
 jogo* como caminho de destino. Nomear o arquivo pelo **nome da imagem do jogo**, sem o prefixo `units/`
 (ex.: `units/konrad/konrad-captain` → pasta `konrad/`, arquivo `konrad-captain.png`), para o integrador
 casar sem apelido.
+
+> **Continuação (D123):** as variações de gênero, os corpos de Soulless/Walking Corpse e os avulsos que a Nova Bateria não cobria estão em `lote-4.md` (prompt: `../prompt-gemini-sprites-lote4.md`).
