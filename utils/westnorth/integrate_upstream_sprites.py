@@ -150,6 +150,13 @@ PADDED_BASES = {
 # 03_Stirring_in_the_Night he is set to variation=defeated, the same unit without the possession).
 LEAVE_ALONE = {"units/quenoth/corrupted-elf-defeated.png"}
 
+# Frames of the same .cfg that belong to another body: the Walking Corpse file also draws the bat and
+# falcon variations (a flying creature must not become the walking zombie). They keep the original art
+# until the variations get their own sprites (sprites/nova-bateria.md, group "corpos").
+FRAME_DENY = {
+    "units/undead/zombie.png": ("zombie-bat", "zombie-falcon"),
+}
+
 FRAME_PREFIX = {
     "units/undead/corpses-unit.png": "corpses-unit",
     "units/undead/soulless-bat-se-3.png": "soulless-bat",
@@ -195,6 +202,9 @@ def expand(path):
     return ["".join(c) for c in itertools.product(*options)]
 
 
+AUX_IMAGE_RE = re.compile(r"[-_](shadow|mask|flame|glow|backglow|halo|swoosh|fog|dust)[-_\d\[\]~,]*\.png$")
+
+
 class Frame:
     def __init__(self, role, index, count, plain):
         self.role = role      # stand | attack | defend | death
@@ -215,6 +225,9 @@ def scan_unit_cfg(path, data_images, subst=None):
         text = text.replace("{" + name + "}", value.strip())
     for name, value in (subst or {}).items():
         text = text.replace("{" + name + "}", value)
+    # "{PATH}/x.png" with PATH defined as "units/delfador/L1/" gives "L1//x.png": collapse the
+    # doubled slash (it made the four Delfador packs match nothing)
+    text = re.sub(r"(?<=[\w\-])/{2,}(?=[\w\-\[{])", "/", text)
     if True:
         for line in text.splitlines(keepends=True):
             s = line.strip()
@@ -247,6 +260,10 @@ def scan_unit_cfg(path, data_images, subst=None):
                 # an overlay_frame is a part drawn over the unit (a rune, a glow), not the unit:
                 # the new full sprite there would be drawn twice
                 if "overlay_frame" in stack:
+                    plain = False
+                # a shadow/mask/flame/glow/halo image is an effect layer, not the unit (the caribe
+                # shadow, the fire ant flames, the galleon ~MASK): the unit's sprite must not go there
+                if AUX_IMAGE_RE.search(os.path.basename(raw)):
                     plain = False
                 names = expand(raw)
                 for i, name in enumerate(names):
@@ -423,6 +440,9 @@ def main():
                 target = pick_new(new_stem, name, fr)
                 if os.path.dirname(name) != os.path.dirname(base):
                     # frame lives in another directory (shared art): keep it as is
+                    skipped += 1
+                    continue
+                if base in FRAME_DENY and os.path.basename(name).startswith(FRAME_DENY[base]):
                     skipped += 1
                     continue
                 if name in LEAVE_ALONE:
