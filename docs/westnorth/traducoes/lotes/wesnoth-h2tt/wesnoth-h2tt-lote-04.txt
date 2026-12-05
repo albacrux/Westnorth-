@@ -1,0 +1,307 @@
+### HH439
+I am glad to join you on your quest, Konrad, for the dark queen has many deaths to answer for. Asheviere will rue the day she made an enemy of the elves.
+
+### HH440
+I would like to agree to your offer, but I don’t have enough gold! Perhaps another time, lizard.
+
+### HH441
+Whew! This has been grueling, but I feel as light on my feet as a fencer. I am grateful for your tutelage, Tirix.
+
+### HH442
+Saurian Footwork
+
+### HH443
+Tirix
+
+### HH444
+Ssslow, ssslow! It isss disssgusssting how you tall onesss are all ssso ssslow!
+
+### HH445
+What do you mean, lizard? Both my legs and my sword-arm are perfectly quick — as you will soon find out if you wish me any ill-intent.
+
+### HH446
+Psssh... I know your kind; tall, and clumsssy. Tirix can teach you ssspeed... yesss, ssspeed... But only if you pay. It ssshall not be cheap.
+
+### HH447
+Have you returned to learn the waysss of ssspeed, human?
+
+### HH448
+You are kind to offer, but I am hurrying north to meet with my mentor, and have no time to spare for lengthy training. Perhaps we will meet again another day.
+
+### HH449
+50 gold; physical training: <b>Konrad gains +1MP</b>
+
+### HH450
+After rigorous physical training with the saurians of the Swamp of Dread, Konrad has gained <b>+1MP</b>.
+
+### HH451
+100 gold; magical training: <b>Konrad gains +2MP</b>
+
+### HH452
+After rigorous physical and magical training with the saurians of the Swamp of Dread, Konrad has gained <b>+2MP</b>.
+
+### HH453
+150 gold; legendary training: <b>Konrad gains +2MP and <i>skirmisher</i></b>
+
+### HH454
+After rigorous physical and magical training with the saurians of the Swamp of Dread, Konrad has gained <b>+2MP</b> and the <b><i>skirmisher</i></b> ability.
+
+### HH455
+Good, good, much better. Not so ssslow any more! I have no time or interessst in more training.
+
+### HH456
+What happened here was such a tragedy... do you know anything more than I do, Ulfdain?
+
+### HH457
+Aye... ’twas a time of doom an’ great deeds, o’ fire an’ blood an’ slaughter. My father an’ his father alike perished defendin’ th’ West Gate, an’ soon after fell the Doors, an’ our King Thunedain with them.
+
+### HH458
+The better part o’ our spirit died in those years. E’er since, us dwarves’ve been a people in decline, sniveling in our tunnels, th’ dyin’ dregs of a once-proud people. Or betrayin’ their kin to start anew in human lands, like me...
+
+### HH459
+I’ve never-before heard you speak so grimly, Ulfdain. I’m sorry for your loss. Is there nothing we can do to restore Knalga to its former glory?
+
+### HH460
+Not lest ye’ can fight off all the orcs o’ the north, an’ trolls an’ undead besides. No, there ain’t no use cryin’ over it. Ah’ve given up hope; it’s only death in battle tha’ I wish fer now...
+
+### HH461
+What happened here was such a tragedy... is there nothing we can do to restore Knalga to its former glory? Do you know anything more than I do, my dwarvish friend?
+
+### HH462
+Aye, but ’tis not a time we dwarves like to talk about. The West Gate fallen, the Dwarven Doors sacked...
+
+### HH463
+No, there ain’t nothin’ ye can do, not unless ye’ can fight off all the orcs o’ the north, an’ trolls an’ undead besides. Us dwarves’re doomed to be a people in decline, sniveling in our tunnels, th’ dyin’ dregs of a once-proud people...
+
+### HH464
+Dwarven Doors
+
+### HH465
+The Dwarven Doors
+
+### HH466
+The once-thriving free city of Dwarven Doors is filled with slaves and their orcish masters. We can fight our way south to exit the caves of Knalga, while freeing as many slaves as possible on our way!
+
+### HH467
+The once-thriving free city of Dwarven Doors is filled with slaves and their orcish masters. We can fight our way north to reach the caves of Knalga, while freeing as many slaves as possible on our way!
+
+### HH468
+We have cleared the Doors of orcs! It sounds as though they mean to return in the future, but at least for now we will be able to pass unmolested.
+
+### HH469
+We have fought our way through the Doors! The orcs know better than to try to fight us again in the future, but neither can we rescue any more of their slaves while they are on alert. At least we will henceforth be able to pass unmolested.
+
+### HH470
+Get back to work, pinkskin! Show your masters a proper work ethic and maybe you’ll be spared the lash!
+
+### HH471
+Slaves? This is a travesty! Weren’t the Dwarven Doors once a great center of civilization?
+
+### HH472
+Their alliance with Knalga was strong, but even man and dwarf together could not stop the orcish war-horde. And now it’s a slave city under the heel of the orcs!
+
+### HH473
+Caverns of Chaincolt
+
+### HH474
+The Lost General
+
+### HH475
+Weapon for Konrad: <span color='#EFBF04'><b>+3 melee damage, <i>drains</i> special on melee attacks</b></span>
+
+### HH476
+These old halls were ruined long ago, but there may still be something of value inside.
+
+### HH477
+The trolls that used to inhabit these old halls have gone; either killed off or merely moved. There might have been treasure here, once, but all that is left now is rubble and excrement.
+
+### HH478
+I’m glad to be out into the sun and fresh air again. I may not despise caves so much as an elf, but I’m no dwarf either.
+
+### HH479
+There’s nothing more of value here — at least nothing that we have the time or skill to unearth.
+
+### HH480
+The West Gate of Knalga! I learned about this place... it was a terrible tragedy when the kingdom of the dwarves was shattered by the orcs and their allies. Now all that’s left here are trolls and ruins.
+
+### HH481
+Greater Knalga
+
+### HH482
+Geldar
+
+### HH483
+Relgorn
+
+### HH484
+Digging for Dwarves
+
+### HH485
+New Recruits
+<i><b>Choose Two</b></i>:
+
+### HH486
+What now, human? I already told ye, no-one gets in without someone to vouch for ’em.
+
+### HH487
+Another attack! Up axes, and make ready to repel the invaders!
+
+### HH488
+Peace, dwarves of Knalga! I am a man of Wesnoth, not an orc or a troll, and I come as a friend.
+
+### HH489
+A man? Haven’t seen many o’ yer kind since our friends at the Doors fell, an’ you ain’t one o’ their’s. Who says we should trust ye?
+
+### HH490
+Let us in, ye chicken-hearted cad! Cannae a dwarf return to ’is home without bein’ set upon like some horde o’ trolls?
+
+### HH491
+I dunno...
+
+### HH492
+Ulfdain!? I ain’t seen you in years, not since you left fer Wesnoth— an’ yer a Bloodaxe now too!? Get across th’ bridge then, quickly-now, afore th’ orcs find ye.
+
+### HH493
+Ulfdain!? I ain’t seen you in years, not since you left fer Wesnoth! Get across th’ bridge then, quickly-now, afore th’ orcs find ye.
+
+### HH494
+I’m from the Doors, your old human allies! And I’m free now, thanks to this boy Konrad and his army! They’re good people, and I’ll vouch for ’em.
+
+### HH495
+Ah, let ’em in, Geldar. They ain’t orcs, trolls, or undead, an’ that’s good enough for now.
+
+### HH496
+Ah, let ’em in, Geldar. They ain’t orcs, trolls, or undead, an’ that’s good enough for me.
+
+### HH497
+Ah’m a dwarf, gatekeeper, an’ I’ll vouch for them. Lower yer axes an’ let us in, ye hear?
+
+### HH498
+I am Konrad, nephew of Garard, son of Arand and heir to the throne of Wesnoth! I give my word — you can trust me, dwarf.
+
+### HH499
+Hmph. So you say. We’ve had pretenders workin’ for th’ orcs try an’ sneak in here before. Even if you really are a prince, you ain’t gettin’ ’cross the east bridge lest ye’ve got someone to vouch for ye.
+
+### HH500
+What brings you to th’ East Gate o’ Knalga, friends? You be wantin’ somethin’ from us, don’t you?
+
+### HH501
+Well, to be honest, people usually want something from <i><b>me</b></i> instead. I help with a problem someone is having, and then they send some spare fighters to join my army. Can you and I arrange anything like that?
+
+### HH502
+Spare fighters? I ain’t heard a jest that good since th’ trolls got Durrasil! Yer walkin’ through the corpse o’ our empire, fallen to rot an’ ruin, an’ ye got the gall to ask if we have extra axe-arms to send out with ye?
+
+### HH503
+I’m afraid Geldar’s right. But problems — now problems we’ve got plenty of. Orc attacks, troll attacks, undead attacks. ’an now down in th’ mines—
+
+### HH504
+Relgorn, hush. That ain’t somethin’ fer outsiders to hear about.
+
+### HH505
+Do ye got a better idea? We already tried t’ split ourselves up an’ help, an’ tha’s when trolls took the gatehouse!
+
+### HH506
+Listen, human... I’m only trustin’ you ’cause you been vouched for, unnerstand? All ye need to know is that some o’ our people’re trapped in a cave-in down in th’ old mines. You get ’em out, we’ll make it worth yer while.
+
+### HH507
+Some o’ our people’re trapped in a cave-in down in th’ old mines. Tha’s all ye need to know. You get ’em out, an’ we’ll make it worth yer while.
+
+### HH508
+Thank ye again, Konrad. May ye have better luck saving your home than we’ve had for ours.
+
+### HH509
+What’s this? Konrad, ye’ve chased the orcs out o’ the Doors, wiped out th’ trolls an’ undead squattin’ in our halls, and e’en trustworthily helped us in the heart o’ Knalga itself.
+
+### HH510
+I know that the trolls’ll return. I know that the orcs’ll return, an’ that many o’ the Doors-folk are still with ’em, enslaved. But ye’ve given us dwarves more breathin’ room than we’ve had in many a year.
+
+### HH511
+I know ye said ye dinnae want any reward fer helpin’ us, but yer gettin’ one anyway. I’m sendin’ the best lads in Knalga to help you fight that queen o’ yers.
+
+### HH512
+Konrad can now recruit Dwarvish Steelclads, Stalwarts, Thunderguards, and Berserkers!
+
+### HH513
+???
+
+### HH514
+Passing through this whirlpool will warp reality,
+letting Konrad play an unlimited number of scenarios
+and disabling timed events that force him to move on.
+
+For each extra scenario you play over the normal 
+number, Asheviere will gain +$s50_extra_income_per_scenario bonus income
+in the final scenario.
+
+Using the whirlpool is probably not balanced, and
+will disable all achievements (except for <i>“Asleep
+at the Wheel”</i>). Are you sure?
+
+### HH515
+There is a strange whirlpool here, clearly magical in nature... I wonder what would happen if we allowed ourselves to be pulled in?
+
+### HH516
+Oh... my head! What just happened?
+
+### HH517
+There is nothing here of note. Was there ever?
+
+### HH518
+There are countless caves and lava tunnels here, twisting and turning for miles on end. There’s no reason to wander any deeper this way, at least not right now.
+
+### HH519
+The Sceptre is quite real, I assure you. Perhaps you have forgotten our lessons...
+
+### HH520
+The Ruby— now Sceptre of Fire is the symbol of the kings of Wesnoth, forged by the dwarves of Knalga at the behest of King Haldric II. It took their finest smiths years to make it, but soon after it was completed, the makers were chased underground, attacked by the elves.
+
+### HH521
+None know exactly what occurred, but the Sceptre was lost somewhere in the great caverns. Years have passed, and the fortunes of the dwarves have waxed and waned, but the Sceptre has never been found.
+
+### HH522
+Until now. The strands of prophecy are moving, Konrad — it has been foretold that if your mentor searches for the Sceptre here, his magic is sure to find it.
+
+### HH523
+Until now. The strands of prophecy are moving, Konrad — it was foretold that if your mentor searched for the Sceptre here, his magic would be sure to find it. And he has.
+
+### HH524
+And though I know not how nor exactly why, it has similarly been revealed that you must someday hold the Sceptre if peace is ever to find Wesnoth... or the elves.
+
+### HH525
+Until now. The strands of prophecy are moving, Konrad — it has been foretold that if I searched for the Sceptre here, my magic would be sure to find it. And I have.
+
+### HH526
+Well, all right then. What’re we waiting for? Let’s scour these caverns, get the Sceptre, and reclaim the kingdom! If there’s augury about it we’re guaranteed to succeed, right?
+
+### HH527
+Well, all right then. What’re we waiting for? Let’s get the Sceptre and reclaim the kingdom! If there’s augury about it we’re guaranteed to succeed, right?
+
+### HH528
+No, no, no! This is <b><i>precisely</i></b> what I was worried about. You are not guaranteed to succeed, nor are you invincible!
+
+### HH529
+When I was young I found myself in a similar situation. Through my arrogance and my haste, I ruined quite nearly everything. You already know the story of my folly.
+
+### HH530
+My father, Prince Arand.
+
+### HH531
+Quite right. Do not become overconfident, Konrad. I am searching for the Sceptre now. Once it is found, I promise you shall most certainly have it.
+
+### HH532
+Quite right. Do not become overconfident, Konrad. We may be about to claim the Sceptre, but we have not done so yet. And you are not yet king.
+
+### HH533
+But no matter what, please — be forgiving, be wise, and above all be kind. For that is where I failed.
+
+### HH534
+The Sceptre of Fire
+
+### HH535
+Weapon for Konrad: <span color='#EFBF04'><b>The Sceptre of Fire</b></span>
+
+### HH536
+Hello, Konrad! I am most glad to see you again. Have you and Kalenz been taking good care of yourselves?
+
+### HH537
+Delfador, at last! So this is where you went off to! What quest could possibly bring you into this maze of tiny caves and tunnels?

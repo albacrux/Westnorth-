@@ -1,0 +1,361 @@
+### TD304
+You are, of course, welcome to scorn my King’s call; to loiter in Lintanir; to live and laugh and <i>linger</i>, until Wesnoth’s strength is spent towards a pyrrhic victory or a bloody defeat.
+
+But know that I shall answer my King’s summons; I shall march to war. In honor of the friendship we have built over my many years here, I would hope Lintanir will as well.
+
+### TD305
+Truly, a moving speech...
+
+### TD306
+Deoran, I am sorry, but Eloreis is right. This is not our fight. I have long-before seen the horrors of a war between elves and orcs, and have no desire to plunge my people back into such a nightmare.
+
+### TD307
+Should orcish hordes once again threaten the whole continent like they did in times past, I would be the first to step up and offer my sword in service of an alliance.
+
+But for territorial gain? I value your friendship and would honor the time you have spent here, but if Wesnoth goes to war we cannot march alongside you.
+
+### TD308
+Great-Grandfather, do not say such things! Deoran and his allies are risking their lives in battle, and in all the vastness of Lintanir we can find naught to offer but kind words? Force-of-arms is not the only strength of the elves.
+
+### TD309
+Chantal, sometimes you remind me so much of your grandmother... perhaps you are right. I have seen too many friends fall during my unnaturally long life; sometimes to battle, sometimes to age. I would postpone that fate for Deoran if I can, for both your sakes.
+
+### TD310
+Deoran, Delfador, what I now speak to you concerns one of our great secrets; you are not to speak of this to anyone, even to your king.
+
+### TD311
+Deep within Lintanir resides our sylph — an elven seer. We both favor and fear Elende’s fractured, arcane sight; her strands of reflected prophecy. Perhaps her visions may illuminate some measure of your futures, and in doing so help you blaze brighter ones.
+
+### TD312
+Kalenz, are you sure this is wise? Seers are known to be... esoteric... and Elende has been particularly cloistered these last few decades.
+
+### TD313
+I shall accompany them. I wish to spend some time with with these humans before they depart.
+
+### TD314
+And so do and so shall I. Come, follow me.
+
+### TD315
+Midnight
+
+### TD316
+There’s 5 gold pieces in this old boat! I suppose it’s better than nothing.
+
+### TD317
+Look out! There’re beasts in the forest!
+
+### TD318
+No magic more unusual than a fireball, Delfador. We don’t want to appear threatening.
+
+### TD319
+Kalenz leads Delfador, Deoran, and Chantal down a labyrinthine path through the deep wood, past twists and turns and over winding tracks.
+
+In many places there is no path at all, and Delfador senses they are guided more by the elves’ connection to the faerie than by conventional pathfinding.
+
+### TD320
+The sun sets like a dying ember quenched beneath the horizon, and the forest grows dim. Several times even Kalenz becomes lost, but each time manages to find the way again. At last, in the dead of night, a small structure looms out of the forest...
+
+### TD321
+We have arrived. The seer’s mirror pool is just ahead; she herself should be close by.
+
+### TD322
+Find the Sylph
+
+### TD323
+Death of Delfador, Deoran, Chantal, or Kalenz
+
+### TD324
+Kalenz and Chantal will not follow you to the next scenario.
+
+### TD325
+In this scenario, you can neither gain nor spend gold.
+
+### TD326
+There lies the mirror pool, but it is strangely dry...
+
+### TD327
+Fill the central pool with water
+
+### TD328
+Villages do not provide income in this scenario (since you have unlimited turns), but still provide healing.
+
+### TD329
+This is a puzzle segment. If you don’t like puzzles or find it too challenging, you can choose to skip it.
+
+### TD330
+The puzzle is harder on high difficulties, and much easier on low difficulties.
+
+### TD331
+Play the puzzle <i>(includes XP)</i>
+
+### TD332
+Skip the puzzle
+
+### TD333
+Deoran, I took an exam on you during my second year at Alduin. Is it true you single-handedly beat down a horde of black-magic bandits and saved the south from destruction? You’re practically a folk hero!
+
+### TD334
+To some, perhaps. The king was less pleased — Garard is magnanimous towards his favorites, but has little tolerance for failure. I found scant room for advancement within Wesnoth after so much blood spilled in Westin.
+
+### TD335
+But that all happened many years ago. Ambassador to Lintanir is a prestigious position, in name if nothing else, and an opportunity to exercise what I learned from my time amongst the Aethenwood elves. I have come to value my friends here.
+
+### TD336
+I must confess I look forward to once again marching in company with others of my own ilk, yet still I hope to return to Lintanir once my war-duty is done.
+
+### TD337
+Chantal, we have much to speak about. It is clear you have feelings for the ambassador. Deoran is no fool; if he does not already know, he certainly suspects.
+
+### TD338
+—who? What? Great-Grandfather, I have no idea what you’re talking about.
+
+### TD339
+Okay— fine, yes, but Deoran is a good man! Wise and kind, and quietly bearing his burden of exile, so far away from his people? And he’s <i>human</i>! Even a crusty old elf like you has to admit that round ears and stubble are exotic.
+
+### TD340
+The lives of men burn brightly, but briefly. Even if he returns to Lintanir, what future could you build together? I will not stop you if you want to pursue this, but I know all-too-well the pain from outliving those you love. Cleodil was just as stubborn as you...
+
+### TD341
+Look, the stream is changing direction!
+
+### TD342
+Moonstones! Elende, what have you been up to...
+
+### TD343
+Odd, the water appears shallow but the beast has vanished entirely.
+
+### TD344
+This sandbed is shallow, but the water is suddenly deep and a strange magic tugs at my legs! I am drowning!
+
+### TD345
+female^This sandbed is shallow, but the water is suddenly deep and a strange magic tugs at my legs! I am drowning!
+
+### TD346
+Gurgle gurgle gurgle...
+
+### TD347
+There! The pool is full!
+
+### TD348
+Void
+
+### TD349
+What was that?!
+
+### TD350
+I think this whole mirror world is starting to fall apart! I have to hurry!
+
+### TD351
+Elende!
+
+### TD352
+Elende, I come with friends, seeking foresight! Deoran and Del—
+
+### TD353
+I know who you are, Delfador of Alduin. But how well do you know yourselves?
+
+### TD354
+Deoran
+
+### TD355
+Deoran, is that... you? You look so much younger.
+
+### TD356
+What’s going on?! Kalenz, is this normal?
+
+### TD357
+Defeat all enemies
+
+### TD358
+Loss of Delfador
+
+### TD359
+In this strange world, fate guides every strike. <i>(attacks never miss)</i>
+
+### TD360
+The mortal world beckons; tell me the rest of the prophecy when next we meet!
+
+### TD361
+Elende, I hope you know what you’re doing. Good luck, the rest of you!
+
+### TD362
+Owww! Elende, it’s very rude to banish someone without their permission!
+
+### TD363
+Hey, stop—
+
+### TD364
+Dawn
+
+### TD365
+I didn’t get to finish hearing everything...
+
+### TD366
+Lich’s eye and brother’s bone; what have you sacrificed to save your people, Kalenz? Your greatest fear stands before you... ahead of you?
+
+### TD367
+That was long ago, Elende! This is about the humans’ story, not mine.
+
+### TD368
+Deoran the exile returns home; returns to a nation that scorned him, ignored his counsel and cast him away. What will become of the life he has built amongst Lintanir’s twilight eaves?
+
+### TD369
+I know my duty! A captain of Wesnoth will never entertain doubts of loyalty, whether to his country or his King.
+
+### TD370
+Chantal—
+
+### TD371
+I already know what you’re going to say Elende! Don’t you dare; I will when I’m ready.
+
+### TD372
+Then you may soon understand some measure of your great-grandfather’s bygone sorrows...
+
+### TD373
+Elende
+
+### TD374
+And what of the fire mage? Young but ambitious, brilliant yet foolish. It has been many moons since I spoke to you at Alduin.
+
+### TD375
+That was you, back at graduation? I knew I heard a voice! Master Leollyn thought I was going crazy...
+
+### TD376
+Spend 4 XP to gain flight and the skirmisher ability until the start of your next turn or until cancelled.
+
+### TD377
+I see secrets in the dark; a pale spy slips their bonds. A death, a deceiver. Ringed swords, cold blood, false friends.
+
+### TD378
+The dark swamp looms. Purses and poachers, mirror and smoke. A figure of shadow cloaked in the spirits of the dead. Battles won while wars are lost.
+
+### TD379
+Spend 16 XP to disallow magical attacks in a 3-hex radius, until cancelled.
+
+### TD380
+Brother against brother, father against child. From the barren throne will rise an angel of ashes; both great and terrible alike. The delicate balance of mankind will be broken, and flames shall blaze anew across the embers of Haldric’s people.
+
+### TD381
+Spend 48 XP to grant yourself and all allies double movement and a second attack this turn. When this turn ends, affected units become slowed.
+
+### TD382
+Black soot rains over Weldyn. The line of kings sundered; the ruby of the wesfolk restored. The nameless son and the ashen daughter.
+
+### TD383
+But this fate is not the only path. Mage of Alduin, you stand at a knot in the strands, a nexus of the shards. For one brief moment, you will possess the power to alter the currents of time; to rewrite the future that is written.
+
+### TD384
+When that moment comes, remember... endeavor to bestow not destruction with that fire that you possess, but the gleaming light of truth instead. Quench the flames of fear before all your world is consumed.
+
+### TD385
+But, what? I don’t understa—
+
+### TD386
+—nd what you’re saying...
+
+### TD387
+The Deceiver
+
+### TD388
+Delfador and his companions departed the mirror grove in hushed silence. The Sylph’s words weighed heavily on each of their minds.
+
+### TD389
+After lengthy deliberation, and much to Chantal’s displeasure, Delfador and Deoran resolved to continue on with their mission. Exiting the forest after several days’ westward travel, they soon sighted the banners of the king’s army.
+
+### TD390
+Shogro
+
+### TD391
+Khovak
+
+### TD392
+90 gold
+
+### TD393
+These orcs were sitting on some gold! We can put it to better use.
+
+### TD394
+Captain Kestrel
+
+### TD395
+Deoran, are you sure you won’t reconsider staying in the Lintanir? What Elende said...
+
+### TD396
+My duty comes first, always. Would you truly want me any other way, Chantal?
+
+### TD397
+Deoran, it has been a pleasure to have you with us these years. And Delfador, I hope to someday say the same of you as well. Elende seems to think highly of you, and that means a great deal to me and my people.
+
+Should either of you ever find yourselves searching for a home away from Wesnoth, you will always be welcome with us.
+
+### TD398
+Hail! The fledgling war-mage returns. Welcome, Delfador... and Deoran. Tell me, are the north-elves with us?
+
+### TD399
+Deepest apologies my Lord, but they are not. Lintanir—
+
+### TD400
+I see. Unfortunate, but ultimately of no consequence. Victory is nearly won even without their aid.
+
+### TD401
+See there: we’ve driven the Whitefang chieftain and the last of his guards into this old hill fort.
+
+### TD402
+The timing of your return couldn’t have been better, Delfador. General Lionel and my brother Arand will press them from the front, while you sneak in the back and roast their chief like a pig on a spit.
+
+### TD403
+Without their chief the Whitefangs will dissolve into an infighting mass of petty squabbles, and our— Wesnoth’s victory will be complete!
+
+### TD404
+Defeat Khovak, the orcish warlord
+
+### TD405
+Death of Delfador or Deoran
+
+### TD406
+Death of Garard, Arand, Lionel, or Methor
+
+### TD407
+Don’t rush the assault, Lionel — no need to waste good men. Take some time to stage our forces outside their walls, then attack just before the second dawn.
+
+### TD408
+We have them right where we want them. Once our forces are assembled, I shall join the battle personally and savor this victory up close.
+
+### TD409
+I’m surprised the Whitefangs have been driven to the brink of defeat so quickly. Chantal speaks of them as numerous and cunning... I wonder if something is amiss.
+
+### TD410
+An orcish shaman! On occasion I’ve known some of the other clans to use their apprentices as warriors, but Clan Whitefang usually keeps theirs far from the frontline.
+
+### TD411
+What unusual magic! I don’t think I can tap into whatever fundamental forces she was using, but now that I have her equipment I’ll bet I could figure out how to imitate that draining attack... for our next battle, at least.
+
+### TD412
+I have still not recruited or recalled any soldiers! That orcish shaman we defeated was standing on a keep. We should seize it and recruit our army before we attack the orcs’ main camp.
+
+### TD413
+There’s more of them coming from the north! Should we go attack?
+
+### TD414
+Stay in our fort, worm! Stick to the plan.
+
+### TD415
+You’re squatting in my summer home, trogs! No more raids for you; no more pillage and plunder. Last chance to surrender!
+
+### TD416
+Up yours, pink-skin!
+
+### TD417
+Hello there, master, it’s nice to see you again! You’ll never believe the adventures I’ve had. Did you know there’s an elvish prophecy about me?!
+
+### TD418
+(smiling) Delfador, don’t make me regret teaching you that psychedelic spell! I’m just glad you’ve made it back safe and sound.
+
+### TD419
+Stinking Ushka’e! This was a terrible plan...
+
+### TD420
+Human dogs! You’ve just sealed your deaths...
+
+### TD421
+Run for the hills!

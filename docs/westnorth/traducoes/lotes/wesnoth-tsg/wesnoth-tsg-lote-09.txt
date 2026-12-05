@@ -1,0 +1,247 @@
+### TS747
+The fog drifted away, revealing Ethiliel and Deoran, facing the wall of spears side-by-side. Their faces were worn, masks of woe and exhaustion. Yet Deoran’s voice was startlingly clear as he spoke to the men of Wesnoth, saying: <i>“Stop! Enough blood has been spilled today, human and elf alike. The Aethenwood is done fighting.”</i>
+
+In full view of the line of infantry, man and elf shook hands. Ethiliel made a full, lengthy, teary apology.
+
+### TS748
+For several days, the healers of the Aethenwood worked feverishly to save as many of the wounded as they were able, both elf and man. They were met first with anger, then with grudging acceptance. The villagers set out to rebuild their homes and bury the dead to the north of the town, where many mounds joined the small garden of graves already there.
+
+### TS749
+And thus, man and elf stood together as allies once more, with apologies made and friendship renewed.
+
+While years of rebuilding lay ahead for Westin, they’d take place in harmony thanks to Deoran’s leadership and the heroics of the South Guard.
+
+### TS750
+The fog drifted away and Ethiliel stood there alone, facing the wall of spears. Her face was a mask of woe and exhaustion, and yet her voice was startlingly clear as she spoke to the men of Wesnoth, saying: <i>“Stop! My mistakes have spilled enough blood today, human and elf alike. The Aethenwood wishes to end our attack.”</i>
+
+Deoran rode to the forefront of the line of infantry, his hand outstretched. With a silent handshake, man and elf made peace.
+
+### TS751
+And thus was an uneasy agreement established, which in the days to come would open the way for friendship renewed between man and elf.
+
+While years of rebuilding lay ahead for Westin, they’d take place in harmony thanks to Deoran’s leadership and the heroics of the South Guard.
+
+### TS752
+As the lich’s final death scream echoed across the battlefield, his skeletal form began to crumble. His skull fell to the ground as decayed bones disintegrated into ash, borne away on the frigid wind, another immortal soul cast back into the endless flow of time.
+
+With their master’s power gone, the undead warriors fell back to lifelessness, crumbling into inanimate heaps of bones. The rusting wind floated across the battlefield in gentle streams, carrying with it the souls of the fallen and ascending toward the sky where the sun began to break through the ashen clouds. As the sunlight broke through, the wind passed, and all was still.
+
+### TS753
+The soldiers of Wesnoth slowly lifted their helmets from their brows. The battle was over. The undead were gone.
+
+In the days to come, the villagers set out to rebuild their homes and bury the dead to the north of the town, where many new mounds joined the small garden of graves already there.
+
+### TS754
+For several days, the healers of the Aethenwood worked feverishly to save as many of the wounded as they were able, both man and elf. The villagers set out to rebuild their homes and bury the dead to the north of the town, where many mounds joined the small garden of graves already there.
+
+### TS755
+At length, Deoran led an expedition to the hamlet of Southport, where the cottages had been smashed into crumbled ruins, and blood and broken weapons were scattered all about. He silently cursed the lich for the lack of bodies at the site of the battle, but deep down, he’d known that would be the fate of the men who’d valiantly given their lives so that Westin might survive the undead onslaught.
+
+Still, he found small consolation in locating Sir Gerrick’s glaive and shield and bearing them back with him to Westin. Those he placed atop Gerrick’s mound, where they became a symbol of sacrifice, loyalty and valor.
+
+### TS756
+At length, Deoran led an expedition to the hamlet of Southport, where the cottages had been smashed into crumbled ruins, and blood and broken weapons were scattered all about. He silently cursed the lich for the lack of bodies at the site of the battle, but deep down, he’d known that would be the fate of the men who’d valiantly given their lives so that Westin might survive the undead onslaught.
+
+Still, he found small consolation in locating Minister Hylas’s staff and book and bearing them back with him to Westin. Those he placed atop Hylas’s mound, where they became a symbol of sacrifice, loyalty and valor.
+
+### TS757
+At length, Deoran led an expedition to the hamlet of Southport, where the cottages had been smashed into crumbled ruins, and blood and broken weapons were scattered all about. He silently cursed the lich for the lack of bodies at the site of the battle, but deep down, he’d known that would be the fate of the men who’d valiantly given their lives so that Westin might survive the undead onslaught.
+
+Still, he found small consolation in locating Captain Mari’s sword and sling and bearing them back with him to Westin. Those he placed atop Mari’s mound, where they became a symbol of sacrifice, loyalty and valor.
+
+### TS758
+And thus, man alone stood triumphant in victory over the dead.
+
+While years of rebuilding lay ahead for Westin, they’d take place in harmony thanks to Deoran’s leadership and the heroics of the South Guard.
+
+### TS759
+And thus, man and elf stood side by side, together in victory over the dead.
+
+While years of rebuilding lay ahead for Westin, they’d take place in harmony thanks to Deoran’s leadership and the heroics of the South Guard.
+
+### TS760
+Prince Arand
+
+### TS761
+King Garard II
+
+### TS762
+Some weeks after the battle...
+
+### TS763
+<b><i>This</i></b> is the perfect town you promised me, brother?
+
+### TS764
+Rubble in the river, blood in the streets, hardly a soul to be seen. And this <b><i>after</i></b> sending one of my brightest young officers? Not so bright after all, I suppose.
+
+No, I do not think I shall be investing any more resources in this little project of yours, Arand.
+
+### TS765
+I must admit... things seem to have somewhat deteriorated. My last visit was barely a year ago, at which time our plan of expansion seemed to be going splendidly.
+
+### TS766
+This little southern experiment has shown me: there is nothing to be gained settling lands barren and empty. I respect a good fight; lust for one, even. But what glory is there to be won in a listless place like this?
+
+### TS767
+No. We’ve tried things your way, brother. Now it’s time for mine.
+
+### TS768
+Oh, and Arand?
+
+### TS769
+—yes, Your Majesty?
+
+### TS770
+Nice statue.
+
+### TS771
+Congratulations! You’ve completed <i>The South Guard</i> and should now understand the fundamentals of Wesnoth.
+
+### TS772
+The next recommended campaign (and the next campaign chronologically) is <i>Of Pearls and Pirates</i>, which is set in a small coastal village and follows different characters. <i>Of Pearls and Pirates</i> also includes some minor tutorial elements, and leads into a broader story arc.
+
+### TS773
+Or, to play at a different point in Wesnoth’s timeline, try one of the other novice-level Wesnoth campaigns, like <i>A Tale of Two Brothers</i> or <i>Dusk of Dawn</i>.
+
+### TS774
+At scarcely 17 or 18 years of age, squires are not yet full knights, but still have the knowledge and skill to master their mounts whilst in full panoply. Talented squires are sometimes given command of small units in Wesnoth’s army, where they gain experience with fellow troops and honing their prowess in battle.
+
+### TS775
+If you’re a veteran player, you’ll notice that Deoran is based off the Cavalryman, but lacks the Cavalryman’s blade and impact resistances. This was done to simplify the unit, so as not to overwhelm new players.
+
+### TS776
+The more talented cavalrymen in the armies of Wesnoth are trained in the use of the crossbow, and matched with much more powerful steeds. As effective leaders and powerful warriors, these men patrol the countryside and eliminate any and all threats to peace in the frontier villages.
+
+### TS777
+Cavaliers are masters at the use of both sword and crossbow from horseback, able to cover great distances quickly on their patrols, and have keen eyes for detecting and eliminating all manner of perilous dangers. Their greatest strength, however, lies in their ability to inspire great courage in their men, who fight fearlessly and tenaciously under their command.
+
+### TS778
+The best and brightest of the heavy infantry are made responsible for the garrison and defense of border towns and villages. Fighting with unmatched power in melee combat, they are drawn from the ranks of veteran soldiers, not nobility, and all have shown great courage in battle. One of these veteran fighters in a battle line will stiffen it considerably.
+
+### TS779
+Master Infantryman
+
+### TS780
+Caged Elf
+
+### TS781
+A small cage of sturdy metal bars. Prolonged occupancy would be highly unpleasant.
+
+### TS782
+Quintain
+
+### TS783
+Quintains are used to practice swordplay and jousting on. It would be extremely unusual to be attacked by one.
+
+### TS784
+Statue
+
+### TS785
+A life-sized statue made of heavy Dulatus granite. This one is carved in the likeness of Garard II, the current king of Wesnoth.
+
+### TS786
+Cellar Trapdoor
+
+### TS787
+A sturdy trapdoor of seasoned oak, protecting the town’s inhabitants from the chaos above.
+
+### TS788
+Fencers belong to a school of thought that considers the armor most soldiers wear in combat to be their own worst enemy. While armor can only soften a blow, evading it leaves the defender completely unharmed. Being able to reliably dodge any offensive move is a luxury only afforded to the fit of body, and then only to those who endure rigorous training.
+
+The occasional loss of limb is an unfortunate side effect of unarmored combat. Though such an injury prevents the use of bows and crossbows, slings can be wielded one-handed, and make for a competent substitute.
+
+### TS789
+Observer
+
+### TS790
+Master Fencer
+
+### TS791
+King of Wesnoth
+
+### TS792
+longsword
+
+### TS793
+Townsfolk
+
+### TS794
+Townsfolk are city-dwellers who try to make their fortune in a non-violent manner, be they traders, craftsmen, or servants of a noble house. They almost universally lack the strength that comes from a life of physical labour, and thus are not conscripted as often as peasants.
+
+### TS795
+Click a mouse button or press the spacebar to continue...
+
+### TS796
+Save-Loading and RNG
+
+### TS797
+I notice you’ve been loading a lot of saved games.
+If this is how you prefer to play, power to you!
+
+But if you’re save-loading because hits and misses
+feel unfair, try restarting the campaign and 
+selecting <i><b>“Reduced RNG”</b></i> instead of <i><b>“Default RNG”</b></i>.
+You’re also welcome to turn down the difficulty:
+when you load a “start-of-scenario” save, there’s 
+a little <i><b>“change difficulty”</b></i> box you can check.
+
+Alternatively, you may want to go back to a previous
+turn or even scenario, to choose a different strategy
+or carry over additional gold.
+
+We balance campaigns around minimal save-loading 
+and have completed all campaigns without any 
+save-loading during development. It’s not expected to 
+beat campaigns without losses.
+
+Save-load all you want if it makes the game more fun,
+but don’t feel like you’re required to save-load in 
+order to win!
+
+### TS798
+Death of Deoran or Captain Mari
+
+### TS799
+Death of Deoran or Sir Gerrick
+
+### TS800
+Death of Deoran or Minister Hylas
+
+### TS801
+Death of Deoran, Captain Mari, or Ethiliel
+
+### TS802
+Death of Deoran, Sir Gerrick, or Ethiliel
+
+### TS803
+Death of Deoran, Minister Hylas, or Ethiliel
+
+### TS804
+They’ve broken through the trapdoor and entered the refugee cellar! Even if we could still manage to win by force of arms, Westin is doomed without its people...
+
+### TS805
+Yeah... I should’ve figured I wouldn’t get a happy ending...
+
+### TS806
+I have given all in service of my kingdom...
+
+### TS807
+One of your units has reached max XP, and has advanced a level! It is now significantly more powerful, and has been fully healed!
+
+For a full description of what one of your units can do, <b><i>right-click it and select “Unit Type Description.”</i></b>
+
+### TS808
+Most scenarios have a turn limit, as
+shown in the upper-left-hand corner.
+Usually, running out of turns will
+result in defeat — check your
+<i><b>objectives</b></i> by clicking the <i><b>“Menu”</b></i>
+button in the top-left corner 
+(or use the hotkey <i><b>Ctrl+J</b></i>).
+
+Finishing early will usually reward 
+a gold boost (“early finish bonus”) 
+in the next scenario, so don’t delay!
+
+### TS809
+My healing magic is potent, but I cannot use it to heal myself. I’ll have to spend some time in a village to recover.

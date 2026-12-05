@@ -1,0 +1,620 @@
+### DO001
+Dusk of Dawn
+
+### DO002
+DoD
+
+### DO003
+Deep underneath the Heart Mountains, a new tribe of trolls awakens. Help them grow and eventually fulfill Ougl Firstborn’s biggest dream.
+
+### DO004
+This is an excerpt from the Book of Crelanu, as transcribed by the Weldyn Royal Scholars Society.
+
+### DO005
+(Novice level, 4 scenarios)
+
+### DO006
+Easy
+
+### DO007
+Spark
+
+### DO008
+Flame
+
+### DO009
+Normal
+
+### DO010
+Author
+
+### DO011
+Prose and Story Editing, Code Preparation
+
+### DO012
+Art - Sprites
+
+### DO013
+Wild and Beast Saurian Sprites
+
+### DO014
+Text Proofreading
+
+### DO015
+WML Assistance
+
+### DO016
+Beta Testing
+
+### DO017
+Scenario 1: Small but Cunning
+
+### DO018
+Find a way to light the brazier in <i>First Steps</i>.
+
+### DO019
+Scenario 1b: Rock and Stone
+
+### DO020
+Complete the <i>Secret</i> on Normal difficulty.
+
+### DO021
+Scenario 2: Let Them Burn!
+
+### DO022
+Advance a Fire Guardian into a Fire Wraith in <i>A Dream</i>.
+
+### DO023
+Scenario 2: Scorched Earth
+
+### DO024
+Fully burn 10 tiles of forest in <i>A Dream</i>.
+
+### DO025
+Scenario 2: Green Souvenir
+
+### DO026
+Find the Wose Branch in <i>A Dream</i>.
+
+### DO027
+Scenario 3: Mushroom Picking
+
+### DO028
+Harvest at least half of the mushroom groves in <i>Fateful Day</i>.
+
+### DO029
+Scenario 3: Hiss Battle
+
+### DO030
+Attack the Blue Blood Saurian leader with Refumee in <i>Fateful Day</i>.
+
+### DO031
+Being Born
+
+### DO032
+The Heart Mountains have the word Heart in their name for a reason. This is the largest mountain range in the known world, forming a natural wall that splits the Northlands in two.
+
+### DO033
+This vast expanse of craggy hills and mountain peaks is home to many dwarves, who are usually engrossed in a feverish search for ever rarer ores, or else getting themselves drunk on honey.
+
+### DO034
+Other creatures also live in the shadows of the dark caves and earthy grottos. Creatures great and terrible in appearance, but naive in nature, and easy to manipulate.
+
+### DO035
+These are trolls. They are often thought of as beasts, bloodthirsty monsters who only do bad things, but this is not true at all. As I have said before, they are merely naive... and perhaps sometimes a little bit too reckless.
+
+### DO036
+The story I am about to tell you happened sixteen years after we, humans, first came to the Great Continent. This is a story of the evil that pursued us here, and the sadness that has come to the trolls...
+
+### DO037
+Crelanu the Wise
+
+### DO038
+Golden Flame Tribe
+
+### DO039
+Newborn
+
+### DO040
+One day in the Heart Mountains.
+
+### DO041
+In a silent moment, a stone wall came to life.
+
+### DO042
+Nameless Troll
+
+### DO043
+...And it suddenly shattered.
+
+### DO044
+The newborn troll began to crawl. He moved very slowly. It was as if he was still dreaming, or as if his inner flame had only just begun to warm.
+
+### DO045
+With each step, his flame of life grew stronger. The troll’s heart shimmered with golden light.
+
+### DO046
+The newborn wanted to roar, but he knew no words.
+
+### DO047
+Turning, the newborn realized he was alone.
+
+### DO048
+...
+
+### DO049
+He tried again to speak and... This time he succeeded.
+
+### DO050
+Ougl!!
+
+### DO051
+Ougl Firstborn
+
+### DO052
+...?
+
+### DO053
+New motion suddenly disturbed the underground calm.
+
+### DO054
+As if prompted by Ougl’s roar, other trolls also awoke from their sleep.
+
+### DO055
+This is how trolls are born.
+
+### DO056
+First Steps
+
+### DO057
+As the first awakened, Ougl became the leader of his tribe.
+
+### DO058
+The children of stone moved forward. Their path — not an easy one — led through intricate corridors deep underground. They did not know light, for it never reached these deep places. The air was cold.
+
+### DO059
+When the Golden Flame Tribe (as I will henceforth call them) entered tunnels that had once belonged to the bearded race, one of the trolls began to behave quite unusually.
+
+### DO060
+Inner Flame
+
+### DO061
+Ash Flame Tribe
+
+### DO062
+Cave Dwellers
+
+### DO063
+Defeat the Inner Flame and Ash Flame leaders
+
+### DO064
+Death of Ougl
+
+### DO065
+Arru
+
+### DO066
+Gao
+
+### DO067
+Nuum
+
+### DO068
+Suddenly, one of the trolls began to behave strangely.
+
+### DO069
+Strange Troll
+
+### DO070
+Ullg!!
+
+### DO071
+Ullg the Flameless
+
+### DO072
+S s s s...!
+
+### DO073
+Ougl?
+
+### DO074
+H i s s...!
+
+### DO075
+The finder of the mysterious egg made a decision without much thought.
+
+### DO076
+Lonely Ant
+
+### DO077
+There are many unexplainable things in this world. This is one of them: the little ant decided to join the trolls.
+
+### DO078
+Ullg...!
+
+### DO079
+Ougl has learned how to control his inner flame. You can now recruit <b>Fire Guardians</b>.
+
+### DO080
+Also... some of the trolls, like their leader, began to feel a mysterious connection to fire. You can now recruit <b>Troll Initiates</b>.
+
+### DO081
+There is an open trapdoor in the ruined dwarven castle. Do you want to go through it and play the bonus puzzle level?
+
+### DO082
+I will play the bonus puzzle scenario.
+
+### DO083
+I don’t want to play the bonus puzzle scenario.
+
+### DO084
+A Dream
+
+### DO085
+Soon Ougl saw that they had come to a dead end. The way forward was blocked by rock and stone.
+
+### DO086
+There were two options. The trolls could either turn back the way they came or... break through.
+
+### DO087
+Of course, they chose the latter.
+
+### DO088
+Grove Guardians
+
+### DO089
+Emmm the Oak
+
+### DO090
+Ummm the Birch
+
+### DO091
+Immm the Linden
+
+### DO092
+Ommm the Oldest
+
+### DO093
+Survive until turns run out
+
+### DO094
+If a Fire Guardian or Fire Wraith moves on a forest or grass tile it will partially burn down. Enter a tile twice to completely burn it down.
+
+### DO095
+The grove area has a special time of day: Mystic Light, which gives lawful units bonus +25%, and chaotic -25%.
+
+### DO096
+Woses teleport from the castle through the Great Trees.
+
+### DO097
+Now that Ougl was able to control his inner flame, he could easily break through stone walls.
+
+### DO098
+First the stone wall was heated, and then Ougl smashed it.
+
+### DO099
+I have no idea why such a thing should work, but it made sense to Ougl.
+
+### DO100
+Ougl broke through the rocks again and again until he opened a way to a very mysterious place.
+
+### DO101
+They were no longer as deep underground as before and the darkness was not as thick.
+
+### DO102
+Ougl loved this strange new green color, and there was plenty of it here.
+
+### DO103
+Ammm the Maple
+
+### DO104
+A m m m...?
+
+### DO105
+A m m m...!
+
+### DO106
+Ougl could not guess what the leafy creature might want from him and his brothers, for Ougl could not speak or understand the language of other beings. He only knew feelings and emotions.
+
+### DO107
+...And from moment to moment he felt more and more anger from the tree folk, which waved its branches menacingly at the nearby Fire Wraith.
+
+### DO108
+Ougl...?
+
+### DO109
+There was nothing left for the trolls to do but defend themselves.
+
+### DO110
+Refumee the Swampling
+
+### DO111
+S y s y...!
+
+### DO112
+The Saurian’s speech meant nothing to Ougl, but Ougl felt that he could trust and rely on her. He felt that the swamp dweller was not hostile and wanted to support him.
+
+### DO113
+S y s y...
+
+### DO114
+The young trolls spotted a huge tree within the underground forest. This was one of the great woses, the guardians of the grove, and it glared menacingly at the stone creatures who it believed were threatening saplings.
+
+### DO115
+Ougl was quick to guess that the death of any Elder Wose would only further enrage the treefolk, and resolved to keep his distance from them.
+
+### DO116
+Death of any of the Elder Woses located on the Great Trees
+
+### DO117
+With the death of one of the three great guardians of the grove, the woses went into a frenzy. The trolls, helpless in the face of these strange new creatures, knew it was their end.
+
+### DO118
+O m m m...!!
+
+### DO119
+As the sound of battle echoed through the grove, a great old tree finally began to stir.
+
+### DO120
+O m m m...
+
+### DO121
+The awakened Wose Shaman spoke to Ougl in a strange way, and Ougl understood. The Wose’s name was Ommm, and it was the leader of the tree folk.
+
+### DO122
+Ommm used a mysterious magic to see the purpose of the troll’s journey, and whether they had evil intentions towards the green grove.
+
+### DO123
+It soon realized that the trolls were not to blame for the unfortunate skirmish.
+
+### DO124
+O m m m...?
+
+### DO125
+Ougl...
+
+### DO126
+Ougl wanted to travel further upwards, but the Wose Shaman advised him against it. The woses warned that the surface held many creatures who were not guided by goodness of heart, but by the law of strength.
+
+### DO127
+But Ougl had seen green lands now, and he began to dream of seeing more. The higher he climbed, the more green there would be.
+
+### DO128
+After some thought, the Wose Shaman agreed to give the trolls directions to the surface. But the trolls were to first plant new trees in place of the ones that had fallen during the battle.
+
+### DO129
+After some thought, the Wose Shaman agreed to give the trolls directions to the surface, but again warned Ougl that sometimes dreams are better left in the realm of dreams.
+
+### DO130
+Fateful Day
+
+### DO131
+The Wose Shaman, as promised, told the trolls where they should go to get out of the caves.
+
+### DO132
+It also put a peculiar charm on Ougl, allowing him to understand the speech of other beings despite not knowing how to speak himself.
+
+### DO133
+The trolls soon left the woses and continued on their journey. The going was difficult, for the rocks they now climbed were very earthy and crumbly.
+
+### DO134
+There was also less food than on the deeper levels. The trolls found only mushrooms, and Ougl disliked mushrooms. But this did not discourage him, for Ougl now had a dream and a goal for his trek.
+
+### DO135
+Despite their incautious nature, trolls are not simple at all.
+
+### DO136
+When they tame their inner flame, they move in the realm of feelings and can guess the intentions of others without the need for speech.
+
+### DO137
+Ougl and his friends knew from the beginning that the tree folk were not evil, and they did not understand why the trees decided to attack them. If the trolls had done nothing wrong, then why were they attacked?
+
+### DO138
+The Golden Flame Tribe thought for a long time about what had happened and what might yet happen. After much travel and much thought, they happened across an underground lake.
+
+### DO139
+Purple Eye Naga
+
+### DO140
+Sessa Purple Eye
+
+### DO141
+Irxa
+
+### DO142
+Neillei
+
+### DO143
+Oaserss
+
+### DO144
+Red Cry Horde
+
+### DO145
+Agnar Red Cry
+
+### DO146
+Omag
+
+### DO147
+Nuug The Firebug
+
+### DO148
+Uod
+
+### DO149
+Marl
+
+### DO150
+Blue Blood Saurians
+
+### DO151
+Moarxz Blue Blood
+
+### DO152
+Zarx
+
+### DO153
+Azzaris
+
+### DO154
+Sonikss
+
+### DO155
+Defeat every enemy unit
+
+### DO156
+Death of Sessa
+
+### DO157
+Ougl’s control over fire has improved. Fire guardians can now move faster in cave terrain.
+
+### DO158
+Ally and enemy guard units have 0 movement points.
+
+### DO159
+Drums could be heard in the distance.
+
+### DO160
+It didn’t take long for the trolls to understand what was happening.
+
+### DO161
+Some creatures were about to attack some other creatures. Both creatures’ appearances were strange and monstrous.
+
+### DO162
+However, Ougl could feel who was not driven by a good heart.
+
+### DO163
+<b>S s a s...! ?</b> (Another enemy!?)
+
+### DO164
+Ougl shook his head in denial.
+
+### DO165
+<b>S s a s...?</b> (A friend, then?)
+
+### DO166
+Ougl nodded.
+
+### DO167
+<b>Arg-hah!</b> (There is no more hope for you. No matter how many help you, death awaits you anyway.)
+
+### DO168
+<b>S y s s...!</b> (Give up your treasures and we will spare you!)
+
+### DO169
+<b>S s a s...!</b> (Never!)
+
+### DO170
+<b>Urg-hah!</b> (Then die!)
+
+### DO171
+The Nagini looked again at the trolls.
+
+### DO172
+<b>S s a s...?</b> (Will you help us?)
+
+### DO173
+Ougl said only one thing.
+
+### DO174
+<b>S y s y...!</b> (I want to fight too!)
+
+### DO175
+<b>S y s y...</b> (Let me deal with this one.)
+
+### DO176
+...!
+
+### DO177
+The hungry troll gorged itself on the mushrooms. They weren’t very tasty. Could they have been poisonous?
+
+### DO178
+The troll suddenly feels an overwhelming rage.
+
+### DO179
+In this scenario, trolls entering mushroom terrain will destroy the mushrooms and gain berserk on their melee attacks.
+
+### DO180
+Ougl bit into a piece of mushroom, but as soon as he tasted it, he spat it out in disgust. He was not interested in rage.
+
+### DO181
+Drums once again echoed through the cavern. Enemy reinforcements had arrived.
+
+### DO182
+<b>Arg-hah!</b> (I won’t lose!)
+
+### DO183
+<b>Arg-hah!</b> (You’ll pay for this, you dirty troll!)
+
+### DO184
+<b>Urg-hah...</b> (No! I can’t die...)
+
+### DO185
+<b>S y s s...!</b> (Time to retreat!)
+
+### DO186
+<b>S s a s...!</b> (What a coward!)
+
+### DO187
+<b>S y s y...</b> (Forgive me for falling...)
+
+### DO188
+<b>S y s y...</b> (You are a fool of a saurian.)
+
+### DO189
+<b>S y s s...!</b> (No, you are. You saurian traitor!)
+
+### DO190
+<b>S y s y...!</b> (You are, not me!)
+
+### DO191
+<b>S y s s...!</b> (You are annoying...)
+
+### DO192
+<b>S y s y...</b> (You are more.)
+
+### DO193
+<b>S s s s y s y s s y y...!</b> (Saurian insult, no translation.)
+
+### DO194
+<b>S y s s...</b> (How dare you!)
+
+### DO195
+<b>S s a s...</b> (It’s over...)
+
+### DO196
+Ougl gave a victorious roar as the last of his enemies fell to the ground.
+
+### DO197
+<b>S s a s...</b> (Thank you for your help. Without your aid we would have been routed.)
+
+### DO198
+<b>S s a s...</b> (How can we repay you?)
+
+### DO199
+Ougl already knew how the Naga could help him.
+
+### DO200
+A Beautiful World
+
+### DO201
+Sessa asked the trolls how she could repay them for their help, but the trolls did not know how to speak. They pointed upwards with their hands.
+
+### DO202
+Fortunately, this was not the first time the Nagas had met their kind, and after a while they understood where the trolls were going.
+
+### DO203
+The old wose’s directions had been too complicated for Ougl to follow. He had forgotten most of them already. But with a guide, the trolls would surely reach their goal.
+
+### DO204
+Ilaja
+
+### DO205
+<b>S s a s...</b> (Here we bid farewell, stone friends. Be safe.)
+
+### DO206
+Ougl took a step towards the exit, but hesitated for a moment. He wasn’t sure why.
+
+### DO207
+The outside world was everything Ougl had imagined. Green. Full of sound and life. Ougl and the Golden Flame Tribe were filled with awe.

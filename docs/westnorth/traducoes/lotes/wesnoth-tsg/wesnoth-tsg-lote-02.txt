@@ -1,0 +1,268 @@
+### TS136
+This brother said he was the eldest of four — the other three are doubtless still alive and causing trouble. How did petty outlaws get their hands on magic like this?
+
+### TS137
+Maybe the locals in town will know something. Come on, let’s hurry onwards towards Westin, and hope we don’t run into any more trouble on the way.
+
+### TS138
+What’s this? Soldiers on the road from Tahn — that can only mean my brother Mathin is dead! Curses... the master should never have sent him here alongside me.
+
+### TS139
+I will avenge him. You fools will get no further, for I am second of the Urza brothers, and much more powerful than my late elder. Behold!
+
+### TS140
+Another Urza brother, augmenting his ranks with the restless dead. The brothers must have been waiting on the road for travelers, ambushing civilians and raising their corpses as minions.
+
+### TS141
+I know banditry is not uncommon in the lawless south, but necromancy!? Where is the rest of the South Guard? How have things gotten so far out of control?
+
+### TS142
+Let’s find out. Deoran, you and your men deal with this bandit. Anyone who dies to those zombies will become one themselves, so don’t be stupid and remember what we practiced:
+
+### TS143
+Defend at night, attack at day, and control villages for income. Withdraw your injured soldiers to villages for healing. And stand on good terrain like hills, villages, and castles, not bad terrain like water.
+
+### TS144
+Let’s find out. Deoran, you and your men deal with this bandit. Anyone who dies to those zombies will become one themselves, so don’t be stupid.
+
+### TS145
+Meanwhile, I’ll sneak past and get in contact with Westin — someone in town better know what’s going on here. If we’re lucky, I’ll return with reinforcements.
+
+### TS146
+Going alone? That sounds dangerous. What happened to staying an observer?
+
+### TS147
+Well then. I hope Mari returns with the rest of the South Guard, but I shouldn’t count on it. I may only be a junior commander, but this outlaw underestimates me if he thinks I can’t beat him on my own.
+
+### TS148
+For with each fight, we gain experience and grow stronger! If I have any veteran soldiers from the last battle, I may wish to recall them so they can continue to gain experience and eventually gain a promotion.
+
+### TS149
+Recalling Veterans
+
+### TS150
+Press <b>Alt+R</b> (or right-click on Deoran) to <i>recall</i> veteran soldiers
+from the previous scenario. Recalling a veteran only ever costs
+20 gold, no matter how powerful (or weak) they are.
+
+### TS151
+Recalling and leveling-up soldiers is very important. By recalling
+veterans every scenario and building up their experience, over
+time you can create a very powerful army.
+
+### TS152
+If you wish to recruit new soldiers, you can still do so by pressing
+<b>Ctrl+R</b>. <b>Ctrl+R</b> to recruit, <b>Alt+R</b> to recall.
+
+### TS153
+Defeat Urza Fastik
+
+### TS154
+Good, we’ve captured a village! The little flag waving from it will serve as a reminder that it’s under our control. It will remain that way until an enemy moves into it.
+
+### TS155
+Each village we control provides upkeep and generates gold, which I can use to recruit new soldiers.
+
+### TS156
+Income and Upkeep
+
+### TS157
+Each village you own generates 1 gold per
+turn, and supports 1 unit’s worth of upkeep.
+Level 2 units cost 2 upkeep, level 3 units 
+cost 3 upkeep, etc.
+
+To ensure a healthy supply of gold, 
+capture as many villages as you can!
+
+### TS158
+Ha, this zombie is so slow and weak! Usually, moving next to an enemy unit prevents me from moving any further. But this frail, feeble Walking Corpse is easy to outmaneuver.
+
+### TS159
+Unlike most units, level 0 units (such as Walking Corpses) do not exert a Zone of Control. Your units can move freely around them.
+
+### TS160
+I’m nearly blind in this nighttime gloom... If we don’t keep our distance from the undead, we’re going to get massacred!
+
+### TS161
+Dawn breaks — the heroes grow strong while the villains grow weak. Men of the South Guard, now is our time to attack!
+
+### TS162
+Ah, excellent! The South Guard fights my warriors at night, when we are at our best! I am fortunate that their commander is so inexperienced.
+
+### TS163
+Idiot corpses, what are you doing? Don’t fight the South Guard during the day, when they’re at their best! ...how do I control these blasted things?
+
+### TS164
+Yes that’s right, you foolish South Guard commander! Fight waist-deep in the river while my bandits are safe in their encampments!
+
+### TS165
+Most of your units have only a 20% chance to evade when standing in shallow water, while in encampment terrain most of the bandits have 60%. Fighting with your units on poor terrain isn’t always a bad idea, but it is often not worth the disadvantage to your troops.
+
+### TS166
+If only it weren’t daytime, this would be the perfect fight for me...
+
+### TS167
+And in the middle of the night too! This is the perfect fight for me!
+
+### TS168
+Hey, that’s not fair! I spent ages fortifying the road, you can’t just go around!
+
+### TS169
+I had better hurry and finish off this bandit! If I take too long he may decide to flee, and then I’ll never get the chance to find out what he knows!
+
+### TS170
+We’ve caught you at last, you outlaw! Prepare to meet your end!
+
+### TS171
+Gah, more soldiers from Westin... Forget this, I’m getting out of here while I still have the chance!
+
+### TS172
+He’s gone! Good work defeating these undead, Deoran, but their leader has escaped...
+
+### TS173
+Even with the power of darkness at my command... No, I can’t die yet! I— I can still escape!
+
+### TS174
+Not so fast, outlaw — we’ve caught you at last! Time to clap you in irons.
+
+### TS175
+Urgh! Get these chains... off me...
+
+### TS176
+Minister, don’t let him die! This is our best chance to finally get some answers.
+
+### TS177
+Mari, you’ve returned! And these must be the South Guard officers we were sent here to meet.
+
+### TS178
+Minister Hylas, archivist and local medic. A pleasure to make your acquaintance, Lieutenant Deoran.
+
+### TS179
+Aye, an’ I’m Sir Gerrick, infantry commander o’ the South Guard! But now ain’t the time for talk — let’s get this prisoner back t’ town, and finally get some answers out o’ him.
+
+### TS180
+Westin Town
+
+### TS181
+The Vale of Blossoming Trees.
+
+### TS182
+Other than that singular piece of information, I regret to report that Urza Fastik remains as recalcitrant as the day we first arrived.
+
+Whether “The Vale of Blossoming Trees” refers to the source of his dark powers, the location of another Urza brother, or something else entirely, I cannot say.
+
+### TS183
+The vale... isn’t that an Aethenwood exclave? I can’t imagine the Aethenwood elves would have anything to do with necromancy, or ever offer aid to bandits... I hear they’re aloof even with regards to the king. Can we not learn more from our captive?
+
+### TS184
+I say we’re treatin’ him too gentle. Man like Fastik — he’s plenty used to roughing it. Lives are at stake, an’ too much coddling ain’t getting us nowhere.
+
+### TS185
+I fear there is a corruption in his soul, darker than even my light can illuminate. Now deprived of the dark magic that once suffused him, his very mind has begun to fade away.
+
+### TS186
+Even were he willing, I am not sure he remembers anything other than what he has already told us.
+
+### TS187
+Hey, everyone. I’m done cleaning up the last of Fastik’s mess, but no trace of the other two brothers.
+
+### TS188
+Thanks, Hylas. Shouldn’t there be a duke or prince or something around here? How did things get this bad?
+
+### TS189
+Aye, officially these lands belong to Prince Arand; King Garard’s younger brother. Arand’s been tryin’ to build the place up. Last time he visited, His Highness said our home might someday be called the Jewel of the South!
+
+### TS190
+But the kingdom is large, the prince has many holdings, an’ today Westin be but a small town. These Urza outlaws ha’ always been a nuisance, but once they somehow started raisin’ the dead things got out of hand, fast.
+
+### TS191
+We dispatched messengers carrying word of our plight, only to have them intercepted on the road or waylaid at river crossings. You are the first contact we have had with the crown in some time, sirs Mari and Deoran. With your aid, we can defeat these outlaws and cleanse their undead.
+
+### TS192
+Well, if we don’t have any other leads, then we’ll need to investigate this “Vale of Blossoming Trees” and hope it’s neither misdirection nor a trap. Sirs, do I have your permissions to take the infantry on a sortie?
+
+### TS193
+Offerin’ to command the mission? Brave lad, but you shan’t have to go alone. Two o’ us officers will need to stay here and watch th’ town, but at least one o’ us should come with ye to help fight.
+
+### TS194
+Take yer pick — either me, Minister Hylas, or tha’ Mari o’ yers. You don’t know much about how each of us fight yet, so ask and we’ll tell!
+
+### TS195
+Hey, rookie. I’m all out of quintains, so if you want more bruises you’ll have to find another inanimate object to fight.
+
+### TS196
+...but I guess you’re asking about my skills, not yours. You never did get a chance to see me fight.
+
+### TS197
+Hey, rookie. Yeah, you never did get a chance to see me fight.
+
+### TS198
+Well, I’m a survivor. Fast-moving, light on my feet; good at evading, good at stabbing. Hard to pin down, whether in an attack or in an escape.
+
+### TS199
+Mari has unusually high terrain defenses (her chance to evade enemy attacks). Her <i><b>skirmisher</b></i> ability lets her ignore enemies’ Zone of Control — she can move freely around enemy units without being stopped.
+
+### TS200
+Got a pretty good sling too, ’cuz there aren’t many ranged weapons that can be loaded one-handed. Altogether, I’ll bet I could outlast both Hylas and Gerrick in a 1-on-1. And you too, but that goes without saying.
+
+### TS201
+And... if you come with me you’ll actually help fight? No more training, or observing, or running off right before the battle starts?
+
+### TS202
+Of course. Highwaymen are one thing, but necromancy is serious business. I just thought... well, after losing one arm to undead in the Estmarks, I hoped I was done dealing with this sort of thing.
+
+### TS203
+I already told you, didn’t I? Pay attention this time — I’ve got a sword and sling, skill at evading attacks, and can move freely around enemies without being stopped.
+
+### TS204
+I am a man of medicine, Lieutenant Deoran. The light within me can <i><b>heal adjacent units</b></i> just as quickly as can resting in a village. This doesn’t stack with healing from villages or other healers, however.
+
+### TS205
+In ranged combat, I also wield a highly accurate <i><b>magical</b></i> attack. Magical attacks always have a high chance to hit and are unaffected by terrain, making them ideal against evasive or fortified enemies.
+
+### TS206
+I don’t mean to be rude, but... your leg looks badly injured. If you have healing magic, shouldn’t you have been able to cure it?
+
+### TS207
+Born twisted, I’m afraid. At the time there was no healer in Westin, and the bones set poorly.
+
+Such was the greater part of my motivation for traveling to the Isle of Alduin and studying the arcane arts — an opportunity to return home and offer to others the services that I never had.
+
+### TS208
+I’ve long-ago accepted my impairment. But as my potential commander, you should know that it does somewhat slow my movement on the battlefield, even more so than is Sir Gerrick by his armor.
+
+### TS209
+Forgotten already? I can heal adjacent units for a moderate amount every turn. I wield a ranged magical attack that is highly accurate, irrespective of the terrain my opponent occupies.
+
+### TS210
+Well lad, I’m a monster in melee, if you’ll forgive me the brag. My glaive hits harder than any spear, an’ my crushin’ shield bash can <i><b>slow</b></i> enemies.
+
+### TS211
+Slowed enemies move at <i><b>half speed</b></i> and deal <i><b>half damage</b></i>.
+
+### TS212
+An’ while my armor may be heavy an’ cumbersome, it also gives me great <i><b>resistance</b></i> against bladed or piercing weapons. If you need someone t’ break an enemy line, I’m your man.
+
+### TS213
+Resistances and Damage Types
+
+### TS214
+Each attack in Wesnoth has a damage type:
+blade, pierce, impact, fire, cold, or arcane.
+
+Some units have resistances or vulnerabilities
+to certain types of damage. Walking Corpses,
+for example, are vulnerable to arcane damage.
+
+To see a unit’s resistances, <b><i>right-click on it
+and select “Unit Type Description.”</i></b>
+
+### TS215
+Well, like I said, I’ve got great damage resistance on account o’ me heavy armor, an’ I can slow enemies t’ halve both their speed an’ damage. Try not t’ forget this time!
+
+### TS216
+I’ve decided: Captain Mari, I’d like you to accompany me on our mission to the elven vale. Make ready the men — we leave at next dawn!
+
+### TS217
+Good luck, Deoran an’ Mari. We’re countin’ on you to stop the bandits an’ undead!

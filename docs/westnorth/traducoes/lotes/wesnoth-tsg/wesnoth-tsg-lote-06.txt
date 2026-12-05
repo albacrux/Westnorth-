@@ -1,0 +1,278 @@
+### TS497
+I am, Lieutenant Deoran. And we’re relieved to see you and Captain Mari alive and well! Word was that you and your entire company had likely been lost in combat with the elves.
+
+### TS498
+I am, Lieutenant Deoran. And we’re relieved to see you and Sir Gerrick alive and well! Word was that you and your entire company had likely been lost in combat with the elves.
+
+### TS499
+I am, Lieutenant Deoran. And we’re relieved to see you and Minister Hylas alive and well! Word was that you and your entire company had likely been lost in combat with the elves.
+
+### TS500
+Then the Aethenwood has attacked you as well? I had hoped this hamlet would serve a safe haven, but you will find myself and my men at the ready if we are needed to defend Southport.
+
+### TS501
+Defend Southport? No— ...well, you’ll see soon enough. Sir, you should get back to Westin right away.
+
+### TS502
+We must hurry north across the river! Should we delay too long in reaching safety, we shall surely fall to the elves.
+
+### TS503
+Urgent news from Westin! The town has fallen, Westin has fallen to the elves! Run for your lives, for the elves come to kill us all!
+
+### TS504
+No! How can this be? We were too slow returning home, and now there is no home to return to!
+
+### TS505
+At last we have reunited with the farmers at Southport, Wesnoth’s southernmost bastion of civilization. Ethiliel, will you finally tell us what evil it is we flee from? I have trusted you thus far, but even trust has its limits.
+
+### TS506
+...I couldn’t admit it to myself, Deoran. I couldn’t before, and now that he is almost upon us—
+
+### TS507
+Ethiliel... At last, the student reunites with her master. Why do you flee from me?
+
+### TS508
+Mebrin. I sensed it, but I did not want to believe. ...I could not bear to believe.
+
+### TS509
+<b><i>This</i></b> is the sage Mebrin? Urza Afalas was right! He has gone mad with power and transformed himself into a lich!
+
+### TS510
+Mad? I am furious!! Those accursed mudlings took me and tormented me, tortured me for sport! I knew that once the first strand of black magic left my hands, there would be no turning back. But I would suffer this humiliation no longer...
+
+### TS511
+I taught the summoning of powers beyond the control of the feeble mudlings, powers that fed upon their race’s filth and greed. Content with only meagre tricks, they never even noticed as I slowly brought them under my thrall! The Urza brothers sought to enslave me, but it is they who became my slaves in the end.
+
+### TS512
+I am called Mal M’Brin now, Ethiliel. It is the name I took when I unchained myself from the shallow-mindedness of the elves and passed over into enlightenment. In a way, I am grateful to these humans. They, though indirectly, have opened my eyes to power I would have never thought possible.
+
+### TS513
+Ethiliel, we can’t keep running! I know you don’t want to fight your mentor, but he has been consumed by the dark magic! We have no choice!
+
+### TS514
+I— I’m so sorry.
+
+### TS515
+She’s gone!
+
+### TS516
+No matter. In time she will join me... and in the now, I will finally begin taking my vengeance on humanity, in return for all the suffering your race has inflicted upon me.
+
+### TS517
+Whatever you once were, you are nothing but evil now! Once Captain Mari and I defeat you, these lands will finally be safe. Prepare for battle!
+
+### TS518
+Whatever you once were, you are nothing but evil now! Once Sir Gerrick and I defeat you, these lands will finally be safe. Prepare for battle!
+
+### TS519
+Whatever you once were, you are nothing but evil now! Once Minister Hylas and I defeat you, these lands will finally be safe. Prepare for battle!
+
+### TS520
+Veterans you recall here will not survive to the next scenario.
+
+### TS521
+You see, mortals? This is the might of a true elf; the chosen people of Irdya. The bones of Urza Afalas’s warriors serve only to swell my own ranks.
+
+### TS522
+That is... a lot of undead. As in, a LOT of undead; way more than we can handle, Deoran. Southport is barely a hamlet — both us and the townsfolk are dead if we fight here.
+
+### TS523
+Sir, look a’ the size o’ that army! Southport is a fine hamlet, but even th’ castle o’ Westin would be ill-equipped for holdin’ back so many. The townsfolk will be slaughtered if we try ’n fight here!
+
+### TS524
+Deoran, see the size of that army... I fear this is not a battle we can win. Southport is barely a hamlet — here we have little chance of protecting either our soldiers or the townsfolk.
+
+### TS525
+What other option do we have, Captain Mari? “Mal M’Brin” has made it clear he blames all humanity for his suffering. Even if we could escape ourselves, Westin is completely unprepared for an attack!
+
+### TS526
+What other option do we have, Sir Gerrick? “Mal M’Brin” has made it clear he blames all humanity for his suffering. Even if we could escape ourselves, Westin is completely unprepared for an attack!
+
+### TS527
+What other option do we have, Minister Hylas? “Mal M’Brin” has made it clear he blames all humanity for his suffering. Even if we could escape ourselves, Westin is completely unprepared for an attack!
+
+### TS528
+And besides... the horses are tired, the men are tired and I’m tired as well. The undead can march day and night without rest, but we can’t. Our only choice is to fight, as unlikely as our victory may be.
+
+### TS529
+Well... that leaves only one option then, doesn’t it? Always thought I had too much good sense for heroics...
+
+### TS530
+Get out of here, Deoran. Leave me the few men you’ve already recruited, but take the others and go warn Westin. I’ll make a stand here. We’ll slow ’em down as much as we can.
+
+### TS531
+Then there’s only one thing we can do. Sir, you must hasten back to Westin t’ warn the garrison. I’ll command the defense here. Leave me th’ few men ye’ve already recruited, and we’ll hold back the undead as long as we can.
+
+### TS532
+Then our course of action is clear. Deoran, take the bulk of our company and return to Westin. Warn the garrison and rally a defense. My bad leg would only slow you down — I shall remain behind with the few men you’ve already recruited, and delay the undead as best we can.
+
+### TS533
+What?! But fighting alone— such a thing will mean certain death! If we stand here together, there is at least a chance we might prevail!
+
+### TS534
+Yeah yeah, don’t kid yourself. You’ve come a long way since we first met, Deoran, but you’ve still got a lot to learn about war. Westin’s counting on you.
+
+### TS535
+You’re bright, sir, but you’re still young. Ah’ve learned that in dire times, sacrifices must always be made one way or another. Take care o’ yourself, Deoran.
+
+### TS536
+How many foes have fallen under your sword, or friends while carrying out your battle-orders? My sacrifice is no more special just because you know my name, Deoran.
+
+### TS537
+I... I understand. I will ride with all haste to Westin, to rally the garrison and make ready the defense. Captain Mari, we shall return as soon as we can, and surely relieve you!
+
+### TS538
+I... I understand. I will ride with all haste to Westin, to rally the garrison and make ready the defense. Sir Gerrick, we shall return as soon as we can, and surely relieve you!
+
+### TS539
+I... I understand. I will ride with all haste to Westin, to rally the garrison and make ready the defense. Minister Hylas, we shall return as soon as we can, and surely relieve you!
+
+### TS540
+Sure, relieve us... Look, just don’t do anything stupid without me around to keep an eye on you, okay? Now get out of here before I change my mind.
+
+### TS541
+You know full well what the outcome of our battle here will be. I’m trustin’ you to protect m’ home from the undead; all I ask o’ you is to remember us. Farewell, Sir Deoran!
+
+### TS542
+Self-deception does not become you. I only ask that you defeat this lich in the end — do not let our deaths be in vain. May you always serve the light, Deoran.
+
+### TS543
+friend_is_female^We’ll never forget your sacrifice here. Thank you, my friend.
+
+### TS544
+friend_is_male^We’ll never forget your sacrifice here. Thank you, my friend.
+
+### TS545
+Protect Captain Mari as long as possible
+
+### TS546
+Protect Sir Gerrick as long as possible
+
+### TS547
+Protect Minister Hylas as long as possible
+
+### TS548
+The longer you survive, the better-prepared
+    Deoran will be in the next scenario.
+
+### TS549
+I won’t flee like the others, you undead! This is my home and I’ll defend it to the last!
+
+### TS550
+Gold, gold, $gold gold — for the first time in my life I’m rich, except I can’t spend any of it. With the town emptied and our company gone I can’t recruit, so I’ll have to take good care of the few soldiers I have.
+
+### TS551
+$gold gold is more than plenty, but money ain’t much use with th’ town empty and our company gone. I cannae recruit, so I must make the most out o’ every soldier I have.
+
+### TS552
+Funds are in no short supply, but $gold gold is of little use with the town emptied and our company departed. I cannot recruit, so I must make each soldier count.
+
+### TS553
+Defensive Tactics
+
+### TS554
+Just because you can attack
+doesn’t mean you should!
+
+When faced with a superior
+foe, it may sometimes be
+sensible to stand idle or
+flee rather than strike and
+trade away your hitpoints.
+
+### TS555
+Is that all you’ve got? After so much bluster, I thought you would have been able to finish me off by now. Guess lichdom isn’t all it’s cracked up to be.
+
+### TS556
+C’mon, is that all you’ve got? I thought liches were supposed to be terrifyin’! I’m not afraid of death, only of failing my people.
+
+### TS557
+Lich, you bluster of destructive secrets and powers immemorial. Yet here I stand, and here I yet draw breath. The light shall never surrender to the darkness.
+
+### TS558
+The annoyance dares to speak. I will not bandy words with vermin, human.
+
+### TS559
+Yeah... figures that I wouldn’t get a happy ending. Good luck, rookie...
+
+### TS560
+Urghhh.... Good luck, sir, wherever you are... I only hope we bought enough time...
+
+### TS561
+From the light I came... and into the light I go...
+
+### TS562
+A pathetic display. Westin will pose no more of a challenge than did this rabble. March onward, my skeletons! We’ll sweep through Westin and raze it to the ground!
+
+### TS563
+Pesky humans; you’ve delayed me, but not for long. Westin will pose no more of a challenge than did this rabble. March onward, my skeletons! We’ll sweep through Westin and raze it to the ground!
+
+### TS564
+Pesky little humans! You may have delayed me, but my victory is inevitable. March onward, my skeletons! We’ll sweep through Westin and raze it to the ground!
+
+### TS565
+Pesky little humans! You may have delayed me for longer than expected, but my victory is inevitable. March onward, my skeletons! We’ll sweep through Westin and raze it to the ground!
+
+### TS566
+Infuriating humans! How dare you survive for so long? March onward, my skeletons, we must now make haste! We’ll sweep through Westin and raze it to the ground!
+
+### TS567
+What!? Impossible! Beaten by a mere handful of humans? This cannot be! I must purge you all — I must destroy all who live... I must...
+
+### TS568
+These worthless humans just bested you and your armies. Your time has come, once-wise sage of the elves.
+
+### TS569
+No, <b><i>I</i></b> mus’ destroy <b><i>you</i></b>. Your time ha’ come, once-wise sage o’ th’ elves.
+
+### TS570
+The light will always triumph over the darkness. Your time has come, once-wise sage of the elves.
+
+### TS571
+Take that! Die, invaders!
+
+### TS572
+Trolls
+
+### TS573
+Fauna
+
+### TS574
+Here we are. Ethiliel has returned to the Aethenwood, Urza Afalas has fled into the night, and it comes to us to deal with whatever lies below. We must find the source of the undead and destroy it.
+
+### TS575
+Underground. Fun. I can barely see my own hand, even with the light from our torches. This place gives me chills... let’s just get this over with.
+
+### TS576
+I can’t see nothin’ down ’ere underground, even with the light from our torches. Thi’ place gives me th’ chills. Let’s get this over with.
+
+### TS577
+Underground. Even the light within me dims, buried so under tons of rock and earth. I feel the darkness writhing... let us be done with this.
+
+### TS578
+Caves
+
+### TS579
+The sun does not shine underground.
+
+In caves and similarly dark places,
+the time of day is always considered
+nighttime.
+
+Underground terrain is often
+difficult to traverse, and can be 
+full of chokepoints. Mounted units,
+such as Deoran, have a particularly
+hard time.
+
+### TS580
+Defeat the undead leader
+
+### TS581
+Gods... that skull, those eyes. I had almost hoped the lady was right, but now... even in the Estmarks I never thought I’d live to lay eyes on an lich.
+
+### TS582
+You’ve gone mad! Whatever you once were, you are nothing but evil now! Once Captain Mari and I defeat you, these lands will finally be safe.
+
+### TS583
+You’ve gone mad! Whatever you once were, you are nothing but evil now! Once Sir Gerrick and I defeat you, these lands will finally be safe.

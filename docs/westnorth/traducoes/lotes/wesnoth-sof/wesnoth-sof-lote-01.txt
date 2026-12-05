@@ -1,0 +1,173 @@
+### SF001
+Get back!
+
+### SF002
+Elves may not challenge us, but I’ve heard of many other dangers lurking in the far Northlands. Wolves and trolls, but even the snow and ice itself comes alive! We should be careful!
+
+### SF003
+Right, we’ll probably have to fight our way through to his house. But we need to find it first.
+
+### SF004
+Ah! Go away!
+
+### SF005
+Was that Thursagan? Finding him wasn’t as difficult as I thought it would be.
+
+### SF006
+Och, but it donna mean much unless he stops running away from us.
+
+### SF007
+This is just an empty shack, where could that old Runecrafter be hiding... Wait, this scrap of wood is actually a trap door!
+
+### SF008
+C’mon out, Thursagan! We need’ya help with some serious business!
+
+### SF009
+It’s no good, he’s not hiding under it, there’s just this collapsed tunnel.
+
+### SF010
+We have to find him! Fan out!
+
+### SF011
+I don’t like this, we should stick together.
+
+### SF012
+An empty shack... I thought I’d found the Runecrafter, but there’s no sign of anyone having been here recently.
+
+### SF013
+Another empty shack... But there is this suspicious slab of wood. Let’s see what’s underneath, shall we?
+
+### SF014
+He just ducked back down underground...
+
+### SF015
+... and collapsed the tunnel. He got away!
+
+### SF016
+He can’t get far, can he?
+
+### SF017
+Aye, the search continues.
+
+### SF018
+You are playing a dangerous game! I gave you my answer, now leave me be!
+
+### SF019
+You people just don’t seem to understand! I’m out here because I want no part of the nonsense of kings and those who crave power!
+
+### SF020
+The Ruby causes madness, it is said. A magical cage that could protect the King would help us all.
+
+### SF021
+Ghaaah!
+
+### SF022
+Yikes!
+
+### SF023
+Intruders
+
+### SF024
+Well, these are the eastern mines, rich in quality minerals, but also home to trolls and other denizens of the darkness. Mining can take a while, this won’t be easy.
+
+### SF025
+Aye, these mines yield the needed gold, but also the only coal that wi’ melt that gold.
+
+### SF026
+So we’re down here to get both the gold and coal. Simple enough, even if we have to fight for it.
+
+### SF027
+Yes, although we will have to hire the miners — they don’t work for free. And you need to protect them while they do their work.
+
+### SF028
+Hrmm, that’s a good point... Well, these are old mines, not frontier caverns, we should be able to use the rails and carts, if we’re smart about it.
+
+### SF029
+We’re not facing a united enemy, maybe we can use that to our advantage.
+
+### SF030
+The country between here and Knalga will be swarming with elves. We had better head back to the abandoned mines north of the Arkan-thoria, where we gathered our gold and coal.
+
+### SF031
+Oh no, more of them? And there I thought I could catch my breath...
+
+### SF032
+I am Khrakrahs, greatest dragon of all time! Haldric killed Shek’kahan my brother, but he was weaker than me, and you will not find me so easy to defeat. Now get out of my volcano!
+
+### SF033
+Aww... Melted, stuck!
+
+### SF034
+I can’t pick this up, the gold is stuck!
+
+### SF035
+Hrm, I see what you mean. The dragon’s hoard melted into the rock, we can’t just grab those gold coins. Too bad.
+
+### SF036
+Bar’Gathor
+
+### SF037
+Ah ha! I knew it, there are intruders! And yet our damned bridge is broken, it was built by idiots.
+
+### SF038
+Come, come, bring planks, we’ve got to get across!
+
+### SF039
+Gray Bogeyman
+
+### SF040
+For reasons long forgotten, some cursed lineage of elves or orcs retreated into the dark caverns of the deep mines, losing their civilization and dignity in the process, to subsist as little more than beasts. They have lost the ability to craft tools or weapons, but their adaptation to the gloomy caves gives them large, clawed hands with which to dig or hunt.
+
+### SF041
+bite
+
+### SF042
+claws
+
+### SF043
+Cave Goblin
+
+### SF044
+Legendary Fire Dragon
+
+### SF045
+Snow Golem
+
+### SF046
+Snow Golems are loosely humanoid forms that wander the frozen north, without any apparent role in nature, being neither predator nor prey. Many say they are forgotten constructs of forgotten battles, due to their relation to the weaker Snow Imps. Others say the far north is a hostile land, and these monsters are simply a manifestation of that danger.
+
+### SF047
+As they are constructs of snow and ice, they can repair and regenerate when in a favorable environment. However, the icy regrowth seems prone to errors, so while they were likely formed in the image of ideal warriors, they have become misshapen and their movement thus compromised. This malformation is most obvious in their hand and arms, which take the most damage.
+
+### SF048
+snowball
+
+### SF049
+Snow Imp
+
+### SF050
+Simple beings conjured up from ice and snow, Snow Imps fend for themselves by spitting globs of frozen sludge with surprising force. Even though they are slow, fragile, and vulnerable to fire, their resistance to a common citizen’s improvised blunt weaponry makes them a hazard to inexperienced wanderers of the frozen northern lands.
+
+### SF051
+accuracy: +20%
+
+### SF052
+The accuracy of this weapon is increased by 20%
+
+### SF053
+accuracy: +10%
+
+### SF054
+The accuracy of this weapon is increased of 10%
+
+### SF055
+Barren Shack
+
+### SF056
+cryoregenerates
+
+### SF057
+female^cryoregenerates
+
+### SF058
+The unit will heal itself 8 HP per turn if on a frozen base terrain. If it is poisoned, it will remove the poison instead of healing.

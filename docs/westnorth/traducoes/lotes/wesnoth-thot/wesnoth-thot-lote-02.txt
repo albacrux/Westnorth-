@@ -1,0 +1,149 @@
+### TH125
+What is this? Karrag did not fight back. He is nothing but an illusion!
+
+### TH126
+Look — there is a stairway behind the throne! I hear receding footsteps.
+
+### TH127
+Then Karrag has fled to the underlevels. None but the masked ones — his inner circle — go there any more.
+
+### TH128
+We must follow. Quickly, and seal the entrance behind us! It may be his talk of perverting the Hammer was merely mad raving, but we cannot allow the risk that his foul spell might succeed.
+
+### TH129
+Find Karrag
+
+### TH130
+It has been... so many years since I’ve been down here. Only Karrag and his personal followers — the masked ones — used this level. I can't believe I never wondered about that before.
+
+### TH131
+Dulcatulos fought with us to the death. How did he not wonder about Karrag before?
+
+### TH132
+This chest contains 50 gold pieces.
+
+### TH133
+There’s 150 gold in this chest!
+
+### TH134
+There’s 200 gold in this chest!
+
+### TH135
+This must be a transport rune. Now that it is active, we can use to it to travel back and forth between here and the central gate.
+
+### TH136
+We have activated another transport rune.
+
+### TH137
+Dark magic swirls in the air. Karrag grows stronger with each passing minute.
+
+### TH138
+It is done.
+
+### TH139
+And your rule is at an end, Karrag, once the brave lord of Kal Kartha. It is now time to put the past behind and right the wrongs that have been wrought here.
+
+### TH140
+It seems that the guard spoke the truth. The eastern way is shut fast! There are two curious runes on the ground.
+
+### TH141
+The way is sealed by the ancient runelore of the Hammer. No amount of force can open these doors.
+
+### TH142
+Most curious. I’ve never encountered magic of this sort before.
+
+### TH143
+You know something of runes, Angarthing. You have read Thursagan’s notebook.
+
+### TH144
+Aye.
+
+### TH145
+Can you open the doors?
+
+### TH146
+Perhaps. We must be prepared for what lies beyond.
+
+### TH147
+Karrag is not recruiting yet, so the longer it takes you to reach and confront him, the more gold he’ll have had time to stockpile. Open the Status Table (<i>Alt+S</i>) to check your opponents’ gold and income.
+
+### TH148
+Of course, the longer you wait to confront Karrag, the more gold you’ll have time to stockpile too.
+
+### TH149
+Prepare to face Karrag
+
+### TH150
+When you are ready, move Angarthing to the marked hex
+
+### TH151
+I have been on your track for weeks. Some time ago the Alliance received a ragged band of refugees, hailing from a small village west of here.
+
+### TH152
+They told a tale of terror and torment; of masked dwarves and axes in the night. As Lord Protector of the Alliance and an ally to all free men, Tallin bids you vanquish this evil.
+
+### TH153
+To emphasize the grave importance of the matter, the Protector would dub you a Lord Companion of the Alliance should you succeed. ...although by the scene now before me, perhaps you have already?
+
+### TH154
+smoke
+
+### TH155
+Hit or miss, this attack creates a cloud of cloying, caustic smoke on the targeted hex. Any unit inside suffers halved chance-to-hit and can no longer enforce a zone of control. The cloud lasts until the start of this unit’s next turn.
+
+### TH156
+<i>Magical</i> attacks are unaffected by smoke.
+
+### TH157
+This unit’s attacks create clouds of caustic smoke, halving chance-to-hit and nullifying zone of control for any unit caught inside.
+
+### TH158
+Dwarvish Grenadier
+
+### TH159
+Upon the person of a fallen dwarf, the arch-mage Ravan (before his fall to evil) once espied a pouch, carefully sealed and filled — unbeknownst to him — of a fine black dust.
+
+### TH160
+Arthritic fingers unable to loose the knot that held tight its mouth, Ravan leaned forward, muttering under his breath an arcane word of opening. Sparks leapt from his fingers—
+
+### TH161
+dagger
+
+### TH162
+torch
+
+### TH163
+flashpowder
+
+### TH164
+Outfitted in the strongest plate and mail of Knalgan forges, the Steelclads are the vanguard of dwarvish armies. They are renowned for their resilience in the heat of battle, and their mastery of both battleaxe and warhammer make them imposing foes indeed. In the dark dreams of dwarvenkind, some conceal their faces behind riveted masks.
+
+### TH165
+Grounded Gryphon
+
+### TH166
+Aaarrgh! What will become of my students back home...
+
+### TH167
+At least I die with my axe in my hand...
+
+### TH168
+Dwarvish Annalists are the historians of this ancient and proud race. They are few in number, and their very existence is not generally known to the other peoples of the Great Continent. They learn a fighting style deliberately unlike that of their fellows, one designed to turn the vaunted strength of the dwarves against itself.
+
+### TH169
+Loremasters are the sages of the dwarvish race. Their counsel is greatly valued by war-leaders and chieftains, and they are viewed with awe by ordinary dwarves, for they alone have plumbed the deepest and most closely-held secrets of dwarven knowledge. It is said that where a Loremaster stands, there is the soul of the dwarves.
+
+### TH170
+A Witness functions as the eyes of the dwarves’ history, a deep lore that they never share with outsiders. The presence of a Witness instils dwarvish warriors with the knowledge that their deeds (and their deaths) will not go unrecorded, inspiring them to daunting deeds and great heroics. The person of a Witness is considered sacred, and Witnesses are often used as envoys between dwarvish clans.
+
+### TH171
+witness
+
+### TH172
+female^witness
+
+### TH173
+Adjacent allied dwarves gain +25% damage, or +100% damage when they fight higher-level opponents.
+
+### TH174
+This unit inspires adjacent allied dwarves, increasing their damage — particularly when they fight higher-level opponents.

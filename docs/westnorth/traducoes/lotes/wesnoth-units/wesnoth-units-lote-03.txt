@@ -1,0 +1,81 @@
+### U080
+The prevalence of guerrilla tactics in elven strategy results in great emphasis on maintaining highly mobile units capable of fighting on an adaptable battlefront. This style of warfare requires rapid communication between small skirmish groups and the ability to quickly transfer troops between combat zones. Experienced Elvish Riders know this well and thus devote most of their time to improving their horsemanship rather than their individual fighting skills. The speed at which they travel through the forest would be suicidal for any other cavalry, and they are tenacious enough to ride for as much as two or three days at a time without resting. While the intelligence and communication these horsemen provide is invaluable, the lack of combat prowess and front line engagement means that these riders are the oft unsung heroes of war, left supporting their brethren from the back lines.
+
+### U081
+Although the equines bred by the wood elves are much faster and more agile than regular horses, they tend to be quite a bit harder to master. It takes many years to train these fickle ponies, but once tamed, they are among the most devoted mounts. These unique horses allow Elvish horsemen to outpace most other cavalry on open ground and even ride through thick forests at full gallop. Though these riders possess some skill in wielding swords and bows, their greatest effectiveness lies in their ability to scout and outmaneuver enemy forces. Elvish Scouts are most often used as messengers or support units and are adept at quickly transferring information between patrols, whom they also reinforce when necessary.
+
+### U082
+Elven magic most commonly diverges among two paths — manipulation of the natural, or corporeal world, and divination into the arcane plane. The latter, as a power that is difficult to control and ill-understood even by most of its practitioners, is not often sought after by the elves. Wielders of the arcane face significant risk in studying the volatile nature of their discipline and quickly learn to respect the disruptive power of their craft. This destructive nature most commonly manifests itself as gouts of ‘faerie fire’, which is among the most readily mastered skills for an Elvish Sorceress. While a rather superficial application of this art, the elves nonetheless hold the arcane flame in high regard and are careful to utilize it with judicious caution.
+
+### U083
+Battle experience strengthens not only the combat prowess of both mount and rider, but also heartens the bond between them. While a human knight may ride different steeds into battle, a ‘Goblin Knight’ refers to goblin and wolf together as a single unit, fiercely loyal to one another almost to a fault.
+
+Among orcs, the riders are treated as a class above goblins, even when separated from their mount. Orcish Grunts, while feeling themselves superior to goblins, recognize that picking a fight with the rider is also picking a fight with jaws that strike faster than a sword, and almost as hard.
+
+### U084
+Some goblins train their wolves to overcome their fear of fire. In raids, these goblins take a supporting role; they will torch the homes and crops of their foes, and also carry nets to wreak havoc against those attempting to rally for defense or reprisal.
+
+### U085
+Standard-bearers are an oddity amongst goblins. A goblin who has survived enough battles to be considered a veteran is rare enough, and it is rarer still for the other goblins to recognize and respect his veteran status. Nonetheless, a Rouser’s frenzied goading effectively steels the less veteran fighters to strive harder and longer before they die.
+
+### U086
+Grand Knights have reached the acme of skill with sword and lance. Wearing full plate, and riding steeds bred more for power than for speed, these warriors form the core of any serious cavalry force. A Grand Knight at the head of a charge is a terrifying sight for infantry, and is often enough to break right through a defensive line.
+
+### U087
+Often hailing from the wilder and untamed regions of Wesnoth, Horsemen are trained from childhood to ride and to follow a strict code of honor. A charge made by a Horseman is a powerful though risky tactic, the worth of which has been proven time and time again on the battlefield. Horsemen excel against most infantry, especially those who have fallen out of line, but must take care against both spearmen and archers for whom their large size provide inviting targets.
+
+### U088
+Cavalrymen are distinguished from Horsemen by their tactics and equipment. A Cavalryman wears heavier armor, and carries a sword and shield, rather than a lance. Their tactics do not include charging; instead they maneuver to slash with a sword, using both horse and rider as an effective tool of melee.
+
+Cavalrymen are very useful for taking and holding positions on open ground, for screening friendly soldiers, and also for scouting work.
+
+### U089
+Fencers belong to a school of thought that considers the armor most soldiers wear in combat to be their own worst enemy. While armor can only soften a blow, evading it leaves the defender completely unharmed. Being able to reliably dodge any offensive move is a luxury only afforded to the fit of body, and then only to those who endure rigorous training.
+
+Outfitted with only a dagger and saber, Fencers are light on their feet and useful in many situations where their armor-bound peers are at a disadvantage. They relish dancing circles around troops like heavy infantry, mocking the weight of their full armor.
+
+### U090
+A halberd is a heavy weapon and difficult to use, but very powerful in the hands of an expert. It is also much more flexible than the spear from which it descended. As any Halberdier can tell you, the weapon possesses four primary striking points, two more than a spear or pike; these are the tip, the blade, the spike at the base of the shaft, and the inner point on the blade, which can be used in a motion pulling back towards the wielder. All this makes for a very versatile weapon in melee, especially against cavalry.
+
+However, a halberd is notably more expensive to craft than a spear, and in the hands of a novice, much less effective. In the armies of Wesnoth, it is customary only to grant these weapons to veteran Pikemen, who have proven that they have the skill to employ them properly on the field of war.
+
+### U091
+Heavy Infantry are brawny fighters clad in full plate and wielding massive impact weapons. Though they fight with unmatched power in melee combat, they have poor mobility and are best employed in static defense of fortified positions. A few of these in a battle line will stiffen it considerably, albeit at an obvious cost in tactical flexibility.
+
+### U092
+Promising Spearmen in the armies of Wesnoth are often graduated to wielding pikes, and are outfitted with something far superior to the motley collection of leather armor they wore as recruits. A pike is a much longer weapon than a spear, and thus facilitates different combat tactics. A wall of Pikemen is the bane of any cavalry charge, and with proper discipline and tactics, Pikemen can also hold most other infantry at bay.
+
+### U093
+Shock Troopers are the elite of the heavy infantry, and a significant part of their use is mere intimidation. The only men who can enter their ranks are prodigiously well-built, and when clad in black plate brimming with spikes, they are a fearsome sight to behold. The sight of Shock Troopers breaking an enemy often does the same to the morale of any opposition, who sometimes wonder if such armor covers monsters, rather than men. The drawback of such heavy armor is, of course, the time it takes to move into and out of combat.
+
+### U094
+Swords are, for many, an expensive luxury, and one which peasants can ill afford. Spears are much easier to make and will do well even without a spearhead, though most can afford one. Clad in leather armor, and often armed with a shield and a few javelins, Spearmen are the staple of most armies, often thrown into the front lines with only the most basic training.
+
+### U095
+The many paths that a mage can take in study lead to strikingly different ends. Often viewed as sages, or wandering mystics, Silver Magi act under an agenda which is obscure even to their own colleagues. Though helpful to the magisteriums which often employ them in the field, they remain somewhat aloof.
+
+They have, in fact, their own order amongst the ranks of magi, an order which withholds certain secrets from their peers. One of these is an apparent ability to cross great distances, faster than one could possibly travel on foot. Members of the silver order ardently refuse to discuss the workings of this with any of their fellow magi, and on those rare occasions when others have pried into their work, they have abandoned the endeavor, never to speak of it again.
+
+Silver magi are often more physically adept than other magi, and their skills are of undeniable use on the battlefield, if one can manage to induce the mage to apply them.
+
+### U096
+Some magi, as they learn about the world and the truth of the suffering and squalor in which humanity too often lives, find that they cannot bring themselves to be cloistered into a life of theoretical study. Instead, these men and women dedicate their skills to the good of all, studying healing and purification to refine their magic into a tool of lifegiving. They are often seen traveling the world, ministering to the sick and injured. Repeated use of the same spells slowly causes their magic to turn white, earning them the title by which they are known.
+
+Though not trained for combat, they are a potent ally against magical or unnatural things.
+
+### U097
+After years of experience, the most devout of white magi develop vast magical powers related to healing and purification. By strict devotion to this path, they can also call upon its aid to chase away the shadows of the night. Their great dedication to the path of good or ‘white’ magic is often visible as an illuminating halo around their bodies; a symbol of hope to which people often flock when all else fails to banish the terrors of life.
+
+Following a strict code of piety and honor, these men and women work tirelessly to bring life and order to the troubled world in which they live.
+
+### U098
+After some years of service, former ‘Footpads’ rise up in the ranks of their fellow outlaws. Having proven themselves in combat, they are given more dangerous tasks, and a greater share of the spoils. Though many opponents would mock their choice of weaponry, the outlaws are well aware of its deadly capacity, and also of the ready availability of ammunition. Outlaws are somewhat ill at ease fighting during the day, preferring the cover of nightfall.
+
+### U099
+The greatest of thieves are sometimes tasked to take far more than their victim’s belongings. Masters of knife-fighting and uncannily light on their feet, these menacing figures will employ any means to dispatch their victims, be it poisoned knives thrown from afar, or a dagger planted in the back. Deadly at night, Assassins are less able fighting under the sun.
+
+### U100
+These petty criminals are often derisively called ‘Footpads’ by their superiors, for they are tasked with any job that requires a great deal of running around, often being employed as couriers, or scouts. The endurance and agility they gain from this serves them well in combat, and despite their inferior weaponry they are quite good at harrying their enemies, especially under cover of darkness.
+
+### U101
+The ringleaders of any group of thieves earn their positions by skill. These Rogues have spent many an unpleasant moment darting through crowds and dodging away from those who wish them ill, a set of skills which is very handy in a fight. Masters of knifework, they can also throw knives with reliable accuracy, and their long hours of prowling around at night leave them more comfortable fighting in the dark.

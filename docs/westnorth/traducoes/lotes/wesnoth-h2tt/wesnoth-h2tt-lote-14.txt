@@ -1,0 +1,350 @@
+### HH1617
+Here are the prisoners! We can set them free, but if they join our side they will certainly come under attack.
+
+### HH1618
+Come an’ git some, ye nigmenog bolting-hutch of beastliness! Ah dare ye to square up an’ fight me, dwarf-to-dwarf!
+
+### HH1619
+Wait a minute! I don’t want to fight you. I’m here to rescue you!
+
+### HH1620
+Oh, what’s that? Seems ah misjudged ye, son. Hurry up then, ye spoony cub, lemme an’ my boys out o’ these here cages so we can get to th’ fight!
+
+### HH1621
+You’re free now! How did you come to be imprisoned?
+
+### HH1622
+Much better, thank ye for freein’ us! Tha’s the last time I dig a mine for yer human queen, lemme tell you. “Clean up the old crossroads mines”, she says. “The princess needs ’em for somethin’!”
+
+### HH1623
+All we do is insult th’ queen a few times, all friendly-like and such, an’ it was straight to the gibbet! You beanpoles jus’ dinnae appreciate a good insult!
+
+### HH1624
+An’ now tha’s my job gone; guess I got naught left fer me now but revenge. So if yer out to beat the queen, me an’ my boys are with ye!
+
+### HH1625
+Konrad can now recruit Dwarvish Miners!
+
+### HH1626
+... hey, what the— that axe! That axe you’re holdin’, that’s my father’s!
+
+### HH1627
+Give it back, ye obscene trunk of tallow-keech! You milksop, you coward, give it back or I’ll cut it from yer steamin’ corpse!
+
+### HH1628
+Calm down, calm down! I found this axe in the ruins of west Knalga. If it truly is your father’s, of course you’re entitled to it. Here.
+
+### HH1629
+Com’ere you chicken-faced by-blow! Fight me like a dwarf!
+
+### HH1630
+Oy princess! Ah got an axe right ’ere with yer name on it! By Thursagan’s beard, ah’ll teach you and yer men to lock me up!
+
+### HH1631
+Where is Isolde? This battle is not so one-sided as I had hoped, but if Konrad cannot defeat us soon he shall surely be trapped once my reinforcements arrive.
+
+### HH1632
+We're finally here, Your Highness! Apologies for the delay.
+
+### HH1633
+More of them have come from behind! Even if we manage to defeat Li’sar, we have no hope of escaping this battle alive...
+
+### HH1634
+Fight on without me, Your Highness!
+
+### HH1635
+Fight on without me, friends!
+
+### HH1636
+You’ll pay for that, cousin!
+
+### HH1637
+Aaargh! They said you were just a pretender... a puppet...
+
+### HH1638
+Not so tough now, are ye princess? Got any las’ words b’fer I bury m’ axe in tha’ hollow skull, ye grubby wisenheimerin’ blockhead?
+
+### HH1639
+Get off me, dwarf! I can’t fall here; there’s too much left to do. I may be forced to flee the field today, “cousin”, but I will not rest until you face justice for all the chaos you have caused.
+
+### HH1640
+So, Delfador “the Great” draws the blood of his betters once more. Do not expect me to repeat the mistakes of my brother, old man — I shall flee the field today, but I will not rest until you and your puppet face justice for all the chaos you have caused.
+
+### HH1641
+So “cousin”, it seems you’re more than just a good actor and a pretty face. No matter — I may be forced to flee the field today, but I will not rest until you and your puppetmaster face justice for all the chaos you have caused.
+
+### HH1642
+We carried the field, but the princess escaped! I doubt this is the last we’ve seen of her...
+
+### HH1643
+scenario name^The Highwaymen
+
+### HH1644
+En garde!
+
+### HH1645
+Our timing is perfect: the first of our several targets is approaching the city. Our scouts spotted several convoys nearby, but the others must not have arrived yet.
+
+### HH1646
+Each caravan will be brimming with supplies and weapons, so the more we plunder, the more new types of soldiers we’ll be able to equip!
+
+### HH1647
+Aye, an’ good fer us that rain an’ fog ’ave come in. Those mole-eyed chicken-city buffoons will have no idea we’re here, as long as we keep our distance from th’ walls.
+
+### HH1648
+Back in the day I remember doin’ something like this with Baldras an’ Helicrom. Lucky for us that the fog’s out. As long as we’re careful an’ keep our distance, th’ city won’t know we’re here.
+
+### HH1649
+Hark and behold! The Light provides, for rain and fog have come to shroud us from our foes. As long as we keep our distance from the city, Dan’Tonk shall surely remain ignorant of our presence.
+
+### HH1650
+And look at all this fog! Well, that’s probably a good thing for us. If we keep our distance from the city itself, I’m sure it’ll be some time before the garrison is alerted.
+
+### HH1651
+It is lucky for us that this rain has come with a thick fog. As long as we keep our distance from the city proper, it may be some time before the garrison is alerted to our presence.
+
+### HH1652
+Intercept enemy wagons before they reach Dan’Tonk ($dead_wagons destroyed so far)
+
+### HH1653
+5+ destroyed: recruit Fencers
+
+### HH1654
+8+ destroyed: recruit Spearmen
+
+### HH1655
+all 11 destroyed: recruit Bowmen
+
+### HH1656
+The scenario will end once any caravan reaches Dan’Tonk and alerts the garrison, or if any of Konrad’s units move within 4 hexes of the the Dan’Tonk city walls (the unwalkable castle hexes).
+
+### HH1657
+Outlaws, here?! I warn you, I’m armed!
+
+### HH1658
+I hate being stuck all the way out here on observation duty. What’s the point?
+
+### HH1659
+Even if some bandits were to foolishly come this near to Dan’Tonk, what does the lieutenant expect me to do? It’s not as if I have any way to warn the city...
+
+### HH1660
+Bandits in the fog! We’re under attack! It’s too far to warn the city — grab your weapons!
+
+### HH1661
+We are approaching the walls of Dan’Tonk! Careful — if we come much closer, the guards will spot us and we’ll be forced to abandon our mission.
+
+### HH1662
+I’m sure I see shapes moving in the rain nearby, but with so much fog it’s hard to tell exactly who it is. Hopefully one of our convoys.
+
+### HH1663
+It’s an ambush! How did Maddock’s mercenaries get this far inland?!
+
+### HH1664
+That’s the first caravan destroyed! Well done, everyone — now we must stop the second, too!
+
+### HH1665
+That’s the first caravan destroyed! Well done, everyone. We should continue expanding our control over this area — there will be more caravans soon.
+
+### HH1666
+Lieutenant, weren’t we expecting a weapons convoy some hours ago? I hope they haven’t gotten into any trouble.
+
+### HH1667
+The fog’s been causing delays for schedules all around the city, ma’am. The shipment’s probably just stuck in some mud.
+
+### HH1668
+Another caravan is approaching the city, this time from the northern path!
+
+### HH1669
+Outlaws on the road! Fighting elves in that awful forest was bad enough, and now this?
+
+### HH1670
+You speak in the presence of High Lord Kalenz of the elves, human! The wrath of elf-kind falls upon you today!
+
+### HH1671
+Vengeance for the Aethenwood! You should never have left your city to come burn my home!
+
+### HH1672
+Still no word from the wagon trains? Something’s wrong. Lieutenant, dispatch a squad to patrol the area — we may be dealing with roadside bandits.
+
+### HH1673
+Teory
+
+### HH1674
+Ah ha, found you! We aren’t dealing with just any petty bandits — these are Konrad’s rebels! I’ll see you hang for your crimes!
+
+### HH1675
+A third convoy, along the southern path this time! This one is larger than the previous two. Better-defended. but also a more valuable prize!
+
+### HH1676
+Look out! Bandits on the road!
+
+### HH1677
+The final convoy we’re waiting for has arrived — and this one approaches from two directions at once!
+
+### HH1678
+We shall have to split our forces if we want to stop both. Or, if we lack the strength, even defeating only one will still provide us with many valuable weapons!
+
+### HH1679
+I knew I heard the sound of fighting in the fog! You’ll find we’re battle-hardened veterans from Elensefar, and no easy prey for petty outlaws.
+
+### HH1680
+Enough! Whether we see them or not, there’s clearly some capable enemy lurking out in the fog. To arms, soldiers! This city is our place of strength, and our armies far outnumber any petty bandits or rebels. Whatever’s going on out there, it ends now.
+
+### HH1681
+As we knew would happen eventually, Dan’Tonk has become aware of our presence, and Wesnoth’s armies are mobilizing to surround us. Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1682
+That’s the last of these wagons! We’ve done well to capture so many supplies and weapons. If we continue waiting here even more may yet arrive, but I suspect we’ve pushed our luck staying as long as we have already.
+
+### HH1683
+Speak of a lich... As we knew would happen eventually, Dan’Tonk has become aware of our presence, and Wesnoth’s armies are mobilizing to surround us. Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1684
+I’ve reached the city walls! Alarm! Alarm! We spotted Konrad and his rebels are lying in wait on the road!
+
+### HH1685
+The rebel army, here?! Those fools! To arms, soldiers! This city is our place of strength, and I know us to far outnumber Konrad’s forces. We must bring the false prince to justice!
+
+### HH1686
+A caravan has reached Dan’Tonk, and Wesnoth’s armies are mobilizing to surround us! Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1687
+Look — there! That figure can only be one of Konrad’s rebels, foolishly come to fight Dan’Tonk itself.
+
+### HH1688
+To arms, soldiers! This city is our place of strength, and I know us to far outnumber Konrad’s forces. We must capture the false prince and bring him to justice!
+
+### HH1689
+We’ve come too close to the city walls, and have been spotted! Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1690
+What?! What sort of unseen enemy has attacked me without ever approaching the city walls? I must flee!
+
+### HH1691
+Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1692
+scenario name^The Ford of Abez
+
+### HH1693
+Clan Stoneskin
+
+### HH1694
+Have you reconsidered, troll? Let us pass, and bloodshed may yet be averted.
+
+### HH1695
+Sorry, I done already told you, softskin. You gots to pay if you wants to cross. Stoneskins fight hard to own ford, kill lotsa other trolls ’n orcs. Dosh kill you too, no big whoop.
+
+### HH1696
+The Ford of Abez was here long before you, and it will be here long after. You have no more right to own it than do I, or any of the free peoples of Wesnoth. Prepare for battle!
+
+### HH1697
+Defeat Dosh
+
+### HH1698
+This is where the final betrayal took place. Where Eldred killed Garard and his allies, opening the way for Asheviere’s domination. She has much to answer for.
+
+### HH1699
+Many terrible battles were once fought at this ford, Konrad. May ours prove itself less deadly.
+
+### HH1700
+Delfador told me about the many terrible battles that were fought here. I hope ours won’t prove itself so deadly.
+
+### HH1701
+Urgh... Dosh don’ feel so good. Maybe fight was mistake...
+
+### HH1702
+Run away!
+
+### HH1703
+The leader of the trolls is defeated, and we have secured safe passage across the ford! Great work, everyone — onwards into the Northlands!
+
+### HH1704
+The leader of the trolls is defeated, and we have secured safe passage across the ford! Great work, everyone — we can now return to Wesnoth!
+
+### HH1705
+Ormok
+
+### HH1706
+Ha ha ha, what’s this? Someone’s trying to dethrone the Stoneskins!
+
+### HH1707
+Hope you don’t mind if we take over! C’mon, boys, let’s kill ’em all!
+
+### HH1708
+We’ve taken too long to secure the ford! Now more orcs have arrived! Even if we defeat them all, we’ll suffer greatly from the delay...
+
+### HH1709
+scenario name^Glamdrol
+
+### HH1710
+Bloody Sword Clan
+
+### HH1711
+Stoneskin Clan
+
+### HH1712
+Hu-nash
+
+### HH1713
+Vikkak the Old
+
+### HH1714
+150 gold
+
+### HH1715
+Get lost, you troll-sniffing degenerates!
+
+### HH1716
+Khazg-worshipping tuskers! We come to trade and this is how you greet us? Some hospitality.
+
+### HH1717
+Trade? You came here to sneak inside and slaughter us all in our sleep! I’m not having it. Get lost!
+
+### HH1718
+Oh yeah? Well— ...wait, do you see that?
+
+### HH1719
+Humans! What’s an army of boot-licking humans doing so close to Glamdrol?
+
+### HH1720
+Elves! What’s an army of tree-shagging elves doing so close to Glamdrol?
+
+### HH1721
+Invaders! What’s an army of boot-licking worms doing so close to Glamdrol?
+
+### HH1722
+Dwarves! What’s an army of dirt-grubbing dwarves doing so close to Glamdrol?
+
+### HH1723
+Grr... we can settle things between us later. Right now we work together and kill the vermin.
+
+### HH1724
+Pillage as much gold as you can before turns run out
+
+### HH1725
+Fulfill your pledge: end the scenario with at least $bm_s22_gold_cost gold
+
+### HH1726
+Defeat the orcish shaman to claim the Horn of Glamdrol
+
+### HH1727
+Fail your pledge: end the scenario with less than $bm_s22_gold_cost gold
+
+### HH1728
+Horn of Glamdrol: Whenever you defeat one enemy, other enemies gain regeneration for one turn
+
+### HH1729
+We’re here for a quick raid, not to try to conquer the fortress outright. Move swiftly, grab as much gold as we can, and get out!
+
+### HH1730
+Konrad, look! Dem north side orcs be from da Stoneskin clan, like me.
+
+### HH1731
+Dey ain’t so bad. No reason for us to be fighting. Dosh gona go talk to dem.
+
+### HH1732
+Hey, you! I recognize you; you’re the ford troll. What’re you doing working for some lousy human?
+
+### HH1733
+Konrad not some lousy human. He is a big prince, and a great troll-friend! Konrad paid Dosh much money, and now Dosh helps Konrad. You should help Konrad too.

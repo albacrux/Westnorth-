@@ -1,0 +1,358 @@
+### HH2461
+Interlopers from the Domain of Men!
+Heed this warning for it is the last I shall offer your kind —
+
+Seek no further trespass of our land across this river.
+Lest you reach only that same end as they who did so before you.
+
+### HH2462
+A drake! So the winged figures we saw fighting were drakes. You are the ones who destroyed this flotilla?
+
+### HH2463
+We are.
+
+For in violation of our Ways, they harvested game from our Domain.
+Then... they took the eggs of drakes... our eggs... as prey.
+
+For such an act, I should grant no leniency.
+Yet long ago, my ancestors once made similar transgressions against your kind.
+So I grant you, who were not directly responsible, your lives.
+Now go.
+
+### HH2464
+The soldiers consumed drake eggs? I cannot imagine anyone would be fool enough to do such a thing, unless unknowingly or in extreme starvation. I fear this has been a terrible misunderstanding.
+
+### HH2465
+The men I trained are skilled and tenacious. If it was possible to survive, they will have. We will go, drake, but you will first turn over any prisoners and allow us to search the river for survivors.
+
+### HH2466
+Their lives are forfeit.
+All who have preyed upon our young, we shall destroy.
+The matter is decided.
+My decision, final.
+
+### HH2467
+Foul dragon, the decision was never yours to make! If but one soldier of Wesnoth has survived then I am coming to his rescue. Stand in my way only if you seek to do battle.
+
+### HH2468
+So be it, fellow contender.
+
+### HH2469
+Find the survivor near the southeast corner of the map.
+
+### HH2470
+Then, escort him towards the west edge of the map.
+
+### HH2471
+Reach Warven, then escort him towards the west edge of the map.
+
+### HH2472
+Escort Warven west to the marked hexes.
+
+### HH2473
+Death of Warven
+
+### HH2474
+Warven will remain under player control until the end of the scenario, but will join Li’sar’s side in future scenarios.
+
+### HH2475
+I don’t see any enemy keep on the river, but it’s littered with crude dwellings. We should break down the drakish villages to stop them rallying more fighters.
+
+### HH2476
+There is a cataract ahead. By the thunder of the water and the height of the spume, it must drop several hundred feet at least! To try to sail past this would be suicide.
+
+### HH2477
+GRRROOOOAAAAR!
+
+### HH2478
+Huzzah! We’ve killed their leader!
+
+### HH2479
+Our dominant is slain!
+Gliders, send word to the first intendant of his ascension by fate.
+
+### HH2480
+We’ve slain one of the drakes! Their biology is... wow, incredibly strange — yes, I think there must be some magic in them.
+
+### HH2481
+With more specimens, I’m sure I could learn something practical. If you could kill, say, err, thirty drakes — not including this one, that is — then I’m sure their fire could show me how to improve my flashpowder.
+
+### HH2482
+That’s fifteen drakes you’ve defeated. I’m already learning so much from dissecting the corpses! Fifteen more and I’m sure I’ll learn something practical.
+
+### HH2483
+Oh, wow, you defeated all thirty drakes I asked for! These are just... absolutely amazing! Such fascinating creatures! Did you know that each wing contains upwards of seven major arteries?
+
+### HH2484
+Err, and, well, of course I’ve extracted some particular reagents that could be useful on the battlefield as well. As promised.
+
+### HH2485
+Good, we’ve destroyed one drake beacon. Each one we raze will make it more difficult for them to rally their fighters.
+
+### HH2486
+Look! I see someone at the top of the furthermost cliff! It’s a young human officer, barely more than a boy. He appears badly hurt but still alive.
+
+### HH2487
+I wonder why the drakes haven’t finished him by now? It is strange that there are not any drakes in that area.
+
+### HH2488
+Grrroar
+
+### HH2489
+Well... that answers the question.
+
+### HH2490
+That young officer is Warven, one of my best lieutenants! He might well be the only survivor of this battle! We must reach him and bring him to safety.
+
+### HH2491
+Must I remind you that he, like all the others who fought us underground, once tried his utmost to kill us? Will he follow you, or will he choose to betray us to Asheviere?
+
+### HH2492
+I don’t mean to question your judgement, but wasn’t he trying to kill us not so long ago? He’s one of Asheviere’s! Will he follow you, or will he choose to betray us to the dark queen?
+
+### HH2493
+What honor is there in the heart of a man who has served Asheviere; who pursued us underground and fought to kill us? Will he follow you, or will he choose to betray us to the dark queen?
+
+### HH2494
+Not so long ago he was fightin’ underground and trying his best to kill Konrad. How do you think he’s going to join our alliance now? What if he betrays us to the queen?
+
+### HH2495
+Forget not that he, like the others who fought us underground, came north with you to kill Konrad. If rescued shall he join our alliance, or shall he betray us to Asheviere?
+
+### HH2496
+Aye, so said the scorpion to the frog! Dinnae forget, that ninnyhammerin’ cad tried to kill Konrad not so long ago, same as all them other chuckle-heads who fought us underground! He’ll betray us to Asheviere quick as a wink.
+
+### HH2497
+It’s good to save a life and all, of course. But, err, well, you know, wasn’t he fighting underground trying to kill Konrad not too long ago? Is he going to join our alliance? What if he betrays us to Asheviere?
+
+### HH2498
+Dosh don’t think dat be so smart. He was unnerground tryin’ to kill Konrad not too long ago, wasn’t he? Now we want to help him? Dosh thinks he’ll run quick as a wink back to dat queen, an’ we’ll be all da worse for it.
+
+### HH2499
+Do not forget that he, like all the others who fought us underground, once tried his utmost to kill me. Will he follow you, or will he choose to betray us to Asheviere?
+
+### HH2500
+Perhaps he did come to kill you, but he’s loyal to me and did so only at my orders. I don’t question you people who Konrad chooses to put his trust in — please don’t question mine.
+
+### HH2501
+Perhaps he did come to kill you, but he’s loyal to me and did so only at my orders. You can trust him.
+
+### HH2502
+Who... who are you? A friend or a foe?
+
+### HH2503
+We are friends. Don’t worry about it and don’t try to fight us — you are in no condition to fight.
+
+### HH2504
+Welcome back to the fold, young lieutenant. Let’s get you to the healers.
+
+### HH2505
+General Li’sar — here? Praise Haldric, you’re alive! But... what you doing in league with the false prince?
+
+### HH2506
+Call it a change of heart. You swore an oath to me. Will you follow us?
+
+### HH2507
+Your Highness... Highnesses, I am yours to command.
+
+### HH2508
+General... Thank you for rescuing me, but the others are in need of help too.
+
+### HH2509
+Others? There are more survivors!?
+
+### HH2510
+Yes, Your Highness! We were only the scouts — trying to find a way back home. If I survive this battle, I can lead you upriver to our camp. They’ll be elated to see that you’ve survived.
+
+### HH2511
+Our foe flees.
+We are victorious.
+
+### HH2512
+Warven’s made it to safety! Time to leave, everyone.
+
+### HH2513
+No! Without him we will never find the other survivors. I’ve failed my duty as commander.
+
+### HH2514
+Even the best healing we can administer is no substitute for rest. We must get Warven to safety before his wounds become too much to bear.
+
+### HH2515
+Argh... I... can’t—
+
+### HH2516
+No! Without him we will never find the other survivors. I’ve failed my men.
+
+### HH2517
+scenario name^Underground Channels
+
+### HH2518
+Saurians
+
+### HH2519
+Woses
+
+### HH2520
+Here we are! Whatever evil lurks within these caves, we shall put an end to it.
+
+### HH2521
+Konrad, do you hear that sound? Look to the north. I wonder if—
+
+### HH2522
+Konrad, listen. Do you hear that? The trees are moving in the north!
+
+### HH2523
+Konrad, listen. Do you hear that? Look to the north. Woses!
+
+### HH2524
+Whoah, did you hear that? Look north! The trees are moving!
+
+### HH2525
+Hark to the north, Konrad! There is movement among the trees!
+
+### HH2526
+Hey, do you hear that? Look north! Th’ trees are moving!
+
+### HH2527
+Do you hear that? Is — yes! Yes, look! A wose!
+
+### HH2528
+Hey, Konrad, did you hear dat? I tink dem trees are moving!
+
+### HH2529
+Delfador, do you hear that? Look to the north. Woses!
+
+### HH2530
+Well, I say ... hmm dum har ... young Master Delfador?
+
+### HH2531
+Harum-alam-alam. So it is! Hmm hmm alam ... how is ... hum ... the ambassador? He was here ... hmm ... just the other day.
+
+### HH2532
+That was many years ago, I’m afraid. You are the woses who once resided at the Grey Grove? I see you have learned the language of men.
+
+### HH2533
+Hmm ... yes ... alam ... alam dum ... very useful ... language ... yes ... hum ... now these undead ... harum ... very troubling.
+
+### HH2534
+I am sure ... dum hum ... you could help rid us of these ... alam hurum ... infernal undead ... yes, harum-alam-alam. Afterwards, we could perhaps... hmm ... help you too. Har alam dum.
+
+### HH2535
+Defeat the undead leader
+
+### HH2536
+Death of Haralamdum
+
+### HH2537
+Konrad, this entrance is nearly flooded, and is too narrow for both our armies to enter. My soldiers and I will search for another way in.
+
+### HH2538
+It’s so exciting to finally see woses up close! I hear they have a spectacular resistance to poison! Wose sap... curing — yes, if I could just extract a bucket of wose sap I’m certain I could learn their secrets.
+
+### HH2539
+Now, err, well, of course sap extraction would be problematic from a live specimen, them being our allies and all. But, ah, we are on a battlefield. <b><i>We</i></b> don’t have to be the ones doing the cutting.
+
+### HH2540
+You’re asking me to help you rob the dead. Don’t you think that’s a bit ghoulish, Jeniver?
+
+### HH2541
+But just imagine the possibilities! I ask you to help me stand next to a wose when it dies. If I can, I’m sure — yes I’m sure I can gather enough sap to begin curing poisons.
+
+### HH2542
+It’s falling over! Oh, now’s my chance to collect some sap!
+
+### HH2543
+Antivenom
+
+### HH2544
+Jeniver has gained the “<i>cures</i>” ability!
+
+### HH2545
+It works! It works! Oh, I knew it! Now, err, I suppose I’d better quickly get back to the battle before the woses wonder what I was doing with their friend.
+
+### HH2546
+Everyone ready? Good. Now that Konrad has distracted them from the west, we’ll push in from the east.
+
+### HH2547
+The river is clean and fresh in this direction. There are no undead to hunt this way.
+
+### HH2548
+Look, saurians! What business do you have in these caves?
+
+### HH2549
+Fssssh! Ssslay you! Ssslay you all!
+
+### HH2550
+I don’t think diplomacy will get us far with these ones.
+
+### HH2551
+The aggressive saurians are vanquished, but the undead are the greater evil here. We must not waver!
+
+### HH2552
+Master. Is away. I guard. I will fight. Until Iliah. Malal returns.
+
+### HH2553
+Your master Malal is gone, you undead fool! Go back to your eternal rest.
+
+### HH2554
+Iliah-Malal? That is the lich we fought in the swamp. What would one of his minions be doing here? And why is it so powerful!?
+
+### HH2555
+It speaks of guarding — perhaps Malal has a sanctuary hidden somewhere else in these hills. I do not think we have time to search for it, though. Perhaps a task for another hero, another time.
+
+### HH2556
+There is an old book here, labeled <i>“Isaac Mallat — Journal.”</i> The running water has washed away most of the ink, but one passage is still readable...
+
+### HH2557
+—died in my arms. My own brother! He could have been saved!! This imbecile king’s quarantine will be the end of us all.
+
+### HH2558
+I’m sure I’m not contagious. I’m sure there’s some way to cure it. If I sneak out of the village and make my way north to—
+
+### HH2559
+Har hum har ... hmm ... well ... har alam dum ... good.
+
+### HH2560
+Those undead will bother you no more, Sir Wose. Will you join us? We march towards Weldyn, to depose the dark queen Asheviere.
+
+### HH2561
+March? So hasty. Harum-alam-alam ... no, we are not soldiers ... harum ... not at all. And we are not ... hum ... not many.
+
+### HH2562
+Hmm ... but there was something ... something to help ...
+
+### HH2563
+Har dum ... oh, yes, the dust.
+
+### HH2564
+Dust carried ... har alam dum ... by a skeleton. Something magical. I put it ... harum ... where did I put it...
+
+### HH2565
+I see it — a pouch of powdered sapphire! A valuable component for all kinds of spells. I used the last of my supply in the defense of Elensefar, and have sorely missed it since. Thank you for your gift, Haralamdum.
+
+### HH2566
+Konrad, with this I can conjure up powerful earthen elementals. Malal must have stashed it away here. Now it is ours.
+
+### HH2567
+Delfador can now recruit Granite Golems!
+
+### HH2568
+Harum ... huff ...
+
+### HH2569
+The woses have been defeated! The undead have won.
+
+### HH2570
+We should hurry, Konrad. There are storm clouds on the horizon. If we take too long to finish our battle and it starts to rain, this entire cave system might flood.
+
+### HH2571
+It’s starting to rain, and these caves are about to flood! The undead can survive underwater, but I can’t. Even the merfolk must surface often for air! We’ll have to break off the attack.
+
+### HH2572
+It’s starting to rain, and these caves are about to flood! The undead can survive underwater, but I can’t. We’ll have to break off the attack.
+
+### HH2573
+scenario name^Test of the Clans
+
+### HH2574
+Plainsmen

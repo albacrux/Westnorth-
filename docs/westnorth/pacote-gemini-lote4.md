@@ -1,5 +1,7 @@
 # Pacote Gemini — lote 4 (gerações e correções), 2026-12-05 (D123)
 
+**Atualização (D125): use o `prompt-gemini-unico.md`, que reúne as três frentes e as traduções de todas as campanhas; o que segue é o detalhe dos três pedidos.**
+
 Tudo o que o Gemini precisa para a próxima rodada está no Drive, pasta
 `M6_Divida_Upstream_HD/17_Pacote_Gemini_Lote4/`. São **três conversas independentes** no Gemini
 (abra uma nova para cada); cada uma tem o prompt autônomo, e as três podem andar em paralelo.
@@ -29,9 +31,7 @@ Ordem sugerida por impacto no jogo: **1 → 2 → 3**.
 
 ## O que **não** entrou neste pacote
 
-- **Campanhas grandes sem tradução** (`h2tt`, `tdg`, `tsg`, `dod`, `pap`: ~5.000 textos) e as
-  parcialmente traduzidas do grupo B (`thot`, `ei`, `utbs`, `sof`, `wof`, `nr`, `sotbe`, `tb`,
-  `wc`): esperam o dono dizer quais campanhas ficam no A06 (D110).
+- **Campanhas**: entraram no prompt único (D125): todas ficam no jogo, os lotes estão em `traducoes/lotes/`.
 - **Props de floresta e vegetação** (fase 2 do terreno) e água/relevo (fase 3): só depois dos
   lotes T1-2..5 estarem no jogo.
 - **P4 de sprites** (unidades exclusivas de campanhas): já integrada (D111/D112).

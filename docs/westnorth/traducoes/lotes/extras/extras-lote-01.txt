@@ -1,0 +1,239 @@
+### DD001
+Aye, but the lich still seems ta be hurtin’. Let’s take it ’n retreat. Maybe tha forge can destroy it.
+
+### DD002
+I dinna know. Ye think tha lich’s castle can be useful?
+
+### DW001
+You are Kai Krellis, son and heir of the last merman king but only a child. A necromancer is turning your subjects into undead slaves! Lead your people on a mission to convince a powerful mer-sorceress to help you repel the invasion. The oceans near the Far North are perilous, so you will need cunning and bravery to survive. But first you need to gain the respect of your troops!
+
+### DW002
+Move a merfolk unit to Caladon’s shack and talk to him
+
+### DW003
+You can also visit Caladon with Keshan
+
+### DW004
+You can also visit Caladon with Inky
+
+### DW005
+Another of these ACCURSED bats! BEGONE!
+
+### DW006
+SHRIEK!
+
+### DW007
+Caladon does not seem to be very happy about the bat infestation.
+
+### DW008
+He might be more welcoming of one of our people.
+
+### DW009
+Let’s go, men!
+
+### DW010
+Caladon’s shack
+
+### DW011
+What kind of abomination is THAT!?!
+
+### DW012
+It appears that Caladon does not want to deal with the undead.
+
+### DW013
+Gllllbbbg!
+
+### DW014
+Warrior Kings often become legendary in their own time. Their skill and strength allows them to be truly formidable in battle. They are also fast despite their heavy armor. Even skilled soldiers look upon them with awe.
+
+### DW015
+A Young King with some battle experience will be treated with some respect. Common citizens will be inspired to do their utmost when the king is nearby, but battle-hardened veterans will be less impressed.
+
+### ED001
+Urban Jungle (Internal)
+
+### ED002
+Unit
+
+### ED003
+Add-on Files
+
+### ED004
+Opening files is not supported, contact your packager
+
+### ED007
+Load Map or Scenario
+
+### ED008
+Do you really want to save a map in the scenarios folder?
+
+### ED009
+Do you really want to save a scenario in the maps folder?
+
+### ED010
+Map saved
+
+### ED011
+File does not have .map, .cfg, or .mask extension
+
+### ED012
+Failed to load the scenario: $error
+
+Attempting to load only the map.
+
+### ED013
+The file looks like a scenario, but the map_data attribute does not point to an existing file
+
+### ED014
+The file looks like a scenario, but the map_file attribute does not point to an existing file
+
+### ED015
+Confirm
+
+### ED016
+Could not save time schedule: $msg
+
+### ED017
+Time schedule saved.
+
+### ED018
+Left-click: Place item $item | Right-click to remove
+
+### HT001
+Heir to the Throne, Classic
+
+### HT002
+HttTC
+
+### HT003
+Fight to regain the throne of Wesnoth, of which you are the legitimate heir.
+
+### HT004
+This is the original version of this classic campaign, preserved for historical reasons. Also optionally includes the old <i>Battle Training</i> tutorial.
+
+### HT005
+Trained for Battle
+
+### HT006
+Complete the old <i>Battle Training</i> tutorial.
+
+### HT007
+Surrender, Mother. The land’s blood is spent. I have come to take my rightful place.
+
+### HT008
+While often viewed as inferior to their land-loving counterparts, Sea Orcs represent a great leap for all orcs and goblins as they have adapted to aquatic environments. With their curved swords they are competent fighters, although their lack of a ranged attack and poor defense on land do represent strategic weaknesses.
+
+### HT009
+first strike
+
+### HT010
+When under initiative influence, this unit always strikes first when attacked by melee weapon, even if they are defending.
+
+### LL001
+1x enemies
+
+### LL002
+2x enemies
+
+### LL003
+3x enemies
+
+### LL004
+Hard
+
+### LL005
+The saga continues in
+<i>Heir to the Throne</i>
+
+### LL006
+Complete <i>Civil Disobedience</i> with at least 3 peasants remaining.
+
+### LL007
+The Nameless Guard
+
+### LL008
+Discover the name of the royal guard in <i>Unlawful Orders</i>.
+
+### LL009
+Defeat an Iron Mauler with Harper in <i>Hide and Seek</i>.
+
+### LL010
+Complete <i>The Hunters</i> with no losses.
+
+### LL011
+On Challenging difficulty, defeat Dommel in <i>Glory</i>.
+
+### LL012
+Gruk
+
+### LL013
+Hey, someone left their pack here. I could use it to carry some heavier rocks.
+
+### LL014
+Your footpad has gained +1 ranged damage!
+
+### LL015
+Your units — formerly <i>neutral</i> — are now <i>chaotic</i>!
+
+### LL016
+Your unit has gained +1 maximum hitpoints!
+
+### LL017
+Defeat the enemy leader
+
+### LL018
+The Daneth
+
+### LL019
+Mary’s Minnow
+
+### LL020
+That was partially my fault, since I was not able to send a messenger to you in time. I shall have to inform you now. Five weeks ago, at the Ford of Abez, King Garard II of Wesnoth was murdered.
+
+### LL021
+Officially, one of his captains committed the crime. Unofficially, it is rumored that Queen Asheviere and her son Eldred were involved. Either way, Prince Eldred fell in battle not long after, upon which Asheviere claimed the throne.
+
+### LL022
+The Queen is not popular. She is at war with supporters of the old king, and searches far and wide for new conscripts. Part of that has been taking elders from the local villages, forcing them to swear allegiance to her. That was the purpose of that patrol.
+
+### LL023
+They will not come. I do not intend to pick a side in Wesnoth’s conflict, and the Queen knows better than to try to force my hand. It is true that she maintains a large garrison south at the great fortress of Halstead, but even should they mobilize all their troops, I doubt they could take Elensefar.
+
+### LL024
+Yes, I am aware of Queen Asheviere’s propensity for hiring orcs to supplement her forces. I have begun expanding my army as well, although I think hostilities are unlikely. But the population of Elensefar is small, and we are not in the habit of maintaining a large standing army. It will take time to assemble mercenaries of the right caliber.
+
+### LL025
+The treaty between Elensefar and Wesnoth is ancient, and I do not think Her Majesty means to break it. But I cannot afford to make enemies of Weldyn, as you can surely understand. Asheviere looks to be winning her civil war. The wizard and his rebels have suffered several defeats. I have some concessions that I shall have to make...
+
+### LL026
+Do not put words in my mouth. I am more than willing to act should the need arise. I am already in covert communication with— ...listen, there is a bigger picture here, Baldras.
+
+### LL027
+It says, “Here lies Daneth, child of the Light, loyal defender of Lord and Land.”
+
+### LL028
+Kestrel
+
+### LL029
+We... are accursed. We were the soldiers of Prince Eldred, the King’s son and betrayer... when the Prince stooped to black magic, we were damned... those of us who bore witness were warped into these twisted forms.
+
+### LL030
+The Queen sent us away... sent us west. Now, our mortal bodies pass... into another plane of hellish existence...
+
+### LL031
+Lo, Knights of Elensefar, the battle hath begun ere our arrival. Ready thy lances! Let us trample the armies of Weldyn beneath our steeds!
+
+### LL032
+I’m sure them Wesnothians will come back in time. Maddock sounded like he had a plan... we’ll see. But that don’t be my problem anymore. I has me a village to worry about. I need to get back, consult myself with Relana and figure out what to do next. We gots some more time now, but we can’t wait forever.
+
+### LL033
+Lord of Elensefar
+
+### LL034
+The grand city-state of Elensefar is the wealthiest human settlement on the Great Continent, commanding a reputation and power that belies its relatively small population. Unlike the more war-minded inland nobles, Elensefar’s governors master the art of commerce and the skill of sailing, and are known to be particularly agreeable. Yet behind that merchant charm lies a fierce independence, a trait that sometimes puts them at odds with the aristocrats of other regions.
+
+### LW001
+Though some of Kalenz’s veterans had joined Landar in revolt, others instead joined the northern host under Uradredia. Very soon, Landar’s army appeared...
+
+### LW002
+Kalenz can only recall shamans and their advancements from his former army; as for the rest of his men, it’s been a bitter split — for every elf who came back from Saurgrath to stand with Uradredia, two came back pledging their blade to Landar’s call.

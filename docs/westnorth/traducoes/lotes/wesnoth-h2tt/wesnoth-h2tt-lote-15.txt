@@ -1,0 +1,254 @@
+### HH1734
+Hah. Well, sure, you tell your big prince to pay <i><b>me</b></i> big money, and then maybe I will. It’s true that these Bloody Swords have owned Glamdrol for long enough...
+
+### HH1735
+Pledge 400 gold: negotiate a truce and learn to recruit Troll Whelps
+
+### HH1736
+Want more fighters like that one, do you? Sure, 400 gold is worth at least a few whelps. But I’m only offering because Dosh says you’re all right.
+
+### HH1737
+Trolls’re a bit dim, usually even more so than the one you’ve already got, but you tell ’em who to smash and they’ll smash ’em good.
+
+### HH1738
+Konrad can now recruit Troll Whelps!
+
+### HH1739
+Have fun sacking the city. When all’s said and done, you pay us out of the coin you’ve looted — or else.
+
+### HH1740
+Pledge 100 gold: negotiate a truce
+
+### HH1741
+100 gold for a truce? Deal. We’ll stay out of your way while you raid the fortress, and when all’s said and done you pay us out of the coin you’ve looted — or else.
+
+### HH1742
+Hah! Some friend you’ve got there, Dosh. Don’t worry, we’ll take all the gold we want from your treasury once we kill you!
+
+### HH1743
+I knew it! Filthy human-lover! You want to ruin us so you can take over Glamdrol!
+
+### HH1744
+What can I say? I came to trade, and the human boy offered a good one!
+
+### HH1745
+I should be careful not to recruit too many extra units. While it’s tempting to use the orcs’ gold to conquer their fortress, we’re ultimately here to gather gold in preparation for our next battle. Clearing the fortress won’t do us much good if we leave poorer than we arrived!
+
+### HH1746
+A foul odor. A blight upon the wind. Konrad, this is a gateway created by the lich-lords of ages past, during their genocidal hunt for the Ruby.
+
+### HH1747
+A great orc-gate! To see one in person is... chilling. Konrad, this is a gateway created by the lich-lords of ages past, during their genocidal hunt for the Ruby.
+
+### HH1748
+There must have been magic in this chasm once, but it’s still and dead now. Whatever power once created it has been long since vanished.
+
+### HH1749
+They say it was through a gate like this one that man first met orc, over five hundred years ago. And when orc pursued man here to the Great Continent, they came in such numbers as to nearly ruin my own people as well.
+
+### HH1750
+But that is ancient history. This gate died long ago; died alongside the foul powers that created it, when they were slain by the human-kings of old. May it never again awaken.
+
+### HH1751
+The elders record that it was through a gate like this one that man first met orc, over five hundred years ago. Lo! Darkness drove us from our homes, and lo! Our proud people became a band of refugees.
+
+### HH1752
+Yet the Light has delivered us, for today we stand whole and strong. This gateway died long ago. May it remain so until the end of days, until the sun itself rains down from the heavens as sulfur and fire and all the darkness is cleansed from this world.
+
+### HH1753
+If I remember my histories, it was through a gate like this one that the lich-lords’ orcs first invaded the Green Isle. Luckily for us, that was a very long time ago, and the gates have long-since gone quiet — hopefully for good.
+
+### HH1754
+Dis da great orc-gate, Konrad. Once, long ago, lots o’ dem used it to come here from far away and fight you softskins. But dey didn’t build it, and now dey don’t know how to turn it back on again. Maybe nobody ever will.
+
+### HH1755
+One of our horde is dead! Blow the horn, shaman.
+
+### HH1756
+Urgh, my head! What kind of instrument could make such a sound? There’s magic in that horn, Konrad, mark my words.
+
+### HH1757
+Urgh... that sound hurts my head somethin’ fierce. I’ve heard a lot o’ orc-horns before, Konrad, an’ this one ain’t normal.
+
+### HH1758
+The air rings with power and might! Hark! I recognize orcish magic when I hear it, Konrad.
+
+### HH1759
+Gah! Now thar’s a sound to split an eardrum! Ah’ve heard plenty o’ scumbreed half-dog warhorns before, Konrad, but this one ain’t normal.
+
+### HH1760
+Ow! Ow, ow, that hurts my ears, and sets my bones all a-shaking! That can’t be a mundane, every-day warhorn, can it?
+
+### HH1761
+Dat’s a bad sound for us, Konrad. Dosh been hearin’ dis horn before — it’s not no normal warhorn. It’s got some kind of orc-magic.
+
+### HH1762
+From the fortress rings a piercing sound of sacrifice, death, and rebirth! There is orcish magic at work here, Konrad.
+
+### HH1763
+From the fortress rings a piercing sound of sacrifice, death, and rebirth! There is orcish magic at work here.
+
+### HH1764
+Tremble before the Horn of Glamdrol, worms! Whenever one of us falls, the rest shall be healed anew!
+
+### HH1765
+What’s this? That orc was carrying a strange horn with magical markings. I will take it and examine it when I have time — for now we must continue to fight.
+
+### HH1766
+The shaman is dead, and we’ve claimed her magical horn for ourselves! There will be time to examine it later — for now we must continue to fight.
+
+### HH1767
+What are we doing fighting up here? The orcs’ gold is in their city, not here among these trolls!
+
+### HH1768
+The chiefs are dead! Run for the hills!
+
+### HH1769
+I spit my last breath at you!
+
+### HH1770
+Let’s get out of here! Filthy invaders, I’m finding the high chief and bringing his warriors back from their raid! You’d better not be here when he gets back!
+
+### HH1771
+We have defeated all of the orcs! An incredible challenge — well done, everyone. Time to take our leave of this place, and to tally our plunder!
+
+### HH1772
+We can afford to fight here only a little longer! This is orcish territory, and every minute here only further risks our enemies being reinforced.
+
+### HH1773
+That’s it! You pinkskins are proving way too much of a nuisance. I’m finding the high chief and bringing his warriors back from their raid!
+
+### HH1774
+That sounds like our cue to leave. We can’t risk being pinned down and eradicated. Quick, everyone, let us make our escape and tally our plunder!
+
+### HH1775
+Hey, what about my gold? You made a pledge!
+
+### HH1776
+I’m sorry, but we didn’t pillage enough from Glamdrol to cover all $bm_s22_gold_cost gold. Can I pay you later?
+
+### HH1777
+Oh, that’s no problem — we’ll just take what we’re owed off your corpse. Attack! Don’t let them escape!
+
+### HH1778
+Infirm Yeti
+
+### HH1779
+Brrr... it may not be winter, but with the storm swirling about overhead it certainly feels like it. This place is freezing!
+
+### HH1780
+Hello! Are you all right? What’re you doing out here in the cold? ...she’s still not paying attention.
+
+### HH1781
+Err, hello? HELLO!
+
+### HH1782
+Aaah! Don’t sneak up on a woman like that; the jump you gave me nearly ruined three days’ work!
+
+### HH1783
+I’m sorry, I just wanted to see if everything is all right. What’re you doing alone and unarmed all the way up here in these snows?
+
+### HH1784
+Ah, I’m glad you asked! You see, I’m an — err, how should I say it — alchemist, yes, yes, alchemist is right. A researcher!
+
+### HH1785
+You’re a mage? That explains why you’re not carrying any weapons. Are you conducting some sort of magical experiment?
+
+### HH1786
+No, no! I’m not one of those stuffy bleary-eyed academics; I don’t make magic, I cause chemistry! There’s all sorts of valuable alchemical reagents here in the mountains. I’m certain my theories are correct, I just need the ingredients to prove it!
+
+### HH1787
+Most of the herbs, you see, I’ve had no trouble collecting. Err, but, well, the local fauna — as you may surmise, the fauna has proven somewhat less cooperative than for which I was prepared... Right! But now you’re here to help!
+
+### HH1788
+Here, take this leather pouch for the tongue... and yes, this glass jar for the bile— No! Not that one, this one—
+
+### HH1789
+What is all this stuff? You... want me to gather some alchemy components for you, is that right?
+
+### HH1790
+I am Konrad, heir to the throne of Wesnoth, and on a quest to depose the dark queen Asheviere. I’m happy to leave you with food or gold if you’re in trouble, but I’m not sure my army and I can spare the time to stop and help you collect ingredients.
+
+### HH1791
+Yes, ingredients, precisely! And if you did take the time to help me out, I’d be very grateful. And... and! If you help me, I’ll help you in return and come with you on your quest. A great chance to field-test my concoctions against that queen of yours.
+
+### HH1792
+I only need three more ingredients to complete my experiments. Icemonax bile. Giant Spider venom — that one’s a doozy. And, err, believe it or not, Yeti tongue. If Yetis exist.
+
+### HH1793
+... and if we can collect all three of these, you’ll come with us to help us fight against Asheviere? I suppose that sounds like a fair trade.
+
+### HH1794
+Absolutely! I may not be of much use right now, but once you get my ingredients for me I’ll be able to help you fight through the use of a variety of alchemical concoctions. For now, the keep is yours — I’ve noticed a very interesting species of beetle over here...
+
+### HH1795
+Gather as many ingredients as you can before turns run out:
+
+### HH1796
+Defeat a Great Icemonax
+
+### HH1797
+Defeat a Giant Spider
+
+### HH1798
+Defeat a Yeti
+
+### HH1799
+Death of Jeniver
+
+### HH1800
+Springtime Storm: at the end of every third turn (1, 4, 7, etc), Konrad’s forces will become slowed.
+
+### HH1801
+Summer Storm: at the end of every fourth turn (1, 5, 9, etc), Konrad’s forces will become slowed.
+
+### HH1802
+Autumn Storm: at the end of every third turn (1, 4, 7, etc), Konrad’s forces will become slowed.
+
+### HH1803
+Winter Storm: at the end of every second turn (1, 3, 5, etc), Konrad’s forces will become slowed.
+
+### HH1804
+Brr! This snowstorm is paralyzing me with cold! It’s springtime; surely the weather should be warmer than this?
+
+### HH1805
+Brr! This snowstorm is paralyzing me with cold! At least it’s summertime; the weather would surely be far worse in winter.
+
+### HH1806
+Brr! This snowstorm is paralyzing me with cold! It’s only autumn; surely the weather should be warmer than this?
+
+### HH1807
+Brr! This snowstorm is paralyzing me with cold! The weather here must be especially bad in the winter months, like now.
+
+### HH1808
+Hmm? Oh, ah, did I forget to mention the chill? Silly me — there’s, err, yes there’s virtually always a storm blowing here; you’ll all be slowed down quite often, trying to keep warm while trudging through the deepening snowbanks. The local fauna are, of course, quite impervious to the cold.
+
+### HH1809
+Brrr... this is a far cry from the warm shores of Alduin. Unless we have very fast warriors, we may have to split up if we want to collect all of Jeniver’s ingredients before we run out of time and the cold drives us away. The northeastern mountains look especially hard to reach.
+
+### HH1810
+We will not be able to fight in this blizzard forever, Konrad. Unless we have very fast warriors, we may have to split up if we want to collect all of Jeniver’s ingredients before we run out of time and the cold drives us away. The northeastern mountains look especially hard to reach.
+
+### HH1811
+We won’t be able t’ fight in th’ blizzard forever, Konrad. Unless we have very fast warriors, we might want t’ split up to collect all o’ Jeniver’s ingredients afore we run out o’ time and the cold drives us away. Them northeastern mountains look ’specially hard t’ reach!
+
+### HH1812
+The Light warms us, yet this chill blizzard takes its toll, Konrad. Unless we have very fast warriors, we may have to split up should we hope to collect all of Jeniver’s ingredients before our time runs short and the cold drives us away. The northeastern mountains loom especially distant!
+
+### HH1813
+We ain’t prepared t’ fight ferever in a blizzard like this, Konrad. Lest ye’ve got some very fast warriors, we may be havin’ to split up t’ get all o’ Jeniver’s ingredients afore we run out o’ time and the cold drives us away. Them northeastern mountains look ’specially hard t’ reach!
+
+### HH1814
+Storm too cold, Konrad. Unless you got some fast fighters, Dosh is thinking we’ve got no time get all da ’gredients unless you splits us up. Otherwise we get too cold and den have to leave. Northeast mountains look ’specially hard to be gettin’ to.
+
+### HH1815
+We won’t be able to fight in this blizzard forever. Unless we have very fast warriors, we may have to split up if we want to collect all of your ingredients before we run out of time and the cold drives us away. The northeastern mountains look especially hard to reach!
+
+### HH1816
+True, true, but, well, you know, I suppose there’d really be no harm in coming with you even if you don’t get them all— yes, I think I’ll join you no matter what. You seem the nice sort, very chivalrous and all that.
+
+### HH1817
+But— err, of course I suppose I wouldn’t really be of much use to you unless you can gather at least some ingredients so that I can get my — you know — alchemical concoctions prepared. The more the better!
+
+### HH1818
+These are the Knalgan caves we exited from. No point going back, at least not until we’ve finished helping Jeniver collect her ingredients.

@@ -1,0 +1,308 @@
+### HH763
+Very well. You will have to do without my elementals, but I can at least leave with you my familiar — the venerable Blackwing. Care for him well.
+
+### HH764
+Cooo...
+
+### HH765
+Well done, Konrad! I couldn’t be more proud of your wisdom in battle; you’re truly well on your way to becoming the prince you were always meant to be.
+
+### HH766
+I had a good teacher! And now that we’ve helped the people here, all kinds of new places are suddenly open to us. Where shall we go to next?
+
+### HH767
+What’s going on, Delfador? Is something the matter?
+
+### HH768
+I’m afraid so, young prince. Blackwing brings ill tidings, for my suspicions have been confirmed — Asheviere lays siege to Elensefar, breaking the century-old treaty between Wesnoth and the Elense city-state.
+
+### HH769
+Lord Maddock may not be the most reliable ally, but he and his coin have been instrumental in maintaining the relative freedom of the western reaches. If Elensefar should fall, we would lose a great ally in our quest against Asheviere. I must depart at once to aid in the defense!
+
+### HH770
+Then I am to journey on alone? I fear my quest will be difficult without your guidance and magic... but what must be must be.
+
+### HH771
+Not alone, Konrad. Already you have found new allies — the gentle elves of the Aethenwood — and you will doubtless find many more among the other denizens of the Great Continent.
+
+### HH772
+Not alone, Konrad. Already you have found new allies — the royal knights of Blackwater Port — and you will doubtless find many more among the other denizens of the Great Continent.
+
+### HH773
+Not alone, Konrad. Already you have found new allies — the noble Bay of Pearls merfolk — and you will doubtless find many more among the other denizens of the Great Continent.
+
+### HH774
+Not alone, Konrad. Already you have gained new allies, and you will doubtless find many more among the other denizens of the Great Continent.
+
+### HH775
+I am afraid so. I had rather hoped we would have already gained new allies for you to recruit — perhaps elves, horsemen, or merfolk — but it was not to be.
+
+### HH776
+You will have to do without my elementals, but I can at least leave with you my familiar — the venerable Blackwing. Care for him well.
+
+### HH777
+I had a good teacher! And now that I’ve gained new allies, you are free to travel to Elensefar and aid in its defense.
+
+### HH778
+As we agreed. I am loathe to leave you without my magic, but right now Lord Maddock needs it more.
+
+### HH779
+I had a good teacher! But although we’ve fought a battle, I still have no allies for me to recruit. Must you still leave?
+
+### HH780
+I am afraid so. You will have to do without my elementals, but I can at least leave with you my familiar — the venerable Blackwing. Care for him well.
+
+### HH781
+Without any soldiers to recruit, I must advise selecting an easy battle for your next fight. Perhaps one of the islands will be appropriate.
+
+### HH782
+And as for my guidance, well... I raised you as best I was able, and did my utmost to prepare you for the difficult quest that lies ahead. You have trusted me, and for that I am grateful.
+
+### HH783
+Now the time has come for me to put my trust in you. My trust that you can succeed where I failed; my trust that you shall yet restore the throne of Wesnoth! I know that you will make me proud.
+
+### HH784
+Farewell, my young friend. Until we meet again.
+
+### HH785
+Delfador
+
+### HH786
+It’s up to me then. I won’t let Wesnoth down.
+
+### HH787
+Well?
+
+### HH788
+Battle plan approved, Your Highness. And your mother adds — remember what happened to Eldred.
+
+### HH789
+I know the risks, but Elensefar has dragged on for far too long already. Wizard or no, we have to finish things before we overextend.
+
+### HH790
+Well done, Konrad. We must now consider how to proceed.
+
+### HH791
+Our victory at Elensefar has been a great blow to Asheviere, but her thumb firmly remains upon the core cities of central Wesnoth. We have not the strength to challenge her in her domain. Even if we did, such a war would kill untold numbers.
+
+### HH792
+This is a crucial moment. We must be sure to act rightly...
+
+### HH793
+Look there! A boat approaches!
+
+### HH794
+Look there! Someone comes!
+
+### HH795
+Not just someone! Konrad, this is Kalenz, High Lord of all elves and a close ally and friend.
+
+### HH796
+Kalenz! Delfador has told me so much about you!
+
+### HH797
+Thank you for offering us asylum — even the elves of the Aethenwood recognize your authority. It’s a high honor to finally meet you in person.
+
+### HH798
+And you as well, friend Konrad. I have not seen you since you were very young, shortly after the deaths... of your brothers. From what I hear of your actions, Delfador would be proud of the king you are becoming.
+
+### HH799
+But this is no idle visit of reminiscence, for I bring word from Lintanir Forest. Your mentor called upon the advice of the elvish sages some weeks ago, Konrad.
+
+### HH800
+Delfador, the strands of prophecy are moving — you know she of whom I speak. May we take a moment in private?
+
+### HH801
+Then it shall be done. I depart for the Heart Mountains at once.
+
+### HH802
+You’re leaving just like that? We’ve hardly had a moment of peace together since the Aethenwood!
+
+### HH803
+I am afraid so, Konrad. An urgent matter has come up that demands my attention. It is something you need not concern yourself with just yet.
+
+### HH804
+Gone! And with hardly a word. What’s this quest about, Kalenz?
+
+### HH805
+Who are you, stranger? Your ears are forked, but I don’t recognize you from the Aethenwood — even your clothes look foreign. Friend or foe?
+
+### HH806
+Friend, Konrad. I am Kalenz, eldest in the Lintanir and High Lord of all elves. Greetings.
+
+### HH807
+Thank you for offering us asylum — even the elves of the Aethenwood recognize your authority. I am sorry for the price they paid. It’s a high honor to finally meet you in person.
+
+### HH808
+And you as well, friend Konrad. I have not seen you since you were very young, shortly after the deaths of your brothers. From what I hear of your actions, you should be proud of the king you are becoming.
+
+### HH809
+But this is no idle visit of reminiscence, for I bring grim news. The city of Elensefar — that which was defended so staunchly by your mentor Delfador and Lord Maddock — has been conquered.
+
+### HH810
+No! Has Delfador been taken prisoner? Is he hurt? We must march at once to his aid!
+
+### HH811
+Your mentor is alive and well, Konrad. He could not rejoin you here today, but he left you a brief message. Ahem...
+
+### HH812
+I depart for the Heart Mountains at once, Konrad. An urgent matter has come up that demands my attention. It is something you need not concern yourself with just yet.
+
+### HH813
+That’s it? We’ve hardly had a moment of peace together since the Aethenwood, and this is all he has to say. Kalenz, what is this quest about?
+
+### HH814
+Delfador is your guardian, and I shall respect his wish for silence on the matter. But in his absence, I shall be glad to accompany you on your travels.
+
+### HH815
+Together we must continue the work that you and he already began — brightening hearts, kindling hope, and freeing still more of your kind from their oppressive queen.
+
+### HH816
+Messenger
+
+### HH817
+Fsss... crackle crackle hiss!
+
+### HH818
+A message from Delfador. He has found the Sceptre of Fire!
+
+### HH819
+We must go at once! Once we hold the sceptre of my fathers; the symbol of the kings of Wesnoth, surely Asheviere can no longer hope to oppose us.
+
+### HH820
+Indeed. Let us make haste, before some misfortune befalls it...
+
+### HH821
+The Sceptre of Fire? I thought that was just a myth! This is the quest he’s been off doing so secretly?
+
+### HH822
+Indeed. Delfador will explain more once we three reunite. He is deep in the Heart Mountains to the northeast — you must go to him at once, Konrad.
+
+### HH823
+A message from Delfador! He has found the Sceptre of Fire!
+
+### HH824
+We must go at once! Once we hold the sceptre of my fathers; the symbol of the king of Wesnoth, surely Asheviere can no longer hope to oppose us.
+
+### HH825
+A message from Delfador! He has found... the Sceptre of Fire?! I thought the Sceptre was just a myth! This is the quest he’s been off doing so secretly?
+
+### HH826
+I suppose Delfador will explain more once we reunite. The message says he is deep in the Heart Mountains to the northeast — I must go to him at once.
+
+### HH827
+You already been paid for by da wizzard. Go on thru, softskin.
+
+### HH828
+Any other time I would have insisted on stopping to help these poor people! But I’ve been instructed to meet with Delfador at once.
+
+### HH829
+Delfador is just north of here. With so many orcs nearby, the Doors are closed to us. But I can still loop around to the west, north, then east, through the Caverns of Chaincolt.
+
+### HH830
+There is no time to stop and fight — I must meet with Delfador and claim the Sceptre. He is deep within the Heart Mountains, somewhere to the northeast.
+
+### HH831
+Crossin’ through Stoneskin ford? Dat’ll be $ford_cost gold for passage, whelp.
+
+### HH832
+Clan Stoneskin is an ally of the crown. Let me by or face the consequences.
+
+### HH833
+Das right, miss princess. An bein’ our allies, I’m sure you wooden mind donatin’ dem $ford_cost gold pieces.
+
+### HH834
+Good news or bad news, Mirya. Are we too late?
+
+### HH835
+They definitely have a lead on the Sceptre — of that I’m certain, Your Highness. But your “cousin” has only just arrived. They can’t yet have reached it.
+
+### HH836
+Then there’s still a chance. Double-quick, men!
+
+### HH837
+It is good that you have chosen to help us, Li’sar. But as we approach Weldyn, will your decision hold? You would do well to learn the lesson on loyalty that your mother did not.
+
+### HH838
+I am not a fool. I fought you because I believed it was best for Wesnoth. Now I fight my mother for the same reason.
+
+### HH839
+Indeed...
+
+### HH840
+Listen, you whose eyes are fair but hide a vacuum, do you think I do not know what power can do to one’s soul? What evils a person is capable of when truth and righteousness are but scrolls that can be rewritten when a queen grows tired of them?
+
+### HH841
+I spent my entire childhood listening to my mother give orders and command armies around. I hid in the throne room as a little girl as she met with her generals. I now know she was having people killed... entire towns of people killed!
+
+### HH842
+You are all lucky. You do not know what Wesnoth has been like these past many years. There is no peace. I have never known peace.
+
+### HH843
+I do know the cup of bitterness poured out on Wesnoth by your mother, child. The land has been torn apart. The elves know this. The orcs know this. Undead can feel it. Large armies of men march across the plains hunting each other, and when no men remain, outsiders will claim Wesnoth as their home.
+
+### HH844
+Enough! I can listen to no more of this. Li’sar, you may want to end your mother’s rule, but I will end her life as she ended the life of my father and my brothers. Asheviere’s masterwork of treachery will end, and it will end by my blade!
+
+### HH845
+Crier
+
+### HH846
+Hear ye, hear ye! I bring tidings to the Lord Konrad from Her Majesty the Queen!
+
+### HH847
+A message from Asheviere? I wonder what new trickery this is. Speak what you have come to say, courier.
+
+### HH848
+Kalenz, Lord of the Lintanir.
+
+### HH849
+Ethiliel, Lady of the Aethenwood.
+
+### HH850
+Kaylan, Lord of Blackwater.
+
+### HH851
+Maddock, Lord of Elensefar.
+
+### HH852
+Galdrad, Champion of the Aethenwood.
+
+### HH853
+Delurin, Three Sisters outlaw.
+
+### HH854
+Reglok, Elensefar thieves’ guildmaster.
+
+### HH855
+Harper, Three Sisters outlaw.
+
+### HH856
+Hark! The Lord Konrad and his followers are to be made aware of the events to proceed at Weldyn in three weeks’ time, these being the just and righteous execution of the following condemned criminals and rebel sympathizers:
+
+### HH857
+$message|And one thousand twenty-eight other rebel partisans from the western and northern reaches.
+
+### HH858
+Hark! The Lord Konrad and his followers are to be made aware of the events to proceed at Weldyn in three weeks’ time, these being the just and righteous execution of one thousand twenty-eight condemned partisans and rebel sympathizers from the western and northern reaches.
+
+### HH859
+The Queen laments such a loss of life as regrettable, but necessary in Her Judgement to ensure the continued safety and stability of Her Kingdom.
+
+### HH860
+The Lord Konrad is warned to discontinue his campaign of terror and keep well away from Weldyn, lest the same tragic fate befall him as well.
+
+### HH861
+A mass execution!? Sweet Haldric, all those people. We have to act!
+
+### HH862
+... but what did Asheviere hope to gain by telling us? Could she mean to catch us in some trap?
+
+### HH863
+How naïve can you be? Of course it's a trap!
+
+### HH864
+My mother knows how you think. She expects you to rush straight to Weldyn, where she and all her allies will be ready to catch us and crush us. We don’t even know if these people really have been captured.
+
+### HH865
+We should ignore her taunt. Our wisest course of action would be to do as she says and stay well away, while we continue whittling down her base of power.

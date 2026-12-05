@@ -1,0 +1,326 @@
+### HH1151
+Seimus, don’t just stand there. There are rebels on the Isle! Put that magic training to good use and throw some fireballs!
+
+### HH1152
+Rebels? Well... I mean... the worst of the trouble is more or less apprentices, isn’t it? You can hardly expect faculty to fight students!
+
+### HH1153
+That’s precisely what I expect, provost. There are no students in Konrad’s army — only rebels. Prove your loyalty to the queen.
+
+### HH1154
+Academy housing is down this way, Konrad. There’re many other students there, but I think most of them are trying to keep their heads down.
+
+### HH1155
+I hear sounds of fighting outside! Should we do something?
+
+### HH1156
+I would if I could get out of these manacles...
+
+### HH1157
+Urgh...
+
+### HH1158
+Who are you! What’s going on?
+
+### HH1159
+I’m a friend. We have to go — there’s no time to cut loose your shackles. Are you willing to help us fight Asheviere?
+
+### HH1160
+Better than rotting in here. Come on, everyone, we’re leaving!
+
+### HH1161
+I’m a friend. Come — let us cut loose your shackles. Are you willing to help us fight Asheviere?
+
+### HH1162
+We need more gold! Send in the reserves.
+
+### HH1163
+I’m going to be so strong if I ever get out of these shackles...
+
+### HH1164
+female^I’m going to be so strong if I ever get out of these shackles...
+
+### HH1165
+Wait! Stop! Please don’t kill me!
+
+### HH1166
+I’m not going to kill you, provost. But I can see that you’re a coward. Run. And as long as you live, never forget what would’ve happened to your apprentices had I not been here to help.
+
+### HH1167
+Asheviere’s armies are defeated! We’ve won!
+
+### HH1168
+You... you really did it! Incredible! Alduin is in your debt, Delfador. And Konrad. And you apprentices too!
+
+### HH1169
+And, well, I made a promise to join you if you wiped those soldiers out. And I intend to keep it. I place myself at your service, young master.
+
+### HH1170
+We’ve done well to defeat Asheviere’s leaders on the isle, but we still need to rescue the prisoners and escape before reinforcements arrive.
+
+### HH1171
+We set out to save lives, but we lost many more than we helped. I’m sorry we couldn’t do better, but at least we’ve shown the people here that Asheviere can be beaten.
+
+### HH1172
+We’ve saved everyone we could! Now it’s time for us to save ourselves.
+
+### HH1173
+Live not in fear, Alduin! Once I’m king I will return here to set things right.
+
+### HH1174
+Live not in fear, Alduin, for today proves that Asheviere can be beaten! Once I’m king I will return here to set things right.
+
+### HH1175
+All of the prisoners we set out to rescue are dead! This has been a disaster...
+
+### HH1176
+Asheviere’s soldiers spoke of a royal ship coming to take the imprisoned mages away. If we take too long to finish our work here, that ship will surely arrive with reinforcements and defeat us.
+
+### HH1177
+Hail, Alduin! We’re here on schedule with a fresh rotation of guards for the garrison. It looks like you need them!
+
+### HH1178
+Oh no! Asheviere’s soldiers have been reinforced! We cannot flee while their ship controls the waters, and we cannot afford the time to stop and fight...
+
+### HH1179
+scenario name^Muff Malal’s Peninsula
+
+### HH1180
+What’s going on here? Stop attacking that helpless man!
+
+### HH1181
+I warned you not to interrupt! I’m BUSY! And for the record, HE attacked ME, while I was peacefully minding my own business killing innocent townsfolk.
+
+### HH1182
+For at the end of days, the texts prophesy a great destruction, yea, the sun itself shall rain down from the heavens as sulfur and fire!
+
+### HH1183
+And lo! The unclean dead shall be smitten down, and lo! There shall be peace eternal for all men. So readeth the texts.
+
+### HH1184
+Yet until then, it falls to those such as me to do the smiting!
+
+### HH1185
+Such an annoyance. Just stay out of my way until I’ve dealt with these newcomers, will you? I’ll have plenty of time to finish you off later!
+
+### HH1186
+We must make haste if we wish to save that warrior, Konrad! I sense magical power in him, but one man alone will not prevail against the hordes of undead that roam this peninsula.
+
+### HH1187
+20 against 1 is pretty long odds, Konrad. If we’re goin’ to help that warrior before he’s overwhelmed, we’d better hurry things up.
+
+### HH1188
+We must ride swiftly if we wish to save that warrior, Konrad! He looks to be a skilled fighter, but one man alone will not prevail against the hordes of undead that roam this peninsula.
+
+### HH1189
+We should hurry if we’re hoping to save that warrior, Konrad! I sense magical power in him, but one man alone will not prevail against the hordes of undead that roam this peninsula.
+
+### HH1190
+20-’gainst-1 fer that warrior, now them’s long odds e’en if he were a dwarf! Tha’ long-staff sixpenny sorcerer’ll be having a change o’ heart — literally! — once we’re through with ’im!
+
+### HH1191
+Oh, oh my. That magical warrior looks rather, err, powerful, doesn’t he? But that’s also a lot, really quite many undead surrounding him. We’d better hurry if we want to save him.
+
+### HH1192
+Dat holy man be lookin’ mighty strong, but Dosh is thinking there’s too many o’ dem undead e’en for him. We’d better be helpin’ him out, Konrad.
+
+### HH1193
+We’d better move quickly and help fight! That warrior looks powerful, but the necromancer has the advantage of numbers.
+
+### HH1194
+Get ready for battle, everyone!
+
+### HH1195
+Defeat Muff Malal
+
+### HH1196
+Moremirmu will join you if you move any unit adjacent to him.
+
+### HH1197
+I read about this place in Delfador’s books. The peninsula of pearls was once home to several small towns, thriving off of the pearl trade. Farmers, fishers... Muff Malal must have killed them all, while the queen’s armies did nothing to help.
+
+### HH1198
+More of her politicking, I fear. By allowing necromancy to flourish in the kingdom’s western regions, Asheviere forces us to devote time and resources to protecting the townsfolk — time we can no longer spend fighting her directly.
+
+### HH1199
+At Alduin I’ve seen students expelled just for speaking the word “necromancy”. And here Asheviere won’t even act when an entire town is destroyed. She’ll work with anyone she finds useful.
+
+### HH1200
+Hmmph. At Alduin we’ve expelled students just for speaking the word “necromancy”. And here Asheviere won’t even act when an entire town is destroyed. She’ll work with anyone she finds useful.
+
+### HH1201
+Aye, tha’ human-queen ’o yers is a filthy, white-livered, chicken-hearted skinflint o’ a poltroon, she is! Dinnae you worry son, when we git our hands on her ah’ll tear her queenly flesh t’ shreds!
+
+### HH1202
+She’s a real piece of work, isn’t she? I’ll bet she let this happen on purpose, to keep all us rebels busy while she be livin’ luxury up in Weldyn. If’n not for Baldras and Relana, one o’ these dead folk could’ve been me...
+
+### HH1203
+I’ve visited this place before, to buy supplies from the fishermen... It’s rather terrible to see what’s become of it now.
+
+### HH1204
+Lo and behold! I stood in need of aid, and so aid has come! What brings you to Muff Malal’s peninsula, pilgrims?
+
+### HH1205
+I am Konrad, heir to the throne of Wesnoth, and seeking to reclaim my seat from the evil queen Asheviere! Who are you?
+
+### HH1206
+Brother Moremirmu, wandering warrior, at your service. Rejoice, for it seems the strands of fate have brought us here together, that we may unite in arms towards the vanquishing of evil!
+
+### HH1207
+Aid me in my quest against this foul necromancer, and I shall ever-more be your loyal companion in the eternal war against the darkness!
+
+### HH1208
+The Light rebukes you, foul creature of the night! In a blaze of brilliance shall you be purged!
+
+### HH1209
+Curse you all! The queen promised I would be left in peace here...
+
+### HH1210
+Ugh, forget this! I’m not wasting any more time here with you — time for my dashing escape!
+
+### HH1211
+Gah, where did all these piranhas come from? There’s too much rotting meat in the water!
+
+### HH1212
+(Gurgle gurgle gurgle...)
+
+### HH1213
+The necromancer is defeated, and the countryside is safe once more! Good work, everybody.
+
+### HH1214
+The Light shall always find the Light, and so have I found you! Let us quest on together in opposition to the dark queen!
+
+### HH1215
+The necromancer is defeated, and the countryside is safe once more! I am sorry that Moremirmu has perished, but at least he did not die in vain. Now we must continue onwards!
+
+### HH1216
+scenario name^Isle of the Damned
+
+### HH1217
+Undead
+
+### HH1218
+Hello? Is anybody here?
+
+### HH1219
+I’m nearly blind in this fog, but I think I see a hovel off in the distance.
+
+### HH1220
+Freeze! Drop the sword, or we won’t hesitate to run ye through.
+
+### HH1221
+(This keeps getting worse...)
+
+### HH1222
+How many of ye are there? How did she find out about us! Speak, vermin!
+
+### HH1223
+This is the worst timing... an’ us fighting without Harper too...
+
+### HH1224
+I dunno, Delurin. They’re a mean lot, but they don’t much look like Asheviere’s. It’s been a long time since we ’ad to put down any of her goons.
+
+### HH1225
+Peace, friends! I mean you no harm, and I’m no servant of Asheviere’s! My name is Konrad. I’m a prince, nephew of Garard, son of Arand and rightful heir to Wesnoth!
+
+### HH1226
+Konrad? I’ve heard of Prince Konrad... You might be he, or you mightn’t.
+
+### HH1227
+You say you’re a friend, an’ that’s worth something at least.
+
+### HH1228
+I’ll give you a chance to prove yerself, boy. We’ve been havin’ trouble with some bestial undead on the isle. Our leader is missing, and without ’er we’re struggling to fight back.
+
+### HH1229
+But the real Konrad’d be a great general; he’d have no trouble beating down the dead. Lead us against the corpses, prince, and we’ll see just how genuine you are. I’ll be watching.
+
+### HH1230
+Konrad can now recruit Thugs and Footpads!
+
+### HH1231
+Death of Delurin
+
+### HH1232
+Undead in th’ heart o’ town! I’m glad Baldras didn’t live to see this...
+
+### HH1233
+This crypt was once grand, but now all has gone to rot. There’s nothing of value here.
+
+### HH1234
+This crypt is shallow and dry, and there’s 20 gold inside!
+
+### HH1235
+This crypt is deep, and a foul stench wafts up from below. There’s something near the entrance.
+
+### HH1236
+Gah, undead!
+
+### HH1237
+Watch out around those crypts, Konrad. This whole undead problem only started after our leader went down into one of them looking for treasure.
+
+### HH1238
+She’s still down in there, somewhere. But we can’t do much to help now, not till we deal with them that’s up here an’ fightings us.
+
+### HH1239
+Not bad, prince. Maybe you is who you says you is after all. But there’s still more of ’em out there to fight.
+
+### HH1240
+That’s the last of ’em! The Three Sisters is safe. You done well, kid — I’m sorry we threatened you.
+
+### HH1241
+Your threats would have been your end, had you tried to carry them out. But I understand: you’ve been out here so long that you’ve forgotten what a friendly face looks like.
+
+### HH1242
+Ain’t that the truth. Been nigh on 20 years since we fled our homes, since that stinker Asheviere warned us to swear fealty or die. We ain’t no friends of hers, and we’d be honored to join you on the rest of yer journey.
+
+### HH1243
+Some leader you are. I’m glad Baldras didn’t live to see this...
+
+### HH1244
+Hurry it up, “Prince Konrad”! There’s friends of mine in trouble, and we can’t do naught about it until these undead are finished!
+
+### HH1245
+This is taking too long. ’s what I get for trusting a “prince”; we should’ve dealt with these dead by ourselves from the beginning.
+
+### HH1246
+Beasts
+
+### HH1247
+Midnight Queen
+
+### HH1248
+Here we are: the entrance to the island catacombs. The source of the undead must be down here somewhere... and the outlaw leaders, if they’re still alive.
+
+### HH1249
+If Delurin’s guess is correct, this place goes on for miles. We may have to split up if we want to search the whole thing in decent time.
+
+### HH1250
+Find and destroy the source of the undead
+
+### HH1251
+I wonder who built this place, and for what purpose? The handiwork doesn’t look dwarvish, but it’s far too old to have been tunneled by men. Their— err, our kind has barely been on the Great Continent for 500 years!
+
+### HH1252
+Aye, ain’t no dwarf-tunnels, that’s for sure. Jus’ look at them ugly, lumpy walls! Whoever made this place weren’t no troll, neither.
+
+### HH1253
+I have heard stories of this place; the isle of Lilanas. Elves once lived here. But that was long ago, before even my time.
+
+### HH1254
+I detect powerful magic down in these tunnels, Konrad, very old magic. But I can’t speak as to its origin.
+
+### HH1255
+There is a dark presence here, Konrad, foul; something that has rejected the Light and hides deep within this place. Beyond that I cannot say.
+
+### HH1256
+Well, err — the architecture is... ah, old. Mermish? Elvish, perhaps? But these caves are certainly natural. Someone found the caves and took up, err, residence?
+
+### HH1257
+Dis not a troll hole, Konrad. But not a dwarf hole neither. An’ Dosh dunno who else be livin’ in caves.
+
+### HH1258
+I smell clean fresh air, and spray laced with salt! Nearby lies the ocean; we will find no undead this way.
+
+### HH1259
+A nest of giant spiders! I’ve heard terrible stories about the awful danger of these creatures. There’s certainly no undead anywhere inside their lair; perhaps if we keep our distance they will leave us alone.

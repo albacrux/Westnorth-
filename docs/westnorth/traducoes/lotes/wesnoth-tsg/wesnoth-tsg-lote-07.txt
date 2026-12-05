@@ -1,0 +1,288 @@
+### TS584
+You’ve gone mad! Whatever you once were, you are nothing but evil now! Once Minister Hylas and I defeat you, these lands will finally be safe.
+
+### TS585
+Look out, a troll! Stay back everyone, it might leave us alone if we keep our distance.
+
+### TS586
+Who you? You dead one? I smash dead ones!
+
+### TS587
+Mmm... no, dead ones do not speak. You humans. Humanses long time no see.
+
+### TS588
+Humanses... I remember humanses. Humans go squish, fun to smash! What you doing in caves?
+
+### TS589
+Err, no need for any squishing, we don’t mean to trespass on your territory. We’re hunting the undead and have no quarrel with you.
+
+### TS590
+Deads! Nasty deads take our home, make us hide! I hates them! They too stupid to find us here, but we no leave here either.
+
+### TS591
+It seems that we have a common enemy, then. Would you like to join forces to defeat the undead? My soldiers aren’t well-suited to fighting in caves.
+
+### TS592
+Join? Join with humanses? Hmm. Okay. Humans friends. No squish friends.
+
+### TS593
+We help you beat deads, but after they gone we take back our home and you leave. Okay?
+
+### TS594
+It’s a deal.
+
+### TS595
+Trolls are large, stone-skinned
+creatures, at home in caves and 
+other rocky places. Their impact 
+damage is effective against 
+skeletons, and their regeneration
+makes them difficult to kill.
+
+You won’t be able to recruit more
+trolls if these ones die, so take
+good care of them!
+
+### TS596
+Pathetic. Ethiliel I would respect, but you? Humans are not worth my time to slay. Pursue me if you dare.
+
+### TS597
+Ethiliel spoke so highly of you, but you truly have gone mad. Would that we had listened to Urza Afalas from the beginning!
+
+### TS598
+I do not fear oblivion. There can be no horrors worse than that to which I have already been subjected. Even if taking vengeance on your race requires me to destroy myself, it will be worth the sacrifice!
+
+### TS599
+For if I was wise before, I have now become omniscient! The race of man shall be stricken off the face of the green world. Your corpses will serve me! Your bones will dance for my pleasure! I’ll make humanity into the mindless slaves that you all deserve to be!
+
+### TS600
+Ah ha, ha ha ha ha. I am no stranger to pain, Deoran of the humans.
+
+### TS601
+You think yourself wise, to have followed me down into these dark depths? You have only sown the seeds of your own destruction!
+
+### TS602
+What the— it’s a cave-in!
+
+### TS603
+Accursed humans, you fools will never leave this place. While you frittered away your final days, Ethiliel has already begun to avenge me.
+
+### TS604
+I felt her emotions, felt her intentions, <b><i>fed</i></b> her intentions... You and I may both perish today, but my revenge has already begun...
+
+### TS605
+Accursed humans, you fools will never leave this place. Even if taking vengeance on your race requires me to destroy myself, it will be well worth the sacrifice!
+
+### TS606
+Aethenwood
+
+### TS607
+Town Cellars
+
+### TS608
+C’mon, keep movin’, everyone get underground. We don’ have much time left ’til—
+
+### TS609
+Could you go any slower? Come on, everyone get underground. We don’t have much time left until—
+
+### TS610
+This is your last warning, humans. Return to us our sage or I shall be forced to resume our attack!
+
+### TS611
+Ethiliel! What’s going on here? What have you done?!
+
+### TS612
+Deoran — good, you’re here. And even better, I see you no longer shelter that snake Afalas! Does this mean you humans have reconsidered your decisions, and have finally freed Mebrin from his bonds?
+
+### TS613
+Mebrin is dead, Ethiliel. Afalas was right. I saw the lich Mal M’Brin with my own two eyes, heard his ravings with my own two ears! I watched him raise the dead up out of the ground!
+
+### TS614
+Then where is his corpse, mayfly? Where is the evidence for the horrible things of which you accuse? I have known Mebrin my whole life — you, scarcely four months. Who shall I believe?
+
+### TS615
+No, I felt Mebrin’s elfin presence. I felt him reaching out to me, I felt him in pain! No elf would fall to undeath, much less our wisest teacher.
+
+### TS616
+I don’t know why you won’t just admit what you’ve truly done with him — you fool humans’ stubbornness will be all of your undoing! Until you return Mebrin to us I have no choice but to cut you down!
+
+### TS617
+Ethiliel, listen to yourself! ...there’s no reasoning with her, is there?
+
+### TS618
+Whether this rage is Ethiliel herself, Mebrin’s dark influence, or a mix of both, it’s clear that words alone are not going to change her mind.
+
+### TS619
+Guess it’s time to take her down, then? Not my favorite plan, but what’s one little elf after an entire undead lich?
+
+### TS620
+Time to take her down by force? Shame to break a pretty face, but nothin’ can be as bad as fightin’ that lich.
+
+### TS621
+Then it seems our only option is the violent one. This is not my preferred course of action, but I will do what I must.
+
+### TS622
+No, absolutely not. I’ve spent enough time with Ethiliel to understand her and her culture. If we kill an elf of this importance in offensive action, never again in our lifetimes will there be peace between Wesnoth and the Aethenwood. And she’s not evil, she just... really believes she’s doing the right thing.
+
+### TS623
+Instead we make for Westin. We will rendezvous with the town defenders and hold the walls — the self-righteous fury that drives Ethiliel can only burn for so long. Once the dust settles, the elves may finally be willing to talk.
+
+### TS624
+Reach Westin before it falls,
+then survive until turns run out
+
+### TS625
+The town cellars are breached
+
+### TS626
+To ‘reach Westin’, move any unit adjacent to an ally
+
+### TS627
+I heard Afalas’s words. I watched Deoran’s choice. I know Westin and the Urza brothers have conspired to kidnap our sage, but it is not too late! Give new orders to Deoran, to return Mebrin to his home!
+
+### TS628
+Lay off it, woman! I already told you we don’t have the slightest clue what you’re talking about!
+
+### TS629
+We cannot give what we do not have, elf. Whatever has driven you to such desperation, I urge you to reconsider.
+
+### TS630
+No, I felt Mebrin reaching out to me. I felt him in pain! He needed me to do this! I have known Mebrin my whole life — you, scarcely a day now. Who shall I believe?
+
+### TS631
+I don’t know why you won’t just admit what you’ve truly done with him — you fool humans’ stubbornness will be all of your undoing! Until Deoran returns Mebrin to us I have no choice but to cut you down!
+
+### TS632
+It seems our young Deoran has caused quite some trouble — now if only he and his soldiers were here to help solve it. We shall have to fight as best we can alone.
+
+### TS633
+Figures this’d all be the rookie’s fault. I knew I should’ve gone with to keep him out of trouble... Guess it’s up to us to keep the town safe.
+
+### TS634
+Aye... I’ve got most o’ the civilians safe underground in th’ cellars, with our trapdoor shut an’ barred. If we’re lucky, we can clean up this mess without any more gettin’ hurt.
+
+### TS635
+Yeah... I’ve got most of the civilians safely underground in the cellars, with the trapdoor shut and barred. If we’re lucky, we can clean up this mess without any more getting hurt.
+
+### TS636
+And so we are caught between a rock and a hard place. We cannot flee, or the elves would cut us down. We cannot attack, or we risk provoking an all-out war. Our only choice is to hold the town, and hope the elves see sense.
+
+### TS637
+Caught between a rock and a hard place. We can’t flee, or the elves would cut us down. Can’t attack, or we provoke an all-out war. Guess our only option is to hold the town and hope the elves see sense.
+
+### TS638
+For Weldyn! For Westin! For our home!!
+
+### TS639
+The elves are trying to break into the cellars! Remember our objectives — if they get among the refugees, all will be lost.
+
+### TS640
+Look out, more elves at the perimeter! No, wait... it’s Sir Deoran. He’s alive!
+
+### TS641
+Take care! More elves approach our ramparts. No, wait... ’tis Commander Deoran. He comes to our aid!
+
+### TS642
+Hail, friends! I am relieved to see the town walls still standing, but I am sorry to confess that this whole problem with the elves is rather my doing. The full story is too long to speak of now.
+
+### TS643
+The elves demand that we produce someone called “Mebrin” — I take it you know who that is? In his absence, we have instead focused our efforts on protecting the townsfolk.
+
+### TS644
+Figures this’d all be the rookie’s fault. While you’ve been running around causing problems, we’ve been trying to actually keep the town safe.
+
+### TS645
+Deoran, you have the most experience dealing with these elves, and a more complete understanding of the situation than do I. If you wish to command the defense, our soldiers are at your service.
+
+### TS646
+Deoran, sounds like you’ve got the most experience dealin’ with these elves, an’ a better idea o’ what’s really goin’ on. If you want to take charge, my boys’re yours to command.
+
+### TS647
+Assume command of Westin’s defense
+
+### TS648
+I shall assume command. Now hold fast, men of the South Guard! No matter how daunting the armies that oppose us, we must weather this shadow and defend our homes!
+
+### TS649
+Leave Westin’s defenders under AI control
+
+### TS650
+Command of Westin remains yours. Hold fast, men of the South Guard! No matter how daunting the armies that oppose us, we must weather this shadow and defend our homes!
+
+### TS651
+You mayflies should never have interfered in our affairs. Now all your kind shall pay the price.
+
+### TS652
+I curse our isolation, so far removed from the great cities of the north. The capital garrison alone would make Westin’s walls impenetrable, if only they could have been contacted in time!
+
+### TS653
+Our isolation is truly lamentable, so far removed from the great cities of the north. The capital garrison alone would make our walls impenetrable, if only they could have been contacted in time.
+
+### TS654
+I curse our isolation, so far from the great cities o’ the north. The capital garrison alone would make our walls unbreakable, if only they could’ve been reached in time!
+
+### TS655
+That’s assuming Weldyn would even bother to help out a podunk like this. Capital of the southern province, sure, but that’s not saying much. Without Prince Arand’s ambitions for this place, I doubt anybody — you and me included — would much care what happened here.
+
+### TS656
+Even then, Westin is small and remote, and thus easy for others to overlook. Prince Arand’s ambitions for this place are the better part of the reason we have any significance at all — as well as the reason you were deployed here, Deoran.
+
+### TS657
+O’ course, if th’ prince had actually come here himself instead o’ spendin’ all ’is time up in Weldyn with the king, we might’ve not gotten in such trouble in th’ first place...
+
+### TS658
+Of course, if the prince had actually come here himself instead of spending all his time up at Weldyn with the king, we might’ve not gotten in such trouble in the first place...
+
+### TS659
+They’ve come around behind us! Stand fast, soldiers of the South Guard!
+
+### TS660
+My kin will avenge me! For every one of us you strike down... more will come...
+
+### TS661
+Every elf who dies only serves to further enrage the rest, drawing more warriors out of the Aethenwood!
+
+### TS662
+$unit.cost gold refunded
+
+### TS663
+Mebrin, I’m sorry... I tried...
+
+### TS664
+Ethiliel is dead! Even if we win by force of arms today, there will never again be peace between Wesnoth and the Aethenwood... We’ve started a war...
+
+### TS665
+Ethiliel! What in Irdya is going on here?
+
+### TS666
+These snakes have captured Mebrin, and committed who knows what horrible atrocities against him! Galdrad, we must take him back!
+
+### TS667
+Kidnapped Mebrin? I have heard otherwise. Ethiliel, this is Urza Afalas of the humans.
+
+### TS668
+We’ve met. This absolute scum, pig of a mudling—
+
+### TS669
+Argh!
+
+### TS670
+Enough, Ethiliel! I can corroborate the humans’ story. Some days ago, this outlaw came to me with unlikely words.
+
+### TS671
+...yeah, I did. I heard them rangers in the forest southways, knew they’d be wantin’ my head. I could’a ran and hid, but I wanted to make things right. I went and found Mebrin’s bones, and brought them to the Aethenwood.
+
+### TS672
+You may think us men to all be criminals and outlaws, but we’re still living beings, and we still know justice an’ truth. My brothers an’ I did wrong. It’s my responsibility to make things right.
+
+### TS673
+Afalas’ words could have seen him imprisoned, or worse, but at the height of my anger he produced the skull of a lich. The druids confirmed it — the skull was Mebrin’s.
+
+### TS674
+The Mebrin I know is so gentle. So wise! It cannot be... can it?
+
+### TS675
+I did not want to believe the humans’ words. I could not bear to believe... But if Mebrin really did turn to undeath, then I have been the cause of so much meaningless bloodshed.
+
+### TS676
+It’s true, isn’t it...

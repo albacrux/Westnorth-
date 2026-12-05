@@ -1,0 +1,395 @@
+### HH2803
+By strange and mysterious fortune, the Elf Lady Parandra had come across a human child. She knew not where he had come from, only that the orcs would have eaten him if it weren’t for her intervention.
+
+### HH2804
+The elves felt that great fortune smiled upon this nameless child. Perhaps that is why this most truthful of peoples agreed to my plan.
+
+### HH2805
+After burying the little prince, we agreed never to speak of him again. Instead, this orphan child we would call Konrad, and he would be brought up to be king.
+
+### HH2806
+I would say that I had slain the guards before they had carried out their evil deed, instead of after. No one would ever have to know. And no one did know for certain, until now.
+
+### HH2807
+I had thought that we could one day make you king, Konrad. But now I see that fate has made a different choice. That despite all of Asheviere’s evil, this Li’sar is fit for the throne.
+
+### HH2808
+Parandra was right. Li’sar... Li’sar is the rightful queen. From a long line of kings, stretching all the way back to the seafarers of old from the west.
+
+### HH2809
+Li’sar... Li’sar is the rightful queen. From a long line of kings, stretching all the way back to the seafarers of old from the west.
+
+### HH2810
+Li’sar... The rightful queen...
+
+### HH2811
+Delfador, I am honored. And Konrad... I’m just as surprised by this revelation as are you. In truth, you’d nearly had me convinced we were of one blood. I can’t call you my cousin any more, now.
+
+### HH2812
+Then call me a friend. I was ready to be king. But in our time together I have come to agree with Delfador — you will make a good queen.
+
+### HH2813
+It is decided.
+
+### HH2814
+Now, let us not tarry here any longer! The dawn breaks! The time has come for the heir to the throne to claim it!
+
+### HH2815
+Impassable Fence
+
+### HH2816
+Spiderweb
+
+### HH2817
+Point of Interest
+
+### HH2818
+According to legend, the mystical bloodaxes were forged at the dawn of time in the great stone-fires of Dhur Darihm, when all Irdya was still drowned in flame and soot. It is with them that the first dwarves made war against the troll-mother, laying low her people and forevermore claiming dominion in the underearth.
+
+### HH2819
+While the truth of this legend is a matter of debate, battlefield reports leave no doubt that such weapons exist, and that they confer great resilience upon their wielder. The dwarves’ few remaining bloodaxes are jealously guarded, passed down from father to son and reclaimed from the fallen even at great cost.
+
+### HH2820
+bloodaxe
+
+### HH2821
+march
+
+### HH2822
+This unit has improved movement on forest, cave, hill, mountain, frozen, and water terrain.
+
+### HH2823
+Elvish Civilian
+
+### HH2824
+Although elves are not warlike by nature, their natural grace ensures that even untrained they have talent for swords and bows. However, if you are hurling civilians at your foes, you’re clearly out of superior forces.
+
+### HH2825
+sword
+
+### HH2826
+bow
+
+### HH2827
+male^Elvish Civilian
+
+### HH2828
+female^Elvish Civilian
+
+### HH2829
+female^Dark Queen
+
+### HH2830
+The evil Queen Asheviere has terrorized Wesnoth for many years. Her knowledge of magic makes her a worthy foe in combat, although her power is mostly derived from those she commands.
+
+### HH2831
+scepter
+
+### HH2832
+stiletto
+
+### HH2833
+raging blizzard
+
+### HH2834
+defeated
+
+### HH2835
+Elder Mage
+
+### HH2836
+After years of careful study and hard-won experience, the knowledge and wisdom of an Elder Mage have grown beyond compare. Though the ravages of time have seen their power a little diminished, an Elder Mage nevertheless retains a dominating presence on the battlefield, calling devastating blasts of lightning down upon their foes.
+
+### HH2837
+levitate
+
+### HH2838
+This unit ignores most movement costs, bypasses Zone of Control, and always has at least 50% defense.
+
+### HH2839
+summoner
+
+### HH2840
+This unit is a skilled summoner. Adjacent allied elementals deal +100% damage and gain +100% experience.
+
+### HH2841
+Recruited elementals dissipate at the end of each scenario.
+
+### HH2842
+staff
+
+### HH2843
+lightning
+
+### HH2844
+chain
+
+### HH2845
+This attack can be used multiple times on offense, but consecutive uses strike one fewer time.
+
+### HH2846
+Injured Lieutenant
+
+### HH2847
+smoke
+
+### HH2848
+Hit or miss, this attack creates a cloud of cloying, caustic smoke on the targeted hex. Any unit inside suffers halved chance-to-hit and can no longer enforce a zone of control. The cloud lasts until the start of this unit’s next turn.
+
+### HH2849
+<i>Magical</i> attacks are unaffected by smoke.
+
+### HH2850
+This unit’s attacks create clouds of caustic smoke, halving chance-to-hit and nullifying zone of control for any unit caught inside.
+
+### HH2851
+Alchemist
+
+### HH2852
+In contrast with more overtly magical fields of scholarship, practitioners of alchemy are concerned with the study of physical matter — especially herbs, minerals, and the four humors.
+
+### HH2853
+The ultimate aim of such practice is, of course, the transmutation of lead into gold. Though several have claimed to have achieved this milestone in the past, no conclusive evidence has ever been presented, and the practice as a whole is often derided as the pastime of frauds — at least in the eye of the more traditional orders of magery.
+
+### HH2854
+transmutation
+
+### HH2855
+This unit generates 5 gold each turn.
+
+### HH2856
+flashpowder
+
+### HH2857
+blowgun
+
+### HH2858
+Fighter
+
+### HH2859
+Young and brash, Fighters attack with a sword, and are vulnerable to more seasoned enemies. At this early age, their greatest value is their potential.
+
+### HH2860
+with axe
+
+### HH2861
+with sceptre
+
+### HH2862
+with axe and sceptre
+
+### HH2863
+Sleeping Fighter
+
+### HH2864
+Unarmed Fighter
+
+### HH2865
+Captain
+
+### HH2866
+In the elven school of thought, Captains should be trained in navigating small skirmishes rather than large-scale battles, and are often observed to lead through camaraderie rather than coercion. These commanders typically lead small units that remain together for extended periods of time, allowing them to personally mentor and befriend their troops. Honing their mind and body alike, the most capable of these elf-trained leaders complement their improved swordsmanship with an uncanny accuracy at archery.
+
+### HH2867
+Prince
+
+### HH2868
+The most talented captains undergo extensive training in various military styles, including those of the elves and orcs. Well seasoned in the art of war, they are unorthodox but brilliant strategists who can direct even the freshest recruits to strike strategically against imposing odds and emerge victorious. Outfitted in finely-made weapons and armor, these leaders are a force to be reckoned with in both warfare and single combat.
+
+### HH2869
+Warrior Prince
+
+### HH2870
+Princes bear one of the most esteemed titles in human society. Trained rigorously in the combat arts even in times of peace, a prince in times of war makes for an awe-inspiring sight on the battlefield. These royal commanders have survived many trials by fire, proving both their tactical wit and their considerable mettle at personal combat.
+
+### HH2871
+female^Princess
+
+### HH2872
+A noble by birth, the Princess has learnt swordplay with the greatest generals and battle tactics with the greatest sages, making her both a great combatant and a leader. The units of lower level around the Princess will fight better due to her presence.
+
+### HH2873
+female^Bound Princess
+
+### HH2874
+Asheviere’s fearless princess now marches in chains, a prisoner of Konrad and his rebels.
+
+### HH2875
+female^Warrior Princess
+
+### HH2876
+A noble by birth, the Princess has learnt swordplay with the greatest generals and battle tactics with the greatest sages, making her both a great combatant and a leader. Now battle-hardened and strong of will, she can aid those around her in the art of combat.
+
+### HH2877
+Shackled Mage
+
+### HH2878
+These mages have heavy manacles on their wrists and ankles, slowing their movement and restricting their magic.
+
+### HH2879
+kick
+
+### HH2880
+female^Shackled Mage
+
+### HH2881
+Warrior of Light
+
+### HH2882
+After years of experience, the most devout of warriors develop vast spiritual powers. By strict devotion to the path of the light, they can call upon its aid to chase away the shadows of the night.
+
+### HH2883
+No matter how foul the pit from whence darkness crawls, there too will you find these champions of light working tirelessly to cleanse evil from the troubled world in which they live.
+
+### HH2884
+lightbeam
+
+### HH2885
+White Warrior
+
+### HH2886
+Not every white mage is content to merely wander the world, ministering to sickness and injury. Magi of a more martial bent are often driven to seek out villainy wherever it lies, delving into dark places and cleansing them of evil.
+
+### HH2887
+Armed with a blessed sword and channeling their light towards the mending of their own wounds, such a warrior proves a potent ally against all things unnatural.
+
+### HH2888
+Caravan
+
+### HH2889
+Caravans are used to carry gold or supplies across long distances. Because of the immense weight of the cargo this caravan carries, it is not nimble, but the driver can still try to drive off attackers with his whip.
+
+### HH2890
+whip
+
+### HH2891
+Granite Golem
+
+### HH2892
+Towering over the battlefield, these enormous earthen constructs represent the pinnacle of elemental magic. Though painfully clumsy and impossible to transport across long distances, their vast bulk renders them nigh-immune to most forms of damage.
+
+### HH2893
+fist
+
+### HH2894
+Quintain
+
+### HH2895
+Quintains are used to practice swordplay and jousting on.
+
+### HH2896
+Wagon
+
+### HH2897
+Caravans are used to carry gold or supplies across long distances. This one is laden only lightly with hay, instead concealing Konrad and his soldiers.
+
+### HH2898
+Cave Wall
+
+### HH2899
+A crudely hewn cave wall, weakened by recent cave-ins. Experience gathered from mining is of little use on the battlefield.
+
+### HH2900
+Gryphlet
+
+### HH2901
+Juvenile gryphon are covered with white and gray feathers, softer and more luxurious than those of their adult relatives. By the time they learn to fly, most have already grown larger than a wolf, and are more than capable of defending their nests from intruders.
+
+### HH2902
+Sleeping Gryphon
+
+### HH2903
+Shhhh! The gryphon is sleeping! You’d better not wake it up!
+
+### HH2904
+Barrow Wight
+
+### HH2905
+Perpetually haunted by the fading memory of its former life, a Barrow Wight wanders aimlessly in a delirium of darkness and despair. Their chill essence is shrouded behind cloak and bone, shielding them from most magic.
+
+### HH2906
+shroud
+
+### HH2907
+While defending, this unit has 50% fire and arcane resistance.
+
+### HH2908
+female^Vampire Lady
+
+### HH2909
+blood kiss
+
+### HH2910
+It is spring; the next scenario will have normal days and nights.
+
+### HH2911
+It is summer; the next scenario will have unusually long days.
+
+### HH2912
+It is autumn; the next scenario will have normal days and nights.
+
+### HH2913
+It is winter; the next scenario will have unusually short days.
+
+### HH2914
+This port has many small boats for us to use! I won’t be able to travel through deep water, but I can certainly reach the coastal islands and reef.
+
+### HH2915
+Spring
+
+### HH2916
+Summer
+
+### HH2917
+Autumn
+
+### HH2918
+Winter
+
+### HH2919
+I hope Delfador is well. We could have used his help in this battle, but I know what he’s doing is important.
+
+### HH2920
+The attack on the Aethenwood was bad enough. Elensefar must surely be even more fierce...
+
+### HH2921
+I hope our rewards from this battle are worth the time we’re spending to fight it. We may have plenty of time to roam the Great Continent right now, but we won’t always. We should make every battle count.
+
+### HH2922
+My hand tingles with power... Burn in the name of the kings of Wesnoth!
+
+### HH2923
+I am glad to see that you have been taking good care of my familiar, Konrad. Blackwing and I have been through many trials together.
+
+### HH2924
+Thank you for entrusting me with him! He has become a valuable member of our team.
+
+### HH2925
+Seimus, I am glad that you still stand with us. I fear you would have gone down a dark path had Konrad and I not come to Alduin that day.
+
+### HH2926
+Oh yes, don’t remind me. I’m trying not to think too much about all that.
+
+### HH2927
+Fool girl! You shall meet the same fate as did your brother!
+
+### HH2928
+Lord Kalenz, I am grateful for your help. But when you made your journey to come join me, could you not have brought an elvish army along with you? I know you’re a powerful lord and greatly loved by your people.
+
+### HH2929
+Even only a few elvish warriors could have made a great difference in our quest! Your kin are many, and I know firsthand their great skill at sword and bow.
+
+### HH2930
+Not so many as we once were, Konrad. And one elf alone can quietly travel through human lands far easier than can an army or war-band.
+
+### HH2931
+But should we ever make our way east back to my home in the Lintanir, my subjects will certainly be ready to offer gold and supplies. Especially after Asheviere’s crimes in the Aethenwood. A victory for you is a victory for all elves.
+
+### HH2932
+Kalenz, did you ever know my father? Delfador has told me many things about Prince Arand, and Delfador’s regrets regarding him. I feel I would very much have liked to have met him.
+
+### HH2933
+Your father? No, I did not know your father, nor any of your family. Delfador and I have spoken about your parentage, and there is nothing for me to add.
+
+### HH2934
+It is sad to see what Wesnoth has fallen to, Konrad. Do not make the same mistakes as did my people.

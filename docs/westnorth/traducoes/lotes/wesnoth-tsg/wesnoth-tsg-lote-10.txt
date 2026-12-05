@@ -1,0 +1,138 @@
+### TS810
+I just made a <i><b>ranged attack</b></i>! I had to stand right next to this Quintain <i>(yes, this is different from how most games handle ranged attacks)</i>, but because the dummy has no ranged weapon of its own it was unable to retaliate.
+
+### TS811
+I just made a <i><b>ranged attack</b></i>! I had to stand right next to this $second_unit.language_name <i>(yes, this is different from how most games handle ranged attacks)</i>, but because the $second_unit.language_name has no ranged weapon of its own it was unable to retaliate.
+
+### TS812
+I just made a <i><b>ranged attack</b></i>! I had to stand right next to this $second_unit.language_name <i>(yes, this is different from how most games handle ranged attacks)</i>, but because the $second_unit.language_name has no ranged weapon of his own he was unable to retaliate.
+
+### TS813
+Our bows and spears are nearly useless against these skeletons! They have nothing for our shafts to pierce but air!
+
+### TS814
+To see what damage resistances and vulnerabilities a unit has, right-click it and select “Unit Type Description.”
+
+### TS815
+I perish! Such wasted potential! I’d gained much experience, and was close to becoming something more...
+
+### TS816
+One of your high-experience units has died! Take care to protect your experienced soldiers, so that they can eventually advance to powerful Level 2 veterans.
+
+### TS817
+Argh, I fall! All my hard-won battle experience is lost! I will not be easy to replace, Deoran...
+
+### TS818
+One of your high-level veterans has died! Take care to protect your promoted soldiers, so that you can recall them in future battles.
+
+### TS819
+I missed all $consecutive_misses strikes! I tried my best, but this enemy had a high chance to evade. I might have had better odds attacking a different enemy.
+
+### TS820
+A good commander understands the odds, and knows how to both exploit good luck and mitigate bad luck. After all, both good and bad luck are equally likely!
+
+### TS821
+Managing Luck
+
+### TS822
+Wesnoth is a game about flexible strategy,
+not deterministic calculation.
+Anyone can win when things go as planned.
+Wesnoth’s skill &amp; mastery lie in creating
+a strategy that <i><b>mitigates bad luck</b></i>, while
+simultaneously <i><b>exploits good luck</b></i>. Both
+bad and good luck are inevitable, so be 
+ready to handle both!
+
+Expert players are so skilled at this that
+they can prevail in every campaign on even 
+the highest difficulty, without save-loading!
+
+That said, if you really prefer a more
+deterministic experience, try selecting
+<i><b>“Reduced RNG”</b></i> when starting a new 
+campaign.
+
+### TS823
+I got lucky and hit all $consecutive_hits strikes! Good luck will sometimes happen, but a good commander knows how to win without relying on it. After all, bad luck happens just as often as good luck!
+
+### TS824
+I missed all $consecutive_misses strikes, even though my enemy had a low chance to evade! That’s unlucky, but bad luck happens just as often as good luck — a good commander knows how to plan around both!
+
+### TS825
+I hit all $consecutive_hits strikes, even though my enemy had a high chance to evade! Luck works both ways — sometimes I miss strikes when I was likely to hit, but sometimes I also hit strikes that I was likely to miss — like now!
+
+### TS826
+Allies
+
+### TS827
+Allies can range from basic, immobile guards to full-fledged
+factions with their own income, leaders, and AI. To see how
+much gold and income each side has, press <b><i>Alt+S</i></b>.
+
+In this scenario, your allies include Peasants and Woodsmen. 
+Like Walking Corpses, <b><i>Peasants and Woodsmen are level 0 and
+thus do not exert a Zone of Control</i></b>. Enemies can move
+around them unhindered.
+
+### TS828
+Accelerated Speed
+
+### TS829
+If movement and combat are taking too long,
+you can enable <i><b>Accelerated Speed</b></i> and/or 
+<i><b>Skip AI Moves</b></i> in the Preferences menu.
+
+### TS830
+Building a Powerful Army
+
+### TS831
+Units gain experience with each attack, and much more with each kill.
+<i><b>Most campaigns expect</b></i> you to recall the same veterans across each battle,
+building experience and eventually accumulating <i><b>a roster of powerful level-2
+or level-3 units.</b></i>
+
+If you don’t have many level-2 or level-3 units right now, don’t despair!
+This campaign is not excessively difficult and can still be completed
+with a weak army, though it may require skilled tactics. But in future
+campaigns, <i><b>be sure to protect your veterans and build them into a powerful
+army.</b></i>
+
+### TS832
+Sacrificial Lambs
+
+### TS833
+On the topic of protecting veterans...
+
+### TS834
+In challenging scenarios, it's often
+impossible to protect every unit.
+
+Instead of sending your veterans 
+straight into the meatgrinder, it's
+often best to use them alongside
+fresh recruits or disposable units.
+
+Doing so can help spare your
+veterans from the worst of the 
+enemy's attacks.
+
+### TS835
+Ethiliel led the South Guard through the southern forest. The deep woods became overcast with unnatural shadow as they traveled, shrouded with eerie silence and uncanny stillness. Grey darkness sapped all color from their murky surroundings, with every movement and sound muted in the thick fog. Their small company kept vigilant watch on the dense forest and on each other, wary of the foreboding ambience.
+
+Finally, Ethiliel told them to halt and pitch camp — they had reached the Black River, beyond which no elf or man would willingly pass.
+
+### TS836
+Guided by Urza Afalas, Deoran and his company marched northwards, back across the Black River.
+
+The ominous gloom of the forest seemed to lift behind them as the tired soldiers returned towards the land of men. But even as the dark magic faded into memory, a new threat made itself known in the form of subtle footfalls amongst the trees...
+
+### TS837
+Absent Urza Afalas, Deoran and his company marched northwards, back across the Black River.
+
+The ominous gloom of the forest seemed to lift behind them as the tired soldiers returned towards the land of men. But even as the dark magic faded into memory, a new threat made itself known in the form of subtle footfalls amongst the trees...
+
+### TS838
+Harried by an increasingly worried Ethiliel, Deoran and his company marched quickly northwards out of the great southern forest.
+
+Yet even as they returned towards the land of men, the ominous gloom of the forest followed them. Up above, the bright sun was shrouded with grey fog, overcast with billowing clouds streaking through the sky in streams of darkened ash. Behind, the crepuscular shadow spread outward from the forest, an unnatural extension of the still-undefeated powers that lay within. It gained quickly upon them, the sinister darkness creeping ever-faster toward the men of the South Guard.

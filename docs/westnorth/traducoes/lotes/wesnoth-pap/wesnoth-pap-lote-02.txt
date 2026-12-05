@@ -1,0 +1,380 @@
+### PA142
+But we’re almost upon the fishing village of Stuxton. Mayhaps they’ve had trouble with pirates too. Even if they aren’t willing to join us, I’m sure they’ll let us borrow of their fishing fleet.
+
+### PA143
+What?! Stuxton lies in ruins! Wolves feast on corpses in the streets!
+
+### PA144
+There was clearly a battle here, one which has left several bodies. But most of the village humans are unaccounted for. They are certainly not still living here.
+
+### PA145
+Still here, however, are their boats. Get them, Thea.
+
+### PA146
+I can do that. The two boats still afloat are damaged and taking on water. We may have to split our forces if we want to claim both before they sink.
+
+### PA147
+This will be a quick expedition, but that doesn’t mean we should let down our guard. The forest echoes with the howls of wolves...
+
+### PA148
+Move any unit adjacent to both fishing skiffs
+
+### PA149
+What’s this? There’s a living man inside this wolf’s belly!
+
+### PA150
+Red
+
+### PA151
+By Haldric, I’m free!
+
+### PA152
+I was supposed to be delivering tea to my poor sick grandmother. “<i>My, what big teeth you have</i>”, I told her... and then my “grandmother” leapt out of bed and swallowed me whole!
+
+### PA153
+Tricked by a wolf, hrmph. I suppose I’ve nothing better to do now than to join you. Perhaps someday I’ll write a popular children’s fable about my harrowing experience...
+
+### PA154
+The worst of the wolves are dealt with, but we must still reach the last boats before they sink.
+
+### PA155
+I’ve reached the first skiff! The damage doesn’t look bad. I think I can get it seaworthy again.
+
+### PA156
+Halfway done, everyone. We’ll need both skiffs to carry us all.
+
+### PA157
+I’m repairing the second skiff! There’s more bodies inside. It looks like a family tried to hide here.
+
+### PA158
+Pa used to take me here for festivals, back when. I knew some of these dead... Was there anything we could have done?
+
+### PA159
+Forget it. Come on, everyone. Let’s get away from this dead place.
+
+### PA160
+The boats are taking on too much water. We have to hurry and reach them before they sink!
+
+### PA161
+The last boat is taking on too much water. We have to hurry and reach it before it sinks!
+
+### PA162
+The last boats have sunk! Without boats we can’t keep up with the merfolk. You’ll have to go ahead without us, Diondra...
+
+### PA163
+The last boat has sunk! Without both boats we can’t keep up with the merfolk. You’ll have to go ahead without us, Diondra...
+
+### PA164
+Lee Shore
+
+### PA165
+The villagers boarded their new ships and set sail. The skill of their merfolk escorts more than compensated for the inexperience of the sailors, and the makeshift flotilla made good time around the cape.
+
+### PA166
+They passed several other small hamlets. Like Stuxton, all were empty, and marred by signs of weeks-old battle. Finally, five days after leaving home, the villagers and merfolk sighted signs of activity on the coast.
+
+### PA167
+Havan
+
+### PA168
+Rhaddin
+
+### PA169
+Sssmall boatsss are coming! I sssussspect these are sssurvivors from that last hovel; the onesss who hurt me. I am sssure they are here to caussse problemsss.
+
+### PA170
+The Lady won’t be happy if any of our trainees escape, especially not with the invasion so near.
+
+### PA171
+Call off the dive! Chattel, back to your quarters. Corsairs, get ready to fight!
+
+### PA172
+Here are the missing villagers — in chains! Would this have been our fate if not for your intervention, Diondra?
+
+### PA173
+I think the prisoners are being forced to... dive for pearls? But there aren’t any pearls on this part of the coast.
+
+### PA174
+Perhaps this is not the slaves’ final home. A grim omen. It sounds almost as if they mean to conquer the Bay of Pearls itself.
+
+### PA175
+Is that possible?!
+
+### PA176
+My city nurtures the continent’s largest and wealthiest merfolk population, yet most of us are not warriors. With Wesnoth’s army away at war in the east, I think it unlikely but not impossible for a coordinated group of corsairs to take control.
+
+### PA177
+An invading army. And our neighbors enslaved! We can’t abide this.
+
+### PA178
+Grab your weapons, everyone. Free every prisoner... but take none ourselves.
+
+### PA179
+($cages.length remaining)
+
+### PA180
+Free the imprisoned slaves
+
+### PA181
+Attack and break a cage to free the slave inside.
+
+### PA182
+Hah! You missed me!
+
+### PA183
+Elusive Enemies
+
+### PA184
+Not all units are created equal. As you know, fighters like naga or merfolk have high defense (chance
+to evade) in water, but pay for that strength by having low defense while on land.
+
+Other units, like the Footpad you just attacked, have abnormally high defense <b><i>everywhere</i></b>. That’s a major
+strength, but comes at the cost of poor damage output and vulnerability to most damage types.
+
+To see a unit’s terrain defence and damage resistances/vulnerabilities, <b><i>right-click on it and select 
+“Unit Type Description.”</i></b>
+
+### PA185
+What’s happening? Is that... Thea? Alderman Rael’s daughter?
+
+### PA186
+We come to free you from your bonds, human. These pirates took you from your home. Now take from them their lives.
+
+### PA187
+They burned my whole village! I want revenge!
+
+### PA188
+Thank you! These pirates lock us up whenever they aren’t forcing us to dive...
+
+### PA189
+We’re almost finished. There’s only a few more prisoners left to free.
+
+### PA190
+No!
+
+### PA191
+Urgh...
+
+### PA192
+Hisss...
+
+### PA193
+The outlaw leaders are dead! Time to release the rest of their prisoners.
+
+### PA194
+Well done, everyone! We’ve freed all of the pirates’ prisoners.
+
+### PA195
+With so many new farmers and fishers swelling our ranks, we finally have the numbers we need to field more human fighters.
+
+### PA196
+Additional Manpower
+
+### PA197
+Peasants and Woodsmen no longer cost twice as much to recruit.
+
+### PA198
+What’s this? An unruly mob in place of my orderly divers?
+
+### PA199
+My, my. How unlucky. I had meant to introduce some new trainees I’d acquired... but given the present state of affairs, I suppose I’ll have to dispose of them instead.
+
+### PA200
+No, wait—
+
+### PA201
+Walk the plank!
+
+### PA202
+I can’t swim, please—
+
+### PA203
+Look! That’s the constable!
+
+### PA204
+Elyn! My brother!
+
+### PA205
+Ta ta, dears. This was unfortunate, but really, I had no choice. There’s no room for freeloaders on my ship.
+
+### PA206
+You see, there’s a new power growing in these parts: me. It’s time for Lady Maudie to take back what she’s owed. I’ll see you fish-tailed sweethearts again real soon.
+
+### PA207
+Elyn!! My brother can swim, but not for long in this surf! Diondra, you have to rescue him! Rescue them all!
+
+### PA208
+I am sorry, Thea. His arms and legs were bound... I’ve retrieved only a corpse. The pirates must’ve captured him while he sailed in search of help.
+
+### PA209
+...
+
+### PA210
+Do not let his death be in vain. We must catch this “Maudie” and bring her to justice. Follow the black ship!
+
+### PA211
+Do not delay, Thea. These pirates are planning something. If we cannot finish our battle here, I fear they will be reinforced, and us overwhelmed.
+
+### PA212
+What’s this? An unruly mob harassing my divers?
+
+### PA213
+Now now, we can’t be having that. Luckily for me, you’ve given me enough time to prepare a whole fleet of warships, all filled to the brim with angry outlaws.
+
+### PA214
+The merfolk aren’t prepared to battle such a large fleet! We have to flee before we’re destroyed...
+
+### PA215
+Lady Maudie
+
+### PA216
+The villagers held a sombre shipboard funeral for Constable Elyn, and a burial at sea. The alderman’s son had always been there for them... until suddenly he wasn’t.
+
+### PA217
+Not for the first time, Thea worried about her father; about all those who’d gone to war. She’d heard stories, of course — but experiencing battle and loss herself was something else entirely.
+
+### PA218
+She wondered how her father could so readily return to something so grim. She wondered what drives “Lady Maudie” to inflict it upon others.
+
+### PA219
+Guided by merfolk, the flotilla kept station several dozen miles behind Maudie’s ship; too slow to catch her, but fast enough to stay in sight. Maudie’s destination soon became apparent: the wild, unsettled islands known as the Three Sisters.
+
+### PA220
+Analla
+
+### PA221
+Shipmaster Derryn
+
+### PA222
+This island is covered in villages. Even if we don’t need the gold ourselves, we should still make sure Maudie doesn’t take so many that we become overwhelmed.
+
+### PA223
+To see how much gold and income your enemies have, press <i>Alt+S</i>, or open the Menu and select “Status Table”.
+
+### PA224
+Makeshift Shipyard
+
+### PA225
+Tut-tut, the mermaid followed me all this way? Show some deference, fish. Soon you’ll be calling me your lord.
+
+### PA226
+It’s not just merfolk who followed you here. I’m here to avenge my brother, you soulless murderer!
+
+### PA227
+My, such language. Who in the world are you talking about?
+
+### PA228
+My brother! The mustached javelineer you drowned not two days ago?
+
+### PA229
+I’m sorry, sweetie, you smallfolk all look the same to me. But if you’re so beaten up about his death, I’d be happy to help you join him. Shipmaster, is my fleet ready?
+
+### PA230
+Not yet, milady. As we’ve discussed, repairing derelicts takes quite some time. It might still be weeks—
+
+### PA231
+Yes, yes, I remember now. Just... deal with these peasants, will you? That business with the freed prisoners has given me a terrible headache. I’m really not in the mood to entertain riff-raff.
+
+### PA232
+Defeat Lady Maudie
+
+### PA233
+They’re getting closer. Shipmaster, how long until the fleet is finished?!
+
+### PA234
+Madam, I’ve told you, it might still be weeks—
+
+### PA235
+They’re getting closer. And my shipmaster got himself killed... Do I have to do everything myself?
+
+### PA236
+Fine! Since these ships cannot serve me in any useful capacity, set them ablaze and send them to run down anything in the water!
+
+### PA237
+Know Thy Enemy
+
+### PA238
+A unit’s statistics determine the best strategy for fighting them.
+
+### PA239
+Maudie’s new fireships, for example, can deal massive damage in
+melee combat. But their <i>deteriorate</i> ability drains their health
+every turn, and being ships they cannot chase you onto land.
+
+### PA240
+While many units are general-purpose, others — like the Fireship — 
+have clear strengths and weaknesses. If you haven’t been doing so
+already, consider checking new units’ stats to identify any
+weaknesses they may have.
+
+### PA241
+My name is Thea Nicolin. You killed my brother! Prepare to die!!
+
+### PA242
+Get away from my ship, you low-born churl! You’re all just leeches! The Bay should be <i>mine</i>, not yours!
+
+### PA243
+Get away from my ship, you filthy fish! You’re all just leeches! The Bay should be <i>mine</i>, not yours!
+
+### PA244
+It belongs to me and my blood by right! My noble ancestors fought our way to the top, and we would have stayed there if those idiot kings hadn’t stolen it from us and given it to the merfolk instead.
+
+### PA245
+You’re talking about when the Bay was first awarded to the merfolk? But that was over three hundred years ago!
+
+### PA246
+And my line <i>has not forgotten</i>! It should have been <i>me</i> who inherited the pearls!
+
+### PA247
+Eating caviar instead of hardtack, served by slaves instead of outlaws, living in a villa instead of a smelly, grungy, fish-smelling pirate ship... oh, I’m going to be seasick again...
+
+### PA248
+But you’re just a bunch of fish and smallfolk! It’s my right to rule! How— I mean... well, surely you can’t fault a girl for having ambition?
+
+### PA249
+We’re sinking. Someone, stop the sinking! No. No! I can’t swim!!
+
+### PA250
+(grim) Ta ta.
+
+### PA251
+Epilogue
+
+### PA252
+With Maudie defeated, her surviving supporters scattered, hotly pursued by Diondra and her merfolk. The villagers worked to dismantle and loot the pirate shipyard, then set sail once more for their home, where they were greeted with a resounding cheer.
+
+### PA253
+The neighboring hamlets, briefly pillaged and empty, started to refill with their newly-freed inhabitants. Many had died in the pirate raids, but many more had lived, and what remained of Lady Maudie’s fleet now made for rich plunder. Constable Thea took it upon herself to distribute food and supplies, and soon became the de-facto leader of the Peninsula’s human community.
+
+### PA254
+Untouched by the fighting, the merfolk city at the Bay of Pearls continued to prosper. It would be many decades until the next serious threat.
+
+### PA255
+Finally, many years later, Alderman Rael and his much-diminished warband made a weary return to Rochelm, their tour of duty complete. Thea’s father spoke grimly; of orc and lizard, siege and ambush. But that story — King Garard’s war — is a tale for another hero...
+
+### PA256
+Caged Slave
+
+### PA257
+Fishing Boat
+
+### PA258
+Villagers
+
+### PA259
+Thea
+
+### PA260
+loyal
+
+### PA261
+Zero upkeep
+
+### PA262
+Alderman Rael
+
+### PA263
+Constable Elyn
+
+### PA264
+Diondra

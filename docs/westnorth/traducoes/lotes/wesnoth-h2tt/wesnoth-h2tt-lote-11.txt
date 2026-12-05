@@ -1,0 +1,347 @@
+### HH1260
+A revenant! That thing is a capable fighter, but such a mindless creature could not have cast the spells needed to raise his fellows. There must be a necromancer or lich somewhere else within these caverns.
+
+### HH1261
+Well done, everyone! We’ve beaten one group of undead, but the source behind this dark magic is still at large.
+
+### HH1262
+That’s the last of the spider! A difficult fight, but we’ve gained valuable experience.
+
+### HH1263
+Welcome, strangers, to the boudoir of the midnight queen. It’s been so many years since I’ve had such handsome visitors.
+
+### HH1264
+You will be made to serve... Come admire me. Feel my love.
+
+### HH1265
+She’s... She’s beautiful...
+
+### HH1266
+Knock it off, lady! Don’t any of you listen to her, she’s nothing but an illusion!
+
+### HH1267
+Insolent man-lings! I was immortal queen of this isle since before your kind had learned to walk! You will learn to show proper respect!
+
+### HH1268
+Hey. I’m Harper. Aren’t you a sight for sore eyes.
+
+### HH1269
+You’re the leader of the outlaws? Err, we came to rescue you, and to put an end to the undead threat on the isle. What happened in this place?!
+
+### HH1270
+Well... some weeks ago I led some hunters down here lookin’ fer magic, treasure, anythin’ that could help really make a difference ’gainst that stinker Queen Asheviere. Really thought I’d found somethin’ too.
+
+### HH1271
+’stead all my hard work just got people killed. I awoke that “Midnight Queen”, an’ now I’m the last one of us who came down here what’s left alive...
+
+### HH1272
+But there be no time for talk. C’mon, we gots to finish her off afore she gets her glamour put back on!
+
+### HH1273
+Fools! You mayflies cannot kill me! I am the greatest of the druids of Lilanas; my spirit is the isle’s wind, my bones its earth, my blood its beasts!
+
+### HH1274
+You may destroy me now, but in 500 years I shall return! So long as the isle stands... I shall always return...
+
+### HH1275
+Death to tyrants, now and forevermore!
+
+### HH1276
+... do you think she meant what she said about returning in 500 years?
+
+### HH1277
+Sure, aye, when trolls fly! Ah ain’t never heard such a lot o’ ninnyhammerin’ tripe since th’ last time my pa’ got too deep in ’is drink. We got nothin’ to worry about.
+
+### HH1278
+Whatever powers she had in life or undeath, there’s no magic that can revive the dead. I don’t think we have anything to worry about.
+
+### HH1279
+An accursed curse by an accursed creature, Konrad! Even in death, she still aims to beguile us with her foul lies.
+
+### HH1280
+C’mon, let’s be gettin’ back to the village. And on the way, you boys better be tellin’ me just who exactly you all are.
+
+### HH1281
+We musn’t take too long down here. The air is foul and growing fouler by the minute; if we cannot defeat the leader of the undead, we shall soon be forced to return to the surface.
+
+### HH1282
+I can barely continue to breathe in air so foul, much less fight. I am sorry to flee, but if we stay here any longer we shall surely suffocate.
+
+### HH1283
+Agadla
+
+### HH1284
+Drodrish
+
+### HH1285
+The Daneth
+
+### HH1286
+Elyn's Folly
+
+### HH1287
+Charlock
+
+### HH1288
+Push, you blaggards! We take the isle or it’s back to the gallows for us all!
+
+### HH1289
+Damnations, still no progress! The defenders can’t keep this up forever — prepare another assault.
+
+### HH1290
+Welcome to Elensefar, young master. Delfador has told me a great deal about you over the years! If you truly possess the potential that he claims, now is the time to start living up to it.
+
+### HH1291
+As you can see we’re hard-pressed, for Asheviere’s loyalists besiege the south bridge while orcs push in from the north. Every attack has been repelled, but that lieutenant of theirs is right about one thing — we can’t keep it up forever.
+
+### HH1292
+Sir Kaylan sends his regards, Lord Maddock. Konrad has brought the knights of Blackwater Port to stand with you.
+
+### HH1293
+Got yourself into trouble again, Maddock? Ain’t no cursed soldiers this time, but we’re still here to help.
+
+### HH1294
+Ah’m not afraid! Jus’ give the word an’ I’ll see them chicken-hearted pox wrinklers clear back to Weldyn!
+
+### HH1295
+The dark queen’s shadow spreads, but the Light shall burn her back! We shall stand together against the darkness!
+
+### HH1296
+We’re here to help, Lord Maddock. Elensefar has long been a bastion of freedom against Asheviere’s tyranny. We can’t let it fall!
+
+### HH1297
+Exposing yourself here is a great risk, Master Konrad. But your position behind enemy lines does afford us opportunity for a counterattack.
+
+### HH1298
+If you can defeat enough of their leaders to break the siege, the remainder will most certainly be forced to withdraw.
+
+### HH1299
+I won’t let you down, Delfador. Prepare for battle!
+
+### HH1300
+Defeat any $leaders_to_kill enemy leaders
+
+### HH1301
+Defeat any $leaders_to_kill enemy leaders ($leaders_killed defeated)
+
+### HH1302
+Death of Lord Maddock
+
+### HH1303
+It’s good to see you again, Delfador. I’m glad you’re still okay!
+
+### HH1304
+Alive and kicking indeed, young master. But there is no time for idle chatter.
+
+### HH1305
+Tried t’ tell you this would happen, Maddock. You shoulda fought with us back when the going was better.
+
+### HH1306
+You’ll recall that I did, through my son. It is not by mere chance that Elensefar has been kept free thus far, and nor is it by chance that it will stay that way today.
+
+### HH1307
+What’s this? Lord Maddock, Master Konrad, I scry many small ships coming down the river! An ill tiding indeed, for they carry fresh fighters from Weldyn.
+
+### HH1308
+Impossible! What remains of the royal fleet already withdrew to the blockade; they don’t have the numbers for another amphibious attack.
+
+### HH1309
+Damn... converted smallcraft. I shouldn’t have committed so many warships to the bridge defense.
+
+### HH1310
+Charlock, move to intercept! Those transports must not be allowed to land on the isle!
+
+### HH1311
+Elensefar Isle. Good work everyone — they weren’t ready for us to press the Carcyn fishers into service. But our fight’s not done yet.
+
+### HH1312
+Secure a beachhead and prepare to receive the rest of the boats. We must act swiftly, before they can pivot their defenses.
+
+### HH1313
+We meet again, princess! I’ve beaten you before, and I’ll do so again. Elensefar deserves a better ruler than you.
+
+### HH1314
+Konrad. I underestimated you once before — never again. You should have picked a different battle, princeling.
+
+### HH1315
+Your Highness, we meet at last! I’ve heard stories about the battles you’ve won in your mother’s name. I won’t let Elensefar be one of them!
+
+### HH1316
+Hello, “Konrad.” I think you’re a little out of your depth, pretender — the battlefield is no place for a con man.
+
+### HH1317
+Your lies have sown enough discord and chaos among my people. How convenient that you’re here; I can capture both you and Maddock at the same time.
+
+### HH1318
+Elensefar has weathered countless storms, Your Highness. Your queen will be neither the first nor the last that breaks upon our shores.
+
+### HH1319
+You’ve been a capable lord, Maddock, and from what I can tell you truly care about your city. If it’s any consolation, when all’s said and done I intend to make sure you stand a fair trial.
+
+### HH1320
+As for you, Delfador... you’re going to regret what you did to my brother.
+
+### HH1321
+$gold gold
+
+### HH1322
+—how did you know?! It seems I’m not half so clever as I thought.
+
+### HH1323
+You win this round, Konrad. I need to get out of here before this boat takes any more damage.
+
+### HH1324
+My last landed boat is badly damaged! I hate to retreat, but I can’t risk being trapped here and captured.
+
+### HH1325
+You prove your skills once again, cousin. A worthy foe indeed... Elensefar survives another day.
+
+### HH1326
+I underestimated you, “cousin” — it seems you’re more than just a good actor and a pretty face. I may be forced to flee the field today, but this isn’t over.
+
+### HH1327
+That’s the first of the besieging leaders defeated! Keep pressing the attack!
+
+### HH1328
+Forget this! I was promised an easy fight full of plunder, not a flank and a rout! Deal with your problems yourselves, pink-skins.
+
+### HH1329
+They’ve gone. I hate to retreat, but without support I can’t risk being trapped here and captured. We came so, so close to taking the city!
+
+### HH1330
+They’ve gone. I hate to retreat, but without support I can’t risk being trapped here and captured. We already pushed dangerously hard just to get this far.
+
+### HH1331
+Useless orcs! You were hired for a siege, not a rout!
+
+### HH1332
+I hate to retreat, but we’re already overextended pushing this far into the city. With the north shore fallen, I can’t risk the whole army any further. We came so, so close to taking the city!
+
+### HH1333
+I hate to retreat, but with the north shore fallen we have little hope of taking the city. We already pushed dangerously hard just to get this far — I can’t risk things any further.
+
+### HH1334
+We’ve driven them back! The siege of Elensefar is over!
+
+### HH1335
+Well done, Konrad. I was worried when you decided to join the fight, but Maddock and I could not have carried the day without your help. Together we have won a great victory over tyranny.
+
+### HH1336
+Pigs will fly before the silver city bows to any queen. After the thrashing we gave them, they won’t return anytime soon.
+
+### HH1337
+Konrad, Elensefar is in your debt today. What soldiers I can spare are now yours to command — as well as many of the Elensefar thieves’ guild’s more enterprising young robbers.
+
+### HH1338
+Konrad can now recruit Swordsmen, Pikemen, and Thieves!
+
+### HH1339
+May they serve you well. Keep up the good fight, my lord.
+
+### HH1340
+Sirs, we’re running low on supplies. We have only a few more chances to take Elensefar castle’s storerooms before we’ll be forced to retreat!
+
+### HH1341
+Bah, this is starting to get ridiculous. I’m not sticking around forever, no matter what your queen promises me!
+
+### HH1342
+Forget this! I was promised an easy fight full of plunder, not this siege that never ends! Deal with your problems yourselves, pink-skins.
+
+### HH1343
+I hate to retreat, but we’re already overextended pushing just this far. We already exerted ourselves dangerously hard — I can’t risk things any further.
+
+### HH1344
+I surrender! I am beaten!
+
+### HH1345
+Alas, Maddock has capitulated. Elensefar is lost!
+
+### HH1346
+Fine, you idiots can keep the north shore! Orcs, retreat to the city.
+
+### HH1347
+Fine, you idiots can keep the south shore! Orcs, retreat to the city.
+
+### HH1348
+Hahaha, this town is great! Top-quality slaves, houses made with real shingles, and all the gold and silver in the world!
+
+### HH1349
+If Asheviere has truly given Elensefar to the orcs like they claim, it can only be because she expects them to ravage it.
+
+### HH1350
+She must believe the people will never submit to her rule, and would rather ruin them entirely than risk another revolt. How awful.
+
+### HH1351
+We can’t let that happen. To arms, warriors!
+
+### HH1352
+Five
+
+### HH1353
+Four
+
+### HH1354
+Three
+
+### HH1355
+$thief_count thieves/rogues will join your attack once you capture any village on one of Elensefar’s islands.
+
+### HH1356
+Look, Konrad! I see a human fording the river, sneaking out of the city towards us.
+
+### HH1357
+Look, Konrad! A man is fording the river, sneaking out of the city towards us.
+
+### HH1358
+Look there, boy! One o’ ’em city-folk’s gone yellow. I think he’s sneakin’ out to see us.
+
+### HH1359
+Look, Konrad! Someone’s fording the river, sneakin’ out to see us. How is he movin’ across the deep water?!
+
+### HH1360
+Hark, Konrad! One of the cityfolk steals across the river towards our shore!
+
+### HH1361
+Oh, hello? Err... I think I see — yes, Konrad, someone’s sneaking across the river towards us.
+
+### HH1362
+Look there, Konrad. Dosh is seein’ a softskin sneakin’ across dis river towards us.
+
+### HH1363
+Look, someone’s fording the river! I think he’s sneaking out of the city towards us.
+
+### HH1364
+Halt! Who goes there, friend or foe?
+
+### HH1365
+Greetings, friend. I am Reglok, guildmaster of the Elensefar thieves. We would like to help you against the orcs.
+
+### HH1366
+I know the sort of aid offered by a thief, Reglok. We do not trust you and we do not need you.
+
+### HH1367
+Is that so? What honor is there among thieves? We do not trust you and we do not need you.
+
+### HH1368
+I don’t like the idea of working with thieves. Who says we can trust you? We should send him on his way, Konrad.
+
+### HH1369
+Aye, sure ye do. An’ as soon as our backs are turned we’ll find yer fingers down our purses an’ yer knives stickin’ out o’ our spleens! What sort o’ chucklehead do ye take me for?
+
+### HH1370
+Uh huh. I’ve dealt with thieves before. What’s in it for you, Reglok?
+
+### HH1371
+There is no Light within you, thief. You lie and you steal and you kill. Who says we can trust such as you?
+
+### HH1372
+That’s very kind of you to offer! But, well, you’re a thief? The lying and stealing and... killing kind of thief?
+
+### HH1373
+Dosh not be trustin’ any thief. Dosh know what thieves do. Lie and steal and kill.
+
+### HH1374
+Thieves, hmmm? Who says we can trust such as you?
+
+### HH1375
+We would understand if you didn’t trust us, of course, but it is in our mutual interest to rid the city of the orcs. Since Lord Maddock was dragged off in chains, our new overlords have done nothing but riot and steal. That infringes on our monopoly.

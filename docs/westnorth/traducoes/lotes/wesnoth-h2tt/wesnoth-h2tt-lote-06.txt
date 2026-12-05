@@ -1,0 +1,356 @@
+### HH644
+In so many things you are right, Delfador, and your wisdom is unmatched in the world of men. But in this, you are mistaken. Li’sar is the heir. She should take the throne. Now that I have met her for myself, I am sure of it.
+
+### HH645
+Hmph. Perhaps you are right, perhaps not. We shall see.
+
+### HH646
+*Ahem*
+
+### HH647
+... Konrad, I once promised you aid from my home, should we ever reach it. Now we have. The Lintanir has magic to offer you and your companions; aid on your quest against the dark queen.
+
+### HH648
+... Konrad, you have proven yourself an enemy of Asheviere’s and a friend to the elves. The Lintanir has magic to offer you and your companions; aid on your quest against the dark queen.
+
+### HH649
+We hold in our possession three objects of legend: a tome of wose lore, a chestplate of black steel, and a great sword of fire. Choose one, and it shall be yours.
+
+### HH650
+You are as generous as you are wise, Lord Kalenz. Please, tell us more about these artifacts you offer.
+
+### HH651
+Now I wish you luck, Konrad, and you Li’sar. Let us rest, and then once more go forth. Fortune has smiled upon us so far, despite great dangers. Perhaps she will continue to do so.
+
+### HH652
+But enough introductions. Konrad, is the Lord Kalenz with you? There is much that the three of us ought to speak about.
+
+### HH653
+The good lord was injured in battle some time ago, and retreated eastwards towards Lintanir Forest. He has not arrived safely? That is ill news, for he seemed a wise elf and a staunch ally.
+
+### HH654
+That bodes ill indeed. I do not believe he has perished, for Kalenz represents the best of us, and has survived many trials in times past. But I fear he has been waylaid by some mischief.
+
+### HH655
+I can do little but wish you luck, Konrad, and you Li’sar. Rest, and then go forth. Fortune has smiled upon you so far, despite great dangers. Perhaps she will continue to do so.
+
+### HH656
+I know little of woses, but I know they are not warriors. What secret lore might they have that could be of use on the battlefield?
+
+### HH657
+The ways of the wood; the art of moving quickly and unseen among the trees. It is a magical tome; a record of the life-sap of Elilmaldur-Rithrandil, eldest of the Green Isle.
+
+### HH658
+To many, this tome would seem filled with meaningless tales of sticks and leaves. But you were raised in woods, Konrad. Should you choose to take it, I believe you will gain great affinity with the forest, its nature and ways, and all the creatures within it.
+
+### HH659
+Taking the tome of Wose Lore will grant <b>Konrad</b> the <i>ambush</i> ability — invisibility in forest — as well as improved forest movement and 70% forest defense.
+
+### HH660
+You called this a sword of fire, Kalenz, but it looks little different from my own. Is there a command word, perhaps?
+
+### HH661
+This is a wizard’s sword, Konrad; I sense its power. With such an enchanted weapon, even one as old as me would make a capable swordsman.
+
+### HH662
+Yes, it once belonged to Ila’alion, a mighty sorceresses. It was enchanted as a boon to her by your elvish friends in the south, but it brought her only disaster.
+
+### HH663
+Her fellow enchantresses... well, one could say they were slow to come to Ila’alion’s aid as she held this very forest against an orcish incursion. They resented her arrogance as the bearer of the sword, and indignation is a powerful force amongst my people at times.
+
+### HH664
+Taking the Flaming Sword will grant <b>Delfador</b> a new melee attack, hitting for 7-4 fire damage.
+
+### HH665
+That’s a spectacular piece of armor, Kalenz, and I don’t think it is elf-made. Not even among the best smiths of Weldyn have I seen its like. How did the Lintanir come by it?
+
+### HH666
+Many years ago, we were troubled by an undead lord of great power. Its axe clove our steel blades as if they were saplings, and its enchanted armor deflected our strongest magics and hottest fires.
+
+### HH667
+Only at great length and great cost did we emerge triumphant, destroying the lord of the undead and taking its armor as spoil. If you choose to wear it, Li’sar, do so humbly — it was paid for in blood.
+
+### HH668
+Taking the Void Armor will grant <b>Li’sar</b> immunity to slows, poison, fire damage, cold damage, and arcane damage.
+
+### HH669
+As you wish. The wose lore is yours.
+
+### HH670
+This massive book is filled with the Lore and Legends of the Wose. Konrad gains the <i>ambush</i> ability, improved forest movement, and 70% forest defense.
+
+### HH671
+wose lore
+
+### HH672
+This unit has 70% defense, full movement, and invisibility in forest.
+
+### HH673
+As you wish. The flaming sword is yours.
+
+### HH674
+This massive blade was created centuries ago by long-forgotten elvish forgemasters, who imbued the bluish steel with an inner magical fire. Delfador gains a new melee attack, dealing 7-4 fire damage.
+
+### HH675
+flaming sword
+
+### HH676
+As you wish. The void armor is yours.
+
+### HH677
+This beautiful chest plate is crafted from shimmering black steel. Li’sar gains immunity to slows, poison, fire damage, cold damage, and arcane damage.
+
+### HH678
+void armor
+
+### HH679
+This unit has immunity to slows, poison, fire damage, cold damage, and arcane damage.
+
+### HH680
+Fort Garard
+
+### HH681
+The ruins of Fort Garard. This is where my father died.
+
+### HH682
+Yes. You know the story. The darkest hour of my darkest day; a crime born of my haste and my arrogance. Had I been but a breath wiser that night, all might have been different...
+
+### HH683
+Estmark Hills
+
+### HH684
+N. Outpost
+
+### HH685
+S. Outpost
+
+### HH686
+Parthyn
+
+### HH687
+Soradoc
+
+### HH688
+Halt! Your Highness Li’sar, by order of Her Majesty The Queen you are branded a traitor and an enemy of the state. Prepare to be apprehended.
+
+### HH689
+A traitor? This is the Sceptre of Fire, symbol of the kings of Wesnoth, and I return after claiming it at great cost from the caverns of the north.
+
+### HH690
+You know that Asheviere has proven a poor ruler. You know that I have been a just general. And now I hold the Sceptre, not my mother. Stand aside or die, soldier.
+
+### HH691
+Leave my cousin out of this. You know who I am. And now you see I hold the Sceptre.
+
+### HH692
+You have heard lies about my war from Asheviere — now hear the truth. This land is suffering. I know it, you know it, even Li’sar knows it; Asheviere’s own daughter driven to revolt.
+
+### HH693
+Together the princess and I have claimed the Sceptre of Fire, the staff of kings. In Haldric’s hands, it was our salvation from the Lich Lords. In mine, it shall save you and I both from the terror that is Asheviere. You will let us pass.
+
+### HH694
+(whispering back and forth)
+
+### HH695
+Go. You were never here.
+
+### HH696
+... and if you do win against Asheviere, please remember our actions today.
+
+### HH697
+The Horse Plains
+
+### HH698
+Sir Alric
+
+### HH699
+Sir Daryn
+
+### HH700
+Lord Bayar
+
+### HH701
+Sir Ruga
+
+### HH702
+Test of the Clans
+
+### HH703
+So! The young prince has found his way to the lands of the Horse Lords.
+
+### HH704
+Do not expect us, too, to bend the knee just because the princess holds an old stick.
+
+### HH705
+Do not expect us, too, to bend the knee just because you hold an old stick.
+
+### HH706
+You are two children and an old man. What right have you to challenge the throne?
+
+### HH707
+We have come to the Horse Plains, Konrad — the lands of my birth and the home of my kin. Perhaps I can persuade them where you could not.
+
+### HH708
+The Horse Clans are powerful and proud. If we cannot prove ourselves to them now, we shall surely have to battle them later, when we attack Weldyn.
+
+### HH709
+Do not forget your pledge, lords of the clans. When Asheviere calls you for aid, let her pleas fall upon deaf ears.
+
+### HH710
+You have proven yourselves worthy, Your Royal Highnesses, worthy even to claim the throne. I bow my head.
+
+### HH711
+Hold! We approach the walled city of Dan’Tonk. This was the crowning conquest of my mother’s early days. Its conscripts have made up the bulk of her footmen ever since.
+
+### HH712
+Are those... gryphons swooping over the city walls? Asheviere must have tried again to seize their eggs, but thanks to our help the gryphons have become strong enough to fight back!
+
+### HH713
+That was a dark day... I remember it well. I urged the baron to flee, but in the end we chose to stand and fight — and it cost him his life. So many regrets...
+
+### HH714
+When we someday lay siege to Weldyn, Asheviere will surely call upon Dan’Tonk’s footmen to flank us. If we strike now, we can do enough damage to prevent them from marching against us later.
+
+### HH715
+We’re all set up, my lady, and we’ve blocked the roads with rubble. They won’t get through easily.
+
+### HH716
+Well done, everyone — our flank is secure. Asheviere’s position in Weldyn grows weaker each day.
+
+### HH717
+Although Dan’Tonk remains in the hands of the enemy, it is much diminished. We have neither the time nor the supplies for a protracted siege, so we’ve blocked the road and have left behind enough guards to make any sortie difficult.
+
+### HH718
+Stockpiles
+
+### HH719
+Konrad, we’re now deep within the heartland of Wesnoth. While the western farms suffer under Mother’s exorbitant taxes, those surrounding Weldyn — the core of her power base — have grown rich and fat.
+
+### HH720
+It’s an unsavory proposal, but I believe our best strategy is to burn the locals’ farms to deprive my mother of their resources.
+
+### HH721
+I’m not suggesting we conscript or kill anyone — these are innocents. But a wealthy farmer can survive losing a few herds or a single year’s harvest. We won’t, if Asheviere defeats us in the end.
+
+### HH722
+An unsavory idea indeed. Razing the region’s farms might be sound military strategy, but I am not enthused about the prospect. Of course, Weldyn will surely pose a frighteningly difficult challenge if we do not...
+
+### HH723
+Burn the farms (default difficulty)
+
+### HH724
+Don’t (extra difficulty)
+
+### HH725
+★Weldyn
+
+### HH726
+The Battle for Wesnoth
+
+### HH727
+No turning back now.
+
+### HH728
+The capital of Wesnoth stands before us. We can challenge Asheviere now, if we choose, but it may be wiser to first fight elsewhere and cut off her allies.
+
+### HH729
+I suspect that no matter what we do, we will be forced into a final confrontation eventually.
+
+### HH730
+scenario name^The Great Continent
+
+### HH731
+Li’sar
+
+### HH732
+Explore Wesnoth
+
+### HH733
+Build up your army ($( $bm_milestone_scepter - $bm_turns ) battles remaining)
+
+### HH734
+Build up your army (1 battle remaining)
+
+### HH735
+Reunite with Delfador
+
+### HH736
+Find Delfador
+
+### HH737
+Claim the Sceptre of Fire
+
+### HH738
+Choose a path and escape the rising lava
+
+### HH739
+Prepare to fight Asheviere ($( $bm_milestone_finale - $bm_turns ) battles remaining)
+
+### HH740
+Prepare to fight Asheviere (1 battle remaining)
+
+### HH741
+Defeat the Dark Queen and reclaim your throne.
+
+### HH742
+Explore Wesnoth and build up your army
+
+### HH743
+When you’re ready, find Delfador and claim the Sceptre of Fire
+
+### HH744
+When you’re ready, defeat the Dark Queen and reclaim your throne
+
+### HH745
+Tip: The season of the year changes every time you finish a battle. Winter battles will have longer nights and shorter days, often with more snow and ice. Summer battles are the opposite.
+
+### HH746
+Right now it’s winter. You can see the current season in the top-right-hand corner.
+
+### HH747
+Tip: Konrad only has time to fight a limited number of scenarios before the final battle. If you want to (non-canonically) remove that limit, there’s a secret in the Great Ocean that can help.
+
+### HH748
+Tip: Konrad will start most battle scenarios with 75 gold, plus any carryover from your last battle.
+
+### HH749
+Tip: This campaign’s difficulty setting affects both the strength of your enemies and the number of scenarios you can play before the final battle.
+
+### HH750
+However, if you adjust the difficulty mid-campaign, the number of scenarios won’t change (or else you might end up stuck in an unplayable area).
+
+### HH751
+Tip: This campaign has many secrets and special interactions. Some are hinted at in the achievements list (viewable on the Wesnoth main menu).
+
+### HH752
+Tip: Most of Konrad’s optional companions (Moremirmu, Haldiel, etc) have special events on the overworld or in certain scenarios, ranging from easter eggs to major power-ups. Companion dialogue and backstories may hint as to where these events can be found.
+
+### HH753
+Familiar
+
+### HH754
+Kraa! Kraa! Kraa!
+
+### HH755
+What’s this? Blackwing brings ill tidings — men of the Crown lay siege to Elensefar! Asheviere has broken the century-old treaty between Wesnoth and the Elense city-state.
+
+### HH756
+Lord Maddock may not be the most reliable ally, but he and his coin have been instrumental in maintaining the relative freedom of the western reaches. If Elensefar should fall, we would lose a great ally in our quest against Asheviere.
+
+### HH757
+Then we must go to his aid at once!
+
+### HH758
+No, young prince. That battle would be far too dangerous for you. I could aid Elensefar, but to do so would mean leaving you to face the Continent alone...
+
+### HH759
+What is it, Konrad?
+
+### HH760
+Ask Delfador to stay with Konrad for one more battle
+
+### HH761
+Yes, you’re quite right. We shall fight one more battle together, and secure allies for you before I depart.
+
+### HH762
+Ask Delfador to leave (gain Delfador’s raven as a loyal companion)

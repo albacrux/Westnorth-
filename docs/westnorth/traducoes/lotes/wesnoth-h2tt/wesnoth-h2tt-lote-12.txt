@@ -1,0 +1,363 @@
+### HH1376
+You shall find that there is honor, even among thieves. We served Maddock well, and if you can liberate Elensefar we shall do the same for you.
+
+### HH1377
+Yes, but where is your fighting force? How can you help us?
+
+### HH1378
+five
+
+### HH1379
+four
+
+### HH1380
+three
+
+### HH1381
+There is a hidden ford on the southwest side of the city, but coming from the north that shall be of little use. Instead, we shall lay in wait until you give us a signal then ambush the orcs’ rear.
+
+### HH1382
+When you raise your blue banner over any village in the city proper, we will see the sign and attack from the city’s center. Expect $thief_count of us to join the attack.
+
+### HH1383
+Agreed. But, will you be able to see our flag if it’s dark?
+
+### HH1384
+Yes, we will see it. In fact, we prefer to fight at night. I pray you do not lead us into slaughter.
+
+### HH1385
+Do not fear, friends. There will be a slaughter here, but it will be orcish blood staining the streets.
+
+### HH1386
+Information, child. There is a hidden ford on the southwest side of the city. Very few people know about it, least of all the orcs. I can show you how to cross.
+
+### HH1387
+Alternatively, we can lay in wait until you give us a signal then ambush the orcs’ rear. Expect $thief_count of us to join the attack.
+
+### HH1388
+Help us infiltrate the city. We can do the rest.
+
+### HH1389
+Very well. Watch exactly where I step.
+
+### HH1390
+You see? When the tide is at its lowest, the turbulent waters reveal a ford wide enough for two soldiers to march shoulder-to-shoulder. The orcs know not where to step. Now you do.
+
+### HH1391
+Good luck. You shall see me again if you succeed.
+
+### HH1392
+I want you to reinforce us once we break through their line.
+
+### HH1393
+Very well. When you raise your blue banner over any village in the city proper, we will see the sign and attack from the city’s center.
+
+### HH1394
+What!? How are you walking on water?
+
+### HH1395
+That’s their banner! Let’s expel these invaders. Today, the city is ours again!
+
+### HH1396
+We tried t’ tell Maddock this would happen. We had a real chance after Halstead fell, back when his son helped us fight.
+
+### HH1397
+I suppose he kept his city safe for a while. But were it worth it in the end?
+
+### HH1398
+Arrgh! Lousy humans...
+
+### HH1399
+Look — that orc had in his pouch some strange, magical-looking sandals, likely looted from some wealthy merchant or ship captain. They seem oddly dry, despite the water all around.
+
+### HH1400
+Seafarer’s Sandals
+
+### HH1401
+This enchanted footwear repels nearby water, allowing
+its wearer to walk on water, swamp, or snow as if standing on solid ground.
+
+### HH1402
+Magic of this caliber is most rare and hard-to-come-by! I shall wear them myself, and be grateful for the boon. Now, to finish off the remaining orcish leader.
+
+### HH1403
+I’m not dying! Orcs never die! I just... need a moment...
+
+### HH1404
+Well done, well done! Elensefar is finally rid of those loathsome beasts.
+
+### HH1405
+You walk free once more! But for how long? Once we leave, who will remain to defend the bridges?
+
+### HH1406
+They say the best defense is a good offense, no? I place the thieves of Elensefar in your service, your exaltedness, ready to take the fight to the dark queen.
+
+### HH1407
+Konrad can now recruit Thieves!
+
+### HH1408
+I myself must of course remain behind to oversee the city. You understand.
+
+### HH1409
+All too well. Rule wisely, ambitious Reglok, for I shall return to Elensefar once Asheviere is defeated and I am king. Prove yourself a better lord than the orcs.
+
+### HH1410
+Between the siege and our attack, Elensefar has been badly damaged. Countless townsfolk will die if we cannot finish things off soon!
+
+### HH1411
+Our battle has dragged on too long; Elensefar is all but destroyed. Even if we defeat these orcs, the city will never-again return to its former splendor...
+
+### HH1412
+scenario name^Fort Tahn
+
+### HH1413
+Fort Tahn Garrison
+
+### HH1414
+Villains! You have pillaged a great treasure from the halls of my home. Return it at once, and your lives may yet be spared!
+
+### HH1415
+You— you’re Konrad! The false prince himself, here?!
+
+### HH1416
+I’m not about to surrender myself nor my property to a rebel! To arms, loyalists, and make ready to repel the invaders!
+
+### HH1417
+It is war, then. Such an insult against my Aethenwood kin shall not go unpunished.
+
+### HH1418
+Defeat the Master Bowman
+
+### HH1419
+Seeing all this stolen gold and broken treasures kindles a great coldness in my heart. Asheviere has much to pay for...
+
+### HH1420
+You dare use that bow against us? The Moonbows belong to the elves; you know nothing about them and have no right to lay a hand on one!
+
+### HH1421
+I know enough: I’ve trained in archery my entire life and never seen a bow to rival this one. Fighting with it is my best chance at beating you!
+
+### HH1422
+One leader has been defeated, but he is not the one who holds the bow.
+
+### HH1423
+The rebels are too powerful! Mercy, Konrad! I’m just doing my duty to defend my country, as ordered by my sovereign, the queen!
+
+### HH1424
+Surrender your elven weapon, and swear an oath to never again take up arms against me or my allies. I am the true sovereign in Wesnoth, and will give you but one chance at redemption.
+
+### HH1425
+But Asheviere will kill me! ...I suppose you will too. If you really are the heir, and an elf-lover besides, then I suppose our pillage does most rightfully belong to you. Here, take it, and leave the rest of us alive!
+
+### HH1426
+You have gained 300 gold!
+
+### HH1427
+As for the rest of you — begone! Return to your homes in Westin and never again trouble my people, lest the wrath of the elves fall upon you!
+
+### HH1428
+Your master has fled — now begone, servants of the false queen! Return to your homes in Westin, and trouble the true heir no more.
+
+### HH1429
+Hah! Yeah, you’d better run! And that goes for the rest of you, too, now that your leader has fled!
+
+### HH1430
+An’ that goes for th’ rest o’ you too! Get out o’ here, an’ tell Westin we sent you!
+
+### HH1431
+And the rest of you — begone! For lo! The Light stands with Konrad, and only those of darkness dare to oppose him.
+
+### HH1432
+An’ that goes for th’ rest o’ you too, ye horse-faced sons o’ elves! Run back to Westin afore I boil yer kneecaps inside yer skulls!
+
+### HH1433
+Da rest of you better be leavin’ now too. Konrad good troll-friend. You don’ wanna see what troll do to you if you keep fightin’ Konrad.
+
+### HH1434
+And that goes for the rest of you too! Return to your homes in Westin, and trouble the Aethenwood no more.
+
+### HH1435
+With that, Fort Tahn is ours, the Aethenwood’s gold reclaimed, and this Moonbow recaptured! Once my archery improves I shall take it for my own, and someday wield it in battle against the dark queen. May its silver never tarnish.
+
+### HH1436
+With that, Fort Tahn is ours, the Aethenwood’s gold reclaimed, and this Moonbow recaptured! Once peace is restored this weapon belongs back in the Aethenwood, but for now I choose to wield it in battle against the dark queen. May its silver never tarnish.
+
+### HH1437
+Elvish Moonbow
+
+### HH1438
+This magical weapon adds 3 strikes, the <i>slows</i> special, and the <i>arcane</i> special to Konrad’s bow attacks.
+
+### HH1439
+The false prince is proving a more difficult foe that I had expected. Some soldiers left for Westin not long ago — I’d better send a messenger and call them back to help.
+
+### HH1440
+You called for aid, Castellan? We’ve come to fight, and the Westin militia is not far behind!
+
+### HH1441
+We’ve taken too long to sack the fort, and now more soldiers have arrived! Even if we defeat them all, we’ll suffer greatly from the delay...
+
+### HH1442
+scenario name^Gryphon Mountain
+
+### HH1443
+Burlin’s Crew
+
+### HH1444
+Mother Gryphon
+
+### HH1445
+Gryphons
+
+### HH1446
+The fabled Gryphon Mountain! It’s not the tallest mountain in Wesnoth, nor the widest, but is held in renown by poets and scholars alike for the beautiful gryphons who come here to nest. It’s nice to take a break from all our fighting and experience nature.
+
+### HH1447
+Hey! Hey, kid!
+
+### HH1448
+You look like a strapping young lad! What do you say about doin’ a bit o’ work for old uncle Burlin?
+
+### HH1449
+I might be interested. What kind of work?
+
+### HH1450
+The <b><i>best</i></b> kind o’ work: well-paying! I’s got a contract to collect fifty gryphon eggs, see? But I ain’t excited to risk my crew’s lives on the job.
+
+### HH1451
+So, I say you an’ I make a deal. You kill off the gryphons for me, an’ when I make my sale t’ the queen I’ll split the profit with ye’, 70-30.
+
+### HH1452
+The queen? You’re working for Asheviere?! I’d never ally myself with such a villain!
+
+### HH1453
+... well aye, o’ course I’m workin’ for her! Ain’t this the middle o’ Wesnoth? Who else would be in charge, that good-for-nothin’ rebel Konrad? Hey— did I say 70-30? I meant 50-50!
+
+### HH1454
+Tha’s a ripe load o’ tripe if ah’ve e’er heard one! What kind o’ dwarf-traitor slackjaw gives up ’is own kind? An’ this IS Prince Konrad, you numbskull! Show some respect!
+
+### HH1455
+I <b><i>am</i></b> Konrad, heir to the throne of Wesnoth and a sworn enemy of Asheviere’s! No amount of money will turn my blade. Raise your axe and make ready for battle, villain!
+
+### HH1456
+Err... look, Your Highness, this is just business. I’ve got nothin’ ’gainst neither you nor Asheviere, but I do want to keep my word an’ do my job.
+
+### HH1457
+Work together with me now, an’ once I’ve cleaned out the nests I’ll let you have your pick of the eggs. Gryphons’re worth somethin’ fierce in a scrap, ye ken?
+
+### HH1458
+I’ll even send some o’ my crew with you, to help you train your gryphons once they hatch!
+
+### HH1459
+You get yer rebel army, an’ I get my big sack o’ gold from the queen. Everyone wins, an’ nobody has to die.
+
+### HH1460
+Agree to Burlin’s deal: Konrad learns to recruit Gryphon Riders and Dwarvish Scouts
+
+### HH1461
+Fight Burlin: Asheviere loses $s50_burlin_income_penalty income and cannot recruit Gryphon Riders in the final scenario
+
+### HH1462
+Uhh... who you? You squishy! Me squish you!
+
+### HH1463
+Very well. I don’t like aligning myself in any way with the dark queen, but you make a valid point. I’ll need gryphons and dwarves if I want my army to be victorious.
+
+### HH1464
+Great! I knew ye’d come round. Tha’ big gryphon in the middle is the matriarch — kill her off an’ we’ll have no trouble gettin’ the eggs we need.
+
+### HH1465
+Defeat the gryphon leader
+
+### HH1466
+Death of Burlin
+
+### HH1467
+Krawww! Krawww...
+
+### HH1468
+With the matriarch dead, the rest of them have fled! The mountain is silent once again.
+
+### HH1469
+Twenty...
+
+### HH1470
+Forty...
+
+### HH1471
+Fifty! That’s all I need. As promised, the rest of the eggs are yours. And here’s some o’ my crew to help you ride ’em once they hatch. Great work, kid.
+
+### HH1472
+Konrad can now recruit Gryphon Riders and Dwarvish Scouts!
+
+### HH1473
+Ack! So much fer my gold...
+
+### HH1474
+Oy, can ye hurry it up? Time is money, an’ I ain’t makin’ any standin’ around!
+
+### HH1475
+Ah, forget it, yer takin’ too long. I’ll deal with this meself — an’ keep all the reward for meself too!
+
+### HH1476
+I said raise your axe, villain! Any friend of Asheviere’s is a foe of mine!
+
+### HH1477
+Well, I tried. It’s yer funeral, kid.
+
+### HH1478
+Hey boys, wake up an’ set up camp! Looks like we’re gonna need to fight fer it after all!
+
+### HH1479
+Defeat Burlin
+
+### HH1480
+You’d think these gryphons would show a little more gratitude, instead of trying to kill us...
+
+### HH1481
+Ah, humbug. Now the queen’ll ne’er get her gryphons... an’ I’ll ne’er get my gold...
+
+### HH1482
+Even on his deathbed, money is all he cares about.
+
+### HH1483
+That’s why we have to fight her. Not for my sake, but for all the people suffering under Asheviere’s lash.
+
+### HH1484
+Argh, this is takin’ too long. I’d better send a messenger to Dan’Tonk an’ call for help.
+
+### HH1485
+Ah’m back, Burlin! An’ I’ve brought a whole army with me — th’ queen’s pretty excited to finally capture the rebel prince!
+
+### HH1486
+scenario name^Valley of Death
+
+### HH1487
+Warrior Monks
+
+### HH1488
+Hail, strangers! The seals are failing, and the sister senior sent us to find aid. You must return with us to help our home, else all may soon be lost!
+
+### HH1489
+Don’t worry, warrior, we’ve already been to your home and fought to restore the seals! Your people are safe.
+
+### HH1490
+Can it be true? Joyous news! You have my deepest gratitude, young one. Aid us in battle against these undead stragglers, and my warriors and I shall be glad to join you.
+
+### HH1491
+Hail, strangers! How have these undead come to trouble you?
+
+### HH1492
+Strangers? No, Konrad, these are my brethren! Kaelor, it is good to once again lay eyes upon a fellow brother of the faith. But what are undead doing so near to our hallowed home?
+
+### HH1493
+Grim tidings, brother Moremirmu! The seals are failing, and the sister senior sent us to cut through these restless dead and find aid for our home!
+
+### HH1494
+The seals? By the Light! I have been away from home for far too long, brother. Yet now have I returned — and with me comes a lost prince and his warriors most righteous, ready to aid you!
+
+### HH1495
+I don’t understand. Moremirmu, what’s going on?
+
+### HH1496
+These are fellow servants of the light, Konrad. Men from my home — a monastery, some days travel northwards. There is a powerful magic protecting my home, yet Kaelor reports that it is weakening. Undead have begun to slip through.

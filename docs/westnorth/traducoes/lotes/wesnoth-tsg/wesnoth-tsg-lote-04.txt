@@ -1,0 +1,272 @@
+### TS313
+Skeletons. The darkness grows.
+
+### TS314
+Nnrrgh!! No, I created you! Attack them, not me! The master never taught me how to control these things!
+
+### TS315
+You won’t even exist without me! My power is what keeps you standing! You’re sealing your own re-deaths!
+
+### TS316
+More... power...
+
+### TS317
+More... death...
+
+### TS318
+Slain by his own creations; a fitting end for such a villain! Good riddance to him.
+
+### TS319
+As for you, Ethiliel, you have endured much. I know this was just a small settlement in comparison to the great elven forests, but they were still your friends.
+
+### TS320
+Ethiliel, you have endured much. I know this was just a small settlement in comparison to the great elven forests, but they were still your friends.
+
+### TS321
+Come, let us remove you from this accursed place. My men and I will be happy to escort you north to the Aethenwood, where you will be among more of your kind and safe from any further harm.
+
+### TS322
+...Ethiliel? I know you must be distraught to be the last of your town, but—
+
+### TS323
+Distraught? <b><i>Distraught!?</i></b> I am vengeful! I am NOT the last of the valefolk — do not forget that our great sage Mebrin yet lives. I saw him dragged off in chains, taken south from here towards the Black Forest.
+
+### TS324
+I know it’s tough to accept, Ethiliel, but if your sage was taken into the Black Forest he’s probably not coming back out. You say it’s been months, and neither the Urza brothers nor their mysterious “master” seem the type to take prisoners — present company excluded.
+
+### TS325
+Aye, he were alive then, but is he now? The Black Forest, Ethiliel... an’ you say it’s been months? Neither th’ Urza brothers nor tha’ mysterious “master” seem th’ type t’ take prisoners — present company aside, o’ course.
+
+### TS326
+I fear the odds are not in your sage’s favor, Ethiliel. The Black Forest oft attracts evil, and neither the Urza brothers nor their mysterious “master” have shown an inclination for prisoners — present company excluded.
+
+### TS327
+Do not speak ill of that which you do not understand, human. My teacher may be old, but I know him to be clever and resilient: a master of magic, both the light and the dark, and held in the highest esteem by all from the Aethenwood. We must not abandon the last of my friends to an uncertain fate — shall you not help me find him and rescue him?
+
+### TS328
+I must agree with Captain Mari about this Mebrin’s poor odds... And it truly would be a great risk for us to venture so far afield, isolated from Westin and in unknown territories.
+
+### TS329
+I must agree with Sir Gerrick about this Mebrin’s poor odds... And it truly would be a great risk for us to venture so far afield, isolated from Westin and in unknown territories.
+
+### TS330
+I must agree with Minister Hylas about this Mebrin’s poor odds... And it truly would be a great risk for us to venture so far afield, isolated from Westin and in unknown territories.
+
+### TS331
+But despite the danger, my instinct is to help. One Urza brother yet remains. If we can find and catch him in the Black Forest, we could finally put an end to all this necromancy! And if Mebrin really does still live, then rescuing him is simply the right thing to do.
+
+### TS332
+Ethiliel, we’ll go.
+
+### TS333
+Gral
+
+### TS334
+Grish
+
+### TS335
+Gart
+
+### TS336
+Gruu
+
+### TS337
+It’s so cold here! And this fog is so thick. This is quite a change from fighting bandits in the farmlands near Westin!
+
+### TS338
+This cannot be natural. Dark magic? Black Forest, this place is called? I see where it gets its name...
+
+### TS339
+Mus’ be black magic, sir. I’ve fought on many a dark and foggy night, but never seen anythin’ like this.
+
+### TS340
+Dark magic — an apt name, in this case. It would take a foul and powerful spell to shadow such an expanse.
+
+### TS341
+Indeed. Before us lies the Black River — and so too must Mebrin, great sage of the elves. He is here! I feel wisps of his magic reaching out to me from nearby...
+
+### TS342
+Listen well, humans, for the great sage Mebrin is ancient, and has no love for your kind. He personally bore witness to Lich-Lord Jevyan and his terrible invasion, in days back when the land was still young. Should anyone truly understand the undead and how the Urzas learned to summon them, it will be Mebrin.
+
+### TS343
+With the three elder Urza brothers defeated, only the youngest remains to oppose us. Mebrin must be his captive, and these woods must be filled with bandits and undead.
+
+Dangerous though the task may be, I promise to help rescue your sage, Ethiliel.
+
+### TS344
+Rookie, you’re in luck. Despite looking like sacks of flour, some of our soldiers are surprisingly nimble. I’ve been training them during our march south.
+
+### TS345
+Deoran, we’ve got some brawny lads among us. They’re good men, willing to learn, an’ on the march I’ve been training ’em to fight in heavy armor.
+
+### TS346
+Fortunate news, Deoran: several amongst our company once trained at the Mages’ Academy on Alduin. Though they dropped out before completion, our journey southwards has given me an opportunity to remediate their education.
+
+### TS347
+Like me, Fencers have training as <b><i>skirmishers</i></b>. They’re fragile but fast, and make for good scouts. They also wield <b><i>blade</i></b> weapons, unlike our other recruits’ pierce.
+
+### TS348
+Like me, Heavy Infantrymen are slow and tough. They ain’t so good at movin’ through forests, but the <b><i>impact</i></b> of their maces will be great for beatin’ down any Skeletons we run into.
+
+### TS349
+Though frail and expensive, Mages’ ranged attack uses <b><i>fire</i></b> — highly effective against Skeletons, should we encounter any.
+
+### TS350
+New Recruit:
+
+### TS351
+You can now recruit Fencers!
+
+### TS352
+You can now recruit Heavy Infantrymen!
+
+### TS353
+You can now recruit Mages!
+
+### TS354
+Find the final Urza brother
+
+### TS355
+This bandit fights against the undead instead of alongside them? That’s new.
+
+### TS356
+Good lad, that bandit. I wonder what turned him ’gainst the dead?
+
+### TS357
+That outlaw struck at one of his own undead allies. How unexpected.
+
+### TS358
+We should find their leader, the final Urza brother. That will surely shed some light on the situation.
+
+### TS359
+These undead are too much! I am slain...
+
+### TS360
+We came here to fight the bandits, but for them to have perished on their own? Something feels very wrong here...
+
+### TS361
+I see torches movin’ in the fog... Thank th’ light, it’s living men!
+
+### TS362
+What, do women not count as “living”? You Urzas have caused enough havoc with your undead raising, and I for one am fed up with it. Prepare to join your brothers, boy.
+
+### TS363
+Ye need not thank anyone for our presence, wretch. You and yer brothers’ve killed too many good men, and defiled too many peaceful corpses. You’ll pay for what ye’ve done to our home.
+
+### TS364
+Dare not invoke the light in my presence, wielder of evil. You and your brothers have spread darkness and filth across this land. We are here to excise your corruption.
+
+### TS365
+Please, please, just hear me out. I knows my men and I’ve done evil, and I knows that you seek to destroy us out of revenge. Ah’m sorry my brothers attacked you. It was never my intention to cause everyone so much suffering.
+
+### TS366
+It was “never your intention”!? You loathsome vermin locked me in a cage! You dragged Mebrin off in chains; my kind, gentle teacher! Deoran, why are we stooping so low as to even speak with this pig?
+
+### TS367
+I swear I ain’t your enemy! I’ll gladly tell ye what I know. I admit that near a year ago, me brothers and I ventured into the valley of the elves in secret, to plunder and steal. Many we killed. It was wrong, I know, and I am sorry for it.
+
+### TS368
+But there was one who we captured; a powerful and magical sage. Away from his people, he offered to teach us the secrets o’ summonin’ the dead.
+
+I saw the folly in doing such a thing, but my brothers were weak an’ foolish, and soon fell under the sway of the corrupting magic — becomin’ thralls of the very elf they’d sought to enslave. They called him “master”, and went from here to do his bidding.
+
+### TS369
+A complete and utter lie from complete and utter scum. I studied magic under Mebrin for many decades and know him well — my teacher would never lead undead, he would destroy them!
+
+### TS370
+It’s true that Mebrin was more powerful than any of the corpses we raised, yet he didn’t resist ’em. They took him into the caves, and soon after skeletal horrors started to emerge.
+
+### TS371
+Now my boys and I have returned to try an’ put a stop to it, but there’s just too many. Unless ye helps me now, Mebrin’s undead may soon be strong enough to besiege Westin itself!
+
+### TS372
+<i>(to Deoran) Elves aren’t so incorruptible and pure as they like to believe, but I trust Afalas about as far as I can throw him — and I’ve only got one arm. Shame neither Gerrick nor Hylas is here to weigh in...</i>
+
+### TS373
+<i>(to Deoran) I’ve dealt with plenty o’ outlaws before, an’ my gut says this Afalas ain’t no different. He ain’t outright lyin’, but he ain’t tellin’ us everythin’ neither.</i>
+
+### TS374
+<i>(to Deoran) Sages and mystics of great skill and age are often the first to succumb to the taint of black magic. Knowledge and power are not enough to master undeath — the only way to conquer it is to resist the temptation altogether.</i>
+
+### TS375
+I knows I’m a criminal. My men and I have committed wrongdoing’s in the past, but at least in the fight against the undead, we can be your friends! They’re as much our enemies as they’re yours!
+
+### TS376
+Deoran, you would trust the word of a thief and murderer over me, your friend and ally? This criminal will abandon you the moment he finds a chance!
+
+### TS377
+Think of the destruction this man and his brothers wrought on your people. Think of the horrors they inflicted upon me, caged and left to suffer amidst the stinking corpses of my friends!
+
+Believe the truths you have seen, not the lies you have heard. No fake niceties can reverse the deaths that have already happened; no atonement taken now can set right the transgressions that have already come to pass!
+
+### TS378
+Peace, let me think! <i>If I listen to Ethiliel I must fight the bandits, but if I ally with the bandits Ethiliel will surely abandon us...</i>
+
+### TS379
+Side with Ethiliel
+
+### TS380
+Side with Afalas
+
+### TS381
+Your crimes are too great, Urza Afalas, and your word cannot be trusted. You will fall alongside the undead you helped create!
+
+### TS382
+You will pay for taking Mebrin from us! Once I rescue him from your clutches, I never again intend to leave his side.
+
+### TS383
+This must be the cave the bandit spoke about, but there is no sign of Mebrin. Perhaps Afalas really was lying.
+
+### TS384
+The ghoul guarding the cave is defeated! I agreed to help Ethiliel bring Urza Afalas to justice, but perhaps there would be merit in venturing further inside...
+
+### TS385
+Continue fighting Urza Afalas
+
+### TS386
+Enter the cave
+
+### TS387
+Deoran, what are you doing? You would abandon our fight and let this criminal walk free!?
+
+### TS388
+Author’s note — this is a “secret” path, and somewhat more challenging than the regular options. Are you sure you want to proceed?
+
+### TS389
+I’m sorry, Ethiliel, but fighting these bandits doesn’t feel right. My soldiers and I are going to descend down into this cave, to find out the truth for ourselves.
+
+### TS390
+And how shall I defeat Urza Afalas without your help? He will surely escape, free from justice for his foul deeds! Was this your plan all along, to string me along with false promises?
+
+### TS391
+Humans! All you humans are the same! I should never have expected your kind to help me find Mebrin. Deoran, even your vile conspiracies shall not keep the elves from our greatest sage. Soon all of you humans shall learn that the Aethenwood protects its own!
+
+### TS392
+Well, that could have gone better... I only hope that we will find the truth of the matter down in these caves.
+
+### TS393
+You... have doomed us all...
+
+### TS394
+Justice. Thank you for your aid, Deoran. I know it was hard for you to turn against your own kind — you have earned my respect.
+
+### TS395
+I’ve searched all the tents, but cannot find Mebrin anywhere in the bandit camp. Ethiliel, do you still sense his magic nearby?
+
+### TS396
+Yes I do, and without that distracting criminal on my mind I can feel Mebrin clearer than ever. I sense joy. I sense power... I sense...
+
+### TS397
+...Humans, we should leave.
+
+### TS398
+What? But what about rescuing—
+
+### TS399
+We need to leave, now!!
+
+### TS400
+I am sorry Ethiliel, but Afalas’s words ring true. If Mebrin has truly fallen to undeath, then mankind must unite against him.
+
+### TS401
+You would free me from one Urza, only to betray me to another? All you humans are the same! You are no better than these outlaws, the very pigs who defiled your dead and sacked your farms.

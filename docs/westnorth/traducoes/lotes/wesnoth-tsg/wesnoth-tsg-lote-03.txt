@@ -1,0 +1,325 @@
+### TS218
+I’ve decided: Minister Hylas, I’d like you to accompany me on our mission to the elven vale. Make ready the men — we leave at next dawn!
+
+### TS219
+Good luck, Deoran an’ Hylas. We’re countin’ on you to stop the bandits an’ undead!
+
+### TS220
+I’ve decided: Sir Gerrick, I’d like you to accompany me on our mission to the elven vale. Make ready the men — we leave at next dawn!
+
+### TS221
+Good luck, rookie. We’re counting on you to stop the bandits and undead!
+
+### TS222
+This magical rune must have triggered the illusions we saw earlier. Whatever magic it once held is now gone.
+
+### TS223
+Whatever runic magic once guarded this side of the isthmus, it has already been exhausted.
+
+### TS224
+Captain Mari, are we going in the right direction? I can hardly see a thing through this fog...
+
+### TS225
+Sir Gerrick, are we going in the right direction? I can hardly see a thing through this fog...
+
+### TS226
+Minister Hylas, are we going in the right direction? I can hardly see a thing through this fog...
+
+### TS227
+Galdrad
+
+### TS228
+Vaenuith
+
+### TS229
+Halt! Who enters our sacred vale without leave?
+
+### TS230
+Deoran, I’m gonna say... yes.
+
+### TS231
+...aye, Deoran, looks to be that way.
+
+### TS232
+Given the evidence at hand, Deoran, I believe the answer is “yes.”
+
+### TS233
+Choose your words wisely, bandits. Speak, knowing that the penalty for trespassing on our lands is death.
+
+### TS234
+I—
+
+### TS235
+This is no bandit, for these humans bear the banner of the South Guard, not those rags of the Urzas. Though it remains to be seen whether this proves an improvement — why do you enter the hallowed isle of Elrath?
+
+### TS236
+To—
+
+### TS237
+To ask our help, no doubt. There is darkness in the air, corruption in the earth. Someone has been meddling in the black magic. Let us not forget that it is you humans who first brought this perverse sorcery to our great continent, when you arrived here centuries ago.
+
+### TS238
+The past has shown that your race cannot be trusted. A human untrained in the mystic arts is much more likely to be corrupted by such a force than to have the knowledge or ability to banish it.
+
+### TS239
+But—
+
+### TS240
+Why should we treat with you now, when it is your kind’s inaction that has allowed this blight to grow unchecked? Begone with you, mayfly, and leave to us our peace.
+
+### TS241
+—but, but, I have scarcely been here a month! I could not have acted on something that began before my arrival! And besides, this is not the fault of “my kind” but of the Urza brothe—
+
+### TS242
+(deep breath)
+
+### TS243
+...honorable elves, I am Commander Deoran, of Westin’s South Guard. I cannot speak for the past, but in the present we need your help.
+
+### TS244
+Our farms and villages are plundered by criminals, casting dark spells and defiling the dead. We learned that this vale is a place of importance to them, and came seeking answers.
+
+### TS245
+Whence did our foes learn their grim power? How do we find the source of this spreading corruption, so that we may destroy it? Good elves of the vale, can you not aid us in our plight?
+
+### TS246
+...very well, outlander. The challenge is passed. Enter, and greet us as we are in life.
+
+### TS247
+!?
+
+### TS248
+They weren’t real elves at all! It was some kind of... prerecorded illusion? Half-alive echo? Was this something to help protect the valley from intruders?
+
+### TS249
+If that’s what it was, it didn’t work. Look!
+
+### TS250
+If that’s what it were, it dinnae work. Look there!
+
+### TS251
+If such was the intent, it does not seem to have worked. Look.
+
+### TS252
+Undead! In an elven valley?? And a caged elf, too!
+
+### TS253
+The elven prisoner must have answers about what’s happened here. We shall break her free at once — make ready, Captain Mari!
+
+### TS254
+The elven prisoner must have answers about what’s happened here. We shall break her free at once — make ready, Sir Gerrick!
+
+### TS255
+The elven prisoner must have answers about what’s happened here. We shall break her free at once — make ready, Minister Hylas!
+
+### TS256
+Break the trapped elf out of her cage
+
+### TS257
+To recruit units, you must first move Deoran onto a keep.
+    There are two elven keeps near the center of the map.
+
+### TS258
+<i>Rain or snow have no impact on gameplay. If weather is distracting or reduces performance, you can disable it by opening the Preferences menu (Ctrl-P), by selecting “Display” and unchecking “Animate Map.”</i>
+
+### TS259
+The humans return, but this time bearing the banners of Westin... If you’re here to help, attack this foul cage and smash it open!
+
+### TS260
+Oh, the joy of once more spreading my wings! And to be saved by humans, of all things... who are you? Is this not some new deceit of the Urzas?
+
+### TS261
+I recognize you from the illusion! Peace, friend, for I am Deoran of the South Guard, and my allegiance lies with Westin, not those deplorable Urza brothers. But by Haldric, will you please tell what has happened here!?
+
+### TS262
+What has happened? You mudlings have slain my friends, taken our sage, imprisoned me here these long and terrible moons! ...but if you truly are of the South Guard, then you are not to blame.
+
+### TS263
+They came at night, more than a season ago. I did not see all that transpired, but I heard the screams... Most of us were artisans and scholars, no match for your clubs and axes! My mentor, our great sage Mebrin, was taken away in chains; a foul insult for such a wise old elf.
+
+### TS264
+I, too, was left alive — perhaps by dint of my high status — but the rest of the survivors were executed one-by-one in cold blood. Not long after, their bodies began to be defiled by wicked undeath, raised anew by the outlaw brothers to do their dark bidding...
+
+### TS265
+Ah, such a beautiful tingling in my fingertips! Intoxicating, exalting... the master’s magic whispers promises of life eternal, whispers beautiful secrets...
+
+### TS266
+But what’s this? I’ve arrived just in time, for we have guests, human guests! Welcome, welcome. I’m so pleased to have visitors, for I’ve seen nary a living soul since the last of my living followers joined the hordes of eternal unlife.
+
+### TS267
+Vermin! Scum! You black-souled degenerate! Where is your younger brother? What have you done with my sage Mebrin?
+
+### TS268
+Ethiliel, I’m aghast! Have you not enjoyed our lovely times together? So many good memories... if only the master hadn’t instructed me to leave you intact, we could have had even more!
+
+### TS269
+But that command was so many moons ago... now that the little bird has slipped her cage, perhaps the rules can be different, hmm?
+
+### TS270
+You always were the cruelest of my captors, Urza Nalmath. May your creator have mercy on you now that I am free, for I will not!
+
+### TS271
+Ethiliel, you poor, deluded girl. You of all people should know <b><i>just how many</i></b> undead I’ve raised up from the ruins of your little village. You and I and all your new human friends are going to have such <b><i>fun</i></b> together...
+
+### TS272
+Vermin! Scum! You black-souled degenerate! You always were the cruelest of my captors, Urza Nalmath. May your creator have mercy on you once I get free, for I will not!
+
+### TS273
+Ethiliel, I’m aghast! Have you not been enjoying our lovely times together? So many good memories... if only the master hadn’t instructed me to leave you intact, we could have had even more!
+
+### TS274
+But I certainly can’t allow you to be freed by these human visitors. You of all people should know <b><i>just how many</i></b> undead I’ve raised up from the ruins of your little village. You and I and all your new human friends are going to have such <b><i>fun</i></b> together...
+
+### TS275
+Wait a moment, did you humans know I was coming? You’re not supposed to be so close to my camp, not supposed to be here at all... No, this simply won’t do. I’ll have to raise a few more of my beauties to slow you down.
+
+### TS276
+It’s an ambush! I’d hoped to never again see undead in these terrible numbers...
+
+### TS277
+’tis an ambush! I’ve never e’en heard o’ so many elven undead!
+
+### TS278
+We are ambushed! Never-before have I seen so many elven undead.
+
+### TS279
+Even the largest hordes have their limits — we must defend these ruins until this bandit’s magic runs low! Prepare for battle, soldiers of the South Guard, and brace for incoming attack!
+
+### TS280
+Turn Limits
+
+### TS281
+Most scenarios have a turn limit, as
+shown in the upper left-hand corner.
+Usually, running out of turns will
+result in defeat — check your
+<i><b>objectives</b></i> by clicking the <i><b>“Menu”</b></i>
+button in the top-left corner 
+(or use the hotkey <i><b>Ctrl+J</b></i>).
+
+Finishing early will usually reward 
+a gold boost (“early finish bonus”) 
+in the next scenario, so don’t delay!
+
+<i><b>In this scenario, your objective is 
+to survive until turns run out.</b></i>
+
+### TS282
+Survive until turns run out
+
+### TS283
+I’m not used to fighting in fog like this! What a mess...
+
+### TS284
+Fog and Vision
+
+### TS285
+In fog, <b><i>units can see 1 hex further
+than their movement</i></b>. Fast units,
+such as Deoran, make for great
+scouts.
+
+Exploring in fog will prevent you 
+from using “undo”, so be careful 
+where you move!
+
+### TS286
+Bluffs and Gulches
+
+### TS287
+Have you been wondering
+what effect these cliffs
+have on gameplay?
+
+They... don’t actually
+do anything. But they
+do look pretty! <i>(or at
+least we devs think so)</i>
+
+### TS288
+Useful Options
+
+### TS289
+Wesnoth has many settings and hotkeys. To see all available options, select the
+<b><i>Menu</i></b> or <b><i>Actions</i></b> buttons in the top-left corner. Here are some of the most useful:
+
+### TS290
+• Before ending your turn, press <b><i>N</i></b> to find units that can still move or attack.
+
+### TS291
+• To see which hexes enemies may be able to move to on their turn, press <b><i>Ctrl+V</i></b>.
+
+### TS292
+• To see how much gold and income your enemies have, press <b><i>Alt+S</i></b>. Enemies
+may also receive additional gold or units as part of scripted events (not shown).
+
+### TS293
+• To change a scenario’s difficulty without restarting the entire campaign, load a
+game and check the <b><i>Change Difficulty</i></b> option. This option is only available when
+loading from the start of a scenario — the save file named <i>“TSG-Vale of Tears.gz”</i>,
+not <i>“TSG-Vale of Tears-Auto-Save7.gz”</i>
+
+### TS294
+The sun is our ally! They’re afraid to fight in the light.
+
+### TS295
+I will need to recruit units if I want to weather the undead assault! I should first move to a keep, then press <b>Ctrl+R</b> to recruit or <b>Alt+R</b> to recall.
+
+### TS296
+I have recruited fresh soldiers, but not yet recalled any of my veterans! Without recalling I’ll struggle to build a strong army.
+
+### TS297
+If you have high-XP survivors from previous battles, remember to press <b>Alt+R</b> and recall them so they can continue gaining experience and be promoted to higher levels.
+
+### TS298
+Guuuhhh...
+
+### TS299
+What manner of undeath have you inflicted upon this poor elf! This is even worse than the walking corpses we’ve already fought, if such a thing is possible.
+
+### TS300
+Undeath!? You offend me, good sir — this lovely lady is still alive... although come to think of it, she might wish she weren’t. Such a supple body; such an alluring voice. Isn’t she charming?
+
+### TS301
+Graaahhh...
+
+### TS302
+Just what we needed: ghouls. I’ve fought these things before, and I don’t miss the smell. But the worst part is their claws — one scratch and you’ll be poisoned until healed at a village, or by a healer like Ethiliel.
+
+### TS303
+By Haldric, they’re real! The old-timers used to talk about fighting bloated, half-dead, half-alive “ghouls”... they say it takes but one scratch to poison a man half-dead, unless healed at a village or by a healer like Ethiliel.
+
+### TS304
+A most putrid creation: ghouls. The corruption is spreading; we must act carefully. Be wary of their claws, Deoran — one scratch and you’ll be poisoned until healed at a village, or by a healer like me or Ethiliel.
+
+### TS305
+Poison
+
+### TS306
+Ghouls inflict <i><b>poison</b></i> whenever they
+damage one of your units. A poisoned
+unit will lose <i><b>8 hitpoints</b></i> at the start
+of every turn. Poison can never kill a unit,
+but it can reduce them to 1 hitpoint!
+
+<i><b>Receiving healing</b></i> from a village or
+a healer (such as Ethiliel) will
+<i><b>cure poison.</b></i>
+
+### TS307
+So many of my soldiers are poisoned! I should position them on a village or next to Ethiliel, so they can begin to recover.
+
+### TS308
+Look! The fog is fading! I think we’ve survived the attack!
+
+### TS309
+No, my magic is waning! The beautiful whispers are fading! My hands shake, my face sweats; I need you back, please... I can’t bear to experience the world like this!
+
+### TS310
+More power, I need more powerful minions. More power will exalt me again, intoxicate me again! The others warned me not to, but the master always told me what I needed to know. Yes, yes!
+
+### TS311
+Skeletons! Watch out, Deoran, these things are nasty!
+
+### TS312
+Look sharp, skeletons! Those old bones are comin’ straight for us!

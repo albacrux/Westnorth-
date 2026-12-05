@@ -1,0 +1,411 @@
+### TD168
+“Kill the stragglers”, they says. “You’ll have our best warriors”, they says. N’ all I get are a bunch o’ lousy goblins? Lousy lazy lying—
+
+### TD169
+They’re here, they’re here! Humans on the clan road!
+
+### TD170
+—then grab your spear, you loathsome lout! Don’t let them link up with the rest of their army!
+
+### TD171
+No, no, no! No fight! I run away!
+
+### TD172
+Why you runtish, yellow—
+
+### TD173
+Wait for me!
+
+### TD174
+Run away! Back to the swamp!
+
+### TD175
+I said FORM RANKS! Rousers, get these runts organized!
+
+### TD176
+Gumpnug
+
+### TD177
+Bork
+
+### TD178
+Mirnik
+
+### TD179
+Gump
+
+### TD180
+Defeat Ozgob
+
+### TD181
+Death of Methor or the Apprentice
+
+### TD182
+Defeat a Goblin Rouser to rout their entourage.
+
+### TD183
+Choosing Spells:
+
+### TD184
+Before each scenario in this campaign, you will have the opportunity to select which spells to equip for the upcoming battle. Remember, double- or right-click on the apprentice to cast chosen spells!
+
+### TD185
+You’re not yet a journeyman, apprentice! Your mudcrawlers are not without use, but to recruit mages I’ll need to stand on our keep.
+
+### TD186
+You’re not yet a journeyman, apprentice! To recruit mages I’ll need to stand on our keep.
+
+### TD187
+New Recruit:
+
+### TD188
+The apprentice is the main character of this campaign, but right now he’s not your leader. Methor is your leader, and he can recruit Mages.
+
+### TD189
+Mages are deadly ranged attackers, with accurate <i>magical</i> attacks that are difficult to evade. They have few hitpoints and are highly vulnerable in melee combat, so take good care of them!
+
+### TD190
+<i>Rain is purely visual, and has no impact on gameplay. If rain is distracting or reduces performance, you can disable it by opening the Preferences menu (Ctrl-P), selecting “Display”, and unchecking “Animate Map.”</i>
+
+### TD191
+Run for your lives!
+
+### TD192
+Run! Flee back to the swamp!
+
+### TD193
+Noooo, $unit.name!
+
+### TD194
+Flee, flee! $unit.name’s dead!
+
+### TD195
+Cowards!! Fight and die like real orcish warriors!
+
+### TD196
+(sigh) More casualties of pointless politics. I joined the order to do some <i><b>good</b></i> in the world...
+
+### TD197
+I’ve had it with this! Never send a runt to do a warrior’s job. I’ll bring you down myself!
+
+### TD198
+We’ve accumulated a great deal of gold, apprentice. While my magic is powerful on the front lines, if we’re ever struggling it’s also important that I have the chance to recruit new magi from our keep.
+
+### TD199
+Run away!
+
+### TD200
+Useless... goblins...
+
+### TD201
+Ride forth, knights of Wesnoth! No orc who sets foot on our soil shall leave alive!
+
+### TD202
+But what’s this? It seems some magi have beaten us to battle and already slain our foe! I wasn’t making a mistake bringing Alduin into the fold after all. Who commands this detachment?
+
+### TD203
+(bowing) My Lord, Alduin dispatched these apprentices as response to your war-call. I volunteered to lead them, and I now place my medicinal arts at your service.
+
+### TD204
+A healer? Well, we’ll have need of your services soon enough. Follow me back to camp. We attack on the morrow!
+
+### TD205
+But what’s this? Some pencil-necked magi have beaten us to battle, yet can’t even finish off a few goblins! Bah, go back to Alduin, you scholars have no place in war after all.
+
+### TD206
+Now I’ll never make a name for myself...
+
+### TD207
+Fort Garard
+
+### TD208
+Whitefang Orcs
+
+### TD209
+Khavur
+
+### TD210
+Army of Wesnoth
+
+### TD211
+Ushnug
+
+### TD212
+Gusush
+
+### TD213
+Vidrug
+
+### TD214
+At last, here we stand on the eve of battle! Remember the plan: General Lionel, soften up the orcish warriors while my knights look for an opening; Methor, command the camp in my absence — those goblin raiders are still being a nuisance.
+
+### TD215
+M’lord, weren’ we waiting for the queen? Your wife had expressed an interest in seeing an orc.
+
+### TD216
+We can brook no delay, Lionel. The opposing army is finally ready for pitched battle. Ere dusk, my lance will be stained with orcish blood!
+
+### TD217
+This may prove a learning experience for you, apprentice. Keep your eyes sharp as we guard the fort.
+
+### TD218
+The king commanded us to handle the goblins, master. We could do that by guarding... or we could take a risk and assault the goblin camp.
+
+### TD219
+I know it’s not the caution you usually preach. But I want to be someone, master, not just another wandering healer or village mage. Proving ourselves to the king here could be the first step.
+
+### TD220
+Oh, young one, whatever shall I do with you... If you want to lead the guards against the goblins I won’t stop you, but I’m afraid I can’t help you either. My place is here, tending to the sick and injured.
+
+### TD221
+Defeat Khavur, the goblin leader
+
+### TD222
+Win before Garard defeats the orcish leader <span color='#ffffff' size='small'>(probably turn 17 or 18)</span>
+
+### TD223
+Garard defeats Vidrug, the orcish leader
+
+### TD224
+Death of Garard or Lionel
+
+### TD225
+New Recruits:
+
+### TD226
+Methor is now a soldier in the royal army, and has access to Wesnoth’s full roster of level 1 infantry. In addition to Mages, you can recruit Spearmen, Bowmen, Fencers, and Heavy Infantrymen.
+
+### TD227
+<i>If movement and combat are taking too long, you can enable “accelerated speed” and “skip AI moves” in the Preferences menu.</i>
+
+### TD228
+We have some gold in camp, apprentice, and I am still in our keep and ready to recruit. Remember to call for reinforcements if you need them.
+
+### TD229
+They fall before us!
+
+### TD230
+Too many humans!
+
+### TD231
+Apprentice, what are you doing! The king commanded us to engage the goblin raiders, not the main orcish army!
+
+### TD232
+Lighten up! What’s the worst that could happen? If I slay enough orcs in the main battle, I’m sure the king won’t mind that I abandoned my post! ...right?
+
+### TD233
+Defeat at least $initial_orcs_remaining orcs ($orcs_remaining remaining)
+
+### TD234
+Win before Garard defeats the orcish leader
+
+### TD235
+Death of Delfador or Methor
+
+### TD236
+What the— who let all these runts in here! I should have known that healer would be too soft-hearted to deal properly with the goblins.
+
+### TD237
+Yes! We got another one!
+
+### TD238
+I’ve defeated so many orcs; surely the king must be impressed by now!
+
+### TD239
+Bah, filthy humans! This is hopeless. Whitefangs, retreat!
+
+### TD240
+Nooo! Help meeee...
+
+### TD241
+Bah, useless runts! This is hopeless. Whitefangs, retreat!
+
+### TD242
+Oh, what’s this? Seems one of our young magi knows how to seize the initiative.
+
+### TD243
+A proper war-mage is far too valuable to waste on the front lines; I may have a special assignment for you. What’s your name, boy?
+
+### TD244
+Commendation from the king himself! This is a dream come true.
+
+### TD245
+I’d be honored, my lord! But I can’t give you my name — I’m just an apprentice; Alduin has not yet assigned me one. And... I suppose I shouldn’t want to leave without my master’s blessing...
+
+### TD246
+By the traditions of our order, no apprentice shall venture alone; that privilege is first awarded only to the journeymen!
+
+### TD247
+...but apprentice, truth be told, you’ve had a journeyman’s skill for quite some time now. I was hoping to impart a little more wisdom before advancing you, but now I understand that fate has other plans.
+
+### TD248
+Thorum restro targa thorum...
+
+### TD249
+The light waxes bright. By the power of the high provost and the blessing of the five sages, I declare you to be nameless NO LONGER!
+
+### TD250
+<i><b>DELFADOR</b></i> you shall be, and Delfador shall be YOU.
+
+### TD251
+Delfador, open your eyes. And OPEN THEM AGAIN!
+
+I grieve for the apprentice I have lost, but I celebrate the journeyman Wesnoth has gained. Your naming ceremony is complete.
+
+### TD252
+Delfador
+
+### TD253
+Del-fa-dor; Delfador! Thanks master, I like the sound of that.
+
+### TD254
+Now farewell, Delfador, my ambitious young friend. If this is what you truly want, I would never stand in your way. May we meet again in more peaceful times.
+
+### TD255
+Yes, yes, well done to you both. Now that that’s settled, “Delfador”, it’s time to pack your bags. You have a long journey ahead of you!
+
+### TD256
+Bah... my kin will avenge me...
+
+### TD257
+The first line of orcs is broken! Continue forth, riders; we ride to victory!
+
+### TD258
+No; that’s not fair! I helped fight the orcs too; why is he going on without me?
+
+### TD259
+Now I’ll never impress the king...
+
+### TD260
+He’s going on without us! Now I’ll never impress the king...
+
+### TD261
+No; that’s not fair! I struck the finishing blow; why is he going on without me?
+
+### TD262
+The first line of orcs will soon be broken! Continue forth, riders; we ride to victory!
+
+### TD263
+The Ambassador
+
+### TD264
+Woses
+
+### TD265
+When King Garard spoke of a special mission for me, I hadn’t been expecting something as quiet as messenger duty.
+
+### TD266
+But I won’t disappoint him. I am to find Wesnoth’s ambassador to Lintanir Forest, and then deliver to the elves a notice.
+
+### TD267
+The elvish border should be some distance northeast of here, through this cluster of trees. The undergrowth is so thick... Perhaps this is an opportunity to practice my new fire spell.
+
+### TD268
+Eldebetam
+
+### TD269
+Boruroom! Burarum!
+
+### TD270
+What?! The tree speaks!
+
+### TD271
+I’ve heard tell of tree-folk... you must be a wose! Err, I’m terribly sorry for the fireball. I couldn’t tell you apart from an ordinary oak.
+
+### TD272
+Burarum! Boom-toom-hun-rum-tum-ala-lola-ala?
+
+### TD273
+A-rumgur-gurmum-un-rumba-ala-burarum! Burarum-ala-bortum-untum! A-rumgur-gurmum-un-rumba-ala-boruroom! BURARUM!!
+
+### TD274
+It can’t understand me, and I can’t understand it... Oh no...
+
+### TD275
+They’re preparing to attack! I’m not afraid of a few walking willows, but burning down half the forest would hardly be the good first impression King Garard tasked me with making.
+
+### TD276
+I’m sure Methor would know what to do here. But I don’t. I think we have no choice but to fight.
+
+### TD277
+Defeat the enemy leader
+
+### TD278
+Death of Delfador
+
+### TD279
+Woses have the <i>ambush</i> ability, making them invisible while in forest. Any unit can temporarily reveal a wose by moving adjacent to it, but the revealer will not be able to move afterwards — even if you have the <i>skirmisher</i> ability. Ambushers will go back into hiding the moment you move away (even if the ambusher hasn’t moved).
+
+Woses also have the powerful <i>regeneration</i> ability, and have high resistance to several types of damage. <i><b>Make sure you recruit units with effective damage types!</b></i> To see more details, right-click on a wose and select <i>“Unit Type Description”.</i>
+
+### TD280
+Where are those woses hiding? If I’m worried about my valuable veterans getting ambushed, I could use new recruits as expendable pickets.
+
+### TD281
+This hollow tree is full of bats!
+
+### TD282
+Ooohhhhoooom... Burarum...
+
+### TD283
+Halt!! Who are you, and why do you trouble the trees of the Grey Grove? Speak, strangers, for the wrath of Wesnoth and the Lintanir elves is upon you!
+
+### TD284
+Peace! Peace! You must be the man King Garard sent me to meet: Ambassador Deoran.
+
+### TD285
+Please, can you speak with these woses and tell them we’re not their enemies? This whole battle has been a terrible misunderstanding.
+
+### TD286
+You’re a courier from Wesnoth? My apologies for the harsh words; long has it been since Weldyn sent to this lonely post.
+
+### TD287
+But apology alone will not make right your transgressions against this rare and precious wose-grove. If you really are who you claim to be, explain yourself to me at once.
+
+### TD288
+Burarum! A-rumgur-gurmum-un-rumba-ala-burarum! Burarum-ala-bortum-untum! A-rumgur-gurmum-un-rumba-ala-boruroom!
+
+### TD289
+Boom-toom-hun-rum-tum-ala-lola-ala! Burarum! Boruroom!
+
+### TD290
+There’s more of them than I realized! And they’re really angry now! Even if I could fight my way through, the elves would never trust me after such a show of force...
+
+### TD291
+The Sylvan Seer
+
+### TD292
+Dusk
+
+### TD293
+After a hasty explanation, and with Deoran’s aid, Delfador made many apologies to the woses and their leader. Most of the destroyed trees had fortunately not been killed, merely injured. Over the next several days, and aided greatly by the woses’s natural regenerative abilities, Deoran showed Delfador how to nurse the crippled tree-folk back to health.
+
+### TD294
+At last, relations mended, the two of them set out to deliver King Garard’s message to the elves...
+
+### TD295
+Lintanir
+
+### TD296
+Eloreis
+
+### TD297
+Parandra
+
+### TD298
+Kalenz
+
+### TD299
+Chantal
+
+### TD300
+Okay, yes, but—
+
+### TD301
+I understand Weldyn’s stance on orcs, but Garard cannot change the facts: our rangers have neither the training nor the elfpower to fight an offensive war on open ground! What your king asks of us is impossible.
+
+### TD302
+And why would we want to? The orcs stay out of our forests and we stay out of their hills; this is the way things have been for over a century. Your king promises us snow-covered mountains and barren desert as spoil, yet what desire have we for more territory when Lintanir’s broad eaves could support ten times our numbers?
+
+### TD303
+My honorable lords and ladies, I understand your duty to safeguard your lands and your people. And is that not what Weldyn does now? King Garard must know the orcs threaten all peoples of Wesnoth, or why else would he wage this war?

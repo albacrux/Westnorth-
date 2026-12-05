@@ -1,0 +1,344 @@
+### HH1819
+This cave must be an entrance to the great underground empire of Knalga! We may decide to go that way later, but for now we should help Jeniver collect her ingredients.
+
+### HH1820
+I’ve defeated one of the young Icemonax, Jeniver! How do I get the bile you wanted?
+
+### HH1821
+Oh, ah, I neglected to mention: only the Great Icemonax have the requisite liver chemistry for producing bile. You’ll have to down one of the bigger ones before I can collect what I need.
+
+### HH1822
+Oh, the Icemonax is dead! Yes, yes... allow me to extract the bile...
+
+### HH1823
+... there! Now add essence of wandweed... bone of the tyrant... a lit torch—<i><b>stand back!</b></i>
+
+### HH1824
+Smoke! Yes, earth turned to air... most useful for befuddling and bewitching the unprepared, and a validation of my theory of elemental humors!
+
+### HH1825
+New Attack
+
+### HH1826
+Jeniver has gained a powerful <i>flashpowder</i> attack!
+
+### HH1827
+Look out! That giant spider is furious, and it’s coming right at us!
+
+### HH1828
+Oh, come now, I’m sure it just wants to make friends. No need for violence; to get what I need, all you need to do is lever apart the front incisors and gently massage the venom sacks. I’m sure the spider won’t mind.
+
+### HH1829
+You have the spider venom! Fantastic! I shall just add a distillation of euphoria... a dash of elf-hair, a few other bits and bobs...
+
+### HH1830
+And... and! And my elixir of immortality is ready!
+
+### HH1831
+Blarghh!!!
+
+### HH1832
+Ugh... well, so much for my treatise on the life-extending properties of venoms. Ah, well— well, setbacks are inevitable! At least the toxin, properly prepared, may make for a useful weapon.
+
+### HH1833
+Jeniver has gained a poisoned <i>blowgun</i> attack!
+
+### HH1834
+They truly are real! This Yeti would be a majestic sight, if not for how determined it is to beat our heads in with its bare fists!
+
+### HH1835
+Fantastic, the Yeti is defeated! Let me take a look at that tongue...
+
+### HH1836
+Yes, yes, now one dash of mugwort... essence of skyworm, heated under a cold flame... and... and— And golden transmutation is achieved!
+
+### HH1837
+Golden transmutation? You mean you can transmute other substances into gold? That’s an incredible accomplishment!
+
+### HH1838
+Err, well, no, not quite. It’s more of a... distillation — yes, a process for refining and extracting more value out of your existing coin. But “transmutation” is a much more exciting word for alchemists. And etymology aside, my discovery will certainly help boost your income!
+
+### HH1839
+New Ability
+
+### HH1840
+Jeniver has gained the powerful <i>transmutation</i> ability!
+
+### HH1841
+And with that— yes, with that, I have everything I needed from the north! Excellent! I wonder what substances I should turn my study to next...
+
+### HH1842
+I’m glad to help! But don’t forget, you’d said you would join us if we helped you here.
+
+### HH1843
+Hmm? Oh yes, yes, that’s quite right, of course. In fact I’ve got some new ideas that I’m just longing to pursue; perhaps joining you on your travels will provide me with a good opportunity for travel and research. I’d be glad to accompany you on your travels, Konrad!
+
+### HH1844
+We musn’t take too long helping Jeniver. The air is frigid and growing worse by the minute; meanwhile Asheviere continues to grow stronger and stronger unchecked.
+
+### HH1845
+Jeniver has said she will still follow us even if we run out of time, but without all three ingredients she also won’t be as useful as she might otherwise have been.
+
+### HH1846
+Jeniver, I know we’d promised to help gather your alchemical ingredients, but between the cold and the threat of Asheviere we simply can’t spare any more time to help you.
+
+### HH1847
+Oh, yes, no I understand; that’s quite all right. In fact I’ve got some new ideas that I’m just longing to pursue; regardless of the remaining ingredients here, perhaps joining you on your travels will provide me with a good opportunity for travel and research. If you’ll have me, of course!
+
+### HH1848
+Oh no! We promised to help Jeniver find her alchemical ingredients, but instead we’ve let her die...
+
+### HH1849
+scenario name^Northern Spring
+
+### HH1850
+scenario name^Northern Summer
+
+### HH1851
+scenario name^Northern Autumn
+
+### HH1852
+scenario name^Northern Winter
+
+### HH1853
+scenario name^An Old Friend
+
+### HH1854
+Deoran
+
+### HH1855
+You have led us to a dark part of the jungle, great-granddaughter. And undead? What are undead doing in Wesmere?!
+
+### HH1856
+Not any undead. That dark rider is our friend Deoran, risen anew as a wight after Eldred so cruelly struck him down. He remembers nothing but echoes. It is terrible, Kalenz!
+
+### HH1857
+Death... I lowered my sword... A blade in my chest...
+
+### HH1858
+I don’t know whether Deoran was turned to undeath as some insult of Asheviere’s or by the dark magic of Eldred’s fall, but now he has come here to Wesmere. He has sought me out...
+
+### HH1859
+Deoran was a good man, and deserved better than the end he met. I know you and he were close, Chantal, and I am sorry.
+
+### HH1860
+I had not the heart to kill him... one death was enough pain. But I know that we cannot leave him to rampage through Wesmere. Now that you are here, if his bones must be crushed and his body destroyed, so be it.
+
+### HH1861
+Indeed, it would a mercy to put this cursed being out of his misery. But perhaps it can be done without the violence that you would so abhor.
+
+### HH1862
+Not far from here is a place of old magic; a burial ground once prepared for one of our lords of old. It was never used, but remains a place of great peace and rest. You say Deoran has sought you out; I believe he has sought out this tomb.
+
+### HH1863
+If we can lure him into the tomb without destroying him, his tired bones may at last find the peace they have so long been denied. And your tired heart may at last find closure, great-granddaughter.
+
+### HH1864
+Lure undead Deoran into the burial chamber, and leave him alone inside.
+
+### HH1865
+Death of Deoran
+
+### HH1866
+Death of Kalenz or Chantal
+
+### HH1867
+In this scenario, you can neither gain nor spend gold.
+
+### HH1868
+Deoran will prefer to target Chantal.
+
+### HH1869
+Blackcrests... more, to the north... Rally! Form ranks...
+
+### HH1870
+You don’t remember me, do you, Deoran... We shared good memories together, back in the Lintanir.
+
+### HH1871
+... Chantal? No, not here... War is no... place for you...
+
+### HH1872
+Mebrin... I sense eye... of lich... Your time has come... once-wise sage...
+
+### HH1873
+You cursed me... you cursed me... to know the same pain...
+
+### HH1874
+He’s inside! Now we need to exit the tomb and leave him there.
+
+### HH1875
+There! Now shut the gate and the magic will begin to do its work.
+
+### HH1876
+Is it working?
+
+### HH1877
+My... head...
+
+### HH1878
+I died. How am I here? I remember better places... happier times...
+
+### HH1879
+... goodbye, Chantal.
+
+### HH1880
+Goodbye.
+
+### HH1881
+Eldred—
+
+### HH1882
+No! He has been broken to pieces...
+
+### HH1883
+Argh! I am finished!
+
+### HH1884
+The undead Deoran is beginning to cast his head wildly this way and that. If we cannot complete our task, I fear he shall soon flee into the river, and vanish to bring harm to some other land.
+
+### HH1885
+You cannot... trap me, Mebrin... I see my escape...
+
+### HH1886
+Deoran has gone! We’ve taken too long to seal him away, and now we may never find him again...
+
+### HH1887
+scenario name^The Dwarven Doors
+
+### HH1888
+Back into your hovel, worms! Your masters will deal with this idiot attack.
+
+### HH1889
+And stay in there. Any pinkskin sticks its head out, it won’t have a head for much longer!
+
+### HH1890
+Hark! The darkness fills this valley: orcs. More than even my light can purify! Our crossing will be difficult, yet cross we must, if the dwarven caverns we wish to exit.
+
+### HH1891
+There’s orcs here; lots of orcs. More than we can fight, I’m thinkin’. But we’ve gots to get through if’n we want to get out o’ these dwarf tunnels!
+
+### HH1892
+There are orcs here; many orcs, likely more than we can defeat. Yet we must pass through this valley if we wish to exit the dwarven caverns.
+
+### HH1893
+Hark! The darkness fills this valley: orcs. More than even my light can purify! Our crossing will be difficult, yet cross we must, if the dwarven caverns we wish to enter.
+
+### HH1894
+There’s orcs here; lots of orcs. More than we can fight, I’m thinkin’. But we’ve gots to get through if’n we want to into them dwarf tunnels!
+
+### HH1895
+There are orcs here; many orcs, likely more than we can defeat. Yet we must pass through this valley if we wish to enter the dwarvish caverns beyond.
+
+### HH1896
+Filthy white-livered orcish cowards, squatting here in the ruins o’ the city o’ the dwarf-friends! Swallow-tiltin’ marmalade drinkers! I say we take an axe to every last one o’ the wretches!
+
+### HH1897
+Oh! Oh wow, that’s really a lot of orcs! I mean I knew there would be a lot but... wow! And slaves! I’d no idea there were so many humans living up in the north.
+
+### HH1898
+Mmm... Konrad better be bein’ careful. Dese be da Bloody Sword orcs. Ever since dey took over dis valley, dey’ve got really big and really strong. How you thinkin’ we should fight?
+
+### HH1899
+As much as I wish we could stay and liberate all these poor slaves, there are just too many foes to fight. We’ve caught them by surprise right now, but that won’t last long.
+
+### HH1900
+We’ll have to focus on fighting our way through to the south exit, and free as many slaves as we can along the way!
+
+### HH1901
+We’ll have to focus on fighting our way through to the north exit, and free as many slaves as we can along the way!
+
+### HH1902
+Move Konrad to the marked tunnel entrance
+
+### HH1903
+Move Konrad to the southern edge of the map
+
+### HH1904
+Rescue as many slaves as possible
+
+### HH1905
+Liberating a village will free the slaves inside. The more slaves are with you, the fewer new ones will appear.
+
+### HH1906
+Each surviving slave increases your gold carryover by 10.
+
+### HH1907
+Tanry
+
+### HH1908
+I— I can’t believe it. Have you come to rescue us? Others have tried before...
+
+### HH1909
+By the Lords of Light, we’re saved! Take us with you! I don’t care who you are or where you’re going, as long as it’s away!
+
+### HH1910
+I am Konrad, son of Arand and rightful heir to the throne of Wesnoth. Words cannot express my grief at the sorry state of you and your people here. Of course you may come with us, as may any other slaves who we are able to free!
+
+### HH1911
+You’re making for the dwarven caves? I heard the masters say the central gate’s been collapsed for years — them dwarves did it to keep orcs out. Maybe you could come up from underground through there, if you had time to clear a path. But there’s no way down.
+
+### HH1912
+They tried to knock down the eastern mineshaft too, but its since been cleared. Lots o’ orcs and trolls go in, trying to finish off the last dwarves and claim Knalga’s treasure for themselves. That’s the only way underground now.
+
+### HH1913
+Who’s there? What’s goin’ on?
+
+### HH1914
+... Uncle Somf? Is that really you? What’re you doing here!
+
+### HH1915
+Harper!? Well, I never— my, how ye’ve grown!
+
+### HH1916
+How did ye find me? When we left the Three Sisters to try an’ help these people, Baldras ne’er told any o’ ye where we was goin’, fer fear o’ the orcs catchin’ wind.
+
+### HH1917
+When you all didn’t come back, Delurin thought you was all dead, but I never lost hope. Where’s Uncle Baldras? I’ve so many things to tell him!
+
+### HH1918
+Ah... I’m sorry Harper, but he’s dead. Died a hero; saved us all when things went bad.
+
+### HH1919
+Them orcs caught us soon as we got close, before we e’en got a chance to start smugglin’ people out. Yer uncle took the blame fer the whole thin’; said he was an escaped slave causin’ trouble, an’ that the rest of us were jus’ innocents mixed up in it all.
+
+### HH1920
+Orcs can’t hardly tell humans apart, you know; they believed every word he said. The rest o’ us they chained up and whipped a few times, afore throwin’ us into the fields to be slaves. But Baldras they made an’ example out of.
+
+### HH1921
+I was so sure he’d be okay... but I suppose it woulda been too good to be true. At least you’ve survived, Somf.
+
+### HH1922
+... Konrad, this is Somf — a friend from the Three Sisters. Somf, this is His Royal Highness Konrad, Prince of Wesnoth. I’m fighting in his army, an’ now you are too.
+
+### HH1923
+I am Konrad, heir to the throne of Wesnoth. I’m here to rescue you from these slavers! Will you join me and help fight in my army?
+
+### HH1924
+That’s mighty fine of you to offer, boy; liberatin’ me from one master only to offer yerself as my new one. Hah, I weren’t born yesterday!
+
+### HH1925
+That man looked like he could’ve made a capable warrior! I am sorry to see him go — but least we have given him the freedom to choose his own path.
+
+### HH1926
+Ruarrrrr!!!
+
+### HH1927
+By Haldric! There’s some sort of monster in the lake!
+
+### HH1928
+Aaah! There’s— it’s— well, I don’t mean to sound unscientific, but it’s a monster!
+
+### HH1929
+Thursagan’s beard! There’s a great galumphing monster in the lake!
+
+### HH1930
+By the Light! A monster most foul lurks within the waters!
+
+### HH1931
+Dere be some kind of monster in da lake!
+
+### HH1932
+Gah! Look out, there’s some kind of monster in the lake!
+
+### HH1933
+The legend was true! They say there’s always tentacled creatures hiding in lakes near dwarven tunnels.

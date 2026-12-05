@@ -1,0 +1,378 @@
+### HH313
+I have no interest in collaborating with you. But I admit that some of our younger members care rather less about ideals and more about gold. They might be willing to follow you, if you can pay.
+
+### HH314
+80 gold: learn to recruit Rogue Mages.
+
+### HH315
+Decline
+
+### HH316
+I would like to agree to your offer, but I don’t have enough gold right now. I’ll return when I can afford to pay.
+
+### HH317
+I agree to your offer. Thank you for your willingness to work with us — I vow to keep my word.
+
+### HH318
+Konrad can now recruit Rogue Mages!
+
+### HH319
+Crossroads
+
+### HH320
+Hello, “cousin” — if you really are Konrad and not an imposter. I am Li’sar, princess of Wesnoth and my mother’s most able commander.
+
+### HH321
+I hear you are a man of the people, princeling. Will you rescue these helpless dwarven prisoners before I have them executed?
+
+### HH322
+Well, Konrad? Will you fight me, or leave my dwarven prisoners to a gruesome fate?
+
+### HH323
+The princess Li’sar used to be here with some prisoners, but they have gone now.
+
+### HH324
+You may have bested me today Konrad, but this isn’t over.
+
+### HH325
+Thank ye again for freein’ me! If I ever get my hands on that cowardly, sniveling, sissy, waste-o-space princess...
+
+### HH326
+Tath
+
+### HH327
+Konrad, you’ll remember I told you my family lives in Tath? Well, they’re quite well off, financially speaking.
+
+### HH328
+Konrad, I never got around to telling you this, but my family lives in Tath. And they’re quite well off, financially speaking.
+
+### HH329
+Give me a moment to reconnect and let them know I’m still alive. Maybe I can convince them to help support our cause.
+
+### HH330
+Great news! My grandparents have agreed to pledge 60 gold to our cause.
+
+### HH331
+Well done, and my thanks. That’s a great deal of wealth for a single family to contribute. You and they have my gratitude for such a generous gift.
+
+### HH332
+Err, well, it’s really more of a loan than a gift. To be repaid plus interest once you assume the throne. I had to offer very generous terms — apparently you’re a “high-risk investment.”
+
+### HH333
+You can accept the coin now, or wait for a more opportune time. Don’t worry about repayment: that can be dealt with after we defeat the queen.
+
+### HH334
+Are you ready to make use of my family’s coin?
+
+### HH335
+Accept 60 gold from Elrian’s family
+
+### HH336
+I accept the gold, and am grateful for it. Their generosity will be repaid in kind once I am king.
+
+### HH337
+Not yet
+
+### HH338
+Delfador says that there was once a tunnel connecting Tath and Dan’Tonk. During the war it was used to great effect against the city defenders.
+
+### HH339
+But even if the tunnel still exists, and has not been deliberately collapsed by Asheviere, it is surely too well-guarded for us to attempt to use it.
+
+### HH340
+Tath is a fine town, but not strategically significant enough to be worth fighting over. It never fully recovered from the damage it took during Asheviere’s rise to power.
+
+### HH341
+Dan’Tonk
+
+### HH342
+Dan’Tonk. Delfador says this is the largest city in Wesnoth, and the source of most of Asheviere’s footmen.
+
+### HH343
+It was also a staging ground for Asheviere’s invasion of Elensefar. Now that we’ve helped Maddock repel her attack, they’ve begun transporting soldiers and weapons from the front back towards Dan’Tonk.
+
+### HH344
+It was also a staging ground for Asheviere’s invasion of Elensefar. Now that she’s taken the city, they’ve begun transporting soldiers and weapons from the front back towards Dan’Tonk.
+
+### HH345
+It’s also the staging ground for Asheviere’s invasion of the west. As her attacks draw to a close, they’ve begun transporting soldiers and weapons from the front back towards Dan’Tonk.
+
+### HH346
+Though the city itself is swarming with guards, if we strike fast we may be able to intercept and pilfer some of those inbound sabers, spears, and bows for our own arsenal!
+
+### HH347
+A fog has rolled in and several weapon shipments are approaching Dan’Tonk. Everyone, are we ready?
+
+### HH348
+We have ventured into the heart of Wesnoth, pillaged the queen’s weapons, and lived to tell the tale! From the wagons we’ve gathered a large collection of sabers, spears, and bows — everything we need to outfit new Fencers, Spearmen, and Bowmen!
+
+### HH349
+Konrad can now recruit Fencers, Spearmen, and Bowmen!
+
+### HH350
+We have ventured into the heart of Wesnoth and escaped — and with more weapons than we had before! Although we lack the supplies to outfit and promote Bowmen, we’ve pillaged a large collection of sabers and spears for our Fencers and Spearmen!
+
+### HH351
+Konrad can now recruit Spearmen and Fencers!
+
+### HH352
+We have ventured into the heart of Wesnoth and escaped — and with more weapons than we had before! I wish we had managed to pillage more caravans, but we’ve at least obtained a large collection of sabers — perfect for training Fencers.
+
+### HH353
+Konrad can now recruit Fencers!
+
+### HH354
+We have ventured into the heart of Wesnoth and escaped — but without enough pillage to train even a single new soldier type! We shall have to make-do with the weapons and fighters we already have.
+
+### HH355
+No point going back — the city surroundings are better-fortified now than ever, and we can’t expect the same trick to work twice.
+
+### HH356
+The Ford of Abez
+
+### HH357
+Crossin’ through Stoneskin ford? Dat’ll be $bm_ford_cost gold for passage, whelp.
+
+### HH358
+You know da deal, softskin. Pay up.
+
+### HH359
+What!? But I already paid you!
+
+### HH360
+Fee works every time, both ways. Das why Dosh be givin’ you the membership discount, see? Only $bm_ford_cost gold for repeat customers.
+
+### HH361
+Pay ($bm_ford_cost gold)
+
+### HH362
+You don’t got ’nuff gold, softskin. Come back later.
+
+### HH363
+This is practically highway robbery, but we don’t have time to stop and fight. Take your gold and let us through.
+
+### HH364
+Wow. Two-hunnerd fifty gold... you make me richest troll who ever lived! Konrad good troll-friend.
+
+### HH365
+Now that Dosh so rich, no point runnin’ ford toll no more. Might as well join Konrad, help you out with throne. We done ’nuff time making friends. Now’s time for smashing bad guys.
+
+### HH366
+You okay in da head, softskin? Das one-hunnerd gold you done paid me.
+
+### HH367
+Maybe Dosh otta be charging more... fifty gold next time. Only a real troll-friend would keep paying.
+
+### HH368
+You payin’ Dosh a lot o’ coins, Konrad. My retirement fund got seventy gold in it now!
+
+### HH369
+You a good customer, softskin. Das forty gold you done paid me so far.
+
+### HH370
+Pleasure doin’ business with you.
+
+### HH371
+Refuse
+
+### HH372
+The heir of Wesnoth does not bow to extortion. Have at you, troll!
+
+### HH373
+Paying once was bad enough. I’m taking my gold back!
+
+### HH374
+Dosh glad Konrad and he didn’t have to fight. Fighting with Konrad much better than fighting against him!
+
+### HH375
+We taught those highwaymen a lesson they won’t soon forget. Now the ford is free for all, as it should be.
+
+### HH376
+The ford is free for all to cross!
+
+### HH377
+Glamdrol Fortress
+
+### HH378
+Glamdrol
+
+### HH379
+Item for Konrad: <span color='#EFBF04'><b>whenever one of Konrad’s living allies dies,
+all others gain regeneration for one turn.</b></span>
+
+### HH380
+We approach the walls of a great orcish fortress. Glamdrol!
+
+### HH381
+Most orcish tribes live as nomads, but Delfador says they take great pride in possessing Glamdrol — or in defeating the last possessor.
+
+### HH382
+Orcs often raid Wesnoth’s villages and towns, stealing whatever gold and valuables they can find. Perhaps it’s time we gave them a taste of their own medicine!
+
+### HH383
+We have ventured into a great stronghold of the orcs and escaped! Now, after paying our agreed-upon $bm_s22_gold_cost gold to our Stoneskin friends, we still have $gold gold remaining for our next battle.
+
+### HH384
+We have ventured into a great stronghold of the orcs and escaped! And we have been well-rewarded for it! Even after paying our agreed-upon $bm_s22_gold_cost gold to our Stoneskin friends, we still have $gold gold remaining for our next battle.
+
+### HH385
+We have ventured into a great stronghold of the orcs and escaped! Although we only managed to pillage $gold gold for our next battle, at least we have survived.
+
+### HH386
+We have ventured into a great stronghold of the orcs and escaped! And we have been well-rewarded for it, for we now have $gold gold stockpiled for our next battle.
+
+### HH387
+Perhaps most importantly, we defeated the orcs’ shaman and took her magical horn! I shall wear it myself, and blow it whenever its magic is in need.
+
+### HH388
+Horn of Glamdrol
+
+### HH389
+This nondescript horn is infused with powerful orcish magic. Whenever one of Konrad’s living allies dies, all others gain regeneration for one turn.
+
+### HH390
+If only we had been able to defeat the orcs’ shaman and claim her magical horn...
+
+### HH391
+With the original orcish owners wiped out, our friends in the Stoneskin clan now hold the city.
+
+### HH392
+Glamdrol has been wiped clean of orcs!
+
+### HH393
+We’d best keep our distance. The orcs will be watching for any more raids!
+
+### HH394
+Jotha
+
+### HH395
+What do you want? You here to trade? Jotha’s got nothin’ to trade but some old fish.
+
+### HH396
+Is this your home, strange merman? The bay is warm, but fishing alone so far north must make for a lonely life.
+
+### HH397
+Let me make you an offer. Come join my army, and fight for a righteous cause instead of slaving away as a trawler! We already have merfolk among our number — you’ll feel right at home.
+
+### HH398
+Other merfolk, you say? Hmm... I’ll give you a discount for that, but I still ain’t working fer free. 10 gold and I’ll join you, and you’ll still have to pay to recall me each battle.
+
+### HH399
+Pay 10 gold
+
+### HH400
+Let me make you an offer. Come join my army, and fight for a righteous cause instead of slaving away as a trawler! I would be glad to welcome one of the noble mermen to our ranks.
+
+### HH401
+Join your army, you say? Hmm... I wouldn’t mind getting out o’ this pond, but I still ain’t working fer free. 30 gold and I’ll join you, and you’ll still have to pay to recall me each battle.
+
+### HH402
+Pay 30 gold.
+
+### HH403
+I would like to agree to your offer, but I don’t have enough gold right now. Would you consider lowering your price?
+
+### HH404
+No gold, no Jotha. Now go away and stop bothering me.
+
+### HH405
+Welcome to the rebellion against Asheviere, friend merman. I am glad to have you on our side.
+
+### HH406
+Ashen’s Maw
+
+### HH407
+Northern Spring
+
+### HH408
+Northern Summer
+
+### HH409
+Northern Autumn
+
+### HH410
+Northern Winter
+
+### HH411
+... three parts essence of bark, one part yeti tongue...
+
+### HH412
+Hello, strange woman! What are you doing alone so far north? And in the middle of a blizzard too!
+
+### HH413
+... a distillation of fire, elixir of the right-eye...
+
+### HH414
+Hello? Hello!? ...she’s very engrossed in something, and still hasn’t noticed us.
+
+### HH415
+The Northlands are a dangerous place to be wandering alone, especially in the center of such a fierce snowstorm, and <b><i>especially</i></b> in the middle of winter. We should speak to this woman and see if she needs any help.
+
+### HH416
+The Northlands are a dangerous place to be wandering alone, especially in the center of such a fierce snowstorm. We should speak to this woman and see if she needs any help.
+
+### HH417
+Wesmere Forest
+
+### HH418
+By order of the lady Chantal, Wesmere forest is closed to outsiders. Be off with you.
+
+### HH419
+Good elf, I am Konrad, heir to the throne of Wesnoth, child of the Aethenwood and ally of Wesmere. I am no outsider, but come as a friend!
+
+### HH420
+Apologies, but I have my orders. None can enter here. Even you, Your Royal Highness.
+
+### HH421
+By order of the lady Chantal, Wesmere forest is closed to outsiders. Even you, Your Royal Highness.
+
+### HH422
+Even me, guard of Wesmere?
+
+### HH423
+High Lord Kalenz! Speaking to me!?
+
+### HH424
+Err, well, I was told not to let anyone in... but surely you and any companions of yours are an exception. Go on, and speak to your granddaughter.
+
+### HH425
+How strange...
+
+### HH426
+An Old Friend
+
+### HH427
+Great-grandfather?! What is the meaning of this?
+
+### HH428
+What is the meaning of this, indeed. The borders of Wesmere closed, even to Konrad and his retinue? What sort of trouble ails you, Chantal?
+
+### HH429
+An old friend has returned, Kalenz.... I had hoped to put off this confrontation, but I know it is for the best that you are here, and that my hand is forced.
+
+### HH430
+This is a matter of a personal nature, Konrad. If you do not object, I would prefer if Kalenz and I did this alone.
+
+### HH431
+This is a matter of a personal nature, Konrad. Kalenz is not here, and I would rather handle things myself.
+
+### HH432
+Thank you for your patience, Konrad. Kalenz and I are finished with our task.
+
+### HH433
+As my heart begins to heal, so shall we elves help to heal your army. Though most of us must stay here to protect our domain, the shamans of Wesmere are ready to follow you.
+
+### HH434
+Or, if you wish, I can personally accompany you on your quest to overthrow the dark queen.
+
+### HH435
+Learn to recruit Elvish Shamans
+
+### HH436
+I am glad we can help you, Konrad, for the dark queen has many deaths to answer for. Asheviere will rue the day she made an enemy of the elves.
+
+### HH437
+Konrad can now recruit Elvish Shamans!
+
+### HH438
+Gain Chantal as a loyal companion

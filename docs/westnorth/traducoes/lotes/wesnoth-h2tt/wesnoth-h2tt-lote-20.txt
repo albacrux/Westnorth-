@@ -1,0 +1,236 @@
+### HH2240
+Reach Li’sar’s loyalists before they are slain
+
+### HH2241
+Then, defeat the primary enemy leader
+
+### HH2242
+Defeat the primary enemy leader
+
+### HH2243
+Defeat Iliah-Malal
+
+### HH2244
+Konrad’s forces are exhausted, and have less starting gold than usual. Loyal companions (except Delfador) are not automatically recalled.
+
+### HH2245
+These must be the tunnels from whence Li’sar’s soldiers emerged. Out of all the countless exits from the underground, we just so happened to come together here...
+
+### HH2246
+We’re in dire straits. Deploy the reserves.
+
+### HH2247
+Living soldiers at the perimeter! It’s Konrad and his rebels, intact despite the volcano! And... they’ve taken the princess prisoner?!
+
+### HH2248
+I’d been hoping for reinforcements, for we are already hard-pressed, but if we must fight a second foe to rescue our general I shall not shy away!
+
+### HH2249
+No, captain, that won’t be necessary. I am a prisoner, but we’ve agreed to a temporary truce — emphasis on temporary. Until these undead are defeated, you are to work together with Konrad against the dead.
+
+### HH2250
+You’re certain? You’re not being coerced? Well, in the dire straits we’re in I can hardly say no to an ally.
+
+### HH2251
+Konrad, should we not be concerned about Li’sar’s threats? Prisoner or no, she has been very clear about her intentions to turn her allies against us once these undead are defeated. And perhaps sooner, if she senses in us some weakness!
+
+### HH2252
+Li’sar is not Eldred. Although she is our enemy, I have come to believe Her Highness cares about her people just as we do, and that she is trustworthy enough to honor her word if she agrees not to harm us. I ask you to trust my judgement on this, my mentor.
+
+### HH2253
+The last time a king asked me to trust him, things ended rather badly for the both of us. Nevertheless, you are my lord, Konrad, and I know you to be growing wise beyond your years. Let us set aside my worries and direct our efforts against the undead.
+
+### HH2254
+Living soldiers at the perimeter! ...Konrad, you’re here! And with your army too, intact despite the volcano. I intend to have serious words with the queen if we somehow get out of this alive...
+
+### HH2255
+I am not here to fight you, Li’sar — at least not right now. You are vulnerable, but so are we, and if we war the only winner will be the undead. I propose a truce.
+
+### HH2256
+A truce? What ploy is this; are you so cruel that you would give my men hope before snuffing it out? If you are come to slay me, fight me to my face!
+
+### HH2257
+There is no trick! Do not be a fool; surely you can see that if we do not stand together, we shall die alone? It is in both of our interests to work together!
+
+### HH2258
+Do you agree to my proposal, Your Highness? Or are we to fight and bleed and die until our bodies both are buried under crimson snow?
+
+### HH2259
+Very well, we shall work together for now. But do not forget that once these undead are defeated, you and I have a score to settle.
+
+### HH2260
+My men and I are desperately low on gold and supplies, Li’sar. Now we have met with your allies — do they have anything to spare?
+
+### HH2261
+My men and I are desperately low on gold and supplies, Li’sar. Now that we are allies, do you have anything to spare?
+
+### HH2262
+We are allies only of convenience, cousin, and it is not in my best interest for you or your rebels to be too well-supplied.
+
+### HH2263
+... not that it matters, because I can see that my soldiers have barely enough to outfit themselves as it is. It’s unfortunate that the queen’s orders harmed us as much as they did you, if not more.
+
+### HH2264
+... not that it matters, because we have barely enough to outfit ourselves as it is. It’s unfortunate that the queen’s orders harmed us as much as they did you, if not more.
+
+### HH2265
+It’s not “unfortunate” — your mother was more than willing to see you killed.
+
+### HH2266
+Asheviere gave Mirya the orders she thought were necessary to prevent you from escaping. Whether they were wise orders or not is immaterial; she acted to ensure that Wesnoth survives, even if I don’t. I cannot fault her for that.
+
+### HH2267
+She acted to ensure her power remains unchallenged, you mean. The dark queen cares only for herself.
+
+### HH2268
+“<i>The dark queen</i>,” pfft. I’ve heard enough slander; hold your tongue or I shall have my men make an end to our truce and short work of you.
+
+### HH2269
+“<i>The dark queen</i>,” pfft. I’ve heard enough slander; hold your tongue or I shall make an end to our truce and short work of you.
+
+### HH2270
+Don’t wander around my keep, Konrad. We have a battle to fight.
+
+### HH2271
+You have no tricks this time, Malal? Your magic is as weak as was your flesh!
+
+### HH2272
+Shadows consume you!
+
+### HH2273
+Delfador killed you once! Now it’s my turn!
+
+### HH2274
+Time to put you and your lies back in the ground!
+
+### HH2275
+Eye of elf and bone of beast...
+
+### HH2276
+A lich! So here is the source of the undead. Something about this magic feels familiar... very familiar...
+
+### HH2277
+Hello, Delfador! Do you remember me? You’ve grown old. Perhaps you regret passing up the temptations of necromancy, so long ago?
+
+### HH2278
+Iliah-Malal! A name most foul, and one that I have not spoken aloud since our duel so many years ago. You’ll recall that I won. You should be dead and gone.
+
+### HH2279
+Iliah-Malal
+
+### HH2280
+Dead, yes, but not quite gone. You have the good queen to thank for my return. And I have you to thank for finding the Sceptre of Fire! Soon it will be mine.
+
+### HH2281
+I know my own mother, lich, and she would never be complicit in the resurrection of an abomination like yourself.
+
+### HH2282
+You can’t deny, Li’sar, that th’ queen o’ yours was ready to massacre us smallfolk in Delwyn an’ Dallben jus’ because we refused to swear fealty. An’ she would’ve succeeded too, if we hadn’t fought back an’ fled an’ hid!
+
+### HH2283
+—no, that can’t be right. I was told that region had always been home to rebels, and that after the destruction of Halstead Mother was regrettably forced to raze the villages.
+
+### HH2284
+You cannot deny, cousin, that Asheviere was ready to massacre the smallfolk in Delwyn and Dallben just because they refused to swear fealty. They told me the story: had they not fought back and fled and hid, they would all be dead now.
+
+### HH2285
+You cannot deny, cousin, that Asheviere passed control of Elensefar to the orcish hordes when she found she could not bend the populace to her will. I was there — it is only by my sword that the entire city was not enslaved!
+
+### HH2286
+—no, that can’t be right. I was told that the city was under the control of royal forces; the orcs were only supposed to aid in the attack.
+
+### HH2287
+Or what of how Asheviere gave control of Elensefar to the orcish hordes when she found she could not bend the populace to her will? Without my intervention the entire city would have been enslaved!
+
+### HH2288
+You cannot deny, cousin, that Asheviere allowed a necromancer to run amuck on the Peninsula of Pearls, to weaken and create chaos in the west. I was there — it is only by my sword that Muff Malal was killed!
+
+### HH2289
+—no, that can’t be right. I was told that you rebels were the ones who invited the necromancer in, and that royal forces were beaten back when they came to render aid.
+
+### HH2290
+Or what of how Asheviere allowed a necromancer to run amuck on the Peninsula of Pearls, to weaken and create chaos in the west? Without my intervention the entire coast might have been overrun!
+
+### HH2291
+You cannot deny, cousin, that Asheviere allowed her orcs to overrun the Bay of Pearls, to enslave the peaceful merfolk and force them to dive for her enrichment. I was there — it is only by my sword that they were freed!
+
+### HH2292
+—no, that can’t be right. I was told the orcs were protecting the merfolk against the rebels, not holding them as slaves.
+
+### HH2293
+Or what of how Asheviere allowed her orcs to overrun the Bay of Pearls, to enslave the peaceful merfolk and force them to dive for her enrichment? Without my intervention they might never have been freed!
+
+### HH2294
+Li’sar, what about how yer gnashgabbin’ Asheviere locked me up jus’ fer a couple o’ insults — an’ high-quality ones too, proper fit fer a queen! Ye even helped keep me an’ my boys from escapin’!
+
+### HH2295
+—no, that can’t be right. I was told you dwarves were sentenced for sedition and murder, not mere vulgarity.
+
+### HH2296
+Ach, an’ what about how yer gnashgabbin’ Asheviere locked me up jus’ fer a couple o’ insults — an’ high-quality ones too, proper fit fer a queen! Ye even helped keep me an’ my boys from escapin’!
+
+### HH2297
+You cannot deny, cousin, that Asheviere locked up Ulfdain and his miners for no crime but daring to criticise her! You even tried to stop me from freeing them!
+
+### HH2298
+—no, that can’t be right. I was told those dwarves were sentenced for sedition and murder, not mere vulgarity.
+
+### HH2299
+Or what of how Asheviere locked up Ulfdain and his miners for no crime but daring to criticise her! You even tried to stop me from intervening to free them!
+
+### HH2300
+You can scarcely deny, Li’sar, that after my peoples’ defeat at the Aethenwood, Asheviere sent her armies to take our fleeing civilians as slaves. It is only thanks to Konrad they escaped!
+
+### HH2301
+—no, that can’t be right. Your Aethenwood elves are dangerous, hardly civilians, but you were all to be afforded a fair trial and a just verdict, not taken as slaves.
+
+### HH2302
+Or what of how after the elves’ defeat at the Aethenwood, Asheviere sent her armies to take our fleeing civilians as slaves? Without Konrad’s intervention they would be in chains in the mines!
+
+### HH2303
+You cannot deny, cousin, that after the elves’ defeat at the Aethenwood, Asheviere sent her armies to take the fleeing civilians as slaves. I was there — it is only by my sword that they escaped!
+
+### HH2304
+—no, that can’t be right. The Aethenwood elves are dangerous, hardly civilians, but they were to be afforded a fair trial and a just verdict, not taken as slaves.
+
+### HH2305
+Or what of how after the elves’ defeat at the Aethenwood, Asheviere sent her armies to take the fleeing civilians as slaves? Without my intervention they would be in chains in the mines!
+
+### HH2306
+You cannot deny, cousin, that Asheviere sent her dwarvish lackies to slay Wesnoth’s wild gryphons and steal their eggs! I was there — it is only by my sword that Gryphon Mountain was not entirely ruined!
+
+### HH2307
+—no, that can’t be right. I was told we’d decided against the egg expedition, because of the intelligence of gryphons and the risks to their population.
+
+### HH2308
+Or what of how Asheviere sent her dwarvish lackies to slay Wesnoth’s wild gryphons and steal their eggs? Without my intervention Gryphon Mountain might have been entirely ruined!
+
+### HH2309
+You cannot deny, cousin, that Asheviere sent her dwarvish lackies to slay Wesnoth’s wild gryphons and steal their eggs! I may have benefitted from the act, but that does not change Asheviere’s decision to do it.
+
+### HH2310
+Or what of how Asheviere sent her dwarvish lackies to slay Wesnoth’s wild gryphons and steal their eggs? I may have benefitted from the act, but that does not change Asheviere’s decision to do it.
+
+### HH2311
+You can scarcely deny, Li’sar, that the dark queen deliberately withheld aid from my home, leaving many of our number to die at the hands of undead. It is only thanks to Konrad that our seal was restored and calamity averted!
+
+### HH2312
+—no, that can’t be right. You and your order are doing important work; it should be the crown’s responsibility to keep you provisioned.
+
+### HH2313
+Lo! Or what of how Asheviere deliberately withheld aid from my home, leaving many of our number to die at the hands of undead? Without Konrad’s intervention our seal would never have been restored!
+
+### HH2314
+You cannot deny, cousin, that Asheviere deliberately withheld aid from the Gryphon Mountain monastery, leaving many of their number to die at the hands of undead. It is only by my sword that their seal was restored and calamity averted!
+
+### HH2315
+—no, that can’t be right. The monastic mages are doing important work; it should be the crown’s responsibility to keep them provisioned.
+
+### HH2316
+Or what of how Asheviere deliberately withheld aid from the Gryphon Mountain monastery, leaving many of their number to die at the hands of undead? Without my intervention their seal would never have been restored!
+
+### HH2317
+You can scarcely deny, Li’sar, that Asheviere’s quarrel with the Aethenwood was more than just a quest to capture Konrad and Delfador. Asheviere has a lust for control, and anyone who resists must be destroyed.
+
+### HH2318
+Or what of Asheviere’s attack on the Aethenwood? This was more than just a quest to capture Konrad and Delfador. Asheviere has a lust for control, and anyone who resists must be destroyed.

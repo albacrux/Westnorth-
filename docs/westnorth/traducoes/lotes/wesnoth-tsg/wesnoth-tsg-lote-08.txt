@@ -1,0 +1,216 @@
+### TS677
+Urza Afalas, thank you. I see now that not all humans are alike, and that you, too, are capable of courage and loyalty. Vengeance only begets more vengeance. You — and your brothers, posthumously — are forgiven.
+
+### TS678
+<i>You</i> forgive <i>me</i>! After all the blood—
+
+### TS679
+And Urza Afalas graciously accepts your forgiveness. Now come, Ethiliel. You have been away from your people for far too long. Our attack against Westin is over.
+
+### TS680
+Deoran — good, you’re finally here. I knew that under enough pressure, Westin would eventually cave and summon you back. Does this mean you have reconsidered your decisions, and have finally freed Mebrin from his bonds?
+
+### TS681
+No-one summoned me here, Ethiliel. Afalas was right. I saw the lich Mal M’Brin with my own two eyes, heard his ravings with my own two ears! I watched him raise the dead up out of the ground!
+
+### TS682
+More lies, infuriating lies! Where is his corpse, mayfly? Where is the evidence for the horrible things of which you accuse? No elf would fall to undeath, much less our wisest teacher.
+
+### TS683
+No elf could fall to undeath? What is this, then? I show you the skull of a lich, unmistakably elven, and unmistakably undead!
+
+### TS684
+My men and I chased Mal M’Brin down into the depths of the earth, pushing ourselves nearly to exhaustion. When at last the lich was on the brink of defeat, with his last gasp of foul magic he collapsed his cave on us.
+
+### TS685
+Many perished, including Mebrin himself. But after days of hard labor by both man and troll, we dug ourselves free and set out for Westin, bringing the skull of our vanquished foe. You recognize its elven features, Ethiliel, do you not?
+
+### TS686
+You believe, but you do not want to believe. Please, Ethiliel — enough blood has been shed today.
+
+### TS687
+Mebrin... oh Mebrin... a lich!? But if Mebrin really did turn to undeath, then I have been the cause of so much meaningless bloodshed.
+
+### TS688
+Deoran, thank you. I see now that not all humans are alike, and that you, too, are capable of courage and loyalty.
+
+### TS689
+Vengeance only begets more vengeance. Our attack against Westin is over.
+
+### TS690
+Survive until reinforcements arrive on turn 13, then defeat Mal M’Brin
+
+### TS691
+Look there! The undead army has broken through Captain Mari’s lines! I had almost dared to hope... but alas, she is lost.
+
+### TS692
+It takes one hell of a soldier to keep on fighting’ after losin’ an arm. I wish I’d gotten to know ’er better. Now I’ll never get the chance.
+
+### TS693
+Another poor soul claimed by the spreading darkness. If only we’d had more time to prepare... but we’ve done our best.
+
+### TS694
+Another poor soul claimed by the spreading darkness. At least her sacrifice was not in vain: we’ve had sufficient time to gather most of the region’s farmers and woodsmen. They’re not trained for battle, but will benefit greatly from your leadership, Deoran.
+
+### TS695
+Another poor soul claimed by the spreading darkness. At least her sacrifice was not in vain: we’ve had sufficient time to gather most of the region’s farmers and woodsmen, as well as recall the small squad of fencers manning Fort Tahn.
+
+### TS696
+Another poor soul claimed by the spreading darkness. At least her sacrifice was not in vain: we’ve had sufficient time to gather, train, and equip most of the region’s farmers and woodsmen, as well as recall the squad of fencers manning Fort Tahn.
+
+### TS697
+Captain Mari bought us time — I only hope it was enough. A mighty battle is upon us, but as surely as the dawn breaks after every night, the courage and valor of men will prevail over the wicked creatures of darkness.
+
+### TS698
+We must stand fast against the undead and defend our homes! We fight for the fallen! We fight for Wesnoth!
+
+### TS699
+Look there! The undead army has broken through Sir Gerrick’s lines! I had almost dared to hope... but alas, he is lost.
+
+### TS700
+Shame. I didn’t really get a chance to know him, but I know you don’t survive to his age unless you’re one hell of a soldier. He’ll be missed.
+
+### TS701
+Another poor soul claimed by the spreading darkness. At least his sacrifice was not in vain: we’ve had sufficient time to gather most of the region’s farmers and woodsmen. They’re not trained for battle, but will benefit greatly from your leadership, Deoran.
+
+### TS702
+Another poor soul claimed by the spreading darkness. At least his sacrifice was not in vain: we’ve had sufficient time to gather most of the region’s farmers and woodsmen, as well as recall the small squad of heavy infantrymen manning Fort Tahn.
+
+### TS703
+Another poor soul claimed by the spreading darkness. At least his sacrifice was not in vain: we’ve had sufficient time to gather, train, and equip most of the region’s farmers and woodsmen, as well as recall the small squad of heavy infantry manning Fort Tahn.
+
+### TS704
+Sir Gerrick bought us time — I only hope it was enough. A mighty battle is upon us, but as surely as the dawn breaks after every night, the courage and valor of men will prevail over the wicked creatures of darkness.
+
+### TS705
+Look there! The undead army has broken through Minister Hylas’s lines! I had almost dared to hope... but alas, he is lost.
+
+### TS706
+Th’ good minister turned down the luxurious life o’ a city mage to come down ’ere an’ care for us rural folk. ’e was a good man.
+
+### TS707
+Me, I’d have taken the life of luxury — but maybe the world needs crazy people like Hylas. If only we’d had more time... but we’ve done our best.
+
+### TS708
+Me, I’d have taken the life of luxury. But maybe the world needs crazy people like him — Hylas’s sacrifice bought us enough time to gather most of the region’s farmers and woodsmen. They’re not trained for battle, but will benefit greatly from your leadership, Deoran.
+
+### TS709
+Me, I’d have taken the life of luxury. But maybe the world needs crazy people like him — Hylas’s sacrifice bought us enough time to gather most of the region’s farmers and woodsmen, as well as recall the small squad of mages manning Fort Tahn.
+
+### TS710
+Me, I’d have taken the life of luxury. But maybe the world needs crazy people like him — Hylas’s sacrifice bought us enough time to gather, train, and equip most of the region’s farmers and woodsmen, as well as recall the small squad of mages manning Fort Tahn.
+
+### TS711
+Minister Hylas bought us time — I only hope it was enough. A mighty battle is upon us, but as surely as the dawn breaks after every night, the courage and valor of men will prevail over the wicked creatures of darkness.
+
+### TS712
+You survived $pebbles_defense_length turns last scenario! Deoran starts
+   with $peasants.length peasants/woodsmen and $soldiers.length extra soldiers!
+
+### TS713
+You survived $pebbles_defense_length turns last scenario!
+   Deoran starts this scenario with $peasants.length extra peasants/woodsmen!
+
+### TS714
+You survived $pebbles_defense_length turns last scenario! Deoran starts
+   with $soldiers.length extra soldiers and $( ($pebbles_defense_length-36)*3 ) extra gold!
+
+### TS715
+You survived $pebbles_defense_length turns last scenario!
+   Deoran starts this scenario with $soldiers.length extra soldiers.
+
+### TS716
+You survived only $pebbles_defense_length turns last scenario.
+   Deoran has not had time to prepare additional defenders.
+
+### TS717
+No matter. Slay them all, my servants! Even if we sustain losses here, the town’s inhabitants will be more than enough to replenish our ranks.
+
+### TS718
+For mistress Mari! For all the fallen!
+
+### TS719
+For master Gerrick! For all the fallen!
+
+### TS720
+For master Hylas! For all the fallen!
+
+### TS721
+If only Ethiliel had not fled! I curse our isolation, so far removed from the great cities of the north. The capital garrison alone would make short work of this lich, if only we could have contacted them in time!
+
+### TS722
+The shroud of darkness descends once more. Night seeps through the cracks and crannies in the humans’ defenses, plaguing their minds and bodies with dreadful fear. As surely as the sanctity of the psyche is shattered, so is the physical form, and all that’s left is unthinking, unfeeling servitude.
+
+### TS723
+We don’t fear your unholy power, lich. We won’t succumb to your dark magics and we won’t be turned into your undead slaves.
+
+### TS724
+Dawn breaks over the horizon! We’ve weathered the nighttime attack!
+
+### TS725
+So, you’ve defeated my lackey. A great accomplishment, for ones so pitiful.
+
+### TS726
+What’s truly pitiful is the plight you’ve put yourself in, once wise sage of the elves. You’ve fallen to the black arts, twisted and corrupted by its use. Though you and your undead have ravaged our lands with your profane sorceries, I feel nothing but pity for the shambling shell you’ve become. Perhaps we can take solace in putting you out of your misery.
+
+### TS727
+How little you understand. Such pompous words don’t benefit such an ignorant boy. Your foolish babble means nothing in the face of my insurmountable power! Rise, my warriors!
+
+### TS728
+Ungrateful elves! I offer you secrets beyond your comprehension! I offer you immortality itself!
+
+### TS729
+Did you hear that!? There are horns blowing in the west!
+
+### TS730
+Mebrin! This has gone far enough.
+
+### TS731
+Ethiliel, my student... How pleased am I to see you again! What wonderful secrets have I to share...
+
+### TS732
+I have touched the void at the heart of all things, and I have begun to probe the mystic arts far beyond what any living elf knows. There is infinity at the brink of death, Ethiliel... If you thought me wise before, I have now become omniscient!
+
+### TS733
+You’ve become <b><i>evil</i></b>, Mebrin. Surely you see it! Take a good look at yourself! Your servants are abominations worse than any human. They stink of death, tainted magic and... and corruption! Even you! Mebrin... you were the kindest and gentlest of the sages...
+
+### TS734
+No, the sage Mebrin is dead. You’re not the master I once revered. I have come to cleanse your soul and put you to rest, my beloved teacher.
+
+### TS735
+Is that why you returned? Bah, I see you still have much foolishness to be rid of. I shall deal with you personally. You were always more of a hands-on learner, after all...
+
+### TS736
+Deoran, Mebrin is as much my people’s fault as he is yours. Forgive me for my cowardice at the river. With me come warriors of the Aethenwood — together, men and elves shall finally put my teacher’s tortured soul to rest.
+
+### TS737
+Why do you aid these fools, Ethiliel? Join me! Stand by my side! The race of man shall be stricken off the face of the green world. Their corpses will serve us! Their bones will dance for our pleasure! We’ll make humanity into the mindless slaves that they all deserve to be!
+
+### TS738
+And when that’s done, what will us elves have become? Naught but hungering shadows, devouring all we once cherished.
+
+### TS739
+Even a mere human can see that you have become a mockery of all that you once believed in, Mebrin of the elves. We will destroy you and bury your perverse corruption!
+
+### TS740
+Ethiliel I respect, but you? Destroy me? Your man-flesh will provide a fine feast for my ghouls, and once they’re through, your bones will serve me forever in undeath!
+
+### TS741
+Fools! Imbeciles! You humans are a worthless blight upon this wretched world! I must purge you all — I must take revenge on all your race... I must...
+
+### TS742
+I curse you, Deoran of Wesnoth! I curse you... may you one day know the same pain that your kind have inflicted on me...
+
+### TS743
+Wait! Ethiliel... think about it! Think of everything you’re throwing away! We could build an empire together, where the humans are our slaves and you and I are the immortal rulers of the world!
+
+### TS744
+It would only be an empire of misery, Mebrin. I wish it hadn’t come to this, but you’ve been corrupted beyond saving. Still, I’ll fondly cherish the memories I had with the old you.
+
+### TS745
+You wouldn’t dare strike me! I’m the darkness incarnate! I’m your master! You’ll obey me!
+
+### TS746
+The soldiers of the South Guard held the walls of Westin staunchly, trading evenly with the elves blow for blow. The night ran its course, and as dawn broke, the fighting continued, humans standing fast at the wall as the elves poured out in ever increasing number.
+
+As the sun began to rise into the sky, the light dimmed and great fog spread across the battlefield. The sound of fighting dispersed and soon, it was utterly silent as the elves withdrew from combat. The humans advanced cautiously, still in formation, still ready to strike at any sign of trouble.

@@ -1,0 +1,65 @@
+### U058
+Some find themselves well suited to the life of a raider and may even form their own clans with like-minded individuals. Ever roaming the deserts for unwary travelers or vulnerable caravans, these horsemen make their livelihood off scavenging and pilfering. Having no particular specialty, marauders are neither the strongest warriors, nor the most dextrous archers, but are nevertheless among the most dangerous enemies out in the desert due to their sheer maneuverability. A coordinated Marauder attack can wipe out medium-sized camps before any response is possible, and guerrilla tactics may allow them to prevail against stronger foes where brute force does not. For this reason, they are sometimes hired by small armies or wealthier caravans as a deterrent to unwanted raids.
+
+### U059
+rope dart
+
+### U060
+Though rarely found in organized armies, Raiders are a staple among the nomadic Dunefolk, who regularly ambush rival caravans and camps at night. In these scenarios, raw power is of little concern. The greatest importance is placed on speed — striking quickly and spreading as much chaos as possible in the shortest time possible allows these riders to get in and out of the blitz without fear of counterattack. Raiders are the fastest of the Dunefolk, capable of outpacing nearly anything they might encounter in the sandy deserts.
+
+### U061
+dart
+
+### U062
+Originating from the nomadic wanderers of the open deserts, Rovers are the representation of the most well-balanced Dunefolk soldier: flexible, mobile, equally effective in defense and offense as well as in ranged or close combat. They are experienced hunters and trackers, hardy inhabitants of the deserts and hills that they call home. While lacking training as formal troops, the skills these Rovers employ for survival in the desert translate readily to warfare. Their unique trait of fighting best at dawn or dusk corresponds with the time when desert temperatures are the most habitable.
+
+### U063
+The Scorcher’s moniker is derived not from the destruction they wreak on adversarial formations, but on their own singed appearances. By experimenting endlessly with their equipment, most Scorchers inevitably overstep their bounds at some point and are seared by the highly volatile Sanbaar sap that soaks their weapons. Bearing their burns as a mark of pride in their work, these archers relish igniting great swaths of flame on the battlefield, though this sometimes also results in unintended friendly fire.
+
+### U064
+Born and raised out on the open sands, Skirmishers are accustomed to the harsh, arid desert heat and inhospitable terrain. Compared to even other Dunefolk, these nomads are unnaturally agile on the unstable dunes, allowing them to safeguard their herds and hunt the barrens with ease. When applied to battle, the same agility allows them to both slip through enemy lines and avoid all manner of attack. These skills make skirmishers effective saboteurs, capable of cutting off escape routes and supply lines, assassinating key units, or pincering an enemy formation into a disadvantageous position.
+
+### U065
+While most Dunefolk castes serve an additional practical purpose beyond only direct warfare, cities and caravans usually train a group of Soldiers completely dedicated to military purposes. By practicing intensely to hone their skills in swordplay, these warriors learn to navigate tricky fights in close quarters, mastering their enemies through melee combat. A typical Dunefolk formation makes use of this adeptness by placing Soldiers in a spaced pattern, allowing them to assault and overwhelm clustered enemy lines by engaging them in quasi-single combat.
+
+### U066
+The push and pull of any battle requires varying degrees of offense and defense. The Dunefolk no doubt value offense as the greater of the two and typically focus most of their efforts on training skilled swordsmen. However, in any band of warriors, a small number of soldiers opt to trade in their swords and instead fulfill the vital role of defenders. Guarding crucial supply lines and vantage points, Spearguards are most often positioned slightly behind the main line and used as a supporting force or a deterrent to flanking attacks. Though these fighters tend to see less direct combat than their sword-wielding brethren, they are highly skilled with spear and shield and more than capable of repelling most advances.
+
+### U067
+The power of any Dunefolk assault is inhibited by one major drawback: organized Dunefolk forces tend to be rather slow. Because of this, enemy forces often have the ability to regroup and call upon reinforcements, in which case a second assault becomes much more difficult. To combat this, Striders exchange their rudimentary slings with heavy bolas, allowing them to slow retreating lines from the side and prevent a clean escape. The same tactic can be applied in the opposite scenario of a Dunefolk retreat; an advancing army can be hampered, allowing injured Dunefolk warriors time to recuperate. The danger of such a tactic is that despite their elusiveness, Striders are fairly fragile in direct combat and are easily taken down if left exposed.
+
+### U068
+Among the many different type of Dune horsemen, there are those who most enjoy the frantic melee at the heart of battle. Bearing short-ranged maces, these Sunderers are sturdy, robust warriors who have both the disposition and skill to survive multiple skirmishes. Though not particularly creative or special warriors, such a rider is not impotent in any way — even a small group of Sunderers is powerful enough to breach most enemy lines through sheer force. In a situation that requires it, these horsemen also possess enough skill at archery to weaken enemy forces or pick off fleeing stragglers.
+
+### U069
+Archery on horseback presents a number of additional challenges that very few are able to overcome. What separates the renowned Windbolts from other bowmen is their ability to not only master these difficulties, but turn them into advantages instead. Making use of their steeds’ great speed, a Windbolt is actually a better archer when mounted as compared to on land. The extra momentum from riding on horseback provides additional force to their already potent shots, and by riding in meandering patterns, these bowmen are able to curve the trajectories of their arrows, reaching targets they might not be able to otherwise. Having honed their craft to its apex, Windbolts are the undisputed masters of ranged combat among the Dunefolk.
+
+### U070
+Although generally peaceful, wyverns can easily become fierce and angry beasts when provoked. When truly enraged they can even tear apart experienced warriors with relative ease. Most travelers would run or fight in their mighty presence, yet a few are able to tame these wild creatures. These Dunefolk Riders spend years, even decades of their lives bonding with them, slowly building up their trust until they have gained true mastery over the skies. The most experienced of these Wyvern Riders have ascended to be the greatest and most revered travelers of the land. While they do not usually use their knowledge for warfare, they can be threatening warriors when defending their homes.
+
+### U071
+Dwarvish Miners are the grunt workers of dwarvish society. They take the precious ores out of the ground, but do not ever take part in the crafting of weapons or artifacts. Despite their lack of military training, their weighty pickaxes can deal substantial damage.
+
+### U072
+Dwarvish Runesmiths, now practiced at their craft, carve arcane runes into their weapons and armor. These runes infuse the Runesmith’s blows with power and accuracy, and disrupt the blows of their enemies, causing them to strike softly, weakly and on the armor of the defender.
+
+### U073
+Champions among their fellow troops, the Dwarven Sentinels form the bulwark of their battle lines. Leading a direct assault against a line that they fortify, is often out of the question; it tends toward being suicidal, rather than merely ineffectual. Equipped with the strongest of Knalgan armor, these dwarves are masters of the melee and can hold a patch of earth with the single-minded tenacity of an oak.
+
+### U074
+Elvish Captains usually command patrols and garrisons that stand guard over the vast forests in elvish territory. Unlike leaders from other races, they are most proficient at navigating small skirmishes rather than large-scale battles, and are especially skilled at defensive maneuvering. Captains typically lead small units that remain together for extended periods of time, allowing them to personally mentor and befriend their troops. They are often observed to lead through camaraderie and amicability, but still command great respect from their kin.
+
+### U075
+Some elves choose to deepen their connection to the corporeal world, thereby enhancing their already potent abilities to foster and manipulate natural energies. Perhaps the most notable effect of these Druids’ magic is the marked sense of motion in the deep woodlands that they preserve. Outsiders wandering through elven woods often speak of entangling roots and vines, moving nearly as fast as a warrior’s marching pace, or the creaking shamble of ancient trees, lumbering across entire camps in just a single night. The forest and the earth become almost like a connected entity, something that lives and breathes like a single massive organism. As it flourishes under the druids’ careful tending, the forest kindles their magics in turn, symbiotically enhancing the already potent powers that these elves possess.
+
+### U076
+ethereal web
+
+### U077
+Usually strongly connected with the earthly aspect of elven magic, noble Ladies of the elvish enclaves are associated with wisdom and preservation. As those entrusted with maintaining many of the more venerated elvish traditions, they play a large role in safeguarding the tranquility and natural wonder of their renowned forest sanctuaries. Unlike their counterparts in the Lords, many of whom gain great individual insight through their use of arcane magic, most Ladies spread their power throughout the societal orders that they guide, often at some cost to their own personal abilities. For this reason, they serve most often as diplomats and peacekeepers, holding high authority during times of amity and taking a lesser role in times of war.
+
+### U078
+Elves are not often the instigators of open war, but will not shy away when the time comes to do battle. To this end, they maintain a small number of strategically-minded Marshals at all times. Selected from the most talented patrol captains, these commanders undergo extensive training in various military styles, including those of the humans and orcs. They are unorthodox, but brilliant strategists who excel at breaking down large battlefronts into smaller skirmishes, transforming ordinary campaigns into dispersed guerrilla warfare. Engaging elves in their own homes is a daunting task for any invasion force, precisely because of the skillful maneuvering of the Marshals who are entrusted with the protection of their people.
+
+### U079
+The silent watchers of the forests, Elvish Rangers are masters of stealth and reconnaissance. Many are explorers and loners, preferring to wander through the towering trees sheltering the natural beauty of their homes, of which they are fiercely protective. While they possess considerable skill in both blade and bow, these archers are less adept at fighting other warriors on even terms, preferring instead to ambush their enemies from the shadows in the woods. A surprise attack from Rangers can cripple a force many times their size and will often compel attacking armies to withdraw rather than risk a game of prolonged guerrilla warfare in the forests.

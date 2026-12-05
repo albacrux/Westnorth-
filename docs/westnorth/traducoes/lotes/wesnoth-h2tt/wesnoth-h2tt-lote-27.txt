@@ -1,0 +1,353 @@
+### HH3032
+Forged by the dwarves of Knalga at the behest of King Haldric II, the magic at the heart of this sceptre dates as far back as the mysterious Old Continent. Among its many powers is the ability to hurl fireballs of great size.
+
+### HH3033
+sceptre of fire
+
+### HH3034
+Royal Chainmail
+
+### HH3035
+Masterfully crafted by Weldyn smiths, then magically duplicated and enhanced by Delfador, this armor grants Konrad +40% resistance to all damage.
+
+### HH3036
+chainmail
+
+### HH3037
+This unit gains +40% resistance to all damage.
+
+### HH3038
+moonbow
+
+### HH3039
+sandals
+
+### HH3040
+This unit has 40% defense and full movement on water, swamp, and snow.
+
+### HH3041
+orc-horn
+
+### HH3042
+Whenever one living ally dies, all others gain regeneration for one turn.
+
+### HH3043
++regen
+
+### HH3044
+Take heart, men! Rally and avenge the fallen!
+
+### HH3045
+Artificer’s Amulet
+
+### HH3046
+This oddly shaped talisman siphons energy from nearby magical items, healing Konrad for 1 HP each turn. This value doubles (2, 4, 8, etc) for each other magic item that Konrad wields.
+
+### HH3047
+artifice
+
+### HH3048
+Regenerate 1 HP each turn. This value doubles (2, 4, 8, etc) for each other magic item that Konrad wields.
+
+### HH3049
+Menu
+
+### HH3050
+Autumn, Year 517
+
+### HH3051
+Winter, Year 517
+
+### HH3052
+Spring, Year 518
+
+### HH3053
+Summer, Year 518
+
+### HH3054
+Autumn, Year 518
+
+### HH3055
+Winter, Year 518
+
+### HH3056
+Spring, Year 519
+
+### HH3057
+Summer, Year 519
+
+### HH3058
+Autumn, Year 519
+
+### HH3059
+Winter, Year 519
+
+### HH3060
+Spring, Year 520
+
+### HH3061
+Summer, Year 520
+
+### HH3062
+Autumn, Year 520
+
+### HH3063
+Winter, Year 520
+
+### HH3064
+Spring, Year 521
+
+### HH3065
+Summer, Year 521
+
+### HH3066
+Autumn, Year 521
+
+### HH3067
+Winter, Year 521
+
+### HH3068
+Spring, Year 522
+
+### HH3069
+Summer, Year 522
+
+### HH3070
+Autumn, Year 522
+
+### HH3071
+Winter, Year 522
+
+### HH3072
+Spring, Year 523
+
+### HH3073
+Summer, Year 523
+
+### HH3074
+Autumn, Year 523
+
+### HH3075
+Winter, Year 523
+
+### HH3076
+Spring, Year 524
+
+### HH3077
+Summer, Year 524
+
+### HH3078
+Autumn, Year 524
+
+### HH3079
+Winter, Year 524
+
+### HH3080
+Spring, Year 525
+
+### HH3081
+Summer, Year 525
+
+### HH3082
+Autumn, Year 525
+
+### HH3083
+Winter, Year 525
+
+### HH3084
+Spring, Year 526
+
+### HH3085
+Summer, Year 526
+
+### HH3086
+Autumn, Year 526
+
+### HH3087
+Winter, Year 526
+
+### HH3088
+Spring, Year 527
+
+### HH3089
+Summer, Year 527
+
+### HH3090
+Autumn, Year 527
+
+### HH3091
+Winter, Year 527
+
+### HH3092
+We’re allies now, cousin, and although I’m not pleased about it we must learn to work together. If you believe we’ll fight better by your taking direct command of my army, I’m willing to allow it.
+
+### HH3093
+Leave Li’sar under AI control ($stored_side.base_income bonus income)
+
+### HH3094
+Take manual control of Li’sar’s army (no bonus income)
+
+### HH3095
+loyal
+
+### HH3096
+Zero upkeep
+
+### HH3097
+Sir Kaylan
+
+### HH3098
+Lord Maddock
+
+### HH3099
+Reglok
+
+### HH3100
+Ethiliel
+
+### HH3101
+Galdrad
+
+### HH3102
+Isolde
+
+### HH3103
+Mirya
+
+### HH3104
+Warven
+
+### HH3105
+Kalenz
+
+### HH3106
+Chantal
+
+### HH3107
+Ulfdain
+
+### HH3108
+Harper
+
+### HH3109
+Uncle Somf
+
+### HH3110
+Moremirmu
+
+### HH3111
+Jeniver
+
+### HH3112
+Dosh
+
+### HH3113
+We are vanquished, for I have been defeated!
+
+### HH3114
+This is the end! Without me, who will guide the prince?
+
+### HH3115
+Fight on without me, friends! The Light shall always prevail!
+
+### HH3116
+Ah’m not wounded! Jus’ need a moment... ta catch my breath...
+
+### HH3117
+Well, this is a new experience...
+
+### HH3118
+Harper! No!
+
+### HH3119
+Unngh... Sorry Baldras...
+
+### HH3120
+Ack! I tried my best...
+
+### HH3121
+Somf! No!
+
+### HH3122
+Chantal! A dark shadow falls upon my soul...
+
+### HH3123
+—Oh!
+
+### HH3124
+Dosh don’ feel so good...
+
+### HH3125
+Krawww...
+
+### HH3126
+Send word of my fall to Sir Kaylan, Konrad! I fought my best...
+
+### HH3127
+Tell Sir Kaylan of my demise, Konrad... I have served you as best I could...
+
+### HH3128
+Oh... I suppose I deserve this...
+
+### HH3129
+Ow!
+
+### HH3130
+Jotha regrets nothing...
+
+### HH3131
+Bury me back home in the Dulatus...
+
+### HH3132
+At least I die an honorable death...
+
+### HH3133
+Gah! At least I die a death worthy of the Horse Lords of old...
+
+### HH3134
+Argh! I may fall, but the Clans shall always endure!
+
+### HH3135
+Ack! Bury me under the Horse Plains...
+
+### HH3136
+Bah! Tell the Clans I died fighting...
+
+### HH3137
+I have met my match...
+
+### HH3138
+Tie him up and bind his wounds. The queen will want to make an example of this one.
+
+### HH3139
+I have given all in defense of my home...
+
+### HH3140
+Bind her arms and wings! The queen wants their leaders taken alive.
+
+### HH3141
+Argh! I am nearly finished! But if I were to die here, my people would be left leaderless.
+
+### HH3142
+I have aided you in what ways I could, Konrad. Now I must leave your party, and retreat eastwards to Lintanir Forest. May we someday meet again there.
+
+### HH3143
+I can’t believe it should end like this!
+
+### HH3144
+At least I die alongside my princess...
+
+### HH3145
+Death of Konrad
+
+### HH3146
+Death of Konrad or Delfador
+
+### HH3147
+Death of Konrad or Li’sar
+
+### HH3148
+Death of Konrad, Delfador, or Li’sar
+
+### HH3149
+Delfador is a leader, and can recruit elementals when standing on a keep.
