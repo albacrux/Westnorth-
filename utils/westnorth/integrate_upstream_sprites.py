@@ -225,6 +225,9 @@ def scan_unit_cfg(path, data_images, subst=None):
         text = text.replace("{" + name + "}", value.strip())
     for name, value in (subst or {}).items():
         text = text.replace("{" + name + "}", value)
+    # "{PATH}/x.png" with PATH defined as "units/delfador/L1/" gives "L1//x.png": collapse the
+    # doubled slash (it made the four Delfador packs match nothing)
+    text = re.sub(r"(?<=[\w\-])/{2,}(?=[\w\-\[{])", "/", text)
     if True:
         for line in text.splitlines(keepends=True):
             s = line.strip()
