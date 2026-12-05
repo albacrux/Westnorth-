@@ -359,6 +359,16 @@ units/dark-mage-magic-3.png units/hd/dark-mage-attack-2.png
 units/dark-mage-sword-1.png units/hd/dark-mage-attack-1.png
 units/dark-mage-sword-2.png units/hd/dark-mage-attack-2.png
 units/dark-mage.png units/hd/dark-mage.png
+units/delfador/L1/delfador.png units/hd/delfador/L1/delfador.png
+units/delfador/L2/delfador.png units/hd/delfador/L2/delfador.png
+units/delfador/L3/delfador-stand-bot.png units/hd/delfador/L3/delfador.png
+units/delfador/L3/delfador-stand-mid.png units/hd/delfador/L3/delfador.png
+units/delfador/L3/delfador-stand-top.png units/hd/delfador/L3/delfador.png
+units/delfador/L3/delfador.png units/hd/delfador/L3/delfador.png
+units/delfador/L4/delfador-stand-bot.png units/hd/delfador/L4/delfador.png
+units/delfador/L4/delfador-stand-mid.png units/hd/delfador/L4/delfador.png
+units/delfador/L4/delfador-stand-top.png units/hd/delfador/L4/delfador.png
+units/delfador/L4/delfador.png units/hd/delfador/L4/delfador.png
 units/delfador/delfador-noshadow.png units/hd/delfador/delfador-noshadow.png
 units/delinquent/delinquent-attack-1.png units/hd/delinquent/delinquent-attack-1.png
 units/delinquent/delinquent-attack-2.png units/hd/delinquent/delinquent-attack-1.png
