@@ -1,0 +1,519 @@
+### TD001
+The Deceiver’s Gambit
+
+### TD002
+1x enemies, 70% XP
+
+### TD003
+Easy
+
+### TD004
+2x enemies, 90% XP
+
+### TD005
+Normal
+
+### TD006
+3x enemies, 100% XP
+
+### TD007
+Hard
+
+### TD008
+4x enemies, 100% XP
+
+### TD009
+Deadly
+
+### TD010
+Campaign Design
+
+### TD011
+Setting and Story
+
+### TD012
+Miscellaneous Graphics
+
+### TD013
+TDG
+
+### TD014
+Yearning for adventure, a newly-trained apprentice from the magic academy at Alduin fights alongside Wesnoth’s king during a major war against the orcs of the north.
+
+Play a pivotal role during this time of turmoil, as despite a string of battlefield victories Wesnoth seems to be slipping inexorably into chaos...
+
+### TD015
+(Intermediate level, 7 scenarios.)
+
+### TD016
+The saga continues in
+<i>The Deceiver’s Gambit II</i>
+
+### TD017
+The Deceiver’s Gambit II
+
+### TD018
+As losses continue to mount, Delfador embarks on a dangerous mission behind enemy lines. The journey will be perilous, but what awaits at its end will be worse still. What does it truly mean to be a hero?
+    
+
+### TD019
+(Intermediate level, 8 scenarios.)
+
+### TD020
+The saga continues in
+<i>Liberty</i>
+
+### TD021
+Blast the fire elementals in <i>Graduation</i>.
+
+### TD022
+Scenario 0: Sandbagger
+
+### TD023
+Complete <i>Stirrings of War</i> without killing any goblin spearmen.
+
+### TD024
+Scenario 1: Goblinitarian
+
+### TD025
+Complete the hidden victory condition in <i>Fort Garard</i>.
+
+### TD026
+Scenario 2: Bloodthirsty
+
+### TD027
+Complete <i>The Ambassador</i> without killing any wose.
+
+### TD028
+Scenario 3: Mellon
+
+### TD029
+Drown the silverback in <i>The Sylvan Seer</i>.
+
+### TD030
+Scenario 4: Gurgle gurgle
+
+### TD031
+Defeat both enemy leaders in <i>The Deceiver</i> before Garard does.
+
+### TD032
+Scenario 5: Hook, Line, and Sinker
+
+### TD033
+Complete <i>Ring of Swords</i> with Garard at full hp.
+
+### TD034
+Scenario 6: Royal Privilege
+
+### TD035
+Complete <i>The Great River</i> in 20 turns or less.
+
+### TD036
+Scenario 7: On the Clock
+
+### TD037
+Complete <i>Ruins of Saurgrath</i> on the same turn you’re first spotted.
+
+### TD038
+Scenario 8: Monster in the Mist
+
+### TD039
+Complete <i>Omaranth</i> before turns run out.
+
+### TD040
+Scenario 9: Sapper
+
+### TD041
+Command four ghosts at once in <i>Houses of the Dead</i>.
+
+### TD042
+Scenario 10: Army of the Dead
+
+### TD043
+Complete <i>Clan Blackcrest</i> in 10 turns or less.
+
+### TD044
+Scenario 11: Combined Arms
+
+### TD045
+Destroy all three enemy keeps in <i>The Traitor</i>.
+
+### TD046
+Scenario 12: Scorched Earth
+
+### TD047
+Defeat all enemy leaders in <i>Revelry, Revisited</i>.
+
+### TD048
+Scenario 13: Stand Fast
+
+### TD049
+Complete the first phase of <i>Long Live the Queen</i> without moving Delfador.
+
+### TD050
+Scenario 14: Armchair General
+
+### TD051
+Attack:
+
+### TD052
+Spell:
+
+### TD053
+Passive:
+
+### TD054
+Magic Missile
+
+### TD055
+Ranged 7x3 fire, <i><ref dst='weaponspecial_magical'>magical</ref></i>.
+
+### TD056
+Shield
+
+### TD057
+Spend <span color='#00bbe6' style='italic'>8 XP</span> to gain an additional <i>20% terrain defense</i> (chance to evade) until the start
+          of your next turn or until cancelled.
+
+### TD058
+Panacea
+
+### TD059
+Spend <span color='#00bbe6' style='italic'>8xp</span> to fully heal the lowest-health adjacent human ally, and increase its
+          attacks, strikes, and damage by its level. <span color='#dd0000' weight='bold'>Next turn, it dies.</span>
+
+### TD060
+Animate Mud
+
+### TD061
+Learn to recruit <i><ref dst='unit_Mudcrawler'>Mudcrawlers</ref></i>. Mudcrawlers gain +100% damage and XP
+               while adjacent to you, but dissolve at the end of each scenario.
+
+### TD062
+Chill Touch
+
+### TD063
+Melee 6x3 cold, <i><ref dst='weaponspecial_slow'>slows</ref></i>. Replaces your default melee attack.
+
+### TD064
+Levitate
+
+### TD065
+Spend <span color='#00bbe6' style='italic'>4 XP</span> to gain <i>flight</i> and the <i><ref dst='ability_skirmisher'>skirmisher</ref></i> ability until the start of your next turn or until cancelled.
+
+### TD066
+Find Familiar
+
+### TD067
+Begin each scenario with your trusty pet <i><ref dst='unit_Raven'>Raven</ref></i>.
+               Your familiar’s level and XP persist across scenarios, but reset if it dies.
+
+### TD068
+Mnemonic
+
+### TD069
+Whenever an adjacent ally gains XP, you gain the same amount of XP.
+
+### TD070
+Fireball
+
+### TD071
+Ranged 8x4 fire, <i><ref dst='weaponspecial_magical'>magical</ref></i>.
+
+### TD072
+Siphon
+
+### TD073
+Ranged 8x4 arcane, <i><ref dst='weaponspecial_magical'>magical</ref></i> and <i><ref dst='weaponspecial_drains'>drains</ref></i>.
+
+### TD074
+Blizzard
+
+### TD075
+Spend <span color='#00bbe6' style='italic'>16 XP</span> and <span color='#c06a61' style='italic'>your attack</span> to <i><ref dst='weaponspecial_slows'>slow</ref></i> enemy units and freeze terrain in a 3-hex radius.
+
+### TD076
+Counterspell
+
+### TD077
+Spend <span color='#00bbe6' style='italic'>16 XP</span> to <i>disallow <ref dst='weaponspecial_magical'>magical</ref> attacks</i> in a 3-hex radius, until cancelled.
+          Disables Delfador’s spells, but not his passive skills.
+
+### TD078
+Polymorph
+
+### TD079
+Transform into a <ref dst='unit_Frost Stoat Poly'>stoat</ref> (<span color='#00bbe6' style='italic'>1 XP</span>), <ref dst='unit_Cave Bear Poly'>bear</ref> (<span color='#00bbe6' style='italic'>8 XP</span>), <ref dst='unit_Giant Crab'>crab</ref> (<span color='#00bbe6' style='italic'>16 XP</span>), or <ref dst='unit_Roc'>roc</ref> (<span color='#00bbe6' style='italic'>32 XP</span>). Lasts until cancelled.
+           Replaces Delfador’s attacks, spells, and passives, but does not affect hitpoints.
+
+### TD080
+Glamour
+
+### TD081
+Gain the <i><ref dst='ability_leadership'>leadership</ref></i> ability.
+
+### TD082
+Ranged 12x4 fire, <i><ref dst='weaponspecial_magical'>magical</ref></i>.
+
+### TD083
+Dancing Daggers
+
+### TD084
+Ranged 5x8 blade, <i><ref dst='weaponspecial_backstab'>backstab</ref></i>
+
+### TD085
+Enthrall
+
+### TD086
+Spend <span color='#00bbe6' style='italic'>48 XP</span> and <span color='#c06a61' style='italic'>your attack</span> to magically disguise yourself as an awe-inspiring drake.
+          Enemies in a 2-hex radius suffer a -10% penalty to both their terrain defense
+          (chance to evade) and chance to hit (except for magical attacks). Lasts until cancelled.
+
+### TD087
+Animate Fire
+
+### TD088
+Learn to recruit <i><ref dst='unit_Fire Guardian'>Fire Guardians</ref></i>. Fire Guardians gain +100% damage and XP
+               while adjacent to you, but dissipate at the end of each scenario.
+
+### TD089
+Contingency
+
+### TD090
+Whenever one of your human soldiers dies, they are instead returned safely to your recall list.
+
+### TD091
+Ranged 17x4 fire, <i><ref dst='weaponspecial_magical'>magical</ref></i>.
+
+### TD092
+Chain Lightning
+
+### TD093
+Ranged 14x3 fire, <i><ref dst='weaponspecial_magical'>magical</ref></i>. This attack can be used multiple times on offense, but
+              consecutive uses strike one fewer time.
+
+### TD094
+Time Dilation
+
+### TD095
+Spend <span color='#00bbe6' style='italic'>48 XP</span> to grant yourself and all allies double movement and a second attack this turn.
+          When this turn ends, affected units become <ref dst='weaponspecial_slows'>slowed</ref>.
+
+### TD096
+Cataclysm
+
+### TD097
+Spend <span color='#00bbe6' style='italic'>99 XP</span> and <span color='#c06a61' style='italic'>your attack</span> to blast everything in a 5-hex radius. Units (except Delfador) will be reduced
+          to 1 HP. Dries water, melts snow, burns forest, and levels castles/villages.
+
+### TD098
+Cast Delfador’s Spells
+
+### TD099
+Select Delfador’s Spells
+
+### TD100
+Cast the Apprentice’s Spells
+
+### TD101
+Select the Apprentice’s Spells
+
+### TD102
+<span size='small'><i>Delfador knows many useful spells, and will learn more as he levels-up automatically throughout the campaign. Delfador does not use XP to level-up. Instead,
+Delfador uses XP to cast certain spells. If you select spells that cost XP, <b>double- or right-click on Delfador to cast them</b>. You can only cast 1 spell per turn.</i></span>
+
+### TD103
+<span size='small'><i>The apprentice knows several useful spells, and will learn more as he levels-up automatically throughout the campaign. The apprentice does not use XP to level-up. Instead,
+he uses XP to cast certain spells. If you select spells that cost XP,<b>double- or right-click on the apprentice to cast them</b>. You can only cast 1 spell per turn.</i></span>
+
+### TD104
+Confirm Spells <small><i>(can be changed every scenario)</i></small>
+
+### TD105
+Choose Later
+
+### TD106
+dazed: This unit is dazed. It suffers a -10% penalty to both its defense and chance to hit (except for magical attacks).
+
+### TD107
+Graduation
+
+### TD108
+Apprentice
+
+### TD109
+Isle of Alduin
+
+### TD110
+Summoned Monsters
+
+### TD111
+<i>In honor of master Heryera, who gave her life in defense of Elensefar against the lich Ras-Tabahn.</i>
+
+### TD112
+Leollyn
+
+### TD113
+Saegwylyn
+
+### TD114
+The Author
+
+### TD115
+NOTE: ‘Deadly’ difficulty is intended to be a frighteningly difficult challenge even for experienced players! If you’re new to Wesnoth, I strongly suggest trying a lower difficulty.
+
+### TD116
+NOTE: ‘Hard’ difficulty is intended to be a serious challenge even for experienced players! If you’re new to Wesnoth, you may want to try a lower difficulty.
+
+### TD117
+Faster, faster! The wraiths will soon be upon you!
+
+### TD118
+Hey, how was I supposed to know the halfway cave was warded! All I did was throw a few celebratory firebolts! For the spectators, you know?
+
+### TD119
+Just hurry and get to the dispel orb!
+
+### TD120
+Reach the blue orb at the east edge of the map
+
+### TD121
+Death of the Apprentice
+
+### TD122
+Out of all the masters in Alduin, why did the sages curse me with the most reckless apprentice in all Wesnoth?
+
+### TD123
+The wraiths are catching up! Keep moving!
+
+### TD124
+10 copper says he tries to firebolt them again...
+
+### TD125
+Ignore her. You’re making good time so far — now cast Levitate and slip past the eyestalks! You may need to cast it several turns in a row to keep ahead of the wraiths.
+
+### TD126
+Levitate? Master, are you sure?
+
+### TD127
+Oh for the love of— remember what happened last time you tried to fight? Just do it!
+
+### TD128
+Casting Spells:
+
+### TD129
+Double- or right-click on the apprentice to cast spells.
+
+### TD130
+All right, all right! It’s just as you said.
+
+### TD131
+10 more copper for me!
+
+### TD132
+So he does know proper magic after all. It only took four failed exams...
+
+### TD133
+Almost there! Just fly across the chasm and touch the orb — and make sure your levitate spell doesn’t end over lava!
+
+### TD134
+Hello, my adoring fans!
+
+### TD135
+Hey, what’re you doing! This isn’t the normal route!
+
+### TD136
+We’d better get out of here. Remember what happened on his last exam?
+
+### TD137
+Yes! I’ve made it! This time has to be good enough.
+
+### TD138
+Well, what do you think?
+
+### TD139
+I say no. A mage needs wisdom; this apprentice cares only for his own amusement. This one is a petty magician, not a wise sage or advisor of kings.
+
+### TD140
+I say yes. I admit my apprentice enjoys the spotlight more than most, but with this much magical aptitude who wouldn’t want to show off?
+
+### TD141
+I think it’s obvious this is one of the most gifted magi we’ve trained in years. The skill is innate; the wisdom will come with time.
+
+### TD142
+So mine is the deciding vote. Very well, I’ve made up my mind.
+
+### TD143
+<i>The Deceiver weaves the twine encircling the puppets in the court of royals.</i>
+
+### TD144
+<i>Fatherless prince and sovereignless king, the balance of man hangs upon this thread.</i>
+
+### TD145
+<i>Should force and fire brandish themselves where wisdom and pity are left wanting, this string of fate shall inexorably be sundered.</i>
+
+### TD146
+Apprentice! Are you listening? I’m trying to congratulate you!
+
+### TD147
+But who— what— um, yes, I must have drifted off.
+
+### TD148
+...as I was saying... apprentice, congratulations on your successful completion of the practical portion of your graduation exam! Now we proceed to the written section; please conjure your quill and parchment...
+
+### TD149
+Oh no! Master, help!
+
+### TD150
+I’ll save you!
+
+### TD151
+(sigh) Not again! I suppose you’ll have to retry the exam next year... for the sixth time.
+
+### TD152
+Stirrings of War
+
+### TD153
+In the year 481 after the founding of Wesnoth, King Garard the Second grew discontent.
+
+### TD154
+With the Estmarks secured and the southern bandits pacified, his empire had grown large and powerful. Garard’s marriage to the young Asheviere had secured him a queen, as well as the promise of an heir. Yet despite these achievements, the restless king could find no peace.
+
+### TD155
+The king’s love lay in sword and shield, in battle and blood. Dissatisfied with a life of languor among the estates of Weldyn, Garard looked instead to the orcs of the Heart Mountains, whose raids had long been a nuisance across his northern border.
+
+### TD156
+Eager to retaliate, the king sent messengers far and wide. He called to arms an expeditionary force to cross the Great River and lay claim to orcish lands; a great show of power to secure Wesnoth’s might.
+
+### TD157
+One of these messengers rode to the venerable Academy of Magic on Alduin, summoning a contingent of magi to support Garard’s endeavor. A particular young apprentice was especially enthusiastic...
+
+### TD158
+Ozgob
+
+### TD159
+Clan Whitefang
+
+### TD160
+Weldyn
+
+### TD161
+15 gold
+
+### TD162
+Treasure! Looks like a previous victim of the goblins.
+
+### TD163
+Are we there yet?
+
+### TD164
+Nearer than the last time you asked, yet further than we will be the next. Really apprentice, would it kill you to learn a proper seeker spell?
+
+### TD165
+There’s no need to be so glum, master. As the head of our delegation, you’ll even get to counsel with the king himself! What I wouldn’t give for a chance to prove myself to him...
+
+### TD166
+Do you hear that?
+
+### TD167
+Quiet!

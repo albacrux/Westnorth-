@@ -1,0 +1,416 @@
+### TD422
+Yes! Did I do well, Your Majesty?
+
+### TD423
+Indeed you did. Fantastic battle, everyone, the orcs are broken!
+
+### TD424
+Footmen — down into the fort’s dungeons! Flush out any stragglers and complete our victory.
+
+### TD425
+Hah! I think “Garard’s Wold” will make a good name for the new province... or perhaps “Garard’s Triumph”? What do you think, Lionel?
+
+### TD426
+Delfador, something’s wrong. The orc leader we killed... isn’t the Whitefang chief.
+
+### TD427
+What? How can you tell?
+
+### TD428
+I met Clan Whitefang’s leaders around a year ago, when Lintanir negotiated a treaty. This orc’s face is narrower than I remember, and his helmet doesn’t have the right war-paint. Delfador, I think we’ve been tricked!
+
+### TD429
+Are you even trying to fight, Delfador!? I should have known a mage would never have the stomach for true battle; get back to Alduin where you belong!
+
+### TD430
+Ring of Swords
+
+### TD431
+Ghazgir
+
+### TD432
+Muhku
+
+### TD433
+Irbirch
+
+### TD434
+Blackcrest Orcs
+
+### TD435
+Ssisaix
+
+### TD436
+Blackcrest Saurians
+
+### TD437
+Xairr
+
+### TD438
+Chief Ushka'e
+
+### TD439
+You see? What did I tell you! Their king is nothing but a feeble-minded goblin runt, who does exactly what I want. The trap is sprung! Now we crush them.
+
+### TD440
+Bwahaha, when did you Whitefangs become so weak as to follow the ploy of a spy? Blackcrest warriors would never have let humans advance so far into our lands!
+
+### TD441
+Your “warriors” only survive by cowering behind your slimy lizard allies! But since Clan Blackcrest has begged so-like trembling goblins, Clan Whitefang will agree to work together.
+
+### TD442
+Since WE begged!? YOU invited US here; your messenger was quaking in his boots when he groveled before Chief Ghuvog asking for help!
+
+### TD443
+What are you talking abo— Oh forget it, just make sure your clan does its job! No human leaves this valley alive!
+
+### TD444
+Bazur
+
+### TD445
+Lousy chief! Lousy plan! Next time I’m doing this on my own terms!
+
+### TD446
+What devilry is this? How did they sneak in behind us. I’m separated from my generals and most of my soldiers...
+
+### TD447
+Foul orcs, come at me then! If this is where I am to fall, I shall make such a stand as to stir the gods themselves to tears!
+
+### TD448
+Nice speech! I wonder what your wife thinks of it? Don’t worry, we’ll have plenty of fun with her, <b><i>and</i></b> your unborn heir. Haw, haw, haw!
+
+### TD449
+(aghast) That’s— They’ve captured the queen! Asheviere’s no warrior, and fragile with pregnancy. We have to rescue her!
+
+### TD450
+Surrounded and absent the queen; this is a disaster! Quick, we must rally what’s left of the crown’s infantry. Send a detachment to rescue Queen Asheviere, and have the rest protect King Garard until Lionel and Arand can break through to us!
+
+### TD451
+I won’t let you down! For Wesnoth!
+
+### TD452
+Fail to rescue Asheviere before turns run out
+
+### TD453
+Defeat Irbirch to recapture Asheviere, then survive until turns run out
+
+### TD454
+Survive until turns run out
+
+### TD455
+Death of Garard, Asheviere, or Methor
+
+### TD456
+They ssstill sssurvive! Thisss was not the plan!
+
+### TD457
+Then send in more warriors and finish them off, you worthless Blackcrest lizards! This is <b>our</b> homeland; our ranks swell by the hour, while these humans dwindle every moment.
+
+### TD458
+Useless lizards! Can’t even keep themselves alive, much less win a war. Send in more orcs! This is <b>our</b> homeland; our ranks swell by the hour, while these humans dwindle every moment.
+
+### TD459
+They’re being reinforced!
+
+### TD460
+This alliance between races is a great ill fortune! I’ve oft known orcs to recruit trolls, but seldom saurians. And with these three factions fighting together, soon all the warlords will hear of their prowess.
+
+### TD461
+It takes a great show of strength to unite the fractious orcs, but after this disaster countless more will surely flock to the Blackcrest and Whitefang banners. Orcs follow might above all else, even clan blood.
+
+### TD462
+Utter madness, all of this! The orcish clans are a hornet’s nest that should never have been kicked. Pillagers and raids we can deal with, but total war is something else entirely.
+
+### TD463
+Quiet, both of you! If I wanted your advice I would have asked for it!
+
+### TD464
+Worthless humans! You’ll never defeat me, or clan Whitefang!
+
+### TD465
+Coward! Stand and fight!
+
+### TD466
+They sssneak off to the northeassst, towardsss their queen! Ssshould I pursssue?
+
+### TD467
+Finish off their king, lizard! I’ll handle things here.
+
+### TD468
+Come to ransom back your queen? Too bad, she’s mine!
+
+### TD469
+Maybe once she pops out her kid you can pay me double for both! Haw, haw, haw.
+
+### TD470
+Great Chief Ghuvog will avenge me! Clan Blackcrest will never rest.. until Wesnoth is... razed to... ash...
+
+### TD471
+Thank yo—
+
+### TD472
+Not now, milady! We have to get you out of here!
+
+### TD473
+Garard, I—
+
+### TD474
+Not now, woman! I have a battle to fight!
+
+### TD475
+I’m not dying! Just... need a moment...
+
+### TD476
+Nooo! Help meeee!
+
+### TD477
+Ssssuch ssssskill!
+
+### TD478
+Cursessss, I am sssslain!
+
+### TD479
+Rally behind me, men! We swore our oaths, now we do our duty. Fight, fight through to the king!
+
+### TD480
+But the queen! If we leave her in the hands of the orcs she’ll surely be tortured and killed!
+
+### TD481
+I’m sorry, there’s no time! We have to get the king out of here!
+
+### TD482
+Sir, look out!
+
+### TD483
+<b><i>NNnrgh!</i></b>
+
+### TD484
+By the Sceptre, I got here just in time! They caught us completely by surprise. We’re holding a corridor but I don’t know for how long — we’ve got to get you back to Fort Garard, sir.
+
+### TD485
+Lionel! I’d almost feared this was the end.
+
+### TD486
+But how did this disaster happen? We were on the eve of victory! Did someone betray our plans to the enemy? Or am I really just that predictable!?
+
+### TD487
+Couldn’t tell you, m’lord. But there’ll be time to talk later. It looks like this war is going to last a lot longer than we’d planned...
+
+### TD488
+The Great River
+
+### TD489
+Part II
+
+### TD490
+The entry of Clan Blackcrest into the war opens up a new front further west, demanding swift response. Wesnoth fully mobilizes, and a series of bloody battles at the Ford of Abez end in deadlock for both sides. The ford is heavily fortified, and river commerce grinds to a halt. Many years pass, with neither side able to gain an advantage.
+
+### TD491
+Meanwhile, Asheviere gives birth to a healthy baby boy — the Crown Prince Eldred. Under heavy pressure from both parents and via the tutelage of General Lionel, Eldred rapidly matures into a princeling soldier. Prince Arand takes Eldred under his wing, and working in tandem the uncle and nephew are able to stabilize the eastern front around Fort Garard. Whitefang orcs still firmly hold the hills, but limited settlement begins.
+
+### TD492
+Delfador grows older, wiser, and significantly more powerful. He makes a name for himself as the king’s premier war-mage, and quickly gains a reputation as a ferocious fighter. His bold maneuvers break through orcish lines several times at the Ford of Abez, but continually become stymied by saurian reinforcements.
+
+### TD493
+As Wesnoth’s casualties continue to mount, and with no end in sight, Delfador decides to take matters into his own hands. The war-mage prepares a force of mercenary northmen to sneak behind enemy lines and determine the nature of Clan Blackcrest’s orc-saurian alliance...
+
+### TD494
+Delfador’s Hirelings
+
+### TD495
+Ysaxis
+
+### TD496
+Clan Blackcrest
+
+### TD497
+Fish (and Beacon)
+
+### TD498
+Mount Oromore
+
+### TD499
+Lynyan
+
+### TD500
+Ritharran
+
+### TD501
+Alright men—
+
+### TD502
+And wom’n!
+
+### TD503
+—and women. I’ve selected you because you’re fast, you’re stealthy, and most importantly: you work for cheap. <span size='x-small'>Lousy Eldred wouldn’t give me any of my veterans.</span>
+
+### TD504
+This is the perfect time for us to cross! It’s dawn, which means most of the orcs and saurians will be sleeping, and there’s a heavy winter fog to cover our movements. We should have time to clear this saurian outpost and sneak past the frontline before the main orcish army wakes at nightfall.
+
+### TD505
+But first, our objective must be to destroy this outpost’s signal beacon.
+
+### TD506
+Even through the fog, a beacon fire that large will be visible for miles. If the orcish host at the Ford of Abez is alerted before we can get through to the swamp, we’ll be slaughtered!
+
+### TD507
+Hey genius, you forget about the river? I got expelled long before learning how to levitate, and the girl ’haint swimming that far even if’t it weren’t the middle of winter.
+
+### TD508
+Oh.
+
+### TD509
+Destroy the signal beacon
+
+### TD510
+Don’t be seen by a goblin or saurian during their turn
+
+### TD511
+Then, defeat all enemies
+
+### TD512
+A goblin or saurian sees you during their turn
+
+### TD513
+Moving past or killing enemies on your turn will not raise the alarm.
+
+### TD514
+Your regular soldiers cannot sneak north with you, but you can instead recruit Footpads, Thieves, and Rogue Mages!
+
+Footpads are quick-but-fragile scouts, with equally weak melee and ranged attacks.
+
+Thieves trade the footpad’s ranged attack for improved melee damage, and are particularly deadly when attacking an enemy from behind.
+
+Rogue Mages are fragile fighters with both physical and magical attacks.
+
+### TD515
+Take care! If that guard spots us on its turn, it’ll alert all the others.
+
+### TD516
+Fog and Vision:
+
+### TD517
+In fog, units (including yours) can see 1 hex further than their movement.
+
+### TD518
+For this scenario, we’ve highlighted which hexes the goblins and saurians can see.
+If you end your turn in vision of a living goblin or saurian, you’ll lose the scenario!
+Moving past or killing enemies on your turn will not raise the alarm.
+
+### TD519
+With the right spells and strategy, this scenario (like all campaigns) can be completed
+<i><b>without relying on luck or risky attacks.</b></i>
+
+### TD520
+On lower difficulties, this scenario specially highlights which hexes
+are in enemy vision. Because you’re playing on the highest difficulty,
+you’ll have to keep track on your own.
+
+### TD521
+With the right spells and strategy, this scenario (like all campaigns)
+can be completed <i><b>without relying on luck or risky attacks.</b></i>
+
+### TD522
+That one’s patrollin’ back an’ forth! Those lizards sure are ugly...
+
+### TD523
+Urk—
+
+### TD524
+Excellent! That one perished swiftly, before it had a chance to raise the alarm.
+
+### TD525
+We must move swiftly! The fog is already starting to clear.
+
+### TD526
+Look, it’sss that wisssard again! Light the fire, sssound the alarm!
+
+### TD527
+Look, it’s that wizard again! Light the fire, sound the alarm!
+
+### TD528
+The beacon is destroyed! And just in time too: the fog is lifting.
+
+### TD529
+I’ve tarried too long, the fog is already clearing!
+
+### TD530
+We’ve been spotted, and soon this outpost will be swarming with orcs! I hate running from a fight, but we have to retreat...
+
+### TD531
+I sssaid, light the fire!
+
+### TD532
+Cursssesss, the mountain guards are ssslain, and the beacon cannot be reached!
+
+### TD533
+Cursssesss, the beacon is destroyed and the orcs still slumber!
+
+### TD534
+Eeek! It’s gone!
+
+### TD535
+ No matter, my sssaurians will ssslip past and warn the army! Everyone, essscape to the west!
+
+### TD536
+They’re making a run for it! Don’t let a single one get away, or this outpost will be swarming with orcs!
+
+### TD537
+Defeat enemies before any escape
+
+### TD538
+Any enemy reaches the west edge of the map
+
+### TD539
+Reselecting Spells:
+
+### TD540
+Because the scenario’s objectives have significantly changed (in a way you couldn’t have anticipated at the scenario’s start), you now have the option to change your spells.
+
+### TD541
+We must defeat these saurians and escape before nightfall, or the main orcish camp will wake and be upon us!
+
+### TD542
+I have essscaped!
+
+### TD543
+female^I have essscaped!
+
+### TD544
+One of them has gotten away to warn the orcish army! I hate running from a fight, but we have to retreat...
+
+### TD545
+<i>Yaawwnn</i> ...what’s all this noise about?
+
+### TD546
+We’ve taken too long, now it’s nighttime and the orcish camp has awoken! I hate running from a fight, but we have to retreat...
+
+### TD547
+Cursssesss...
+
+### TD548
+Ah-ha, got you!
+
+### TD549
+Victory is won! We have done well to remain undetected — the way forward remains clear. Now onwards to the Swamp of Dread, to find out why these saurians are fighting alongside orcs...
+
+### TD550
+Weldyn Court
+
+### TD551
+“<i>Barren Throne</i>”, “<i>Angel of Ashes</i>”; don’t people have better things to do than gossip all day about this vapid prophecy? I put my trust in steel, not seers.
+
+### TD552
+My Liege, I fear you give insufficient weight to—
+
+### TD553
+And “<i>Sceptre of the Wesfolk</i>” is the worst of it all... as if it’s my fault Haldric’s dwarves lost the accursed thing.
+
+### TD554
+Even the wife! Ever since Delfador first told us about that prophecy, all I get from Asheviere is gossip; rumors about nobles and expeditions and treasure-seekers and other such nonsense. What do you make of it all, brother?
+
+### TD555
+The Sceptre of Fire may have gone missing years ago, but it is still well-known as Wesnoth’s symbol of kingship, among lords and common-folk alike.
+
+### TD556
+My spies have heard nothing of these sceptre-hunters. But if they are real and a noble actually manages to find and retrieve the Sceptre, well, such a misfortune could put your claim to the throne in serious jeopardy.

@@ -1,0 +1,329 @@
+### HH1934
+Here stand the pillars of Thunedain. He were a great lord o’ my kind; the last o’ the heroes o’ the Doors. Here did he stand, an’ here did he fall.
+
+### HH1935
+I think these to be the pillars of Thunedain, Konrad. He was a legendary dwarvish lord who made his last stand here. May we triumph where he fell.
+
+### HH1936
+Is this— yes, these must be the pillars of Thunedain. I read about this. He was a great dwarvish lord who made his last stand here.
+
+### HH1937
+We’ve reached the southern exit to the valley, and have dealt a great blow to these orcs! If only we could have truly liberated this place... but I know that far more people are suffering under Asheviere.
+
+### HH1938
+At least we did our best to help those who were enslaved here. To those who remain; to those we could not save I say: <i>Hold fast your hope, for one day you shall be free!</i>
+
+### HH1939
+We’ve reached the entrance to the dwarven tunnels, and have dealt a great blow to these orcs! If only we could have truly liberated this place... but I know that far more people are suffering under Asheviere.
+
+### HH1940
+As we were warned, the central tunnels have been collapsed. We shall have to make for the eastern mineshaft instead.
+
+### HH1941
+The central tunnels are collapsed! Maybe some of the slaves knew about this, but I freed so few... We shall have to make for the eastern mineshaft, and hope that entrance is still open.
+
+### HH1942
+Death to slavers!
+
+### HH1943
+This isn’t going so well...
+
+### HH1944
+Okay, forget this. I’m taking the rest of our slaves, getting the chief, and bringing the horde! You invaders had better not be here when we get back!
+
+### HH1945
+The orcs are escaping, along with many of their slaves! I cannot rescue you all... but please, remember: <i>Hold fast your hope, for one day you shall be free!</i>
+
+### HH1946
+Konrad can now recruit Peasants and Woodsmen!
+
+### HH1947
+Thank you for helping me escape, Konrad! On our way out, each of those you freed have grabbed as much of the orcs’ gold and supplies as we could.
+
+### HH1948
+You have rescued $freed_slaves.length slaves, and will have $carryover extra gold in the next scenario!
+
+### HH1949
+... not a single slave has escaped along with us. I had hoped that our good deed here would help us gain new allies, but it seems my hopes were in vain. We must press onwards alone.
+
+### HH1950
+Bah, when’s the chief getting back with the horde? These invaders are being a real nuisance.
+
+### HH1951
+What’s goin’ on here? Slave revolt, is it? Hah! None o’ you’re getting out o’ this valley alive!
+
+### HH1952
+More orcs have arrived, and have positioned themselves to stop us progressing! Even if we manage to win this fight, the cost will surely be too great for our small army to bear...
+
+### HH1953
+Trolls
+
+### HH1954
+From what Delfador has taught me, I recognize us to be in the ruins of the great western hall of Knalga.
+
+### HH1955
+It is a sad sight to see, but we may yet find here something of value that was missed by the conquering orcs. We just have to drive off the local trolls first.
+
+### HH1956
+Caves and crypts are no place for the fair folk, Konrad, and dwarvish tunnels even less so. I am not eager to proceed, but what must be done must be done.
+
+### HH1957
+Cave and crypts are no place for cavalry, Konrad, and dwarvish tunnels even less so. I am not eager to proceed, but what must be done must be done.
+
+### HH1958
+Well, this is a far cry from the sunny shores of Alduin. And it stinks of troll excrement! Let’s do what needs to be done and get it over with.
+
+### HH1959
+Aye, an’ <b><i>I</i></b> may find me father’s defiled bones, or me grandfather’s. Cheery thoughts all around, eh?
+
+### HH1960
+Away in the deep darkness, we are cut off from the light. But hark! Not from the Light, nor ever from the Light, for the Light shall always guide the faithful.
+
+### HH1961
+Well, don’ this place be bringin’ back some bad memories. Jus’ hope we don’ find no Midnight Queen down these caves this time.
+
+### HH1962
+You know, I’ve always wanted to meet a wild troll! Well, at least I think I’ve always wanted to. Do you think they know how their regeneration works, or does it just happen by instinct?
+
+### HH1963
+Don’t be lookin’ at me, Konrad. Jus’ cuz Dosh is a troll don’t mean Dosh knows all the trolls on da continent. An’ don’t get Dosh mixed up with one o’ dem other trolls while we’re fighting, okay?
+
+### HH1964
+I remember that passageway. Me uncle’s whole family drowned here after th’ orcs flooded th’ halls. I were young, very young...
+
+### HH1965
+Listen! Do you hear that?
+
+### HH1966
+Kill the trolls... kill them all... scour the caverns... search the halls...
+
+### HH1967
+More orcs at the gates... Send Eller... for reinforcements. The west hall. Where... are my dragoons?
+
+### HH1968
+No more recruits. I will lead the sortie... personally.
+
+### HH1969
+Look at the strange axe that death knight is holding! What an unusual weapon.
+
+### HH1970
+I... that...
+
+### HH1971
+<i>THAT’S MY FATHER’S AXE!</i>
+
+### HH1972
+Give it back, ye beastly bag o’ bones! I’ll rip out yer ribs and stuff ’em down yer eye sockets!
+
+### HH1973
+I’ll boil yer teeth. I’ll invert your kneecaps. Death is too good for ye. UN-death is too good fer ye!
+
+### HH1974
+Ulfdain, calm down! What are you talking about?
+
+### HH1975
+That coward, that yaldson, that spawn of utter darkness is holdin’ my father’s axe! His bloodaxe, one o’ the last few in the world!
+
+### HH1976
+By Thursagan’s beard, we’re goin’ to get it back or we’re goin’ to die tryin’! Charge!
+
+### HH1977
+Lost? No... do not speak that word. We will... prevail. We will find... the sceptre...
+
+### HH1978
+The Sceptre? Of Fire?! Who are you, foul creature that we fight? Speak your name, that I may know the foe I slay!
+
+### HH1979
+We swore our oaths... now we do our duty...
+
+### HH1980
+I am Konrad, nephew of Garard, son of Arand and rightful heir to the throne of Wesnoth! And in their names, I end your undead suffering.
+
+### HH1981
+Arand? You look... nothing like Arand...
+
+### HH1982
+So this vile creature was once a man, searching for the Sceptre of Fire. Neither in life nor un-life could he find the object of his quest — but it seems he still gathered many other riches and things of value.
+
+### HH1983
+His gold will be useful to us, but his axe may be even more so. The runes carved into it look dwarvish, and ancient...
+
+### HH1984
+Aye... like I said ’twere my father’s, but ’tweren’t he who forged it. Been with us dwarves since times o’ legend, have th’ bloodaxes. I never thought I’d again see such a sight! Not since th’ dark days began...
+
+### HH1985
+Perhaps th’ spirit o’ Knalga ain’t so dead an’ buried after all. Ah’m a Bloodaxe now, like my father an’ his father an’ his father afore him! Ah’m in yer debt once again, Konrad. Ye given me hope.
+
+### HH1986
+A weapon worthy of a king — or a prince. I shall personally wield this axe against the dark queen.
+
+### HH1987
+Dwarvish Bloodaxe
+
+### HH1988
+This runic axe increases Konrad’s melee damage by 3, and grants him the <i>drains</i> special on his melee attacks.
+
+### HH1989
+I am glad; the halls of your ancestors are at peace once more, Ulfdain. Now it is time for us to move on.
+
+### HH1990
+More trolls will move in soon, but for now, the caverns are empty. Time for us to move on.
+
+### HH1991
+These halls are old, and our fighting is damaging the walls and pillars. If we cannot finish soon, the whole cavern might collapse on us!
+
+### HH1992
+Our fighting has caused too much damage to these old ruins! The whole mountain is falling down on us!
+
+### HH1993
+Knalgans
+
+### HH1994
+The Knalgans led Konrad and his men, blindfolded, through a maze of twisting tunnels and passageways.
+
+### HH1995
+The sound of hammers echoed through the stale cave air, then pickaxes, then the quiet murmur of low dwarvish voices, interspersed with louder remarks from the still-seeing dwarves of Konrad’s own party. And at long last, silence.
+
+### HH1996
+The sound of hammers echoed through the stale cave air, then pickaxes, then the quiet murmur of low dwarvish voices. And at long last, silence.
+
+### HH1997
+Here we are. The start o’ the cave-in. Somewhere beyond here, past all manner of beasts and vermin, lie our trapped miners. Rescue them, and you’ll be rewarded.
+
+### HH1998
+It’s just a solid wall of rock. How am I supposed to get through and find your comrades?
+
+### HH1999
+Dig, human. I must return to my guard duties.
+
+### HH2000
+Find the missing dwarves
+
+### HH2001
+Ulfdain, the Knalgans here have been very evasive about what’s going on. Do you have any insights?
+
+### HH2002
+Aye, I think I can guess. But I cannae tell an outsider, Konrad, not even you.
+
+### HH2003
+Friend dwarf, the Knalgans here have been very evasive about what’s going on. Do you have any insights?
+
+### HH2004
+The walls here are weak enough for swords and spears to break down. It’ll be slow going, but we’ll be able to dig our way through the cave-in. That must be what Geldar meant.
+
+### HH2005
+Mining’s a lot easier when you’ve got the proper equipment, aye?
+
+### HH2006
+Look out! The cavern beyond this wall is filled with water, and it’s flooding into our caves!
+
+### HH2007
+<i>(cough)</i> Who’s there?
+
+### HH2008
+I am Prince Konrad of Wesnoth, and a friend of Knalga. I’ve come to rescue you!
+
+### HH2009
+Aye, that so? ...ye weren’t who I was expectin’. <i>(cough)</i> But I’m not about to turn down help.
+
+### HH2010
+Yer alive! Quick, git ’im to th’ great hall.
+
+### HH2011
+All this, Relgorn, for just a single dwarf? I understand the value of life, but I was led to believe there was a whole posse trapped down here. What’s the meaning of this?
+
+### HH2012
+Never ye mind, human. But you did right by us, so we’ll do right by you.
+
+### HH2013
+I know ye’ll be wantin’ all of our warrior types, but we dinnae have enough o’ everyone to spare. But those we do have are tough, and well-practiced in the art of battle.
+
+### HH2014
+Choose two — Fighters, Guardsmen, Thunderers, or Ulfserkers — an’ we’ll send ye’ enough Knalgans to make a difference in yer quest.
+
+### HH2015
+It shall be done, Konrad. May you someday reclaim your birthright — and us ours.
+
+### HH2016
+Choose Dwarvish Fighters and Guardsmen
+
+### HH2017
+Konrad can now recruit Dwarvish Fighters and Guardsmen!
+
+### HH2018
+Choose Dwarvish Fighters and Thunderers
+
+### HH2019
+Konrad can now recruit Dwarvish Fighters and Thunderers!
+
+### HH2020
+Choose Dwarvish Fighters and Ulfserkers
+
+### HH2021
+Konrad can now recruit Dwarvish Fighters and Ulfserkers!
+
+### HH2022
+Choose Dwarvish Guardsmen and Thunderers
+
+### HH2023
+Konrad can now recruit Dwarvish Guardsmen and Thunderers!
+
+### HH2024
+Choose Dwarvish Guardsmen and Ulfserkers
+
+### HH2025
+Konrad can now recruit Dwarvish Guardsmen and Ulfserkers!
+
+### HH2026
+Choose Dwarvish Thunderers and Ulfserkers
+
+### HH2027
+Konrad can now recruit Dwarvish Thunderers and Ulfserkers!
+
+### HH2028
+Ask for more
+
+### HH2029
+Once I defeat Asheviere and reclaim my throne, I would be more than happy to send aid to Knalga. I understand you have little to give, but right now it is in both of our best interests to work together!
+
+### HH2030
+Aye, an’ I thought I’d live out a peaceful life in th’ west halls, but here we both are. We can’t spare any more, Konrad, not even for a prince.
+
+### HH2031
+Refuse payment
+
+### HH2032
+Friend dwarf, you need all the fighters you can get. What right do I have to demand bread from a starving man? Keep your warriors for Knalga, and may Knalga one day prosper again.
+
+### HH2033
+You’re a good lad, Konrad. Thank ye, an’ I’m sorry we were so suspicious when ye first showed up.
+
+### HH2034
+Whether you get yer throne back or not, you’ll always be welcome in Knalga — what remains o’ it, at least. Between the trolls in the west an’ the orcs in the Doors we’re just spread too thin. Mebbe if those were gone...
+
+### HH2035
+We must hurry. We promised Relgorn we would rescue his lost kin, but every hour we wait is an hour in which some misfortune may befall them.
+
+### HH2036
+We have taken so long to search for the missing dwarves! Even should we eventually find them, we will surely find only their corpses...
+
+### HH2037
+Monsters
+
+### HH2038
+The last dwarvish ruin far behind them, the party descended into the deepest parts of the hewn caverns. Except for disturbances caused by the occasional rodent, the air in the lower passages was still and tomblike.
+
+### HH2039
+Stepping through a low corridor, Konrad and Delfador emerged from the maze-like catacombs into icy blackness. Darkness seemed to crush them. Lights flickered and went out. Even the staff of the elder mage struggled to produce enough light to see by.
+
+### HH2040
+A cavernous void stretched out ahead, across which no ceiling or walls were visible. Wind howled and whipped over narrow ledges bridging the depths, almost as if animated by powerful nearby magic... and approaching evil.
+
+### HH2041
+We’ve been traveling for days upon days. Surely the Sceptre is getting close!
+
+### HH2042
+Yes, I feel it is near here. It calls out to be freed... it is near; very near! The Sceptre was forged here, not far where we now stand. The sheer power of it!
+
+### HH2043
+It is the fault of my people — Landar’s rebels — that the Sceptre was lost. It is only fair that I help get it back. Which way should we go, Delfador?

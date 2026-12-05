@@ -1,0 +1,319 @@
+### HH538
+Well, I suppose I must tell you eventually... Konrad, I am searching for the Sceptre of Fire.
+
+### HH539
+The Sceptre of Fire? The youngfolk at Blackwater Port always said that was just an old myth.
+
+### HH540
+I have come, Delfador! So this is where you went off to! It is good to see you again, even if it is in such an unpleasant maze of caves and tunnels.
+
+### HH541
+You say you are searching for the Sceptre of Fire? The youngfolk at Blackwater Port always said that was just an old myth!
+
+### HH542
+I am glad to see you have returned, Konrad. Are you ready to proceed onto the next phase of your adventures?
+
+### HH543
+I have not located the Sceptre yet, but I am making progress. I shall send a messenger once we are ready to retrieve it — perhaps after your next battle.
+
+### HH544
+I have not located the Sceptre yet, but I am making progress. I shall send a messenger once we are ready to retrieve it — perhaps in $( $bm_milestone_scepter - $bm_turns ) battles’ time.
+
+### HH545
+Finding the Sceptre will mark a major turning point in our adventure, Konrad. Before that happens, I urge you to take advantage of your freedom and continue exploring the Great Continent. You have done much good already, but there are countless others who still need your help.
+
+### HH546
+You may join me and hurry along the search if you so desire, but know that although doing so may afford us more time for our future endeavors, it will also mark the end of your deeds in this region.
+
+### HH547
+Excellent, you have come swiftly. Thank you, Konrad. I am certain I have located the object of our search, but we will need to work together to retrieve it.
+
+### HH548
+Here is the tunnel down which lies the Sceptre of Fire; the symbol of kings. The surrounding caverns are crawling with all manner of monsters, doubtless drawn by its power.
+
+### HH549
+Together, we shall clear the tunnels and claim your birthright once and for all.
+
+### HH550
+The lava continues to rise! Hurry, Konrad — I have cast a spell to hasten our flight, but you must decide in which direction we go!
+
+### HH551
+Plunging Into Darkness
+
+### HH552
+<b>Replacement Weapons</b> — Permanent Modifier
+
+### HH553
+Your veteran recalls cost <span color='red'>twice as much</span>.
+Your level 0-1 recruits refund <span color='#00FF00'>half their cost</span>.
+
+### HH554
+This archway opens into an old dwarvish armory, long-ago fallen into ruin. Troll excrement coats the walls while insects and vermin churn in the dirt, all with a horrifying buzz of flies and smell of rot.
+
+### HH555
+If we flee in this direction we can gather countless low-quality weapons, but the specialized equipment wielded by our veteran soldiers will surely suffer from decay.
+
+### HH556
+No permanent modifier.
+
+### HH557
+This passageway is broad and even, with clear air and a gentle upwards slope. I even feel a slight breeze!
+
+### HH558
+This seems the perfect path for our escape — if we flee in this direction we shall gain no boon but suffer no penalty.
+
+### HH559
+<b>Memory Magic</b> — Permanent Modifier
+
+### HH560
+Your max-level units require <span color='#00FF00'>75% less XP</span> to advance.
+Your other units require <span color='red'>75% more XP</span> to advance.
+
+### HH561
+In this direction there are motes of light dancing on the walls, with a faint smell of lavender and cinnamon in the air. Is this magic? Some remnant of the Sceptre’s internment, perhaps?
+
+### HH562
+I am not sure what will happen if we flee this way, but already I can feel something moving within my mind... affecting my memories...
+
+### HH563
+$recruit_cost gold refunded
+
+### HH564
+The Swamp of Dread
+
+### HH565
+Finally! Our journey under the mountains has been long and difficult, but at last we return to the open continent — and with a powerful new ally!
+
+### HH566
+If you’re serious about overthrowing my mother, just my support won’t be enough. And she’s certainly not about to give up the throne just for my sake.
+
+### HH567
+No, we need to start by dismantling her allies. Dan’Tonk, the Horse Clans, the orcish tribes — all these bolster Weldyn’s armies. The more we can defeat, the weaker Asheviere will become.
+
+### HH568
+Or elsewise, we must acquire more allies of our own! We may find friends among the elves of the Lintanir — I have spent time there before. There are woses in the east as well, and drakes; who knows what else may await us!
+
+### HH569
+This was a difficult battle, but without it we would never have become allied with Li’sar. We should count ourselves lucky to have fought it.
+
+### HH570
+Snow Plains
+
+### HH571
+Defeated Faction:
+
+### HH572
+Urag Fell-Handed
+
+### HH573
+Look there, in the cage! Is that who she seems to be?
+
+### HH574
+Then it’s agreed? You’ll release and repatriate me to my queen’s service, in return for a to-be-negotiated ransom from the royal treasury?
+
+### HH575
+Rrr... deal. No more mucking around in these freezing mountains while the other chiefs feed like pigs in Wesnoth. Ha! Lucky for me that we happened to run into each other, witch.
+
+### HH576
+The fates must have a sense of humor — here is imprisoned the very mage who tried to burn us alive back in the volcano.
+
+### HH577
+It sounds as though she stands on the verge of freedom. But if we strike now, we can prevent her from ever rejoining Asheviere.
+
+### HH578
+An ignominious end for a mage who’s caused us so much trouble.
+
+### HH579
+From what Li’sar tells me, Mirya has recruited orcish clans for Asheviere in the past. It is good that we stopped her before she could bring this one into their fold too.
+
+### HH580
+Get out of here, humans. You already got what you came for!
+
+### HH581
+Whitefang Mountains
+
+### HH582
+A Crisis of Leadership
+
+### HH583
+Fagh-mok the Flattered
+
+### HH584
+Be cautious, Konrad. We approach the Whitefang mountains, home to a vast orcish clan of the same name. They are allies of Asheviere’s, and powerful enemies of ours.
+
+### HH585
+Even the great armies of yesteryear lacked the strength to defeat them in their home. We should do our best to slip quietly past.
+
+### HH586
+Your warning comes too late, Delfador. One of their leaders has already spotted us!
+
+### HH587
+Peace, pinkski— humans! Hah, don’t you look scared to see me. You must be the great Prince Konrad!
+
+### HH588
+I am Fagh-mok the Honorable, honest warrior of the chief’s guard. The nasty queen Asheviere told us all sorts of things about you, prince. But I’m sure it’s all lies.
+
+### HH589
+You are no friend of the dark queen, then? Yet your clan fights alongside her as an ally.
+
+### HH590
+They have been misled! Our foolish chief dares to oppose you, oh mighty Konrad! But if there were to be a new chief... myself, for example...
+
+### HH591
+...
+
+### HH592
+If you’re interested, come meet me just outside our camp.
+
+### HH593
+Ha ha ha, I knew you’d come find me. Very good.
+
+### HH594
+I’m prepared to sneak you and three of your best soldiers into the center of our camp. Once you’re there, it’ll be up to you to kill the old chief — and then I can take over!
+
+### HH595
+Or, once we’re separated from our army you will capture us and turn us over to Asheviere. Why should I take such a great risk on the word of a stranger?
+
+### HH596
+Bah, I don’t get to be chief unless you kill the old chief! But if you must have some guarantee... fine, I’ll stay prisoner with your army until you safely return. Now what do you say?
+
+### HH597
+When you’re ready, I can sneak you and three of your best soldiers into the center of our camp. And then you can kill the chief! What do you say?
+
+### HH598
+Hmm... If this is to be an assassination, we will need veterans with enough accuracy and power to quickly defeat enemies even within their own fortifications. Are we prepared?
+
+### HH599
+With the Whitefangs embroiled in civil war, Asheviere is more vulnerable than ever! I wonder who the eventual victor will be...
+
+### HH600
+With the Whitefangs embroiled in civil war, Asheviere is more vulnerable than ever.
+
+### HH601
+Arkan-Thoria
+
+### HH602
+Cliffs of Thoria
+
+### HH603
+New Companion for Li’sar:
+
+### HH604
+Reinforcements: <span color='#EFBF04'><b>Li’sar will start future scenarios with double income and +50 gold.</b></span>
+
+### HH605
+Look — winged shapes swooping on the horizon. And I hear the shouts and screams of men! A battle is being fought on the river!
+
+### HH606
+That is the river that is known as Longlier to men, called Arkan-thoria in my people’s ancient tongue. Its name means ‘The River of Bones’. Great and evil creatures lurk along its banks, its waters are not fit to drink, and it runs over the Cliffs of Thoria.
+
+### HH607
+It has been many centuries since any man or elf has passed over the Cliffs and survived. Be cautious, prince.
+
+### HH608
+I can’t thank you enough for saving me, Your Highness. I would have been dead a dozen times over.
+
+### HH609
+The rest of the survivors are a week’s march upriver. They’re in a pretty bad state right now, but give me a few animals and some supplies to go relieve them, and we’ll be ready to reinforce you for your next battles.
+
+### HH610
+Reinforcements
+
+### HH611
+Li’sar will start future scenarios with double income and +50 gold.
+
+### HH612
+There are still some drakes here, but there’s no longer any reason to fight. We did a good thing by rescuing Warven and his allies.
+
+### HH613
+We’re approaching the outskirts of Lintanir Forest. Delfador once told me about a grove of woses living here, but today the trees are silent. Wherever the woses are, I expect the elves of Lintanir will have much to speak with us about.
+
+### HH614
+Underground Channels
+
+### HH615
+New Recruit for Delfador:
+
+### HH616
+The river travels underground here, and there is an awful stench of rot and decay. Has some undead creature taken up residence inside?
+
+### HH617
+I am not sure what benefit we could gain from fighting in such a place, but it is always our duty to destroy evil.
+
+### HH618
+Haralamdum
+
+### HH619
+Goodbye ... young Master Delfador ... Prince Konrad ... hum dum da dum ... and good luck. I hope my gift will be useful to you.
+
+### HH620
+Hello ... again. Har alam dum ...
+
+### HH621
+Lintanir Forest
+
+### HH622
+Eloreis
+
+### HH623
+Parandra
+
+### HH624
+At last! Friends, we have finally reached the Lintanir Forest, home of the North Elves. I was born not far east of here... more years ago than I care to remember.
+
+### HH625
+Hail, elves! I am Konrad, heir to the throne of Wesnoth and son of the Aethenwood. Lord Kalenz has told me much about his home in the Lintanir. I am honored to meet you.
+
+### HH626
+Greetings, Konrad. I have heard much about you as well. Welcome to the Lintanir Forest.
+
+### HH627
+Hail, elves! I am Konrad, heir to the throne of Wesnoth, son of the Aethenwood and friend of Lord Kalenz.
+
+### HH628
+Greetings, Konrad. I have heard much about you. Welcome to the Lintanir Forest, home of the North Elves.
+
+### HH629
+How quickly does the race of men mature! Only seventeen winters have passed since I last laid eyes on you, Konrad, yet you are now a grown man. A proven warrior stands before me!
+
+### HH630
+Forgive me, Elf, but I’m afraid I do not recall meeting you before. 
+
+### HH631
+Konrad, this is Parandra. When Asheviere first took power and her orcs began rampaging across Wesnoth, Parandra helped me rescue you from the royal palace.
+
+### HH632
+I had no idea! Thank you, my lady. It is a pleasure to meet you again.
+
+### HH633
+Rescued him from my mother? Seventeen years ago Konrad would’ve been an infant. What is this you’re talking about?
+
+### HH634
+Your mother has much blood upon her hands, child. She has had many killed unjustly. When Konrad was an infant, she ordered all the princes put to death, so she could seize control.
+
+### HH635
+Not long ago I would’ve decried such an obvious lie. But Konrad and Delfador have shown me many things of which I didn’t wish to believe regarding my mother. I trust that you speak the truth.
+
+### HH636
+But now I hold the Sceptre — our symbol of rulership — and my mother’s time as queen draws short. I have a chance to do better!
+
+### HH637
+Though you have the Sceptre, my lady, it is not your place to rule. Your line was tainted when Asheviere orchestrated her husband’s downfall.
+
+### HH638
+But that is why I must take the Sceptre from you, Konrad — it is our symbol of rulership. My mother’s time as queen draws short. With the Sceptre, as queen, I have a chance to do better.
+
+### HH639
+My lady, there is some good in you, but the throne is not yours to claim. Your line was tainted when Asheviere orchestrated her husband’s downfall.
+
+### HH640
+Konrad is the rightful heir; the son of Arand and nephew of Garard. I have raised him as my own, as penance for my part in Garard’s fall. Konrad shall be king.
+
+### HH641
+(gestures to Delfador)
+
+### HH642
+Delfador, you have raised Konrad to be skillful and wise, honorable and just. A warrior who has respect, and appreciates peace. Yet the throne is not the place for him. You know of what I speak, Delfador.
+
+### HH643
+Parandra, what you say may seem right to some, but as long as you and I speak to no-one of what we know, I see no reason why Konrad would not best have the throne.

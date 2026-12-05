@@ -1,0 +1,314 @@
+### TD934
+My life runs short; you must believe my tale. For some time now my spies have heard whispers of a terrible conspiracy, a plot to overthrow the very king himself.
+
+’Twas not a fortnight hence that my suspicions were confirmed — I gained incontrovertible evidence proving the chief conspirators to be none other than the queen and the prince, two of my brother’s closest companions!
+
+### TD935
+Yet no sooner did this news arrive than my bodyguards and I were set upon by Eldred himself, so bold as to strike even during the day!
+
+I slew several of his fighters and grievously wounded the young prince, yet barely escaped to Fort Garard before my guards were overwhelmed.
+
+### TD936
+And now it seems that Eldred has found a way to finish me off after all...
+
+### TD937
+I sense the ring of truth in your words... But if what you say is true, why fight when we approached instead of surrender? To my eyes, your resistance only sealed your guilt.
+
+### TD938
+Can you blame me? Rolling waves of mud smashing my fortress to bits — I thought this some foul magic of the queen’s, here to finish what Eldred failed to do! For many months now have I suspected the influence of a necromancer most powerful...
+
+### TD939
+Can you blame me? Rolling waves of fire burning my fortress to cinders — I thought this some foul magic of the queen’s, here to finish what Eldred failed to do! For many months now have I suspected the influence of a necromancer most powerful...
+
+### TD940
+Can you blame me? I thought your cavalry and magic to be more of the same — servants of the queen, here to finish what Eldred failed to do! For many months now have I suspected the influence of a necromancer most powerful...
+
+### TD941
+Malal. He is dead now.
+
+### TD942
+But if you are here with me, then Eldred is alone with the king?
+
+### TD943
+So much blood... please, you must believe me! Save my brother... save Wesnoth...
+
+### TD944
+Prince Eldred? What are you doing here?
+
+### TD945
+There he is! Get him!
+
+### TD946
+Huh? Wha—
+
+### TD947
+Revelry, Revisited
+
+### TD948
+Deoran’s Company
+
+### TD949
+Sir Johan
+
+### TD950
+Sir Grey
+
+### TD951
+Sir Gwido
+
+### TD952
+I’ve pillaged $gold_pickup gold from Eldred’s treasury!
+
+### TD953
+So.
+
+### TD954
+Guess you’re the boss now.
+
+### TD955
+It would seem as such. Would that Delfador had stayed.
+
+### TD956
+...hey, is it true that you’ve lived with elves? I hear they’re the greatest bestest most beautifulest creatures there are!
+
+### TD957
+female^...hey, is it true that you’ve lived with elves? I hear they’re the greatest bestest most beautifulest creatures there are!
+
+### TD958
+Elves? No. Be not fooled by a pretty face — I have seen even the noblest elven sage corrupted to such darkness as to rival the foulest human or orc.
+
+### TD959
+Although, I suppose there is at least one young elf of my acquaintance to whom I might ascribe such virtues. My thoughts find her often, in these dark times.
+
+### TD960
+Sir, Delfador and the Royal Cavalry are out of sight.
+
+### TD961
+All healed up? Excellent. Come out of the rain and join me in my tent. We’ll soon put this rebellion to rest.
+
+### TD962
+I admit, I was worried about you, son. <i>“Soft”</i> I thought — if I should fall, could you truly lead our people to victory? I wanted to toughen you up.
+
+### TD963
+But now? Sniffing out treachery in our own family? Taking it upon yourself to bring Arand to justice! You may have failed to defeat him, but failure does not diminish the trying. You did well today, Eldred.
+
+### TD964
+(shocked) You—
+
+### TD965
+Finally.
+
+### TD966
+Wake! Alarm—
+
+### TD967
+(gulp, deep breath)
+
+### TD968
+WAKE! ALARM! DEORAN HAS SLAIN THE KING!
+
+### TD969
+What!?
+
+### TD970
+Garard truly is dead, and by the sword at that! Eldred was the last to enter...
+
+### TD971
+See Deoran there, standing now at the mouth of my father’s tent? He strikes in cold blood, at the height of my father’s triumph! He takes revenge for his long years of exile! Only a heart shaped by hate and twisted by elves could commit such a foul deed!
+
+### TD972
+No! Eldred is—
+
+### TD973
+Calamity! The ambassador always seemed so polite! How could he do this? How could we let him do this?!
+
+### TD974
+No! I—
+
+### TD975
+We all know that Deoran was not loved by the king. All this while he must have been biding his time, plotting his attack! And look, that outlaw of Delfador’s stands beside him, witness and accomplice to the crime!
+
+### TD976
+No, no! $companion_name is not my accomplice— I mean, neither of us are accomplices— that is to say—
+
+### TD977
+Ignore the killer’s murderous ramblings. Rally, soldiers of Wesnoth! Slay Deoran and avenge the king!
+
+### TD978
+(aghast) Horrors below, Garard’s own son; what has happened to my beautiful kingdom? How—
+
+### TD979
+I don’t— what do I do? They all believe Eldred!? I’m not ready for a fight!
+
+### TD980
+Listen boss, I’m not much for politics, but I know when to run and that’s now! We’ve got to get out of here!
+
+### TD981
+female^Listen boss, I’m not much for politics, but I know when to run and that’s now! We’ve got to get out of here!
+
+### TD982
+I— yes, you’re right! With Garard dead, Delfador commands the greatest honest force left in Wesnoth, and he has no idea what has just transpired! Delfador must be warned.
+
+### TD983
+If we are lucky, we may yet be able to save Arand from Delfador’s ill-informed assault. But even barring that, Delfador’s leadership can surely rally enough soldiers to oppose Eldred by force of arms!
+
+$companion_name, go, now! Slip away along the eastern road!
+
+### TD984
+...hey, how come you’re not following? Don’t even think about sacrificing yourself because of “chivalry” or some other bunk.
+
+### TD985
+Nothing so heroic. Wesnoth’s forces may believe me a conspirator now, but I will not give up on them so easily. If I fight my way into a private audience with each leader I’m sure I can make them see the truth about Eldred — Garard’s poor family relationships were no secret.
+
+Even if I can but convince commanders to delay their support for the traitor prince, that will give Delfador and me much-needed time to gather gold before our next battle!
+
+### TD986
+<i>Defeating enemy leaders will increase your starting gold in the next scenario.</i>
+
+### TD987
+When at last my strength is spent, I will flee through the forest — my steed is elf-stock, and no rival bred in Wesnoth can outpace its haste amongst the trees. But the more support I can garner now, the better our position will be in the future!
+
+### TD988
+Now make haste, and godspeed! You must reunite with Delfador; I will send what soldiers I can spare after you!
+
+### TD989
+Avenge the king! Don’t let them escape!
+
+### TD990
+$gold_pickup gold
+
+### TD991
+Defeat as many enemy leaders as possible before Deoran is defeated
+    <i>(each defeated leader yields bonus gold in the next scenario)</i>
+
+### TD992
+Evacuate veteran units along the eastern road ($|escape_turns_remaining turns remaining)
+
+### TD993
+When an enemy leader is defeated, their remaining soldiers will flee.
+
+### TD994
+This is the second-to-last scenario.
+
+### TD995
+Units that escape to the east will be available to recall in the next scenario, but units that do not escape will be lost (either scattered or killed) — including units on your recall list! The eastern path will remain open until the end of turn 7.
+
+You should evacuate enough veterans to have a strong recall list next scenario, but also defeat enough enemy leaders so that you’ll have gold for recalling.
+
+### TD996
+Fleeing too quickly will only seal my guilt in the eyes of Wesnoth’s commanders. I do not intend to run until I have no other choice!
+
+### TD997
+I hear orc-drums approaching the eastern road! Any more who wish to flee — now is your last chance.
+
+### TD998
+I hear orc-drums approaching the eastern road! Our time runs short.
+
+### TD999
+You will now start the next scenario with $bonus_gold total gold (plus $s11_carryover carryover from Delfador)
+
+### TD1000
+You will now start the next scenario with $bonus_gold total gold!
+
+### TD1001
+One leader is defeated. I had hoped to gain a new ally, but depriving Eldred and buying time is good enough. And now that this keep is ours, I can recruit more soldiers to aid in the fight.
+
+### TD1002
+One leader is defeated. I had hoped to gain a new ally, but depriving Eldred and buying time is good enough.
+
+### TD1003
+I should remember — soldiers I evacuate east will be available to fight Eldred later, but if I evacuate too many I will be too weak to fight effectively here!
+
+### TD1004
+Deoran’s putting up a real fight! But even if he defeats me, he’ll never get back into Wesnoth — we still have soldiers encamped on the southern shore.
+
+### TD1005
+So much ill will... The captains of old would have died for their king.
+
+### TD1006
+Perhaps it is not a coincidence that so many of the old guard fell in battle against the orcs.
+
+### TD1007
+You are defeated, mage! Lend me your ear and hear the truth about Garard’s death! ’twas not I who struck the blow, but Prince Eldred!
+
+### TD1008
+I’m not stupid, Deoran; I’ve heard the whispers about how Asheviere is raising her son. But isn’t it all for the best? Garard wasn’t going to give up warmongering until we were all dead; at least this way maybe I can get back to Alduin in one piece!
+
+### TD1009
+You care so little for the affairs of Wesnoth? Then go; lead your magi home, and trouble the mainland no more.
+
+### TD1010
+You care so little for the affairs of Wesnoth? Then go; return home to Alduin, and trouble the mainland no more.
+
+### TD1011
+You—
+
+### TD1012
+Don’t even start. Garard dragged me away from my life of luxury to be an officer in his lousy war. I always wanted him dead, and I’m glad someone finally built up the courage to do it.
+
+### TD1013
+Kill me if you must, but I’ll never condemn the prince’s actions. From what I hear, Garard was a pretty lousy father and husband too. Now am I free to go, or not?
+
+### TD1014
+That’s what I thought. Now get out of my way — my men and I are going back home to Weldyn.
+
+### TD1015
+Colonel! You’re a man of experience, and a man of wisdom. Do you not care for your king? Do you truly believe that it was by my hand he fell?
+
+### TD1016
+I cared for Garard, but I care even more for the soldiers and common folk of Wesnoth, folk who have just been plunged into civil war.
+
+### TD1017
+Whether the deed was done by your hand or Eldred’s, it is my duty as a commander to end the fighting as swiftly as possible. And that means crushing your revolt.
+
+### TD1018
+You poor fool... can you not guess what horrors will come with a kin-slayer on the throne? Sometimes we must fight not just for the people of today, but for the people who will come after.
+
+### TD1019
+I should finish you off, but your heart is in the right place. I cannot bear to slay a righteous man. Begone.
+
+### TD1020
+Your sword has failed you, knight of Wesnoth! Now use your ears instead, and hear the truth about our King Garard’s death!
+
+### TD1021
+Spare me the theatrics, Deoran. I know Eldred’s the one who took down the old tyrant.
+
+### TD1022
+But gold is gold, and the prince has offered my wife and me a whole lot of it to stick with the “official” story.
+
+Prince Eldred knows how to reward his allies. Give up now, accept the blame, and he might even let you spend the rest of your days back in exile instead of prison.
+
+### TD1023
+Garard was no hero, but you, soldier, are a villain. May your heirs prove wiser than you were.
+
+### TD1024
+(<i>spits</i>) Traitor. Kill me if you must, but I will never betray my country.
+
+### TD1025
+My comrade-in-arms, you already have. Look around! Eldred commands you to fight and die on his behalf, while he himself has fled the battlefield.
+
+Are these the actions of an orphaned son, filled with a righteous desire for vengeance? Or is this a scheming usurper, pitting his kingdom against itself while he watches from a safe distance?
+
+### TD1026
+You know me, Sir Grey; we have fought side by side for many years now. Do you truly believe that I would conspire with Delfador to assassinate the king?
+
+### TD1027
+I <i>thought</i> I knew you... I’m just not sure anymore. Who speaks the truth? Maybe I need to get back to Dan’Tonk, away from all this fighting, and take time to think. Men, let’s get out of here!
+
+### TD1028
+I <i>thought</i> I knew you... I’m just not sure anymore. Who speaks the truth? Maybe I need to get back to Dan’Tonk, away from all this fighting, and take time to think.
+
+### TD1029
+Wait, please don’t kill me Deoran! I know that you would never betray Garard, but what do you expect me to do about it!? If even the king can be killed, what hope do I have if I speak up?
+
+### TD1030
+Then stand alongside me, and we will fight together for the truth! Eldred’s lies cannot be allowed to spread.
+
+### TD1031
+Fighting together with you didn’t do the king much good, did it? No, my company and I are getting back to Tath while we still have the chance!
+
+### TD1032
+Stand down! Hold your sword and hear me out! By the very Sceptre itself, I swear I did not kill the king!
+
+### TD1033
+Wait, what!? King Garard is dead!? I heard a commotion in camp and sent my fighters to help — how did the king die? What are you doing here?

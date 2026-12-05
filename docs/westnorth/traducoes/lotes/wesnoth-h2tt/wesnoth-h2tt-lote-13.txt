@@ -1,0 +1,363 @@
+### HH1497
+We must fight through these undead and go at once to their aid, for without our help they may soon lose all!
+
+### HH1498
+Nay, ’tis we who have come to trouble them! The seals are failing, and the sister senior sent us to cut through these restless dead and find aid for our home! But who are you to ask, stranger of the south?
+
+### HH1499
+Well met. I am Konrad. But I don’t understand — you said you’re looking for help?
+
+### HH1500
+Indeed. I come from a monastery, some days travel northwards. A powerful magic that once protected my home has weakened, and I was sent to seek aid.
+
+### HH1501
+But if you serve the light and not the darkness, then that aid is you! Fight alongside me to vanquish these undead now, then return with us north and help our home. Otherwise, all shall soon be lost!
+
+### HH1502
+Protect Kaelor: recruit Heavy Infantrymen
+
+### HH1503
+Kaelor, who are you people? How did all these undead come to be here?
+
+### HH1504
+The hills to the north — now the home of my order — were once a wholly accursed place, blighted by necromancy and consumed by darkness.
+
+### HH1505
+We know not from whence the evil came. Some think the necromancers to be lich-lords, survivors of their invasion from the west; others believe they are stragglers of Ras-Tabahn’s. We only know that centuries ago, the crown used the ruby to seal them underground with powerful magic.
+
+### HH1506
+Men and women of our order, servants of the light, have made it our mission to cleanse this place of evil. We built our monastery here to ensure that the darkness never escapes.
+
+### HH1507
+But it has been decades since the Crown sent to us men or supplies, and the power of our order has waned. Now the seals are beginning to fail...
+
+### HH1508
+My light fades...
+
+### HH1509
+Those armored warriors would surely have been of great help in our fight for the crown. If only we could have protected them...
+
+### HH1510
+This ruined skeleton bears a curious amulet. Magical, perhaps? There is an inscription explaining its function...
+
+### HH1511
+How odd. In death, this skeleton was a puppet. But in life, he or she must have been a craftsman of legendary skill. Fortune has smiled upon us today — I will take this artifact for myself.
+
+### HH1512
+Lo, our victory is won! And with the seal already restored and our home already rescued, there is nothing to prevent my brothers and I from joining you on your quest, Konrad.
+
+### HH1513
+Lo and behold! We have won a bright victory against the forces of darkness, good warrior. My brothers and I would be honored to continue fighting by your side.
+
+### HH1514
+Yet these few abominations were but a moth, drawn to the dark flame that stems from what lies to the north! I implore you, brave Konrad, travel north and rescue my home!
+
+### HH1515
+Konrad can now recruit Heavy Infantrymen!
+
+### HH1516
+The undead have been defeated! Yet with the leader of the warrior monks slain, we have lost the opportunity to gain a new ally in our fight for the crown.
+
+### HH1517
+Make haste, Konrad! Should we tarry too long, the seals shall surely break and our home shall surely be destroyed!
+
+### HH1518
+Alas, we have tarried too long. Even should we yet win the battle today, surely the seals have already broken, destroying our home....
+
+### HH1519
+scenario name^Valley of Death II
+
+### HH1520
+Aimucasur
+
+### HH1521
+Selda-Mana
+
+### HH1522
+Sister Kenara
+
+### HH1523
+Brother Vinrar
+
+### HH1524
+Sister Miryan
+
+### HH1525
+Lo and behold, Konrad: my home! At last I return... but we are too late! Undead! The seal has already broken!
+
+### HH1526
+Lo and behold, Konrad! Fate has brought us to my home; the monastery of my order.
+
+### HH1527
+... but what calamity is this? Undead! The sacred seal has broken!
+
+### HH1528
+Brother, you return to us! And with aid from the outside! Yet your arrival is but a silver lining, too little too late, for our strength has failed.
+
+### HH1529
+Stranger, we welcome you to our home! Long have we awaited aid from the outside... Yet your arrival is but a silver lining, too little too late, for our strength has failed.
+
+### HH1530
+Dark magic streams forth from the underlevels, granting terrible un-life to things sprung from the deepest nightmares of humanity. With the spell broken that once sealed them below, the undead emerge to destroy us all!
+
+### HH1531
+Don’t give up hope! You sent Kaelor to find help, and he found me — Konrad, heir to the throne of Wesnoth. If there are undead here then it is my duty to help you stop them.
+
+### HH1532
+You say there was once a spell that sealed these dead underground. Can you cast it again?
+
+### HH1533
+Don’t give up hope! I am Konrad, heir to the throne of Wesnoth, and if there are undead here then it is my duty to help you stop them.
+
+### HH1534
+But what is this place? You say there was once a spell that sealed these dead underground. Can you cast it again?
+
+### HH1535
+Without the ruby? No. There are none alive today, save perhaps the great Delfador, with the might to again from-naught weave such a seal.
+
+### HH1536
+But the pieces of our shattered spell still linger. With time, it could be repaired.
+
+### HH1537
+We have tried before, nearly to our doom. The attempt brought the full horrors of the undead crashing down upon our humble home, and many perished. Light save them.
+
+### HH1538
+I understand — alone, you could not defend yourself. But now I am here. I will help you.
+
+### HH1539
+You are a blessing, Konrad. With your help, perhaps it is possible.
+
+### HH1540
+There are only four of us left who have the power to repair the seal. The rest of us — the novices — I entrust into your command.
+
+### HH1541
+Defend our monastery while the seniors and I work. In forty-eight hours’ time our ritual shall complete, and the seal shall be repaired, trapping the undead back underground.
+
+### HH1542
+You can now advance Mages to White Mages!
+
+### HH1543
+Konrad can now recruit Mages, and advance them to (only) White Mages!
+
+### HH1544
+Death of Myrilell or Kenara
+
+### HH1545
+Your allies will not move, but can attack adjacent enemies.
+
+### HH1546
+Myrilell, how can our magic have weakened so? Where is Sister Tristia, my mentor? What of Brother Percy, keeper of the ancient texts? They should have stopped this.
+
+### HH1547
+Dead, both. Fallen to the swelling tide of undead. You have been sorely missed, Moremirmu, away on your quest to spread light across the wider world.
+
+### HH1548
+Dead!? So many dead.
+
+### HH1549
+The seal shattered, my home imperiled, my friends slain. This is the work of a dozen lifetimes undone.
+
+### HH1550
+Konrad, I am overcome by grief. I am brought to tears. The very foundation of my faith is shaken.
+
+### HH1551
+I am sorry. I cannot battle today. I must meditate, and ponder on my emotions.
+
+### HH1552
+Ponder your emotions? Moremirmu, I know it’s a shock to see your home in crisis, but we’re about to fight a battle!
+
+### HH1553
+I am a warrior of the Light, Konrad. My Light cannot shine while there within me beats a heart touched by the Dark.
+
+### HH1554
+He’s gone!
+
+### HH1555
+Myrilell, what is this place we now defend? How did you all come to be here?
+
+### HH1556
+These hills — now our home — were once a wholly accursed place, blighted by necromancy and consumed by darkness.
+
+### HH1557
+We know not from whence the evil came. Some think the necromancers to be lich-lords, survivors of their invasion from the west; others believe they are stragglers of Ras-Tabahn’s. We only know that centuries ago, the crown sealed them underground with powerful magic.
+
+### HH1558
+Men and women of our order, servants of the Light, have made it our mission to cleanse this place of evil. We built our monastery here to ensure that the darkness never escapes.
+
+### HH1559
+But it’s been decades since the Crown last sent to us men or supplies, and the power of our order has waned. And now even the seal has fallen...
+
+### HH1560
+Look out! They’re preparing another assault.
+
+### HH1561
+For too long have we been trapped by your accursed seal! The undertunnels shall be thrown open and our followers shall flood across the land! You cannot stop the eternal life that we bring!
+
+### HH1562
+Eternal life is no blessing, lich, but a curse. I have tasted from the cup of which you offer, and we will not allow such poison to spread.
+
+### HH1563
+For too long has the crown neglected this place. Now, the spirit of Garard comes to put things right.
+
+### HH1564
+As tempting as the thought may be, I’ve heard more than a few stories of promising young magi tempted by necromancy. It never ends well.
+
+### HH1565
+As tempting as the thought may be, I’ve seen more than a few promising young magi tempted by necromancy. It never ends well.
+
+### HH1566
+Fancy talk comin’ from a stick-handed sixpenny skull, ye soused gurnet! Jus’ wait ’til ah stick my axe through one o’yer wrinklin’ ribs!
+
+### HH1567
+You’re not the first lich we’ve fought. Want to hear what we did to the last one?
+
+### HH1568
+Really, eternal life? I’d love to discuss some of my alchemical theories with you! ...wait, ah, no, you mean undeath, don’t you.
+
+### HH1569
+Ya ya ya. Dosh heard dis all before. Always someone be thinkin’ dey know what’s best for everyone else.
+
+### HH1570
+At last, I see the light...
+
+### HH1571
+Yield not one inch to the darkness...
+
+### HH1572
+This body is merely a puppet! You cannot stop us from enlightening your world to the bliss of eternal un-life!
+
+### HH1573
+Your fighting only delays the inevitable! There are more of us than you could ever imagine!
+
+### HH1574
+One fewer now.
+
+### HH1575
+Lo! My faith has been tested! And lo! It has endured!
+
+### HH1576
+In the crucible of the Light, evil shall be purged!
+
+### HH1577
+Moremirmu has returned! He has gained +2 damage, +20 hitpoints,
+and the powerful “smite” ability!
+
+Smite: each time Moremirmu strikes a finishing blow, he will deal
+30 arcane damage to all adjacent enemies.
+
+### HH1578
+Nearly done, Konrad! Hold strong and we shall yet be victorious!
+
+### HH1579
+Light save us all! It is finished.
+
+### HH1580
+They’re gone!
+
+### HH1581
+With the seal restored, the undead have once more been banished underground. We are in your debt, Your Highness.
+
+### HH1582
+The seniors and I must remain here, to continue strengthening our magic and to ensure the undead never again escape. But into your hands I entrust our young mages, and the nascent Light that they nurture within. May they serve you well as you journey on to reclaim your throne.
+
+### HH1583
+No! Without her help, I have no hope of restoring the seal.
+
+### HH1584
+The undead will continue to pour forth and pour forth, until we are all overwhelmed...
+
+### HH1585
+scenario name^Crossroads
+
+### HH1586
+Raery
+
+### HH1587
+He’s taken the bait. Quick, get down into the mines and alert the others.
+
+### HH1588
+What about the prisoners, m’lady? Shall we execute them before the imposter arrives?
+
+### HH1589
+C’mere and try it, ye yellow-bellied, cow-handed blunderbuss of a princess! Jus’ gimme the chance an’ I’ll rip that head right off yer ninnyhammerin’ neck, ye white-livered gasser!
+
+### HH1590
+As tempting as the thought may be, Raery, I’m not about to kill innocents in cold blood. But we do need to get the dwarves out of here — both for their own safety and to keep them out of the rebels’ hands.
+
+### HH1591
+Too late, Konrad has come! Forget the prisoners and prepare for battle.
+
+### HH1592
+I’ve come to face you, princess! Only a true villain would threaten innocents to force someone into a fight.
+
+### HH1593
+Oh please, the dwarves were never in any danger. You on the other hand, “prince” — I will not allow you to sow any more discord and chaos among my people. Your rebellion ends here.
+
+### HH1594
+Defeat Li’sar
+
+### HH1595
+Defeat Yrogin
+
+### HH1596
+Rescue Ulfdain
+
+### HH1597
+Look! Someone approaches from the eastern road.
+
+### HH1598
+Yrogin
+
+### HH1599
+Message from the queen, Your Highness! The boats are ready, but there is only a short window in which to act before Elensefar recovers.
+
+### HH1600
+Poor timing; I’m a little busy at the moment...
+
+### HH1601
+Still, Elensefar is too important a prize to let slip. I cannot risk Maddock regaining his footing before we have a chance to deal the finishing blow.
+
+### HH1602
+I’ll depart immediately. Yrogin, you assume command here. It shouldn’t take much to defeat this con-man now that we’ve lured him into battle.
+
+### HH1603
+For Her Highness! Kill the imposter!
+
+### HH1604
+Caution, Konrad! These hills are full of old mineshafts, their entrances overgrown with grass and weeds. Li’sar must be using them to ambush us.
+
+### HH1605
+Look out, Your Highness! Your cousin has stationed ambushers across the hills, lurking in old mineshafts.
+
+### HH1606
+Where did you come from?! Careful, Konrad, I think there are ambushers hiding in old mineshafts all across these hills.
+
+### HH1607
+Lo! The forces of evil ambush us at every turn — even the very ground itself succors our foes within its old mines.
+
+### HH1608
+Those ambushers burst right out of the ground! There must be old mineshafts everywhere in these hills, overgrown with grass and weeds.
+
+### HH1609
+Wait, stop! I’m not an imposter, I’m the real Konrad!
+
+### HH1610
+... there’s nothing I can say to save these woodsmen, is there?
+
+### HH1611
+Invisible ambushers hide throughout the hills.
+
+### HH1612
+He’s slain nearly the last of our ambushers, Your Highness! What do we do?
+
+### HH1613
+He’s slain nearly the last of our ambushers, lieutenant! What do we do?
+
+### HH1614
+This isn’t over. Keep up the fight!
+
+### HH1615
+Free the prisoners
+
+### HH1616
+Wait

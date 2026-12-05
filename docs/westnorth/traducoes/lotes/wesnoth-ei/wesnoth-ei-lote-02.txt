@@ -1,0 +1,89 @@
+### EI120
+All bow or crossbow attacks combine the arcane type with the type of the weapon used, so that resistance to arcane does not penalize the user.
+
+### EI121
+This unit’s bow or crossbow attacks are treated as arcane instead of the declared damage type if that would increase the damage.
+
+### EI122
+Watch out behind ye— ach!
+
+### EI123
+You escaped me once before—
+
+### EI124
+—but NEVER AGAIN!!!
+
+### EI125
+Wha— what is this?!
+
+### EI126
+Wha— where am I? What’s happening to me?
+
+### EI127
+The mage called Dacyn is dying! It is time for you to be reborn under a new name: Mal-Dak‘an.
+
+### EI128
+—I... —I am no necromancer! Everything I have done is for the good of Wesnoth.
+
+### EI129
+Was it? Was it for the good of all Wesnoth when you took Iliah-Malal’s Amulet of the Veil, turning to the darkness and letting us into your soul?
+
+### EI130
+Was it for the good of Wesnoth when you enslaved the seer Eryssa’s senile mind, so the King would choose you as his advisor over Ravan?
+
+### EI131
+I... I needed that power! I was the only one who could be trusted to safeguard Irdya!
+
+### EI132
+I... but... I could never choose to—
+
+### EI133
+Mal-Dak’an
+
+### EI134
+Take
+
+### EI135
+Leave
+
+### EI136
+<span size='small'><i>This item <b>CANNOT</b> be dropped, and <b>CANNOT</b> be reused if its user dies.</i></span>
+<span size='small'><i>  Picking up an item consumes your moves and attack.</i></span>
+<b></b>
+
+### EI137
+This incorporeal sword resembles those wielded by undead wraiths. Any mortal brave enough to wield it becomes <i><b>chaotic</b></i> and lashes out at their foes with reckless abandon.
+<i><b>6x4 arcane</b></i> damage, <i><b>drains</b></i>, <i><b>berserk</b></i>. Always used on defense.
+
+### EI138
+Do not insult me! No clansman will ever stoop to such black magic.
+
+### EI139
+I already have an army of human soldiers — living soldiers. Let someone else use this staff.
+
+### EI140
+Tempting! Most tempting... but I fear it would be unwise for me to wield such a thing. That privilege passes onto another.
+
+### EI141
+Ha! Good joke! I’m not about to mess around with any of your foul northerner magic; necromancy was the cause of all this trouble in the first place.
+
+### EI142
+I serve the light, not this staff of foul darkness! We should cast away this thing and be done with it.
+
+### EI143
+...what foul thing is this? Remove it from my presence; necromancy shall not take root in Wesnoth, not under my watch.
+
+### EI144
+No. I serve that which is good and light, and will not wield such a dark magical artifact.
+
+### EI145
+Fighting your northerners’ foul magic is bad enough. Don’t expect me to wield that — civilized cultures don’t mess around with magic.
+
+### EI146
++30% base damage when gold is positive.
+-30% base damage when gold is 0 or negative.
+
+### EI147
++1 damage to and -1 damage from undead, necromancers, and bats.
+
+Against all odds, this unit has endured the terrors and tortures of Mal-Ravanal’s prisons and lived to tell the tale. Survivors bear a heavy burden from their time in captivity, but have also learned much of the strengths and weaknesses of their former captors.

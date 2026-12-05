@@ -1,0 +1,224 @@
+### HH2165
+Sorry, Li’sar, queen’s orders. You had your chance and you failed. Now it’s time for the backup plan.
+
+### HH2166
+I have the princess tied up! But what about—
+
+### HH2167
+Underground
+
+### HH2168
+Plunging Into Darkness Caves
+
+### HH2169
+Blue sparks leapt from the wizard’s staff as he and his young ward plunged into the corrosive water with supernatural haste, resurfacing moments later inside a larger chamber.
+
+### HH2170
+The sounds of rupturing earth behind rose to a crescendo, then faded into the distance, as meanwhile an uncomfortable heat pressed close at their backs.
+
+### HH2171
+Blue sparks leapt from the wizard’s staff as he and his young ward sped away from the rising lava with supernatural haste. The few veterans able to follow dashed madly through the cave, then passed alongside Konrad into a larger chamber.
+
+### HH2172
+Blue sparks leapt from the wizard’s staff as he and his young ward sped away from the rising lava with supernatural haste, leaving both their brave volunteers and Li’sar’s distracted soldiers far behind as they passed into a larger chamber.
+
+### HH2173
+The sounds of rupturing earth rose to a crescendo, then faded into the distance, as meanwhile an uncomfortable heat pressed close at their backs.
+
+### HH2174
+Blue sparks leapt from the wizard’s staff as he and his young ward sped away from the rising lava with supernatural haste. The harried soldiers plunged deeper and deeper into the smothering darkness, further and further from the light of the sun.
+
+### HH2175
+Blue sparks leapt from the wizard’s staff as he and his young ward sped away from the rising lava with supernatural haste. The harried soldiers held back vomit as they beat a path through the horrifying squalor filling their tunnel, then passed thankfully into a larger chamber.
+
+### HH2176
+Blue sparks leapt from the wizard’s staff as he and his young ward sped away from the rising lava with supernatural haste. The harried soldiers rushed thankfully through the miraculously opened passage.
+
+### HH2177
+Faster, faster! My speeding spells begin to fade, but the fires continue to rise! Hurry, Konrad; we must keep ahead of the lava until it recedes! Is Her Highness secure?
+
+### HH2178
+I have chained her wrist to mine, Delfador. But are our friends and allies all with us? We can’t leave anyone behind!
+
+### HH2179
+Yes, they’re all still here. But everyone is running willy-nilly, and I doubt we will find a keep in which to rally. If we do not hurry we shall surely be caught by the lava, or else by some pursuing ally of Li’sar’s!
+
+### HH2180
+No! Surely those we did not defeat have burned to death. This has been a tight thing for us even with your magic to help!
+
+### HH2181
+Perhaps so, perhaps not. In any case I cannot imagine our prisoner’s army has fared well — and the same fate will meet us too if you do not <i><b>stop talking and start running</b></i>!
+
+### HH2182
+Faster, faster! My speeding spells begin to fade, but the fires continue to rise! Hurry, Konrad; we must keep ahead of the lava until it recedes!
+
+### HH2183
+Are our friends and allies all with us, Delfador? We can’t leave anyone behind!
+
+### HH2184
+No! Surely Li’sar and her loyalists have burned to death. This has been a tight thing for us even with your magic to help!
+
+### HH2185
+Perhaps so, perhaps not. In any case I cannot imagine her army has fared well — and the same fate will meet us too if you do not <i><b>stop talking and start running</b></i>!
+
+### HH2186
+Move Konrad or Delfador to the east edge of the map
+
+### HH2187
+Death of Li’sar
+
+### HH2188
+Lava expands 1 hex in every direction each turn, and will kill Konrad if it reaches him.
+
+### HH2189
+Lava expands 2 hexes in every direction each turn, and will kill Konrad if it reaches him.
+
+### HH2190
+Li’sar is chained to Konrad, and will follow one hex behind him.
+
+### HH2191
+What are we doing? Li’sar is a prisoner of great value! I have no desire to execute an unarmed woman, enemy though she may be.
+
+### HH2192
+Undead! What are such things doing down here? They will surely try to stop us — and with no regard for their own safety!
+
+### HH2193
+Then give me my sword and I will cut them down. Or are you too afraid to let me out of these chains?
+
+### HH2194
+Hmph. We cannot afford to become bogged down fighting. At least one good thing comes of all this flame: it is easy to summon fire elementals!
+
+### HH2195
+Aaaaah! I can’t believe it should end like this...
+
+### HH2196
+Our prisoner has perished! She was an enemy, but I cannot shake the feeling that Her Highness yet had a role to play in all this...
+
+### HH2197
+The cave here slopes sharply upwards, and the lava behind is slowing! We’ve done it, Delfador; we have escaped — and with Li’sar as our prisoner! The gambit of that mage of Asheviere’s has failed.
+
+### HH2198
+The cave here slopes sharply upwards, and the lava behind is slowing! We’ve done it, Delfador; we have escaped! The gambit of that mage of Asheviere’s has failed.
+
+### HH2199
+Failed in part, but not in whole. While we gathered many low-quality weapons during our escape, much of our veterans’ equipment suffered serious damage. Repairing them may prove costly.
+
+### HH2200
+Failed in part, but not in whole. My mind feels oddly sharp, but what of our trainees? I sense some magical malady upon them, sapping their intellect. Training more veterans may prove difficult.
+
+### HH2201
+Failed in part, but not in whole. While thus far we have been fortunate enough to evade the lava, we are still lost deep underground, with the bulk of our stores and rations lost to flame.
+
+### HH2202
+Indeed, hunger and weakness already gnaw at my stomach. We must find a way to the surface soon, or these caves may yet prove our doom...
+
+### HH2203
+Even worse, the bulk of our stores and rations have been lost to the lava! Hunger and weakness already gnaw at my stomach. We must find a way to the surface soon, or these caves may yet prove our doom...
+
+### HH2204
+scenario name^The Swamp of Dread
+
+### HH2205
+Konrad, Delfador, and their army wandered for days, lost in lonely corridors and abandoned tunnels under the trackless mountains. What few foodstuffs had been salvaged from the lava dwindled, then vanished entirely. For the first time Konrad saw signs of fatigue in the old wizard’s normally inscrutable face.
+
+### HH2206
+Finally, weakened and battered by their ordeal, the exhausted rebels emerged into an unknown valley...
+
+### HH2207
+Oh, my old bones! Long has it been since I exerted myself so, especially on an empty stomach. We were most fortunate we have at last found our way to the surface.
+
+### HH2208
+But what matters is that you are alive, Konrad, and that we have escaped the caves and found daylight again. And with both Li’sar and the Sceptre in our hands!
+
+### HH2209
+But what matters is that you are alive, Konrad, and that we have escaped the caves and found daylight again. And although Li’sar has escaped us, at least we still have the Sceptre in our hands.
+
+### HH2210
+But what matters is that you are alive, Konrad, and that we have escaped the caves and found daylight again. And we have the Sceptre as well! Despite our difficulties, our quest has been a success.
+
+### HH2211
+But what matters is that you are alive, Konrad, and that we have escaped the caves and found daylight again. If only we had the Sceptre with us... it is surely now buried beyond all hope of reclamation.
+
+### HH2212
+Yes, but look! We are not the only army to have escaped the caves!
+
+### HH2213
+My expeditionary company! Or at least a small fragment of it, with a precious few survivors. And fighting many undead?!
+
+### HH2214
+That’s a grim look, but even embattled they’re more than a match for your rebels, Konrad, weakened and gold-deprived as you are from your long days underground.
+
+### HH2215
+Keep moving. Don’t get pinned. I know this looks bad, but there is no choice but to fight! Fight, fight or die!
+
+### HH2216
+Even if others have escaped the lava elsewhere, we’ve no chance of finding them unless we can first evade these undead!
+
+### HH2217
+I shouldn’t be surprised that some part of your army has survived, princess; you surely trained them well.
+
+### HH2218
+But from what I can see, they stand both outnumbered and surrounded. If we keep our distance the soldiers may not notice us, and will surely perish at the hands of the zombies!
+
+### HH2219
+On the other hand... you are right that we ourselves are weakened from long days of hunger and travel, and these undead will only become stronger with the addition of the bodies of the royal soldiers — I see many fresh corpses among their numbers already.
+
+### HH2220
+I have seen firsthand the dangers of the spawn of Asheviere, Konrad, and I have learned the harm that comes from lending ear to their lies. This may be our only chance to vanquish these soldiers and still keep our prisoner! I think it best that we ensure their defeat first, and only afterwards give thought to our escape.
+
+### HH2221
+Maybe... but no food, no shelter, little gold...
+
+### HH2222
+I have no love for the villains who tried to take my life, but neither am I willing to doom my comrades just to spite them. That is how Asheviere fights; more invested in the death of enemies than the life of friends — or daughters. Did you yourself not tell me <i>“be forgiving, be wise, be kind”</i>?
+
+### HH2223
+Unless all the living stand together against the dead, I fear things shall end badly for us all — and from her palace safe in Weldyn, Asheviere will laugh.
+
+### HH2224
+No. Li’sar, my cousin and prisoner, I offer you a trade. We shall make ourselves known to your army, and you will command them to ally with us against the undead. In return, once this place is cleansed, they will be free to leave.
+
+### HH2225
+Perhaps. And I would be free to leave along with them?
+
+### HH2226
+This is not a negotiation. You are my prisoner and at my mercy, and I still mean to ransom you back to your mother in exchange for her abdication.
+
+### HH2227
+Do not be a fool; neither we nor your soldiers can prevail alone. And if we fall to the undead, you will surely perish with us. Choose: will you command your allies to aid us, or are we all to fight and bleed and die until our bodies cold are buried under crimson snow?
+
+### HH2228
+I’m not excited to join forces with the enemy, but neither do I want to watch my friends and comrades lose a hopeless battle on two fronts. I agree to your deal. I’ll remain prisoner while my soldiers fight as your allies.
+
+### HH2229
+But once these undead are finished, there will be no leaving peacefully. Prisoner or not, this battlefield still has loyalists ready to fight for their queen — and you and I have a score to settle.
+
+### HH2230
+So, the princess has survived — and she has the Sceptre of Fire! I shouldn’t be surprised; villains often seem hard to finish off, don’t they?
+
+### HH2231
+And what’s more, she is fighting a great horde of undead! If we keep our distance she may not notice us, and will surely perish at the hands of the zombies!
+
+### HH2232
+So, the princess has survived after all. I shouldn’t be surprised; villains often seem hard to finish off, don’t they?
+
+### HH2233
+On the other hand... we ourselves are weakened from long days of hunger and travel, and these undead will only become stronger with the addition of the bodies of Li’sar’s men — I see many fresh corpses among their numbers already.
+
+### HH2234
+I have seen firsthand the dangers of the spawn of Asheviere, Konrad, and I have learned the value of swift action against them. Li’sar has already escaped us once! I think it best that we ensure her defeat first, and only afterwards give thought to our escape.
+
+### HH2235
+I have seen firsthand the dangers of the spawn of Asheviere, Konrad, and I have learned the value of swift action against them. This may be our only chance to vanquish Li’sar! I think it best that we ensure her defeat first, and only afterwards give thought to our escape.
+
+### HH2236
+I have no love for the villain who tried to take my life, but neither am I willing to doom my comrades just to spite her. That is how Asheviere fights; more invested in the death of enemies than the life of friends — or daughters. Did you yourself not tell me <i>“be forgiving, be wise, be kind”</i>?
+
+### HH2237
+Unless all the living stand together against the dead, I fear things shall end badly for us all — and from her palace safe in Weldyn, Asheviere will laugh. No, we should approach Li’sar and offer a brief alliance, at least until these undead are defeated.
+
+### HH2238
+Although she is our enemy, I believe that she is trustworthy enough to honor her word if she agrees not to harm us. I ask you to trust my judgement on this, my mentor.
+
+### HH2239
+The last time a king asked me to trust him, things ended rather badly for the both of us. Nevertheless, you are my lord, Konrad, and I know you to be growing wise beyond your years. Let us reach Li’sar and make your offer.

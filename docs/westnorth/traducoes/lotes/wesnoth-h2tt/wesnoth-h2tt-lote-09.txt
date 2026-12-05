@@ -1,0 +1,485 @@
+### HH989
+Clan Foxtail
+
+### HH990
+Rebels
+
+### HH991
+Uncle Kaylan, we’re here! Are you alright? What can I do to help?
+
+### HH992
+Welcome Delfador, welcome Konrad! It is an honor to once again lay eyes upon the true heir of Wesnoth. The false queen’s forces have caught us unprepared, but the bulk of my riders shall soon return to rout the enemy and seize our victory!
+
+### HH993
+How soon, Kaylan? I suspect Elensefar to be under siege as well — I cannot leave Maddock to fight alone, yet neither can I leave the prince unguarded.
+
+### HH994
+Welcome, young Konrad! It is an honor to once again lay eyes upon the true heir of Wesnoth. The false queen’s forces have caught us unprepared, but the bulk of my riders shall soon return to rout the enemy and seize our victory!
+
+### HH995
+I’m glad to be here, but sorry we couldn’t come sooner. For how long must we defend before your reinforcements arrive?
+
+### HH996
+If we can hold Blackwater for just a few more days, victory shall be assured! I am encircled and trapped in the port, but with your help the siege can be broken. Hearken to my words, Konrad, and Blackwater Port shall yet endure!
+
+### HH997
+Survive until turns run out
+
+### HH998
+Protect Sir Kaylan: recruit Cavalrymen and Horsemen
+
+### HH999
+Defeat all enemy leaders
+
+### HH1000
+(very hard: early finish bonus &#38; loyal companion)
+
+### HH1001
+Brothers-in-arms, fighting side-by-side! Not since the death of the old king have I felt this way, young Konrad. If I have but one regret in my life, it is that I could not raise you here as my own.
+
+### HH1002
+Master Delfador told me: You wanted to raise me in Blackwater Port among other humans, but he felt it was too dangerous.
+
+### HH1003
+I don’t mind though. I like elves, and we still got to come visit you sometimes.
+
+### HH1004
+And I was quite right, too. A military town is no place for a young child; Blackwater Port has seen its fair share of battles since I first rescued you, Konrad.
+
+### HH1005
+Vygwyn
+
+### HH1006
+Gaebryn
+
+### HH1007
+Hail, Sir Kaylan! We rode as swiftly as we could, and come to aid in the defense! The others will arrive soon — do not despair!
+
+### HH1008
+Hail, is anyone still alive? We rode as swiftly as we could, and come to aid in the defense. Do not despair — the rest of your reinforcements will soon arrive!
+
+### HH1009
+Yredd
+
+### HH1010
+Tarcyn
+
+### HH1011
+Syryn
+
+### HH1012
+Cicyn
+
+### HH1013
+Ginvan
+
+### HH1014
+Haldiel
+
+### HH1015
+Simyr
+
+### HH1016
+Your promised reinforcements have arrived! Time to drive back the false queen’s troops from the port!
+
+### HH1017
+Our promised reinforcements have arrived! Time to drive back the false queen’s troops from the port!
+
+### HH1018
+So many foul humans riding on horses! Asheviere isn’t paying me nearly enough for this. Let’s get out of here!
+
+### HH1019
+The enemy has been reinforced! Quick, we must make our escape!
+
+### HH1020
+Retreat! Fall back!
+
+### HH1021
+Reinforcements have arrived, but lo! Together we have already managed to repel the false queen’s attack!
+
+### HH1022
+Victory is ours — but at such cost! Where is the lord of the town? What has become of Sir Kaylan?
+
+### HH1023
+Uncle Kaylan— <b>Sir</b> Kaylan fought bravely... but in the end he fell, pierced by Asheviere’s spears. It is thanks to his sacrifice that Blackwater Port still stands free.
+
+### HH1024
+Alas, this is ill news indeed. A hero’s death, but a death nonetheless. Kaylan had hoped to send some of our number with you on your journey, but with his passing we cannot afford to send the Horsemen and Cavalrymen he had hoped to.
+
+### HH1025
+Yet with Asheviere’s armies defeated today, surely we can spare at least a few of our number? Though it is true that the bulk of our forces must remain behind to guard the port, we can still partially fufill Sir Kaylan’s last wish, Sir Simyr.
+
+### HH1026
+Very well. Haldiel and I shall join you on your quest, Your Royal Highness.
+
+### HH1027
+Alas, this is ill news indeed. A hero’s death, but a death nonetheless. Kaylan had hoped to send some of our number with you on your journey, but with his passing we can no longer afford to. Konrad, you will have to journey on from here with only Peasants and Woodsmen by your side.
+
+### HH1028
+A glorious victory — thank you for your help, compatriots! I must remain here to safeguard the port, but with the false queen’s troops repelled many of my riders are free to accompany you on your quest. Konrad, may they serve you well!
+
+### HH1029
+Konrad can now recruit Cavalrymen and Horsemen!
+
+### HH1030
+... and with the invading force so thoroughly defeated, I can afford to give you more riders than I had originally planned. Haldiel, Simyr, step forward! I place your lances in the service of His Highness here. May you help him restore order to the country.
+
+### HH1031
+... and with the invading force so thoroughly defeated, I can afford to give you more riders than I had originally planned. Haldiel, step forward! I place your lance in the service of His Highness here. May you help him restore order to the country.
+
+### HH1032
+Greetings, young master. I pledge myself to your service.
+
+### HH1033
+It is my pleasure and honor to serve, my liege.
+
+### HH1034
+I have failed in my duty to protect the rightful heir and the port...
+
+### HH1035
+Kaylan, no! Please, you have to get back up! You have to keep fighting!
+
+### HH1036
+I’m sorry, Konrad. He is lost to us now... Today we mourn a good man...
+
+### HH1037
+He’s gone, isn’t he... Today we mourn a good man.
+
+### HH1038
+Are you coming to liberate us? Finally, we stand a chance against the orcs!
+
+### HH1039
+Now that we are free, together we can defeat our oppressors!
+
+### HH1040
+Let’s take back the Trident the orcs stole from us!
+
+### HH1041
+Death to the orcs! Come, my brethren, let us fight the orcs and drive them from our shores!
+
+### HH1042
+Thank you for rescuing us! Now we can help you fight the evil orcs!
+
+### HH1043
+Freedom! Now where are those orcs? Let me at ’em!
+
+### HH1044
+scenario name^The Bay of Pearls
+
+### HH1045
+Dverag-Kukai
+
+### HH1046
+Orcs
+
+### HH1047
+Managa’Gwin
+
+### HH1048
+Merfolk
+
+### HH1049
+Bugg
+
+### HH1050
+Drasha
+
+### HH1051
+Gwaba
+
+### HH1052
+Triram
+
+### HH1053
+Mriram
+
+### HH1054
+Aigaion
+
+### HH1055
+Nethuns
+
+### HH1056
+Earooa
+
+### HH1057
+Mabooa
+
+### HH1058
+Elcmar
+
+### HH1059
+Gwarloa
+
+### HH1060
+Gwimli
+
+### HH1061
+Kwaboo
+
+### HH1062
+Kaba
+
+### HH1063
+Apalala
+
+### HH1064
+Heldaga
+
+### HH1065
+Jarla
+
+### HH1066
+Tini
+
+### HH1067
+Are all the fishmen in cages yet?
+
+### HH1068
+Almost.
+
+### HH1069
+UP, SEA LICE! Drag your slimy hides from the deep! Drop the pearls, then scuttle back to your cages!
+
+### HH1070
++120 gold
+
+### HH1071
++160 gold
+
+### HH1072
++40 gold
+
+### HH1073
++80 gold
+
+### HH1074
+Nepba, it’s noon. The orcs are groggy and sleepy. This is our moment!
+
+### HH1075
+Let’s just take a look around for now. We must not act rashly.
+
+### HH1076
+I looked this morning and the door to the cave with the Trident of Storms is open! When the others see that we’ve reclaimed it, they’ll rise up and we’ll finally drive out the orcs!
+
+### HH1077
+I don’t like our odds. Someone could shoot us from the castle while we swim to the entrance.
+
+### HH1078
+Let’s try swimming around the cave. There are cliffs and kelp that are easy to hide in.
+
+### HH1079
+Gwaba, wait!
+
+### HH1080
+Chief, I went to throw some trash in the sea and shot a fishman creeping up on the Trident!
+
+### HH1081
+They’re planning an uprising! Drasha, have you managed to harness the power of the Trident yet?
+
+### HH1082
+Not yet, no.
+
+### HH1083
+Lock yourself in the cave until you can get the Trident to send a storm that destroys their villages. They need to be punished.
+
+### HH1084
+Your Highness! Thank you for answering our plea for help. I am Nepba. We are all grateful you have come, but you must hurry!
+
+### HH1085
+The orcs have stolen our Trident of Storms and are now trying to harness its power to destroy our villages. They already killed my cousin Gwaba!
+
+### HH1086
+Delfador, can you do anything to stop them?
+
+### HH1087
+I feel the magic of the Trident... it is old, and powerful. Perhaps my spells could break it, but the power unleashed would do immeasurable damage to this place.
+
+### HH1088
+We can take the Trident back from the orcs, but it is locked away in a cave. They keep the key on land, where my kind cannot easily go.
+
+### HH1089
+We’ll help you, Nepba. Let’s get the key and reclaim your Trident.
+
+### HH1090
+Get the key on 32,28; then attack the Orcish Shaman
+
+### HH1091
+Attack the Orcish Shaman
+
+### HH1092
+Konrad, we merfolk are eager to fight for our freedom. My people will join you when you liberate our villages.
+
+### HH1093
+But chief, why are we only using bats and nagas?
+
+### HH1094
+Because we need to control the seas and the merfolk, and nagas and bats are best for doing that!
+
+### HH1095
+But orcs are the most powerful race in all of...
+
+### HH1096
+Shut up, worm! I’m the boss!
+
+### HH1097
+Look at me!
+
+### HH1098
+Ha ha ha! Now orcs will rule over land and sea!
+
+### HH1099
+(Sigh) Will someone kill this fool for me, please?
+
+### HH1100
+But... but... how can this be happening to me?
+
+### HH1101
+That’s for Gwaba!
+
+### HH1102
+Who was that fool?
+
+### HH1103
+We have the key to the cave now! Let’s stop the shaman before it’s too late.
+
+### HH1104
+Arrgh! No! They broke my concentration — the Trident is out of control!
+
+### HH1105
+It was never rightfully yours.
+
+### HH1106
+I am sure the Trident will yield to <i>me</i> much more readily.
+
+### HH1107
+We’re running out of time. If we cannot reclaim the Trident of Storms soon, the orcs will use it to wreak great destruction upon the merfolk!
+
+### HH1108
+Finally!
+
+### HH1109
+The trident has yielded to my power!
+
+### HH1110
+No!
+
+### HH1111
+We were too slow, and the merfolk’s villages have been destroyed! How could I let this happen?
+
+### HH1112
+Your Royal Highness, Prince Konrad, protector of the oppressed! Thank you for saving us from our enemies and helping us to reclaim our sacred Trident!
+
+### HH1113
+From now on, your pearls belong to you and you alone.
+
+### HH1114
+Konrad can now recruit Merman Fighters, Hunters, Brawlers, and Initiates!
+
+### HH1115
+Can we take the Trident with us? It seems like it could be very useful.
+
+### HH1116
+No, Konrad. It is set firmly in the rock. And for good reason, too! The Trident of Storms helps maintain the delicate balance of the Bay of Pearls and protects the merfolk from the fierce power of the sea.
+
+### HH1117
+If it were that easy, the orcs would have looted it long ago. But no hand can pry it from the rock in which it is embedded. It is just as well, for its power protects my people from the often terrible power of the sea.
+
+### HH1118
+(sigh) I knew it wouldn’t be that easy.
+
+### HH1119
+scenario name^The Isle of Alduin
+
+### HH1120
+Yaerby
+
+### HH1121
+Alyra
+
+### HH1122
+They’re all locked up? Good. The ship from Fort Tahn will be here any day now, and then we can finally get these troublemakers off the Isle.
+
+### HH1123
+Is all this really necessary? I mean— back in my day... Just a few drunken words... Hardly worth being press-ganged, I don’t think...
+
+### HH1124
+If we let a few apprentices speak ill of the queen, how long until they all do? Don’t forget whose royal endorsement secured you your position, Seimus.
+
+### HH1125
+Hail, scholars of Alduin! I’ve heard much about your home! I’ve even heard that there are some of you brave enough to stand up to the dark queen.
+
+### HH1126
+Who’re you to ask, stranger? That kind of talk can be dangerous. Did you see what happened to our locked-up friends?
+
+### HH1127
+Who am I? I am Konrad, son of Prince Arand and heir to the throne of Wesnoth! I am Asheviere’s sworn enemy, and would welcome to my cause all who would oppose her!
+
+### HH1128
+Konrad? The one they call “the false prince”! I— I wasn’t even sure you existed!
+
+### HH1129
+Do you really think you can beat the queen? Is your whole rebel army here?!
+
+### HH1130
+Now now, everybody just calm down. We don’t want any trouble. If you really are Konrad then you’d best leave right now, before the queen’s soldiers catch you.
+
+### HH1131
+Don’t listen to him, Konrad. Soldiers from Wesnoth have locked up our friends. They dared to criticize the throne, and now they’ve been both expelled and imprisoned.
+
+### HH1132
+You have to help us rescue them! Many of the older apprentices here think like Seimus, but my friends and I will fight with you!
+
+### HH1133
+You can now advance Mages to Red Mages!
+
+### HH1134
+Konrad can now recruit Mages, and advance them to (only) Red Mages!
+
+### HH1135
+Of course I will help. To battle!
+
+### HH1136
+Reach the prisoner mages, then move one near Konrad’s keep.
+
+### HH1137
+Move any prisoner mage to one of the marked hexes.
+
+### HH1138
+(gain a loyal Arch Mage)
+
+### HH1139
+Death of all prisoner mages
+
+### HH1140
+Seimus! My old colleague, what has come over you? There are soldiers occupying the Isle and you do nothing?
+
+### HH1141
+Delfador!? You’re here too? ...well, surely you know that Alduin is in no position to oppose the crown. I mean, we’re not all cut out to be rebels like you.
+
+### HH1142
+And those chained up apprentices really are troublemakers. Really! It’s not that I wouldn’t like to help. I would! But Alduin has a future to think about!
+
+### HH1143
+You’ll recall that I was a troublemaker once. How many atrocities will happen because good men like you stay silent?
+
+### HH1144
+Ignore him, Seimus. Attack, or I will have you charged with treason!
+
+### HH1145
+The Seimus I knew would never stoop so low! What good is a master who abandons his apprentices!
+
+### HH1146
+Oh... well...
+
+### HH1147
+Alright. Okay! Lieutenant, I will not assist you against our own students. If I am to be branded a rebel, so be it.
+
+### HH1148
+Traitor!
+
+### HH1149
+Delfador, I cannot fight alongside you now, but neither will I fight against you. I must assemble the faculty and make clear Alduin’s new allegiance.
+
+### HH1150
+And, if you can clear Asheviere’s soldiers off the Isle entirely, I promise to personally join your army!

@@ -1,0 +1,290 @@
+### HH2935
+I know something of the history of the elves. Delfador says that you once lived as if in a dream, untroubled by even the rumor of strife. That sounds an envious life.
+
+### HH2936
+Indeed. But then man came. And with man came the orcs, chasing after the very sceptre that your cousin now holds.
+
+### HH2937
+Indeed. But then man came. And with man came the orcs, chasing after that very sceptre you now hold.
+
+### HH2938
+In those days we fought battles great and terrible. Armies of elves marched across the open plain to make war, first against the orcs, then against each other. Now so few of us remain.
+
+### HH2939
+The Aethenwood is younger; I am glad that many of their number walk with you, Konrad. But some scars do not heal. I hope your civil war will end better than did mine.
+
+### HH2940
+The Aethenwood is younger; I am glad that you were raised among them, Konrad. But some scars do not heal. I hope your civil war will end better than did mine.
+
+### HH2941
+Chantal, it has been a long time since we first met in the Lintanir. I have grown old. You are as young as ever.
+
+### HH2942
+I am young in body, at least. Do I detect a hint of jealousy in the voice of Delfador the Great? Hah — I am glad to have your company once again.
+
+### HH2943
+Jealousy? Banish the thought. It is good to travel with you as well. I am sure you will enjoy getting to know our lively band of warriors.
+
+### HH2944
+Haldiel, you fought in Garard’s war against the orcs. Did you know my father?
+
+### HH2945
+Prince Arand? No, I was a member of King Garard’s Royal Cavalry.
+
+### HH2946
+I was but a young man when your father fell, barely come of age. Garard bestowed much favor upon the Horse Clans, but only so long as we trained ever-greater numbers of young men for his cavalry.
+
+### HH2947
+Sir Kaylan sends his regards, Lords of the Clans.
+
+### HH2948
+We do not send ours. Kaylan defies the will of the Horse Clans by supporting the upstart prince. What of his duty to his kin?
+
+### HH2949
+What of justice for Garard? What of our honor? Once, the Clans stood for those ideals. How far you have fallen.
+
+### HH2950
+Bah! Impudence! We have nothing more to speak about.
+
+### HH2951
+I’m grateful for your commitment, Elrian. Few are accepted into Alduin, and even fewer choose to leave it. You gave up everything to fight alongside me.
+
+### HH2952
+To be honest, studying magic was more my family’s dream than mine. My grandparents are “new money”; wealthy merchants from the east side of Tath. (As an aside — we should visit them if we’re ever in the area.)
+
+### HH2953
+To be honest, studying magic was more my family’s dream than mine. My grandparents are “new money”; wealthy merchants from the east side of Tath. You’ve already been there and met them.
+
+### HH2954
+They sent their eldest grandson — me — to Alduin in the hopes of building connections and making inroads with Wesnoth’s more established elites. I suppose that hasn’t really worked out, seeing as I’m now a rebel and all.
+
+### HH2955
+That “Provost Seimus” we fought at Alduin seemed like a powerful mage. It’s a shame he decided to side with Asheviere instead of joining us as you did, Elrian.
+
+### HH2956
+I think Seimus is a good man, deep down. But he’s convinced himself that the only way Alduin can survive is by bending the knee. It would probably take a talking-to from Delfador himself to convince him otherwise...
+
+### HH2957
+Hello Seimus, my old master. I’ll bet you regret expelling me now, don’t you!
+
+### HH2958
+Err, are you— who are you again? Many aspire to join the ranks of the magi, but few have the skill.
+
+### HH2959
+Moremirmu, I’ve met White Mages before, but never someone quite like you. Where do you hail from?
+
+### HH2960
+From the great monastery of the seal, good Konrad! It is by the grace of the Light that I was rescued and raised there, high in the Gryphon Mountains. We ought to visit there someday.
+
+### HH2961
+Now, I have taken up the sword and ventured forth in search of evil to smite. And lo! You and I united, and lo! Now we quest together against the evils of Asheviere.
+
+### HH2962
+What strange magic you wield, Kalenz. It is light, yet it is not of the Light! What manner of unhallowed spells do you weave?
+
+### HH2963
+This is magic of the faerie. It is similar in some ways to your Light, but it is natural to the elves. Few are the male elves permitted to learn it. And no outsiders, for it is an art inherited only by my kind.
+
+### HH2964
+Although I gained my magic in a different manner than do most of my kind, it is now as much a part of me as is my blood.
+
+### HH2965
+You wield your lightning with a nigh-supernatural skill, Delfador. Truly you have been blessed by the Light.
+
+### HH2966
+But what of your skill with the sword? Our foes are not content to loiter at a distance and await their destruction. Enemies of evil must stand ready to fight with steel!
+
+### HH2967
+I need little strength of body, Moremirmu, for I wield the magical flaming sword of the Lintanir. A mighty boon, and one I am well grateful for.
+
+### HH2968
+I am an old man, Moremirmu. My magic serves me where my body has failed. I shall trust in you, Konrad, and our allies to carry the steel.
+
+### HH2969
+Accede not your souls to the unclean, my fellow warriors! We shall cleanse these dead in holy fire!
+
+### HH2970
+You have turned from the Light, men of Wesnoth! Hark to my words! Atone for your crimes! Return to the Light, or soon shall come the black soot over Weldyn and the death of all men!
+
+### HH2971
+Konrad, how come you never asked me just how we all came to live on the Three Sisters? It be a powerful story, an’ one that matters for how you’re fightin’ Asheviere too! I’ve been excited to tell you!
+
+### HH2972
+Oh, the others already explained it to me! Asheviere took over, you ran from your homes, destroyed Halstead, and ended up on the islands. Just like that, right?
+
+### HH2973
+... err, but you can still tell me again. Your parts especially, Harper! I’d always be happy to listen.
+
+### HH2974
+You ne’er seemed one for princes or kings, Harper. We fought pretty hard t’ get away from th’ queen. Why’re you fightin’ for this “Konrad” now, an’ draggin’ me into it too?
+
+### HH2975
+We never fought just to get away. Baldras fought fer a better life fer all of us, an’ fer everyone!
+
+### HH2976
+Konrad’s a good person. He wants what’s best fer everyone too. And he saved my life from a lich! That’s gotta be worth somethin’.
+
+### HH2977
+Stay in yer graves, ye rottin’ heaps o’ bones!
+
+### HH2978
+Ah, insultin’ these dead’uns is jus’ no fun. They cannae understand me...
+
+### HH2979
+An’ stay down!
+
+### HH2980
+Ulfdain, how did you find yourself in Wesnoth? Delfador always told me that the dwarves preferred to keep their own company in Knalga, except for their human friends at the Doors.
+
+### HH2981
+Aye, tha’s true. Not the most outgoin’ o’ folks, we dwarves ain’t. Heads harder than a’ troll’s half th’ time, and more stubborn too! But t’ tell ye the truth, there ain’t much hope left in Knalga, least not that I’ve heard about.
+
+### HH2982
+Ah’m ashamed to admit it, Konrad, but I left. An Ulfserker ain’t afeared o’ no troll or orc, but watchin’ my home slowly fall to pieces around me? My friends dyin’ one by one? I fled our dyin’ home in search o’ a better life elsewhere.
+
+### HH2983
+An ye see how that ended up. A great galumphing gallow-fool I’ve been. If ye hadn’t helped me miners and I when ye did...
+
+### HH2984
+This fight’s good an’ all, but when’re we getting t’ Weldyn? Ah cannae wait to show tha’ dew-beatin’ gobermouch excuse for a queen exactly what I think o’ her!
+
+### HH2985
+We shall find ourselves in Weldyn sooner rather than later, I suspect. We have come a long way together since you first joined us, Ulfdain — now even the princess is on our side!
+
+### HH2986
+I appreciate the enthusiasm, but we’re in no state to confront Asheviere anytime soon! For now we should focus on surviving and building up our strength.
+
+### HH2987
+You are an alchemist, Jeniver? That is a brave choice, for your craft is not looked kindly upon by Alduin. There are some who think it hogwash and superstition.
+
+### HH2988
+Superstition?! No, no, no! That’s a common misconception, born of— of— dumb ignorance! Alchemy is just— it’s the future! There’s so much for us to learn, it’s—
+
+### HH2989
+No offense meant, my lady. Perhaps we can discuss your studies in more depth at another time.
+
+### HH2990
+Oh! Is that another giant spider? I could use some more spider poison, err, venom — I suppose it’s not really poison — for my blowdarts. Can you kill one for me?
+
+### HH2991
+Wonderful, the spider is dead! Just, ah, just give me a moment here...
+
+### HH2992
+Improved Blowgun
+
+### HH2993
+Jeniver’s “<i>blowgun</i>” attack can now be used twice each turn!
+
+### HH2994
+Improved Flashpowder
+
+### HH2995
+Jeniver’s “<i>flashpowder</i>” attack can now be used twice each turn!
+
+### HH2996
+Konrad, I had no idea you had a troll with you! What was his name? Dosh? Dosh, CAN. YOU. UNDERSTAND. ME?
+
+### HH2997
+Dere sometin’ wrong wit’ your head, girl? You talkin’ real funny.
+
+### HH2998
+Oh! Oh, well then, Dosh, can I trouble you for a few pieces of your flesh? It’ll grow back, I’m sure. I have this, err, theory I want to try with regeneration, you see...
+
+### HH2999
+You want some pieces of Dosh? Dere definitely sometin’ wrong wit’ your head. But okay. Here you go.
+
+### HH3000
+Oh, a troll! Err, Konrad, you know, they say trolls have amazing powers of regeneration... in fact, I have something of a theory about the curative properties of troll-flesh...
+
+### HH3001
+The troll’s dead? Oh, wonderful— yes, yes there’s something I’ve been meaning to try with regeneration...
+
+### HH3002
+Mix with one vial of frostbone... infusion of boar... heat over an open flame...
+
+### HH3003
+Oh! Oh Light, that’s foul! That stings! It blew up in my face!
+
+### HH3004
+I was— well, I was <b><i>trying</i></b> to unlock the secrets of the rapid curation of venoms; the curing of poison and bolstering of the body and so-on. But trollish regeneration seems, err, well— incompatible with my methods.
+
+### HH3005
+Although, if you could someday find some other species of regenerating creature for me to take a sample of...
+
+### HH3006
+Ah can’t believe yer expecting me to fight side-by-side with some half-wit, bog-handed, mumblecrest o’ a troll, Konrad. I kin feel my ancestors laughin’ at me from below!
+
+### HH3007
+Hey, who you calling... uhh... thing. Not like Dosh been killin’ hundred dwarves or nothin’ like that.
+
+### HH3008
+Dosh only ever kill two, small ones, an’ dey not even fight back. Dwarves not hard to kill. You probably not hard either.
+
+### HH3009
+Enough, both of you! Behave, or you’ll find yourselves needing to fight me, too.
+
+### HH3010
+I am not well-accustomed to fighting alongside trolls, Dosh. In the past I have fought against your kind instead. I hope there will be no tension between us.
+
+### HH3011
+Nah, Dosh excited to be fightin’ with Delfador. Da orcs and trolls all be telling stories about all da big battles you fought back when. Now soon dey telling stories about Dosh too!
+
+### HH3012
+You bad troll, bad! Bad trolls be getting hit with big sticks!
+
+### HH3013
+I never thought I’d be fighting alongside the very wizard who killed my brother. I never had a chance to meet him. Thanks to you.
+
+### HH3014
+You never had a chance to meet your father, either. I think Garard would be proud of you. You have his skill with the sword.
+
+### HH3015
+But as for your brother... I have no doubt that Asheviere puffed Eldred up with flattery and lies, but it was his hand and his hand alone that slew the old king. Your brother sealed his own fate that day, Li’sar.
+
+### HH3016
+Save your breath. You’re not making this any easier. Let’s just do what needs to be done.
+
+### HH3017
+A powerful magic awakens in my hands. Behold the Sceptre of Fire!
+
+### HH3018
+Is that... the Sceptre of Fire?! Ye gods, it’s real!
+
+### HH3019
+The legends are true! The true queen has come!
+
+### HH3020
+Spare me, madam, and I will pledge myself into your service!
+
+### HH3021
+The legends are true! The true king has come!
+
+### HH3022
+Spare me, sir, and I will pledge myself into your service!
+
+### HH3023
+And I!
+
+### HH3024
+exacting
+
+### HH3025
+Li’sar has drilled her infantry to perfection. Though few in number, each of her soldiers possesses skills not usually seen on others of their type.
+
+### HH3026
+I studied Li’sar back in the Aethenwood. Though her personal company is not large in number, they are exactingly trained — each of them possesses one ability not usually seen on others of their type.
+
+### HH3027
+Look there: one of Li’sar’s personal company! I studied them back in the Aethenwood. Though not large in number, they are exactingly trained — each of them possesses one ability not usually seen on others of their type.
+
+### HH3028
+rejuvenates
+
+### HH3029
+This unit will heal itself and adjacent allied units for 4 HP each turn. This ability cannot cure poison, however, only delay its effect.
+
+### HH3030
+smite
+
+### HH3031
+Each time this unit strikes a finishing blow, it deals 30 arcane damage to adjacent enemies.

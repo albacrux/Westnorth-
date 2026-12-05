@@ -1,0 +1,576 @@
+### HH001
+Heir to the Throne
+
+### HH002
+HttT
+
+### HH003
+Seventeen years ago, the traitor queen Asheviere violently usurped the throne of Wesnoth. Now she rules tyrannically over her domain.
+
+### HH004
+You, the old king’s last legitimate living heir, must embark on a long and perilous journey to dismantle the dark queen’s armies and finally end her reign of terror.
+
+### HH005
+(Intermediate level, 14 scenarios.)
+
+### HH006
+1x enemies, 15 scenarios
+
+### HH007
+Easy
+
+### HH008
+2x enemies, 14 scenarios
+
+### HH009
+Normal
+
+### HH010
+3x enemies, 13 scenarios
+
+### HH011
+Hard
+
+### HH012
+4x enemies, 12 scenarios
+
+### HH013
+Deadly
+
+### HH014
+Campaign Design
+
+### HH015
+Artwork and Graphics Design
+
+### HH016
+Miscellaneous
+
+### HH017
+summoned
+
+### HH018
+This elemental will dissipate at the end of the scenario.
+
+### HH019
+Brother $name_before_adding_brother
+
+### HH020
+Sister $name_before_adding_brother
+
+### HH021
+Delfador the Great
+
+### HH022
+Personally defeat 10 enemies with Delfador during '<i>The Elves Besieged</i>'.
+
+### HH023
+Complete <i>Flight of the Elves</i> with no elf deaths.
+
+### HH024
+Elf-friend
+
+### HH025
+Calling in the Cavalry
+
+### HH026
+Defeat all enemy leaders during <i>Blackwater Port</i>.
+
+### HH027
+Persuade an Arch Mage to join your army in <i>Isle of Alduin</i>.
+
+### HH028
+Turncoat
+
+### HH029
+A Friend in Need...
+
+### HH030
+Complete <i>Muff Malal’s Peninsula</i> before freeing Moremirmu.
+
+### HH031
+Kill an enemy with Delurin during <i>Isle of the Damned</i>.
+
+### HH032
+Town Guard
+
+### HH033
+Exterminator
+
+### HH034
+Kill all giant spiders during <i>Isle of the Damned II</i>.
+
+### HH035
+Complete <i>The Siege of Elensefar</i> on Deadly difficulty.
+
+### HH036
+Probably Impossible
+
+### HH037
+Complete <i>The Silver City</i> without capturing any villages.
+
+### HH038
+Laissez-faire
+
+### HH039
+Counter-Sniper
+
+### HH040
+Defeat the Master Bowman in <i>Fort Tahn</i> without attacking him with melee weapons.
+
+### HH041
+Conservationist
+
+### HH042
+Defeat the Mother Gryphon in <i>Gryphon Mountain</i> without killing any other gryphons.
+
+### HH043
+Complete part 1 of <i>Valley of Death</i> AFTER completing part 2.
+
+### HH044
+Quest Unrequested
+
+### HH045
+Defeat both liches before turns run out in <i>Valley of Death II</i>.
+
+### HH046
+The Best Defense...
+
+### HH047
+Best Served Hot
+
+### HH048
+Get the finishing blow on Li’sar with Ulfdain during <i>Crossroads</i>.
+
+### HH049
+Defeat all caravans by turn 20 in <i>The Highwaymen</i>.
+
+### HH050
+Grand Theft Wagon
+
+### HH051
+Arrive on the north shore at the start of <i>The Ford of Abez</i>.
+
+### HH052
+Switcheroo
+
+### HH053
+Fight Fire With Fire
+
+### HH054
+Recruit a Troll Whelp in <i>Glamdrol</i>.
+
+### HH055
+Complete the <i>Northern Winter</i> scenario.
+
+### HH056
+Poor Timing
+
+### HH057
+Complete <i>An Old Friend</i> with the enemy leader above half health.
+
+### HH058
+Rest in Pieces
+
+### HH059
+(Temporarily) liberate <i>The Dwarven Doors</i>.
+
+### HH060
+Hold Fast Your Hope
+
+### HH061
+Cavefish
+
+### HH062
+Complete <i>The Lost General</i> while only recruiting or recalling Merfolk.
+
+### HH063
+Bring the proper equipment to <i>Digging for Dwarves</i>.
+
+### HH064
+Minecraft
+
+### HH065
+Complete <i>The Sceptre of Fire</i> on turn 40.
+
+### HH066
+Procrastination
+
+### HH067
+Lose an important prisoner in <i>Plunging Into Darkness</i>.
+
+### HH068
+Oops...
+
+### HH069
+Complete <i>The Swamp of Dread</i> without capturing any villages.
+
+### HH070
+Domatophobia
+
+### HH071
+Complete <i>Snow Plains</i> while only attacking with fire damage (including your ally).
+
+### HH072
+Hot Ice
+
+### HH073
+Commando
+
+### HH074
+Complete <i>A Crisis of Leadership</i> without recruiting.
+
+### HH075
+Complete <i>Cliffs of Thoria</i> without capturing any drake villages.
+
+### HH076
+Pacifist
+
+### HH077
+Defeat the Saurian leader in <i>Underground Channels</i>.
+
+### HH078
+Lizard Hunter
+
+### HH079
+Defeat all enemy leaders in <i>Test of the Clans</i>.
+
+### HH080
+Grand Knight
+
+### HH081
+Call of the Wild
+
+### HH082
+Fight alongside an unexpected ally in <i>Dan’Tonk</i>.
+
+### HH083
+Canon
+
+### HH084
+Complete <i>The Battle for Wesnoth</i> with Jotha, a free Elensefar, and an inspired Doors.
+
+### HH085
+Asleep at the Wheel
+
+### HH086
+Complete <i>The Battle for Wesnoth</i> after autumn of year 524.
+
+### HH087
+Complete <i>The Battle for Wesnoth</i> without playing Flight of the Elves, Blackwater Port, or Bay of Pearls.
+
+### HH088
+Road Less Traveled
+
+### HH089
+Complete <i>The Battle for Wesnoth</i> on Deadly difficulty without burning the locals’ farms.
+
+### HH090
+The True Heir
+
+### HH091
+Difficulty: 
+
+### HH092
+Expected Gold Carryover Reward: <b><span color='#ad6a61'>NONE</span></b>
+
+### HH093
+Expected Gold Carryover Reward: <b><span color='#a9a150'>LOW</span></b>
+
+### HH094
+Expected Gold Carryover Reward: <b><span color='#6ca364'>HIGH</span></b>
+
+### HH095
+New Recruits:
+
+### HH096
+New Companion:
+
+### HH097
+<b>-OR-</b> (choose one reward)
+
+### HH098
+Continue
+
+### HH099
+Cancel
+
+### HH100
+Welcome to the Great Continent
+
+### HH101
+overworld_help^<b>This is an overworld.</b> There’s no movement cost or combat, so explore at your leisure. To leave the overworld and preview or play a battle scenario, move Konrad to one of the marked hexes.
+
+### HH102
+overworld_help^After completing any scenario, the season of the year will change. Winter battles will have longer nights and shorter days, often with more snow and ice, while summer battles are the opposite. It’s currently autumn.
+
+### HH103
+overworld_help^Each scenario provides unique rewards, as shown in its preview, and most will open new areas of the map to explore.
+
+### HH104
+overworld_help^Konrad only has time to fight a limited number of battles before the finale. And Delfador and his elementals will only be around to help during your first battle, so choose wisely!
+
+### HH105
+Understood
+
+### HH106
+Li’sar’s Army
+
+### HH107
+Li’sar and her army have been greatly weakened
+from their trial underground, but nonetheless
+remain a significant presence on the battlefield.
+
+The princess’s army is under AI control by default,
+with a bonus to income. <b>At the start of each scenario
+you will have the option to instead assume direct
+control over her units.</b>
+
+Either way, Li’sar will have normal gold carryover
+and a normal early finish bonus.
+
+### HH108
+Select an item to learn more...
+
+### HH109
+Wose Lore
+
+### HH110
+Flaming Sword
+
+### HH111
+Void Armor
+
+### HH112
+Take
+
+### HH113
+Wanderer
+
+### HH114
+Hello, young prince. A lovely day for wandering, isn’t it?
+
+### HH115
+I once wandered my way past a loose board set in the fence between the wood and the bay. I’ve forgotten exactly where, but I’m sure you could find it if you wandered back and forth, back and forth enough times.
+
+### HH116
+Of course, wandering too far afield could be dangerous. Especially if you don’t already know what’s out there...
+
+### HH117
+Hey, look! There’s a loose board in the fence here.
+
+### HH118
+Well done, Konrad! Fresh air at last; we have escaped the smoke and fire.
+
+### HH119
+But the rest of the elves have not; they’re still trapped in the battle! And look — even our friends at Blackwater Port are being attacked!
+
+### HH120
+With the support of Elensefar and the Aethenwood, it is true that the western reaches have suffered less of the dark queen’s tyranny than have the rest of the realm. But it seems now even this has come to an end.
+
+### HH121
+Then we must do something! Delfador, we can’t keep running away while others get hurt.
+
+### HH122
+You’re quite right, Konrad. I’m afraid there is nothing for it; we shall have to start our campaign against Asheviere sooner than planned. I had hoped to wait until you were older... Hmph, I remember my own master telling me that once.
+
+### HH123
+Don’t worry Delfador, I’m ready. Now come on, let’s go save the kingdom!
+
+### HH124
+Aethenwood
+
+### HH125
+Flight of the Elves
+
+### HH126
+Konrad, our war is lost! We have tried to flee but human forces encircle us. If you don’t act now, none of us may escape!
+
+### HH127
+I’m glad you have escaped the attack, Konrad, but we cannot! Help us evade the human armies and flee our burning forest!
+
+### HH128
+The forest is silent. All the elves have perished or else been captured, and the human army has returned to Weldyn... if only I had acted sooner, some of them might still have been saved.
+
+### HH129
+Thank you, Konrad! Many of our number have escaped the fires, and the human army has exhausted its supplies and returned to Weldyn. Lord Kalenz was truly wise when he asked us to raise you as our own; he must have known you would someday save us.
+
+### HH130
+Of course, raising Konrad is part of the reason we were attacked in the first place...
+
+### HH131
+The elves have gone into hiding; safely escaped into the southern Aethenwood! May they prosper again once Asheviere is overthrown.
+
+### HH132
+Blackwater Port
+
+### HH133
+Konrad, I am hard-pressed by the dark queen’s forces! Without your aid, Blackwater Port shall soon fall to ruin!
+
+### HH134
+Konrad, you know Sir Kaylan — one of the mightiest of the horse lords, and one of the few who is willing to oppose the Dark Crown. Rumor has it that his lance has slain fifty men and a hundred orcs.
+
+### HH135
+Delfador, your timing is impeccable. The dark queen’s forces press me all ’round, but with your aid we can rout their attack and re-secure Blackwater Port!
+
+### HH136
+Blackwater Port has fallen, and poor Sir Kaylan is either a prisoner or dead. If only I had acted sooner, we might have saved him...
+
+### HH137
+Alas, poor Sir Kaylan has perished! At least the good people of Blackwater Port are safe.
+
+### HH138
+Gratitude for your aid, young heir! Our port is now open, and what remains of Garard’s Royal Cavalry stands at your service. May they serve you well, as you ride to claim your rightful place on the throne!
+
+### HH139
+Thanks again for your aid, young Konrad! May my horsemen serve you well on your journey.
+
+### HH140
+Bay of Pearls
+
+### HH141
+The Bay of Pearls
+
+### HH142
+Nepba
+
+### HH143
+Help! When Asheviere’s army marched west, her orcs and their naga allies overran our homes and took us prisoner! Now we slave away all day, pearl diving for the queen.
+
+### HH144
+Shut it, fish!
+
+### HH145
+Midiriel
+
+### HH146
+We swim free once more! Thank you Konrad. May our warriors serve you well on your quest.
+
+### HH147
+Thank you again, Konrad! Good luck on your quest.
+
+### HH148
+Aldril
+
+### HH149
+Woodsman
+
+### HH150
+Don’ mind me. I’m jus’ a woodsman keeping ’is head down.
+
+### HH151
+Asheviere is an evil queen, woodsman. This is a time for action — join me and help fight for liberty and justice!
+
+### HH152
+She’s supposin’ to be the evil one, but here you are asking me to fight and die. Funny, that. If you’ll excuse me, it’s huntin’ season and I have a family to feed.
+
+### HH153
+Please? They say there’s more magic in one kind word than in all of Delfador’s enchantments put together.
+
+### HH154
+Get lost.
+
+### HH155
+... okay, fine, here’s a few pieces from the town treasury. Go spend ’em on drink or girls or whatever you soldiers do.
+
+### HH156
+You have gained 8 gold!
+
+### HH157
+If the people all banded together, they could easily depose Asheviere and make life better for everyone. But most just keep quietly to themselves... I guess I can’t blame them.
+
+### HH158
+Maybe that’s what’s so important about being the heir — hope, and a symbol people can rally behind.
+
+### HH159
+Isle of Alduin
+
+### HH160
+The Isle of Alduin
+
+### HH161
+Elrian
+
+### HH162
+Aenic
+
+### HH163
+Where are you taking him? None of them have done anything wrong!
+
+### HH164
+The queen will be the judge of that. Asheviere doesn’t look kindly on treasonous sentiment. Especially not from apprentices!
+
+### HH165
+Delfador has told me much about Alduin; Wesnoth’s great academy of magic. It’s policed by Asheviere now, but is isolated from most of her armies. Perhaps we can find allies among the faculty or pupils.
+
+### HH166
+Seimus
+
+### HH167
+Farewell, Delfador. We will liberate the Isle and finish what you and Konrad started!
+
+### HH168
+Thank you, Konrad! Asheviere won’t forget what happened here today, and neither will we.
+
+### HH169
+I know we have no right to ask you for anything more after what you’ve already done for us, but... I’ve been speaking with the others, and not everyone is ready to join your army.
+
+### HH170
+You’re a soldier, but most of us are just students. And some of us are afraid. Asheviere targets the families of those who oppose her.
+
+### HH171
+Can you find it in your heart to help us one more time, by releasing some of us from our duty to you?
+
+### HH172
+Dismiss Elrian from your army
+
+### HH173
+I knew you’d understand. My friends will gladly stay and fight knowing that I’ve left to warn their families. Thank you, and good luck.
+
+### HH174
+Dismiss your other Mages (and lose recruitment)
+
+### HH175
+Thank you for understanding, Konrad. I’ll gladly stay and fight knowing my friends are safe elsewhere.
+
+### HH176
+Konrad can no longer recruit Mages. Except for Elrian and Seimus, his existing Mages, Red Mages, etc have been dismissed.
+
+### HH177
+Konrad can no longer recruit Mages. Except for Elrian, his existing Mages, Red Mages, etc have been dismissed.
+
+### HH178
+Dismiss your other Mages (not your White Mages)
+
+### HH179
+Konrad can no longer advance Mages to Red Mages. Except for Elrian, his existing Mages, Red Mages, etc (not White Mages) have been dismissed.
+
+### HH180
+Refuse Elrian’s request
+
+### HH181
+I came here to help these people, not to force them to die for me. Refusing their request would make me little better than Asheviere.
+
+### HH182
+I admit that at first, some of us were unsure about joining your army outright. We’re immensely grateful for your help, but you’re a soldier, and we’re just students.
+
+### HH183
+But after what Asheviere’s soldiers did to Elrian? We’d be cowards if we asked you to let us leave now. Let us take revenge against the dark queen.
+
+### HH184
+Good luck, Konrad! The Isle of Alduin stands behind you.
+
+### HH185
+You’ve caused enough trouble here. Off with you!
+
+### HH186
+Delfador may have understood these people, but to them I’m just another outlaw...
+
+### HH187
+Muff Malal’s Peninsula
+
+### HH188
+Muff Malal
+
+### HH189
+The Light rebukes you, foul necromancer! Flee as you may, you cannot escape my wrath!

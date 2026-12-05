@@ -1,0 +1,374 @@
+### HH2575
+The clans are rich and powerful, even under my mother, and their lands are overflowing with stockpiled supplies. We’ll make better use of it than they would.
+
+### HH2576
+Hail, men of the plains! I greet you with a proposal.
+
+### HH2577
+What do these intruders want? We did not invite them here, that is certain.
+
+### HH2578
+You know that my late uncle, King Garard II, was a friend of the clans. Your knights made up the cream of his army, and were venerated for their service. What prestige do you plainsmen hold under Asheviere, queen of the cities and employer of orcs?
+
+### HH2579
+Join us to overthrow the evil queen, and I will see the clans restored to prominence within the courts of Weldyn. Oppose us, and I will strip you of your power once the throne is rightfully reclaimed.
+
+### HH2580
+Hah! You think you can seize the throne? You who are led by these youths and this old man?
+
+### HH2581
+He will confront Asheviere, as he claims. Then he will die. And if we have lent our support it will be all the worse for us.
+
+### HH2582
+“These youths”, you dare call us? Don’t think me so weak that I cannot prove my worth in pitched battle.
+
+### HH2583
+Hah! You would challenge us? I accept. Rout our clansmen and we will repudiate the queen. Or otherwise leave now and never return!
+
+### HH2584
+If you will not listen to reason, then so be it. Ready your lances, men of the plains!
+
+### HH2585
+Fools! We will run you down like dogs!
+
+### HH2586
+There is no turning back for you now. You will not break us!
+
+### HH2587
+Defeat 30 enemies to rout the Horse Clans ($clansmen_remaining remaining)
+
+### HH2588
+Defeat 40 enemies to rout the Horse Clans ($clansmen_remaining remaining)
+
+### HH2589
+Defeat 50 enemies to rout the Horse Clans ($clansmen_remaining remaining)
+
+### HH2590
+Defeat 60 enemies to rout the Horse Clans ($clansmen_remaining remaining)
+
+### HH2591
+Defeat one or more enemy leaders — defeated leaders will join your recall list after this scenario
+
+### HH2592
+Defeat mounted enemies with Haldiel or Simyr — defeated cavalry will join your recall list after this scenario
+
+### HH2593
+Defeat mounted enemies with Haldiel — defeated cavalry will join your recall list after this scenario
+
+### HH2594
+Defeat mounted enemies with Simyr — defeated cavalry will join your recall list after this scenario
+
+### HH2595
+This is sheer madness. We cannot afford to wage war against these clansmen when we should be marching against the Queen...
+
+### HH2596
+Lord Bayar, halt this folly! I challenge you to a personal combat.
+
+### HH2597
+Ho! You have amused me, young heir. Ho, ho, challenge indeed.
+
+### HH2598
+Young heir? Then you assent to my claim?
+
+### HH2599
+Impudence. Bah! Do you see orcs on our plains? Did we not grant you a test of your strength?
+
+### HH2600
+This is hardly a test. Our battle serves only to spill needless blood and weaken us both.
+
+### HH2601
+No, whelp. You may be weakened, but the horse clans are eternal.
+
+### HH2602
+I will promise you this, however. If your forces can defeat me personally, I myself will join your cause.
+
+### HH2603
+Aye.
+
+### HH2604
+This is my home, Konrad, and Simyr’s too. Although we were barely men when we left, their Horsemen will still recognize us as kin.
+
+### HH2605
+This is my home, Konrad. Although I was barely a man when I left, their Horsemen will still recognize me as kin.
+
+### HH2606
+Now that their leaders have offered to join our cause, I believe I can convince their fighters as well. Help me defeat Cavalrymen and Horsemen in combat, and I believe I can persuade them to follow their leaders and join you.
+
+### HH2607
+I have persuaded this one to join us in the next battle, Konrad.
+
+### HH2608
+This fighter is injured now, but he is willing to join us for our next battle.
+
+### HH2609
+Konrad, I have convinced this fighter to join us in our next battle.
+
+### HH2610
+I have spoken with this one, Konrad. He will join us in the next battle.
+
+### HH2611
+How can this be?! You have bested me in combat! Impossible... but true. I will honor my pledge to join your army.
+
+### HH2612
+I cannot believe this! You have defeated me, despite everything. I pledge my lance into your service, young ones.
+
+### HH2613
+A heroic battle! Yet in the end I am bested — incredible. I will join you, Konrad and Li’sar.
+
+### HH2614
+Bah, a humiliating defeat! But a defeat nonetheless. Let it not be said that Sir Rugan is without honor — as agreed, I will join your army.
+
+### HH2615
+We have defeated many foes — the plainsmen’s resolve is shaken! Only a few more and they will surely break.
+
+### HH2616
+Stop! Stop! Our armies can bear this no longer.
+
+### HH2617
+So you admit defeat! You assent to my claim and repudiate Asheviere?
+
+### HH2618
+Indeed — you have humbled us, bearers of the Sceptre. His and Her Royal Highnesses fighting in tandem... perhaps you truly do have a chance at defeating the great queen.
+
+### HH2619
+The Clans cannot risk all by joining you in your attack on Weldyn, but you have proven yourself — neither shall we join Asheviere in opposition.
+
+### HH2620
+And as a gesture of goodwill, I instead offer you our warchest; a vast reserve of supplies and coin to sustain you on your crusade.
+
+### HH2621
+Konrad and Li’sar have each gained 300 gold!
+
+### HH2622
+Now go from this place, and fight with courage. Fight Her as ferociously as you have fought us.
+
+### HH2623
+Bah, the Sceptre is but a magic staff. Steel is the true test of a ruler.
+
+### HH2624
+scenario name^Dan’Tonk
+
+### HH2625
+Hello, Isolde. I see my mother’s appointed you regent in Dan’Tonk — congratulations. We were comrades, once. I’m sorry we now find ourselves on opposing sides.
+
+### HH2626
+Hello, Li’sar. I’m sorry too. I never saw you as one to turn against your sovereign; your own kin. ...I suppose it runs in the family.
+
+### HH2627
+You are bold to march out from behind your walls and meet us on the open plain. Are you not worried we will defeat you?
+
+### HH2628
+Hmph. My whole life, I’ve wanted to live a peaceful life. But there’s always someone causing problems. First it was Garard, then the baron. Outlaws on the isles, elves in the Aethenwood. Always one more thing.
+
+### HH2629
+And now it’s you three. At least you had the courtesy to come to my city — your queen’s city — in person. I can vanquish you and your armies all at once.
+
+### HH2630
+Defeat Isolde
+
+### HH2631
+Gryphons will appear periodically near the northwest corner of the map. They aren’t your allies, but will prefer to attack Isolde’s soldiers when given the choice.
+
+### HH2632
+Kraww!!
+
+### HH2633
+Look, gryphons are attacking soldiers inside the city walls!
+
+### HH2634
+These vermin again. What did that dwarf do to rile them up so badly?!
+
+### HH2635
+I suspect they have a particular grudge against the soldiers of Dan’Tonk, but we should still do our best to stay out of their way — they remain wild animals.
+
+### HH2636
+Li’sar, as a general of Wesnoth you were surely familiar with Dan’Tonk’s defenses. Do you have any insight into its weaknesses? Is there anything we can use against the general?
+
+### HH2637
+There was a hidden tunnel, once, but I had it collapsed some years ago. Sorry.
+
+### HH2638
+Argh! This is going terribly. Retreat! Retreat!
+
+### HH2639
+Victory is won. As we expected, Isolde has taken refuge behind the city walls. Her army is defeated, but not broken. We lack the supplies or time to besiege the city proper.
+
+### HH2640
+Maybe we don’t need to, Delfador. Power is a fragile thing, and we’ve shown this entire city — a city that once fought against Asheviere — that the queen is not so unbeatable as she once seemed. I do not think Isolde will be able to leave Dan’Tonk again without risking its revolt.
+
+### HH2641
+That, and also I’ll leave a few of my men behind to destroy the roads and harass any sorties. Dan’Tonk won’t pose any problem when we attack Weldyn.
+
+### HH2642
+We’re doing well. If we can keep up the fight for a little longer, I suspect Isolde will be forced to give up the fight.
+
+### HH2643
+You are a more skilled fighter than you look, Konrad. I don’t believe I can defeat you today. It’s time to cut our losses and retreat.
+
+### HH2644
+That’s a poor choice, soldiers. I hope you weren’t planning on ever seeing retirement.
+
+### HH2645
+scenario name^The Battle for Wesnoth
+
+### HH2646
+Orcish Auxiliaries
+
+### HH2647
+Shnog
+
+### HH2648
+Agnarz
+
+### HH2649
+Arob
+
+### HH2650
+Royal Guard
+
+### HH2651
+Asheviere
+
+### HH2652
+Sir Aeollet
+
+### HH2653
+Sir Gunter
+
+### HH2654
+Sir Aebaud
+
+### HH2655
+Beastmaster Burlin
+
+### HH2656
+Raag!
+
+### HH2657
+That orc’s keep will make a perfect staging ground for our attack on the city, Konrad. I’ll move forward and recruit from there once it’s clear. You’re welcome to share, of course.
+
+### HH2658
+Bridge Guard
+
+### HH2659
+sapper
+
+### HH2660
+This unit is carrying explosives. When defeated, it will destroy whatever terrain it is standing on.
+
+### HH2661
+This unit will not detonate if overkilled by 25 hitpoints or more, as long as the vanquishing damage type is not fire.
+
+### HH2662
+Ack!
+
+### HH2663
+That guard was carrying some kind of strange device! Whatever it was, we slew him with such a mighty blow that he had not the chance to use it.
+
+### HH2664
+Well done! We slew this guard with such a mighty blow that he had not a chance to destroy his bridge.
+
+### HH2665
+The fire is getting to the explosive powder! Your Majesty—
+
+### HH2666
+Argh! Your Majesty... it doesn’t even need to walk...
+
+### HH2667
+Argh! Your Majesty... the plan...
+
+### HH2668
+Carry out your orders. Do not disappoint me.
+
+### HH2669
+So. After burning half my fields, these rebels come at last to face me.
+
+### HH2670
+So, these rebels come at last to face me.
+
+### HH2671
+Surrender, Mother. The land’s blood is spent. I have come to take my rightful place.
+
+### HH2672
+Ahh. My own daughter, a turncoat. Such treason my reign must endure! But endure it will.
+
+### HH2673
+The walls of Weldyn are strong. And her allies are many. They will arrive in days — and then you will die.
+
+### HH2674
+Knights from the Horse Clans, footmen from Dan’Tonk, and orcish hordes from the north now swollen even further with your mage Mirya’s new recruits. We know, and we are prepared.
+
+### HH2675
+Knights from the Horse Clans, footmen from Dan’Tonk, and orcish hordes from the north. We know, and we are prepared.
+
+### HH2676
+Knights from the Horse Clans, footmen from Dan’Tonk, and your mage Mirya with her newly-recruited grunts. We know, and we are prepared.
+
+### HH2677
+Footmen from Dan’Tonk, orcish hordes from the north, and your mage Mirya with her newly-recruited grunts. We know, and we are prepared.
+
+### HH2678
+Knights from the Horse Clans and orcish hordes from the north, now swollen even further with your mage Mirya’s new recruits. We know, and we are prepared.
+
+### HH2679
+Knights from the Horse Clans and footmen from Dan’Tonk. We know, and we are prepared.
+
+### HH2680
+Footmen from Dan’Tonk and orcish hordes from the north. We know, and we are prepared.
+
+### HH2681
+Knights from Horse Clans and orcish hordes from the north. We know, and we are prepared.
+
+### HH2682
+Footmen from Dan’Tonk and your mage Mirya with her newly-recruited orcs. We know, and we are prepared.
+
+### HH2683
+Knights from the Horse Clans and your mage Mirya with her newly-recruited orcs. We know, and we are prepared.
+
+### HH2684
+Orcish hordes from the north, now swollen even further with your mage Mirya’s new recruits. We know, and we are prepared.
+
+### HH2685
+Fewer than there might have been. Of all your allies, only your mage Mirya and her newly-recruited orcs are still ready to aid you. We did not come here unprepared.
+
+### HH2686
+Fewer than there might have been. Of all your allies, only the orcish hordes of the north still stand ready to aid you. We did not come here unprepared.
+
+### HH2687
+Fewer than there might have been. Of all your allies, only the Horse Clans still stand ready to aid you. We did not come here unprepared.
+
+### HH2688
+Fewer than there might have been. Of all your allies, only the footmen of Dan’Tonk still stand ready to aid you. We did not come here unprepared.
+
+### HH2689
+What allies, Your Grace? The Horse Clans have turned their backs; Dan’Tonk is barricaded; the orcish clans are embroiled in civil war. Even your mage Mirya is gone. You have nothing more than the forces arrayed before us here.
+
+### HH2690
+How long must the people endure your rule, woman? Give the throne to your daughter. She is the rightful heir. We even hold the Sceptre to prove it!
+
+### HH2691
+Delfador! My old tormentor! Treason! Men! Seize them! Kill them! Kill them all!
+
+### HH2692
+Defeat Asheviere
+
+### HH2693
+It’s you! The dwarf from Gryphon Mountain! I thought you were merely delivering eggs to Asheviere, not fighting for her.
+
+### HH2694
+Well, you know what they say: money talks. It’s nothing personal.
+
+### HH2695
+Their initial attack will be especially powerful, but they will continue reinforcing Asheviere every day or two until she is defeated — or we are.
+
+### HH2696
+Each wave of attackers will be ready to move and fight the instant they arrive, so we should be careful not to leave our soldiers exposed near the attackers’ entry points.
+
+### HH2697
+Konrad, Asheviere’s allies have prepared a follow-up attack! This wave is not especially powerful, but I suspect that each subsequent follow-up will be more deadly than the last.
+
+### HH2698
+Konrad, I sense a current of magic approaching along the north road. I suspect we will soon encounter that teleporting mage of Asheviere’s, along with her orcish allies and mage followers.
+
+### HH2699
+Ah, we’ve arrived at the perfect time.

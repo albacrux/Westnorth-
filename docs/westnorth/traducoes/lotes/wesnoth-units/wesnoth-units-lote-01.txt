@@ -1,0 +1,186 @@
+### U001
+Knights of the highest virtue, Paladins have sworn their strength not to king and crown, but to ideals themselves; of chivalry, and the stewardship of everything that is good. They may serve in the armies of the world, but their first loyalties often lie with groups of their own making; secret, monastic orders that cross political and cultural boundaries. Rulers are sometimes wary of them, for the Paladins’ loyalty is only as strong as the liege’s apparent virtue. This has led the more darkly ambitious to either attempt to defame and disperse these groups, or more rarely, to conjure elaborate deceptions to keep these otherwise staunchly loyal troops in service.
+
+Full Paladins are generally not quite as fearsome as the ‘Grand Knights’ that champion most armies, but they are first-class fighters nonetheless. Additionally, their wisdom and piety grants these warrior monks certain curious abilities; a Paladin is very powerful in fighting magical or unnatural things, and most have some skill at medicine and healing.
+
+### U002
+Pirate Flagship
+
+### U003
+Pirate galleons are to transport ships what wolves are to sheep. The pirates who crew them are more than happy to help relieve other ships of their weighty cargo, or to fight as privateers in return for coin.
+
+### U004
+ballistae
+
+### U005
+grapple
+
+### U006
+Pirate Skiff
+
+### U007
+Propelled by oars or small sails, Skiffs are used to travel short distances and in shallows where large ships cannot navigate.
+
+### U008
+archers
+
+### U009
+The use of archery in shooting something other than game was seen from its inception, and archers have been indispensable in warfare since time immemorial. Usually of humble origins, hailing from the peasantry or woodsmen, military Bowmen are trained to competence with both a bow and a short sword, and are very common on the battlefield.
+
+### U010
+Master Bowmen have reached the zenith of their art, inasmuch as any human is capable. Armed with both a sword, and a great yew bow, these warriors crown battalions of archers with their presence, bringing down many a foe with their well-aimed shots. Their skill with the sword is also not to be discounted; they are easily as good with it as any novice swordsman. Of the many races in the world, only the elves surpass humanity in archery, and their human counterparts have speculated, perhaps in envy, that this is only by dint of age.
+
+### U011
+The dwarven race has always been famed for its sturdiness of build, and many of their warriors outfit themselves to take advantage of this. Dwarven Guardsmen march into battle with tower shields and spears. Most often, their role is to hold the line, and to take a heavy toll on those who try to break it. As the line marches forward, they act to secure its hard-won advance.
+
+### U012
+Champions among their fellow troops, the Dwarven Sentinels form the bulwark of their battle lines. Leading a direct assault against a line that they fortify, is often out of the question; it tends toward being suicidal, rather than merely ineffectual. These dwarves are masters of the melee, and can hold a patch of earth with the single-minded tenacity of an oak.
+
+### U013
+Wandering Scarab
+
+### U014
+Snipe
+
+### U015
+Vampire Bats are flying beasts that feed on the blood of other creatures. While their fangs are not very powerful, the health of victims is drained away along with their blood, and given to the Bats.
+
+### U016
+Canoe
+
+### U017
+A Canoe is a small, open-top water vessel commonly used for transportation or hunting. Their light-weight construction allows them to be carried around barriers or between unconnected bodies of water. Almost every intelligent race has some form of Canoe.
+
+### U018
+Merchant Carrack
+
+### U019
+Merchant Carracks are swift ships with large cargo holds. Though they are not designed for war, their large and stable deck makes for a good archery platform, and their spacious holds can carry both medical supplies and repair equipment.
+
+### U020
+Pirate Carrack
+
+### U021
+Derelict
+
+### U022
+Derelicts are abandoned wrecks that continue to drift across the seas. Most are merely ruined ships that will soon sink, but there are tales of others that haunt certain waterways for generations.
+
+### U023
+Elvish Cutter
+
+### U024
+Elves are not a seafaring race by nature, preferring instead the quiet solitude of forests. Nevertheless, there is some demand for river trade and transport, particularly between the enclaves of Wesmere and Lintanir. Artfully grafted together from still-living trees, these sleek ships can recover from minor injuries without their crews’ intervention.
+
+### U025
+marksmen
+
+### U026
+Elvish Sloop
+
+### U027
+Sleek in the water and festooned with greenery, these mightiest of elvish ships weather wave and storm with impunity. Such behemoths are only seen in times of crisis, for their living timber can survive only a handful of years after being launched.
+
+### U028
+Fireship
+
+### U029
+Fireships are generally derelict or doomed ships set ablaze to create chaos in one last act of belligerence. Their main hazard is fiery collision, but they also shed burning embers. Sometimes they have a skeleton crew to guide them, but often they just drift along on unseen winds and currents.
+
+### U030
+deteriorate
+
+### U031
+This unit is deteriorating. It cannot be healed, and loses 10 hitpoints at the start of each of its turns.
+
+### U032
+Ghost Ship
+
+### U033
+lost souls
+
+### U034
+Propelled by oars or small sails, Boats are used to travel short distances and in shallows where large ships cannot navigate.
+
+### U035
+Galleons are large and sturdy wooden ships used primarily for swift transport of goods across rivers and oceans in large quantities. The earliest Galleons were built long ago by ancient sailors from the Green Isle, before even the times of Haldric. Centuries later, their skillfully-crafted designs continue to be used by many Wesnothian sailors.
+
+### U036
+Pirate Galleons are to transport ships what wolves are to sheep. The pirates who crew them are more than happy to help relieve other ships of their weighty cargo.
+
+### U037
+Orcish Barge
+
+### U038
+Orcish Barges are crude constructions, devoid of any of the craftsmanship seen in almost any other ship. But what they lack in speed and grace, they make up for with their rugged durability and utility in navigating rivers and swamps. Their primary means of movement comes from a large, symmetric sail held at three points for downwind propulsion. When currents and winds lead to the wrong direction, the crew must use poles and anchors to move the barge in the intended direction.
+
+Barges serve as transports for either supplies or troops, and when stocked with medicines can provide a safe space — akin to a village — for wounded fighters to rest. They lack any specific weaponry and cannot ram, but the crew is equipped with enough crude orcish bows to provide deterrent.
+
+These barges are very ineffective in the high seas; little better than a floating wreck.
+
+### U039
+Orcish Battle Barge
+
+### U040
+Despite their simplistic design, barges provide a surprising amount of utility: bulk transport of goods or men, navigability in shallow water or swamp, and a safe space for wounded fighters to rest. They also provide a wide, steady platform on which to mount siege equipment, a fact of which orcs are well aware.
+
+These barges are very ineffective in the high seas; little better than a floating wreck.
+
+### U041
+catapult
+
+### U042
+Orcish Rigship
+
+### U043
+Most orcs have little need for sailing vessels, preferring to fight their battles across the dry peaks and hills of the Heart Mountains. But along the north-western coast of the Great Continent, in the cities of Bitok and Tirigaz, orcish shipmakers have been hard at work perfecting their craft. The so-called “Rigship” is but one of many designs bearing testament to their skill.
+
+### U044
+crossbows
+
+### U045
+Orcish Warship
+
+### U046
+When orcs first stepped off their ships onto the western shores of the Great Continent, they found an unspoiled paradise across which to spread. The shipwrights of the Tirigaz coast have not forgotten that lesson, and devote significant effort to the construction of newer and ever-better vessels.
+
+### U047
+Raft
+
+### U048
+Rafts can be an efficient means of downriver transport, but they can also be an improvised vessel of desperation, patched together from the wreck of a larger ship.
+
+These Rafts are very ineffective in the high seas; little better than a floating wreck.
+
+### U049
+Coastal Raider
+
+### U050
+While Carracks and Cogs rely on impressive sails to harness the power of the wind, galleys and raiders are propelled by muscle-power of the crew manning the oars. This has the disadvantage of requiring a larger crew, and it does limit the speed and efficiency of transport. But these seeming weaknesses also make the vessel less vulnerable to the whims of weather and the predations of pirates.
+
+Coastal Raider ships are a very basic warship, protected against ramming and used to move armed forces rapidly through shallow and coastal water. They do not possess any specific armaments, but oared propulsion makes the vessel much more maneuverable when ramming or beaching.
+
+### U051
+Iron Raider
+
+### U052
+While Carracks and Cogs rely on impressive sails to harness the power of the wind, galleys and raiders are propelled by muscle-power of the crew manning the oars. This has the disadvantage of requiring a larger crew, and it does limit the speed and efficiency of transport. But these seeming weaknesses also make the vessel less vulnerable to the whims of weather and the predations of pirates.
+
+### U053
+Iron Raiders are veteran Coastal Raiders that have been hardened to become tougher targets and harder hitters. They are often used as front-line escorts of slower cargo ships in rivers and coasts, where their heavy iron bow allows them to ram foes without fear of self-inflicted damage.
+
+### U054
+Skiff
+
+### U055
+The Clashers are members of a unique caste among the drakes. Their thick armor, while compensating for the drakes’ natural weakness against spears and arrows, is so heavy and restricting that they are not able to fly or muster enough breath to use their inner fire. They have embraced this handicap, completely encasing their wings to emphasize that they do not need flight to triumph in battle.
+
+This is also the only caste that is allowed to break taboo and fight with spears in addition to the drake’s traditional metal claws, which makes them particularly good at “resolving” territorial disputes with other drakes and enforcing the laws of their tribe.
+
+### U056
+While Harriers can fulfill a similar role to Striders in hampering enemy forces, their epithet is actually derived from the harrier hawks they employ to maintain contact with the bulk of a Dunefolk troop. Most commonly found operating behind enemy lines, Harriers are usually tasked with providing useful intelligence on enemy troop movements, which alone is enough of an edge for most Dunefolk armies to outmaneuver their foes. However, when the time is right, these agile warriors gather together and strike at the rear of weakened supply lines or flanks. A rain of bolas followed by a piercing thrust of spears is often enough to severely cripple the target, allowing the main Dunefolk force to close in and finish the job.
+
+### U057
+As those responsible for caring for the ill and wounded among the Dunefolk, Herbalists possess both the medicinal skills to heal a variety of afflictions and the skill to seek and gather restorative herbs. Their motivations are many; some look to it as an adventure or as a steady source of pay while others feel it to be a duty to their society. No matter the reason, these healers are an invaluable part of Dunefolk society and are especially useful for their ability to administer quick treatments in the midst of battle or while traveling in the desert.
+
+Even among the nomadic Dunefolk, Herbalists journey a great deal in search of the various flora and fauna that supply their work. Hardened by their travels, many of these men are even able to heal themselves.

@@ -1,0 +1,455 @@
+### PA001
+Of Pearls and Pirates
+
+### PA002
+PaP
+
+### PA003
+1x enemies, 70% XP
+
+### PA004
+Easy
+
+### PA005
+2x enemies, 90% XP
+
+### PA006
+Normal
+
+### PA007
+3x enemies, 100% XP
+
+### PA008
+Hard
+
+### PA009
+4x enemies, 100% XP
+
+### PA010
+Deadly
+
+### PA011
+A sleepy fishing village on Wesnoth’s west coast finds itself suddenly beset by corsairs. With requests for royal aid falling on deaf ears, the villagers must join forces with the local merfolk and bring the fight to the pirates.
+
+### PA012
+(Novice level, 5 scenarios.)
+
+### PA013
+The saga continues in
+<i>The Deceiver’s Gambit</i>
+
+### PA014
+Author
+
+### PA015
+Art
+
+### PA016
+I have so much gold! Unless I’m already winning easily, I should make sure to take full advantage of our treasury.
+
+### PA017
+Many hands make light work, in war as well as peace. Even the most experienced fighter will fall in the face of numbers.
+
+### PA018
+No! Not like this...
+
+### PA019
+What will Thea do without me...
+
+### PA020
+Argh! I’ve breathed my last!
+
+### PA021
+The depths have taken me...
+
+### PA022
+Complete <i>Pirates!</i> without losing any units.
+
+### PA023
+Scenario 1: Overprotective
+
+### PA024
+Defeat an enemy leader before your allies arrive in <i>Swimming with Serpents</i>.
+
+### PA025
+Scenario 2: The Best Defense...
+
+### PA026
+Defeat the enemy leader in <i>Desolation</i>.
+
+### PA027
+Scenario 3: Little Red Riding Hood
+
+### PA028
+Complete <i>Lee Shore</i> without freeing any slaves.
+
+### PA029
+Scenario 4: Tunnel Vision
+
+### PA030
+Scenario 5: Vendetta
+
+### PA031
+Strike the final blow in <i>Lady Maudie</i> with Thea.
+
+### PA032
+Pirates!
+
+### PA033
+Far north from Westin, on the west coast of the Kingdom of Wesnoth, there lies a place called the Bay of Pearls. The waters of the bay are calm, and clear, and warm even in winter. But its most notable feature is that for which it is named — abundant beds of oysters and a vast wealth in pearls.
+
+### PA034
+Many have tried to claim the bay for their own; sometimes with words, and sometimes with swords. But in the end the Crown declared it the domain of the merfolk, those most suited to care for and harvest the bay’s undersea resources.
+
+### PA035
+Attracted by the temperate climate and easily-accessible wealth, a large and thriving community of mermen quickly sprang up along the bay’s eastern coast.
+
+### PA036
+Along the west coast, where the pearls were less plentiful, hardy clans of human fishers and farmers began to settle. Though not wealthy — at least not compared with their merfolk neighbors — the human hamlets afforded a simple, secure life for those disinterested in the wider kingdom’s hustle and bustle.
+
+### PA037
+But for every man content with a quiet life, there is another who seeks to take it from him...
+
+### PA038
+Corsairs
+
+### PA039
+Rochelm
+
+### PA040
+NOTE: ‘Deadly’ difficulty is intended to be a moderate challenge even for experienced players! If you’re new to Wesnoth, I strongly suggest trying a lower difficulty.
+
+### PA041
+Tip Dialogue &amp; Popups: On
+
+### PA042
+Tip Dialogue &amp; Popups: Off
+
+### PA043
+Alderman! Alderman Rael!
+
+### PA044
+(panting) Pirates! Alderman, it’s pirates! Burned my farm... (pant) Stole my skiff... (pant) Thought you should know...
+
+### PA045
+Pirates? What, here?!
+
+### PA046
+Seas the Day
+
+### PA047
+Boryn
+
+### PA048
+Blast! Haven’t seen outlaws in these parts since I were a lad... these ones even dare to leave their faces uncovered. What do you make of it, Thea?
+
+### PA049
+I don’t know, Father. This is a strange thing. These outlaws couldn’t’ve come from the other villages — the other aldermen won’t stand for troublemakers.
+
+### PA050
+Well, it’s a good thing I’ve been keeping my old war-bow waxed. There’s nothing for it but to drive them off. Constable Elyn, report!
+
+### PA051
+(yawn) It’s too early for this, Pa...
+
+### PA052
+I’ll get to our keep and rally the farmers too; get a posse together. It’ll take more than the three of us to win this fight.
+
+### PA053
+Well done for taking the initiative, Thea. Let’s show these pirates what we stand for. What do you say, lads?
+
+### PA054
+Rah!
+
+### PA055
+Defeat the enemy leader
+
+### PA056
+Death of Thea, Rael, or Elyn
+
+### PA057
+(whistles) There’s more of them than I expected. We’re going to be outnumbered until we have the time and gold to rally a larger force.
+
+### PA058
+Fighting from a Disadvantage
+
+### PA059
+Your enemy in this scenario starts with much more gold than you.
+Even worse, your only recruit options are Peasants and Woodsmen:
+cheap-but-frail fighters with makeshift weapons and minimal 
+training. Peasants and Woodsmen are level 0 units, and as such 
+do not enforce a Zone of Control (enemies can move freely around 
+them without being stopped).
+
+Fortunately, you’re much smarter than our AI (probably), and this 
+scenario has a generous turn limit. Don’t sacrifice your entire 
+army right away. Play smart — control villages to gain gold and 
+use the time of day to your advantage. <i><b>Slowly build up your army
+while whittling down the opponent’s.</b></i>
+
+### PA060
+We’ll need more experienced fighters, too. You’ve done your best to train me and Thea, Pa, but most of the farmers are just that... farmers.
+
+### PA061
+Experience Per Kill
+
+### PA062
+Peasants and Woodsmen may be weak, but they also require little experience
+to advance to the next level. Units gain 8 XP per level of the opponent they 
+kill (e.g. 16 XP for killing a level 2 opponent). Killing a level 0 opponent 
+grants 4 XP.
+
+Even if units don’t kill their opponent, they still gain XP just for attacking:
+0 XP for attacking a level 0 opponent, 1 XP for attacking a level 1 opponent, etc.
+
+### PA063
+Take that! Don’t mess with Rochelm!
+
+### PA064
+Pfft. You’re just leeches... All you pearl-folk are. You’ll get... what’s coming to you...
+
+### PA065
+Well, that sounded ominous.
+
+### PA066
+Crier
+
+### PA067
+Hear ye! Word from Weldyn! I bring a proclamation from King Garard!
+
+### PA068
+Oh? Fortunate timing. Mayhaps this will explain our bandit attack.
+
+### PA069
+No news of outlaws, goodman. Ahem...
+
+### PA070
+In the interest of common defense and the clearing of new lands, His Majesty Garard, second of that name, calls forth a force of stout-hearted men to wage war against the orcs of the north, being those who have long-threatened our home.
+
+### PA071
+Of-age free men holding in excess of ten acres are obligated to purchase spear, shield, helmet, and knife, and shall report for muster at the fortress of Halstead within five weeks time.
+
+### PA072
+Hear and obey.
+
+— His Majesty Garard II, King of Wesnoth
+
+### PA073
+The message is given. Onwards to the next village.
+
+### PA074
+Ten acres... well, that’d be most of us. Blimey. But it is our duty.
+
+### PA075
+You’re leading the village to war? But you’re our only veteran fighter. What will we do if the outlaws come back?
+
+### PA076
+I have faith in you, son. Take good care of your sister. The lads and I will return before you know it.
+
+### PA077
+This battle is dragging on... if we can’t finish off these pirates soon, we won’t have enough spare hands to bring in the harvest.
+
+### PA078
+Brr, it’s starting to snow and we’re still stuck fighting. Our crops are all dead! Even if we win this battle, we’ll be sure to starve during the winter...
+
+### PA079
+Swimming with Serpents
+
+### PA080
+But Rael did not return. Autumn turned to winter, winter to spring, and trouble once again returned to the Peninsula of Pearls.
+
+### PA081
+Naga
+
+### PA082
+Lookout
+
+### PA083
+Constable Elyn, sir! Ship on the horizon! I don’t recognize the trim... and it has black sails!
+
+### PA084
+Pirates again? Why has the Crown not dealt with this!
+
+### PA085
+I’m sure Pa would’ve told the army about the thieves who attacked us. The lords must be too busy to pay any mind to free-holds like us. But maybe the merfolk—
+
+### PA086
+Hello, children. This is a shakedown. Empty your treasury or we’ll come and take the pearls ourselves.
+
+### PA087
+Pirate filth. Like hell you will. What do you say, lads?
+
+### PA088
+Charming. My new allies will make short work of you.
+
+### PA089
+Pseail
+
+### PA090
+Briloss
+
+### PA091
+Hisss... We are ready, Missstresss.
+
+### PA092
+Kill their warriors, then shackle the others and march them north. I’ve more important places to be. Ta ta!
+
+### PA093
+Snake monsters! The pirates have brought naga!
+
+### PA094
+Curse it all! Thea, rally the farmers and keep yourself safe. I’ve got to take the old skiff and warn the merfolk that naga are here.
+
+### PA095
+Rally the farmers? What farmers? Most of our fighting-age men are away with Dad.
+
+### PA096
+Manpower Shortage
+
+### PA097
+Peasants and Woodsmen cost twice as much to recruit (but not to recall).
+
+### PA098
+Besides, the army hasn’t helped us. What makes you think the merfolk will?
+
+### PA099
+Merfolk are ancient enemies of the naga, and are part of the kingdom just the same as us. They’ll help us, but I have to get the word out!
+
+### PA100
+First Dad leaves, then my brother... It was nice while it lasted. I guess it’s up to me now.
+
+### PA101
+Survive until reinforcements arrive at the east edge of the map on turn 13
+
+### PA102
+Then, defeat the enemy leaders
+
+### PA103
+Death of Thea
+
+### PA104
+Careful, everyone. Naga are powerful in water, but clumsier than we are on land. Don’t fight on the coast. Flee inland if we need to, and then cut them to pieces!
+
+### PA105
+Mixed Terrain
+
+### PA106
+Some hexes are <i><b>mixtures of multiple terrain types.</b></i> Bridges, for example,
+count as both shallow water and flat land — whichever is better for the 
+unit passing through.
+
+If you’re confused about a unit’s defense (chance to evade) or movement 
+on a particular hex and want to see exactly what terrains are included,
+right-click the hex and select <i>Terrain Description</i>.
+
+### PA107
+But we can’t afford to give up too many villages either. We’ll have a hard time recovering if our enemies’ gold reserves get out of hand.
+
+### PA108
+Village Control
+
+### PA109
+Remember that each village you own generates 1 gold per turn,
+and supports 1 unit’s worth of upkeep. Level 2 units cost 2
+upkeep, level 3 units cost 3 upkeep, etc. But level 0 units,
+like Peasants and Woodsmen, cost no upkeep at all.
+
+<i><b>Enemies collect income and pay upkeep just like you do</b></i>,
+so capturing just a small handful of villages from your
+opponents can make a big difference.
+
+### PA110
+I see movement on the horizon! Something is coming closer... it’ll reach us in barely an hour. Is Elyn finally back?
+
+### PA111
+Hail, two-legs! I see you are imperiled! I knew I smelled the stench of naga.
+
+### PA112
+Hooray! The merfolk have come! Constable Elyn has brought the merfolk!
+
+### PA113
+Elyn? I know no such man. We come hunting a ship with black sails. It has been the cause of much mischief in our waters.
+
+### PA114
+That’s the same ship that launched this attack on our village. But you say my brother isn’t with you? What can have happened to him?
+
+### PA115
+This is a matter for after the battle. First, we must aid you against these vermin!
+
+### PA116
+New Recruits
+
+### PA117
+Merman Fighters and Hunters are level 1 units: proper fighters, unlike your untrained Peasants and Woodsmen.
+
+### PA118
+Compared with level 1 Spearmen and Bowmen, Merman Fighters and Hunters have improved defense (chance to evade) and speed, but lower damage.
+
+### PA119
+Defeat the enemy leaders
+
+### PA120
+Death of Thea or Diondra
+
+### PA121
+Accursssed mermaid! We are lossst... I mussst essscape...
+
+### PA122
+Begone! Flee and cower in your dark caves and silent grottos!
+
+### PA123
+Thank you for helping us, mermaid of the bay! But what do we do now? Many of us are hurt. Our leader is away at war, and our constable is missing — or dead.
+
+### PA124
+No, my brother couldn’t be... not like that. It’d take more than a few snakes to kill Constable Elyn Nicolin. I know we’ll see him again.
+
+### PA125
+But he’s not here now. What happens the next time the pirates come, Constable Thea?
+
+### PA126
+Constable Thea? I’m not— err...
+
+### PA127
+Constable Thea
+
+### PA128
+Alright. Mermaid, are you willing to take the fight to these pirates?
+
+### PA129
+Of course. The fleeing naga follow the coast south and west. I must go in pursuit!
+
+### PA130
+Then that is where we’ll go too. We won’t cower in fear until the next attack, or wait for outside aid that may never come. We’re going to get out there, hunt down that pirate lady and put an end to this! What do you say, lads?
+
+### PA131
+We will not fight here forever, villagers. The black ship is our real quarry! Let us swiftly vanquish these naga and be done with it.
+
+### PA132
+I cannot fight on behalf of your village any longer, humans. I must pursue the black ship before it escapes us! You will have to finish this battle yourselves.
+
+### PA133
+Desolation
+
+### PA134
+Under Thea’s command, the villagers appointed a handful of guards with instructions to keep a watchful eye on the horizon. Should trouble return — or Constable Elyn — they were to send a messenger immediately.
+
+### PA135
+The rest of the militia provisioned themselves and set off on foot. Guided by the merfolk, they followed the coast, tracking the fleeing naga around the Peninsula.
+
+### PA136
+Wild Wolves
+
+### PA137
+Stuxton
+
+### PA138
+Great White
+
+### PA139
+The Garard
+
+### PA140
+Your feet are lead, woman of Rochelm. How can we pursue creatures of the water when you are bound to land? Have you no swift gryphons or sleek boats to carry you hence?
+
+### PA141
+Good mermaid, most of us are farmers, not fishers. Elyn took our best seaworthy boat, and— well, you know that story...

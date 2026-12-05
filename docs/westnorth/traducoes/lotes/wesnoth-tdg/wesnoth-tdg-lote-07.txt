@@ -1,0 +1,339 @@
+### TD824
+female^And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than skulkin’ around picking pockets.
+
+### TD825
+And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than runnin’ errands for some thug.
+
+### TD826
+female^And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than runnin’ errands for some thug.
+
+### TD827
+And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than castin’ cantrips for some thug.
+
+### TD828
+female^And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than castin’ cantrips for some thug.
+
+### TD829
+And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than muckin’ around in swamps all night.
+
+### TD830
+female^And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than muckin’ around in swamps all night.
+
+### TD831
+Welcome to the Ford of Abez
+South: Tath
+North:<span strikethrough='true'> Dwarven Doors </span>
+
+### TD832
+I sssurrender, I sssurrender! Chief Ghuvog is the true Great One; my allegiance isss only to you, great chief! Pleassse, ssspare me and my kin!
+
+### TD833
+Now that’s more like it! Fall into line and get ready to fight.
+
+### TD834
+You betray the Great One... the stars shall bring your doom...
+
+### TD835
+Graahh!! Get out of here, you stinking pink-skins! Now is not a good time!
+
+### TD836
+Hey, lay off my Shamans! Do you have any idea how hard it is to find those!?
+
+### TD837
+Out of my face, worms!
+
+### TD838
+Ah-ha! I’d recognize that smell of burning orc-flesh anywhere – Delfador has returned!
+
+### TD839
+This is the chance I’ve been waiting for; my golden, desperate opportunity to crush the orcs now and forever! Once more unto the breach – captain, break me an opening through the enemy lines!
+
+### TD840
+You heard the king; form up, and prepare to storm the front!
+
+### TD841
+Deoran has rejoined Delfador’s party, and you have gained 100 extra gold!
+
+### TD842
+For the remainder of this campaign, Deoran is a leader — he can recruit fresh royal soldiers (Spearmen, Bowmen, etc.) while standing on his keep.
+
+### TD843
+For Wesnoth! For victory! By battle and blood, for fury and flame, and the triumph of my people!
+
+### TD844
+All right, all right, I know when I’m beat! Let’s not be hasty, there’s no need for more death and violence. <span size='x-small'>Against me, anyhow. Nasty pink-skin whelps.</span>
+
+### TD845
+Watch your tongue, vermin! I am no ’whelp’, but King Garard of Wesnoth, second of his name!
+
+And in that name, for the Kingdom of Wesnoth, I hereby annex these lands from the Great River in the south to the foothills of the Heart Mountains in the north! You orcs shall fall beneath our swords as wheat before the scythe!
+
+### TD846
+...but I am no fool. Wesnoth is tired of war, and your lord Garard is nothing if not merciful. I will spare your life and the life of your warriors, on one condition.
+
+You must hereby swear an oath to gather both your clan from here, and Clan Whitefang from the hills around Fort Garard. You shall leave these lands and never return so long as I draw breath, on pain of death!
+
+### TD847
+Yeah yeah yeah, whatever you say. We was just leaving; isn’t that right, boys? <span size='x-small'>Nasty filthy pink-skins.</span>
+
+### TD848
+After all this time... Wesnoth is finally at peace. It is as if a veil of shadows has been lifted from upon my eyes!
+
+### TD849
+Delfador, you rascal, you’ve truly outdone yourself this time. They tell me how you turned the saurians against the orcs, sowed chaos from behind; truly incredible!
+
+### TD850
+Delfador the “Great One”, hah! Now that’s the stuff legends are made of. So legendary, in fact...
+
+### TD851
+“The Great” you were called by the enemy, and “The Great” you shall be called until the end of your days. Kneel, Delfador, war-mage of Wesnoth. And rise, “Delfador the Great”, High Advisor to the Crown!
+
+### TD852
+Now come, let us celebrate my— our— ...all right, <i><b>your</b></i> success! Victory! Victory! Victory by the name of Delfador!!
+
+### TD853
+Huh.
+
+### TD854
+Whaddid you say, boss?
+
+### TD855
+Oh, nothing. I feel like something bad normally happens if we take this long to finish a battle, but right now everything seems fine.
+
+### TD856
+We’re <i>definitely not</i> missing out on significant events happening elsewhere... events that we really should have been present for...
+
+### TD857
+Revelry
+
+### TD858
+Moreth
+
+### TD859
+Three cheers for Delfador, hero of the Abez!
+
+### TD860
+Three cheers— three cheers for Delfador the Great! Hurrah!
+
+### TD861
+Hurrah for Delfador!
+
+### TD862
+Hooray for Delfador!
+
+### TD863
+Hurrah for Del— *hic* Delfador!
+
+### TD864
+Oh ho, someone fetch me more wine! The night’s still young; I’m ready for a proper CELEBRATION!!
+
+### TD865
+I started as an inglorious apprentice, without even a name to call my own. And now I have saved Wesnoth from war, and in the process become the king’s most trusted advisor! Truly, this is more than I could have ever hoped for.
+
+### TD866
+I’m giddy with joy... or perhaps ’tis also the wine, heh.
+
+### TD867
+My friend, you deserve it. Without their saurian allies Clan Blackcrest is on the run, and Clan Whitefang is falling back out of the eastern hills.
+
+### TD868
+At long last lift the shadows of war; the realm is finally at peace. Perchance the coming days will bring laughter to the streets of Weldyn once again.
+
+### TD869
+For the first time in a long time, all is finally well with the world.
+
+### TD870
+(<i>Yawn</i>)
+
+### TD871
+Ugh, what a headache. I shouldn’t have drunk so much... now nature calls.
+
+### TD872
+Disgusting. Alduin really needs to invent a spell for cleaning latrines.
+
+Mayhaps as High Advisor I can finally get someone to research that... (<i>yawn</i>)
+
+### TD873
+Oh!
+
+### TD874
+You have startled me, Your Majesty. The darkest hour of night is hardly a queenly time to be about — should you not be asleep with Garard? ’tis not every day that Wesnoth wins a war.
+
+### TD875
+Hello Delfador — or should I say, “Delfador the Great.”
+
+### TD876
+Such pleasure to once more speak with my husband’s famous right hand. I never did properly thank you for returning me back to him, all those years ago.
+
+### TD877
+You’re a powerful man, a <i>dangerous</i> man, Delfador. I pity the fool who finds themselves on the wrong end of your staff... yet I oft pity even more so the fool who rules behind it, so consumed by the minutiae of war.
+
+### TD878
+Err... I’m not sure I follow, Your Highness—
+
+### TD879
+What’s going on here? Careful, Delfador — don’t believe a word she says.
+
+### TD880
+Woman, are you not satisfied with my son; you must have my wizard too!? Away with you, wench, and save your lacquered tongue for another day!
+
+### TD881
+Peace, peace! Wesnoth stands triumphant; there’s no need for quarreling!
+
+### TD882
+It’s quite all right, Delfador; I take no offense at my husband’s cruel words. Far be it from me to interfere in military matters — the king and his new advisor have doubtless much to speak on. I graciously take my leave.
+
+### TD883
+That seemed a little extreme, m’lord! Surely a little politeness would not go amiss, especially with regards to your own blood! I’ve heard nothing but praise for the queen from most of the court.
+
+### TD884
+They don’t know her. You don’t know her. All is not well with my family, Delfador.
+
+### TD885
+My ancestors — the first king and the first queen — led the entire race of men across the ocean to found Wesnoth. Those two understood each other. They saved us all from the terrors of the west. They raised a strong prince, a good son.
+
+### TD886
+And what of I? This ruinous war, just to satisfy my own ambition? All was nearly lost. Without your magic, all might have been. I’ve made so many mistakes, my friend.
+
+### TD887
+No man is without flaws, Your Highness. Certainly not you and I. But I’ve followed you through thick and thin, and together we have always emerged triumphant.
+
+### TD888
+Father.
+
+### TD889
+Boy? This is a pleasant surprise; I thought you were with your uncle, guarding Fort Garard. Come to celebrate the war’s end with us, did you? It is good to see you again.
+
+### TD890
+Hold on, what’s the matter with— you’re <b><i>injured</i></b>!? What happened! Where’s that useless Methor when you need him?!
+
+### TD891
+It’s about your—
+
+### TD892
+...Father, it’s Uncle. Prince Arand.
+
+### TD893
+He’s found the Sceptre of Fire. He declared his claim to the throne, and seized control of Fort Garard. My bodyguards and I tried to stop him, but we didn’t even get close. I barely made it out alive.
+
+### TD894
+Arand tried to kill me, Father. He’s coming for you next.
+
+### TD895
+Garard—?
+
+### TD896
+WHAT!?
+
+### TD897
+That TREASONOUS son-of-a, son-of— I knew something felt suspicious lately.
+
+### TD898
+It all makes sense now. Arand is my spymaster — of course the spies told me nothing. And Arand warned me that others were searching for the Sceptre... to trick me into sending away Lionel, my most loyal general!
+
+### TD899
+How DARE he threaten me? How dare he lay a FINGER on my son? I’ll see him hang for this.
+
+### TD900
+Delfador, take command of the cavalry; my personal royal cavalry — they’re the only ones I still trust. Ride to Fort Garard and burn it to the ground!
+
+### TD901
+I want every one of those traitors dead! Return with Arand’s head— his HEAD! Or don’t return at all. Do you understand!?
+
+### TD902
+Yes, Your Majesty!
+
+### TD903
+Delfador, I couldn’t help but overhear. Prince Arand, the king’s brother?? That can’t be.
+
+### TD904
+The young Prince Eldred’s wounds are clear as day, Deoran. Will you ride with us? Every moment we delay is another chance for Arand to rally more rebels to his cause.
+
+### TD905
+But a sentence of death, without even trial? Arand is thoughtful and quiet, and not known to be ambitious.
+
+### TD906
+The king has commanded his death, yes. But you are the one sent to carry it out. You don’t... <b><i>have</i></b> to go, you know. At least not so hastily.
+
+### TD907
+Refuse Garard’s order. Hold back, dispatch scouts, and gather more information before committing so much of the army to this attack. Wesnoth can scant afford a civil war, and certainly not so soon after the orcs!
+
+### TD908
+Are you mad?! It’s neither your place nor mine to second-guess His Majesty. Especially not now, when he needs loyalty more than ever.
+
+### TD909
+Delfador, I really worry—
+
+### TD910
+And... besides, I’ve lived half my life fighting alongside the king, fighting to gain his favor. Today I’m “The Great”, but I didn’t even have a name before I first began to battle.
+
+### TD911
+Without that, who am I? I don’t want to end up exiled, like you were...
+
+### TD912
+Sir Kaylan
+
+### TD913
+Royal cavalry, form up on me! We go at once!
+
+### TD914
+The Traitor
+
+### TD915
+Royal Cavalry
+
+### TD916
+Luraery
+
+### TD917
+Aelyn
+
+### TD918
+Fall back! Hold the walls, protect the fort!
+
+### TD919
+The scouts bring grim news — a fearsome army rides against us! Long have I dreaded this moment. Rally together, fight as one, and we will assuredly triumph in the coming civil war!
+
+### TD920
+Curses, we have already been spotted. Time is of the essence; we must strike before Arand can turn more Wesnothians to his cause!
+
+### TD921
+The king’s personal cavalry stands at your command, great Delfador! Direct us as you will, and the traitor prince shall fall beneath our hooves!
+
+### TD922
+Defeat Prince Arand
+
+### TD923
+Your veteran soldiers have been left behind with Deoran <b>(you’ll see them again next scenario)</b>, but you can instead recruit Cavalrymen and Horsemen!
+
+Cavalrymen are general-purpose mounted infantry, with moderate damage for a moderate price. Horsemen are more expensive, but their risky charge attack deals heavy damage.
+
+### TD924
+Garard’s Royal Cavalry are loyal and skilled, but neither Horsemen nor Cavalrymen are well-suited for fighting Arand’s army of Spearmen and Pikemen. My magic shall have to make up the difference.
+
+### TD925
+If only my outlaws and veterans could have marched fast enough to keep up. If the king’s own brother is a usurper, who in Wesnoth can I really trust?
+
+### TD926
+Fight on without me, friends! Fight for our king!
+
+### TD927
+There’s right where I’d stood, back when I fought my first real battle. How simple everything seemed back then...
+
+### TD928
+Welcome to Garard’s Wold, last civilized town north of the Great River.
+
+### TD929
+Such devastation. Garard ordered us to “burn it to the ground”, and we did...
+
+### TD930
+The rebellion is broken! In the name of King Garard and the royal scepter, I strike you down!
+
+### TD931
+King Garard?! My brother sent you? But I thought—? Wait, stop, please, I don’t understand!
+
+### TD932
+The young Prince Eldred told us how you tried to claim the throne for yourself, Arand. You are mortally wounded — confess now, and King Garard may forgive you in death.
+
+### TD933
+By the Sceptre, I swear I have never conspired against my brother Garard. Eldred is the traitor! Eldred and Asheviere are the traitors, not me!

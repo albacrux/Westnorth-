@@ -1,0 +1,362 @@
+### HH2044
+Growin’ up they used to tell me fairytales about the Sceptre... Never thought I might actually be seein’ it in person. Which way do we go, Delfador?
+
+### HH2045
+Yea, the hallowed fire shall bring Light to the places of darkness! So proclaim the texts, and so shall it be. Whither shall we go to find the Sceptre, scholar?
+
+### HH2046
+’twere my people who made it fer ye humans, and ’twere my people who lost it, long ago. Now ’tis only right that I help ye get it back. Where be the Sceptre, scholar?
+
+### HH2047
+I’ve read so much about the lost Sceptre of Fire! I never though I would, well, actually help <i>find</i> it. Where do we go, Delfador?
+
+### HH2048
+At long last, Garard’s edict will be fulfilled. You shall seize the Sceptre, Konrad, and right the many wrongs of Asheviere. Whither shall we go, Delfador?
+
+### HH2049
+I feel the power! It’s overwhelming! I never— well, Delfador, thank you for trusting me to be here with you. Where shall we start the search?
+
+### HH2050
+Dis cave good place for troll, but no good place for softskins. Better find your scep-tar an’ get back to sun-lit places. Which way should we start?
+
+### HH2051
+Very well — then where? How do we find it?
+
+### HH2052
+North and east. More than that, I cannot tell. Whatever beasts, monsters, and other denizens of the dark lurk ahead, I know that we shall prevail.
+
+### HH2053
+Defeat the enemy leader
+
+### HH2054
+Then, fight to claim the Sceptre
+
+### HH2055
+The longer you take to defeat the enemy leader, the more time your other enemies will have to accrue gold.
+
+### HH2056
+Delfador, you’ve told me the importance of the Sceptre of Fire. And I believe you! A powerful magical artifact, and the fabled symbol of the kings of Wesnoth. With the Sceptre in my hand even Asheviere would struggle to deny my claim to the throne.
+
+### HH2057
+Yet it pains me to know that while we delve deep under these mountains, countless people back home are suffering. Elves, men, dwarves; people we’ve missed out helping because we had to come here instead. I hope it’ll be worth it in the end.
+
+### HH2058
+Delfador... other than the prophecy about the Sceptre, you haven’t been keeping any other secrets from me “for my own good”, have you?
+
+### HH2059
+One. But I ask you to restrain your curiosity, for I hope it will never have to come to light. Here and now, we must focus on finding the Sceptre if you are ever to become king.
+
+### HH2060
+What a strange rock formation. Could this be the resting place of the Sceptre?
+
+### HH2061
+There is some power about it, to be sure. But we must clear out the leader of the local fauna before we can investigate further.
+
+### HH2062
+We’ve been wandering for so long, and we still haven’t cleared our way to the Sceptre.
+
+### HH2063
+Even if it really is somewhere here, I fear it is beyond our power to obtain...
+
+### HH2064
+That wasn’t so bad! The vermin are defeated, and the way is clear to explore further.
+
+### HH2065
+I sense great power emanating from the chasm nearby. Everyone, gather round.
+
+### HH2066
+55 gold
+
+### HH2067
+Li’sar’s soldiers have stockpiled some gold here! We’ll put it to better use.
+
+### HH2068
+Near the chasm, the air almost crackled with magical energy. It also became steadily warmer. The floor was smooth and glassy in places, and a faint glow provided a small reprieve from the thick blackness. Volcanic fumes drifted up from cracks in the floor.
+
+### HH2069
+Distant rumbles and earthquakes made it difficult to keep steady footing. The very earth had come alive, heaving, struggling to be relieved of its centuries-old burden...
+
+### HH2070
+We are here. The Sceptre... the earth... the fire... the air around us... everything! It calls out to be freed — I can barely hold it back in my mind.
+
+### HH2071
+I sense it too... there is a strangeness in the air. A fire in the soul of this place. But where? The cave is empty!
+
+### HH2072
+Aye, tha’s nice... except there’s nothin’ here, ye cloud-headed flapdragon! It’s an empty cave!
+
+### HH2073
+But where is it, o’ great Delfador? The cave here is empty. Do we stand in the wrong place?
+
+### HH2074
+Err... is this one o’ those confusing wizard things? Where’s the Sceptre? Th’ cave looks pretty empty to me.
+
+### HH2075
+Yea, truly there is a strangeness in the air here... not of the Light, but of something else entirely. But where is the source? The cave stands empty.
+
+### HH2076
+Err... it— it does? I don’t see anything... Oh! Is this a metaphor? The real treasure is the friends we made along the way?
+
+### HH2077
+Dey say trolls are slow, but even Dosh can see dere’s nothing here. Flat and empty. Nothing for us to take, is dere?
+
+### HH2078
+But where is it? I don’t see a thing!
+
+### HH2079
+On the contrary! My research leads me to believe that we stand in the center of a dormant volcano, which erupted centuries ago and buried the Sceptre in rock. It is indeed here, under the cave floor.
+
+### HH2080
+It shall take time, but my magic can dig the Sceptre out.
+
+### HH2081
+A sound like that can mean only one thing: Konrad and his handler have reached the Sceptre of Fire.
+
+### HH2082
+Princess Li’sar! Villain! Asheviere’s greed must extend far if she would risk her last child this far from Wesnoth, deep under the northern mountains.
+
+### HH2083
+Loyalists, this is it. Within these caves lurks my usurping cousin; the false prince; the puppet of Delfador.
+
+### HH2084
+your comrades dead at Elensefar
+
+### HH2085
+Elensefar ruled by thieves
+
+### HH2086
+supplies pillaged at Fort Tahn
+
+### HH2087
+convoys aflame outside Dan’Tonk
+
+### HH2088
+zombified townsfolk at the peninsula
+
+### HH2089
+dead slaves at the Dwarven Doors
+
+### HH2090
+libraries aflame at Alduin
+
+### HH2091
+rebels at Blackwater Port
+
+### HH2092
+riots at the Bay of Pearls
+
+### HH2093
+undead amok in the hills
+
+### HH2094
+elvish criminals escaping into the south
+
+### HH2095
+trouble with the orcs at Glamdrol
+
+### HH2096
+corpses clogging up the Ford
+
+### HH2097
+blood-stained slopes on Gryphon Mountain
+
+### HH2098
+: $lisar_speech.
+
+### HH2099
+. You have heard the lies he tells, misleading those who would otherwise oppose him
+
+### HH2100
+You know the blood and chaos that follow in his wake$lisar_speech|... Today, we put a stop to it. Is everyone in position?
+
+### HH2101
+Northern company ready and reporting, ma’am.
+
+### HH2102
+Yrridyn
+
+### HH2103
+We’ve burned the trolls out of the eastern tunnels. Our way forward is clear.
+
+### HH2104
+Arynnoc
+
+### HH2105
+Gwytharyn
+
+### HH2106
+My bowmen and I are ready and waiting at the far passage. They won’t get through us, Your Highness.
+
+### HH2107
+Good. And Mirya — scout around for any other exits we’ve missed. We must not allow Konrad to escape with the Sceptre of Fire.
+
+### HH2108
+Li’sar expects us to try to escape? No, I will not yield so easily. Hold strong, friends. We must guard Delfador while he unearths the Sceptre, or perhaps even attack and defeat Li’sar herself!
+
+### HH2109
+The Sceptre is valuable, but your life is even more so, Konrad. If our forces are not yet strong enough to confront the army of Wesnoth, do not be afraid to swallow your pride and flee. I feel fresh air coming from the north.
+
+### HH2110
+Of course, fleeing would surely mean leaving the Sceptre behind...
+
+### HH2111
+Cowardly Victory:
+
+### HH2112
+Move Konrad to any edge of the map
+
+### HH2113
+Normal Victory:
+
+### HH2114
+(gain the Sceptre of Fire)
+
+### HH2115
+Protect Delfador until he unearths the sceptre
+
+### HH2116
+Heroic Victory:
+
+### HH2117
+(gain the Sceptre of Fire, and special armor for Konrad)
+
+### HH2118
+You know I am here to claim the Sceptre as my birthright, Li’sar. Is your hatred so great that you would rather chase after us than even <b><i>try</i></b> to save Wesnoth from the ruin it has fallen to at the hands of your mother?
+
+### HH2119
+I <i>am</i> trying to save it — from you. Do you have any idea how much chaos you and your little gang of ruffians have caused?
+
+### HH2120
+Asheviere took control of Wesnoth with violence, and violence has filled every part of her reign. All she knows is blood! And all she cares about is power.
+
+### HH2121
+You really are just a child. Maybe the Aethenwood runs on friendship and flowers, but here in the real world sometimes people get hurt. And yes, sometimes that means unsavory decisions, like the kind the queen has to make every day.
+
+### HH2122
+Perhaps you truly think you’re acting for the best. But know this: with me today stand free peoples from all corners of Wesnoth, united as one against the tyranny of Asheviere. Whether we defeat you now or never, Wesnoth will never stop fighting for what is right!
+
+### HH2123
+... not bad, as hero speeches go. We’ll see how the palace dungeons change your tune.
+
+### HH2124
+I am making progress, Konrad! We are perhaps half of the way to the Sceptre.
+
+### HH2125
+Almost done, Konrad. We shall soon hold the Sceptre in our hands!
+
+### HH2126
+I see red and gold poking though the earth! We shall have the Sceptre in but another moment!
+
+### HH2127
+Argh! He’s more powerful than we thought. I have to get away!
+
+### HH2128
+Decades of study and practice, only to die in a cave...
+
+### HH2129
+Ack! I’m sorry, Your Highness, I couldn’t stop them...
+
+### HH2130
+For the Aethenwood! For Wesnoth! For all the world!
+
+### HH2131
+The wrath of the elves falls upon you, girl!
+
+### HH2132
+Your mother has much to answer for. We shall start with you.
+
+### HH2133
+Ah’ll teach you and yer men to cage me up, ye obscene trunk of tallow-keech!
+
+### HH2134
+The blood of traitors runs in your veins, girl. In Garard’s name, I strike you down!
+
+### HH2135
+Behold the flames of Alduin!
+
+### HH2136
+By the Light we were made! Lo, and by the Light shall you be un-made!
+
+### HH2137
+This is for Baldras!
+
+### HH2138
+Sorry about this, but it has to be done!
+
+### HH2139
+You done made wrong enemy, softskin!
+
+### HH2140
+I have found an exit from the cavern! Quick, everyone, follow me and we may yet evade Li’sar within the twisting tunnels!
+
+### HH2141
+Did you hear that? An earthquake! What sorcery of yours is this, Delfador? Are you collapsing this whole cavern?
+
+### HH2142
+I am not the cause of these tremors — what does that fool mage of yours think she is doing? The volcano is awakening! Is she trying to kill us and you both!?
+
+### HH2143
+Sorry, Your Highness, queen’s orders. Better that nobody leaves than Konrad does.
+
+### HH2144
+What?! Mirya, there’s no need for this! They’ve left without the Sceptre, and it is a long way to the surface. We’ll have plenty of time to chase them down!
+
+### HH2145
+We are all in terrible danger! Konrad, stay close. You and I must flee with great haste — my spells shall speed our steps!
+
+### HH2146
+It is here! We have found it! The Sceptre of Fire; the Ruby of the Wesfolk; the staff of kings. Konrad, you must come at once!
+
+### HH2147
+The Sceptre, initially dulled from centuries of dust and debris, began to glow from its ruby’s inner fire. Dwarvish runes on the golden handle lit up in pulsating blue as Konrad’s fingers wrapped around the staff.
+
+### HH2148
+The Sceptre is ours! It is not just a great weapon, but also a symbol; a way to convince the people that I would truly belong as king. Now we finally have the upper hand against Asheviere.
+
+### HH2149
+An earthquake!? Delfador, is this your doing? Has removing the Sceptre somehow damaged the cavern?
+
+### HH2150
+I am not the cause of these tremors — what does that fool mage of Li’sar’s think she is doing? The volcano is awakening! Is she trying to kill us and the princess both!?
+
+### HH2151
+What?! Mirya, you’re supposed to be scouting the tunnels, not destroying them.
+
+### HH2152
+What?! Mirya, there’s no need for this! Konrad may have the Sceptre, but we have them surrounded. Even if they escape to the surface we’ll have plenty of time to chase them down!
+
+### HH2153
+But we have only just taken hold of the Sceptre! What about—
+
+### HH2154
+There is no time! Run, Konrad, run!
+
+### HH2155
+You are beaten, villain! With your defeat, we have severed the right hand of Asheviere!
+
+### HH2156
+I can’t believe it. Bested so far from home, and during my own ambush. Embarrassing... Make it quick, then.
+
+### HH2157
+No. You are to be my prisoner, and we shall ransom you to your mother in exchange for her abdication; a better and more merciful use of your head than petty vengeance. Delfador, do you have the Sceptre yet?
+
+### HH2158
+I do! It is here — the Sceptre of Fire; the Ruby of the Wesfolk; the staff of kings. Konrad, I shall bring it to you at once.
+
+### HH2159
+The Sceptre is ours. It is not just a great weapon, Konrad, but also a symbol; more proof of your kingship. And with Li’sar defeated, I wonder if we might add yet another symbol to your claim...
+
+### HH2160
+What have you done, old man? You hold something that looks exactly like my armor, finely crafted and inscribed with symbols of royalty, yet what I still wear is intact. How is this possible?
+
+### HH2161
+A magical copy, with some improvements and details adjusted for Konrad! It will exist only for a year and a day, but that will be more than enough time to overthrow Asheviere.
+
+### HH2162
+Thank you, Delfador. This is truly a great boon! Now, to bind our prisoner and once more ascend to the surface.
+
+### HH2163
+An earthquake!? Delfador, is this also your doing? Has removing the Sceptre somehow damaged the cavern?
+
+### HH2164
+I am not the cause of these tremors — what does that fool mage of Li’sar’s think she is doing? The volcano is awakening! Is she trying to kill us and her princess both!?

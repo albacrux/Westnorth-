@@ -1,0 +1,425 @@
+### HH2319
+You cannot deny, cousin, that Asheviere’s quarrel with the Aethenwood was more than just a quest to capture me and Delfador. Asheviere has a lust for control, and anyone who resists must be destroyed.
+
+### HH2320
+Or what of Asheviere’s attack on the Aethenwood? This was more than just a quest to capture me and Delfador. Asheviere has a lust for control, and anyone who resists must be destroyed.
+
+### HH2321
+I feel... nothing.
+
+### HH2322
+The lich is defeated, Li’sar, and our agreed-upon truce comes to an end. If your soldiers and I are to battle, know that even weakened from the caves they shall still find me a formidable foe.
+
+### HH2323
+The lich is defeated, Li’sar, and our agreed-upon truce comes to an end. If we are to battle, know that even weakened from the caves you shall still find me a formidable foe.
+
+### HH2324
+But you heard my truths about Asheviere — and Malal’s. The dark queen has already harmed countless lives, and will bring all that we love to ruin if we do not stop her. If you are willing, I would welcome your aid in my fight to make Wesnoth a better place.
+
+### HH2325
+My mother has her flaws, but the crimes of which you’ve accused her... I spent my entire childhood listening to my mother give orders and commanding armies around. I’d always given her the benefit of the doubt.
+
+### HH2326
+But I cannot deny there have been signs. I became my mother’s most trusted aide-de-camp. I was sent to quiet the worst of the various rebellions. Of course they fought back. I was never told who most of these people were or why they fought my mother. Now the volcano, and now this lich...
+
+### HH2327
+Free me from these chains and I will join you, even if it means opposing my own flesh. Perhaps together we can save our country in a way that neither of us could alone.
+
+### HH2328
+I will join you, even if it means opposing my own flesh. Perhaps together we can save our country in a way that neither of us could alone.
+
+### HH2329
+We’ve come this far together. There is no reason for me to execute an unarmed woman, enemy though she may be!
+
+### HH2330
+I can’t believe it. Bested so far from home.... and in part by the actions of my own mother. Embarrassing...
+
+### HH2331
+We are beaten! Bested so far from home.... and in part by the actions of the queen...
+
+### HH2332
+Li’sar’s soldiers have fallen, and their camps have become infested with undead! I would rejoice, if we were not surely about to follow them into undeath...
+
+### HH2333
+Ugh... I am faint with hunger and exhausted from our long days underground. We must finish these undead before we become too weak to fight!
+
+### HH2334
+My heart... my head... our long ordeal has taken a toll on us all. I can barely stand, much less fight, and the army is no better. Even if Li’sar is still able to vanquish these undead without our aid, she will surely do the same to us now that we have become so frail!
+
+### HH2335
+scenario name^Snow Plains
+
+### HH2336
+Clan Fell-Hand
+
+### HH2337
+Your Highness, the Princess of Wesnoth! Can that be you, off in the distance?! ...I’d be elated to see you, if you weren’t so clearly marching in rapport with the traitor prince. This is a surprise.
+
+### HH2338
+Konrad’s not the one who tried to kill his own allies in a flood of lava, Mirya. Yet here I stand alive and free, while you are locked behind bars.
+
+### HH2339
+For over a decade now, you’ve served as my mother’s fastest scout and most reliable courier. You’ve seen every major event in the kingdom firsthand; people and battles I’ve only read about in sanitized reports.
+
+### HH2340
+Tell me, when did we stop trying to make Wesnoth a better place; a stronger place? Or was it always this way and I was just too blind to see?
+
+### HH2341
+Urag-Tifer, you must set me free at once. These soldiers before you are rebels and traitors, orc-haters out for your head. Set me free and I will help you fight.
+
+### HH2342
+Set you free so you can magic yourself away without us getting our ransom? Fat chance. Just ’cause I’m an orc doesn’t mean I’m stupid.
+
+### HH2343
+We’ll handle these soldiers the orcish way. C’mon, boys, grab your swords! We’ve got a battle to win!
+
+### HH2344
+Defeat Urag-Tifer
+
+### HH2345
+There’s the mage, but there won’t be time to deal with her until we first defeat these orcs!
+
+### HH2346
+Gah, ah...
+
+### HH2347
+Hands off!! Not another swing at me, or the mage gets it!
+
+### HH2348
+Okay, go ahead. We’re fighting to stop Mirya from returning to my mother, not to rescue her or to keep her as prisoner.
+
+### HH2349
+<b><i>That’s</i></b> all you want?!
+
+### HH2350
+Wait—
+
+### HH2351
+There, she’s dead. Better I lose a ransom than my life.
+
+### HH2352
+Now get out of here. You pinkskins and your politics have caused me enough trouble already...
+
+### HH2353
+Mirya isn’t the type to leave her fate to chance, Konrad. While we’re busy fighting, she’s certainly planning some kind of escape.
+
+### HH2354
+If we take too long to defeat these orcs and capture her, she may slip away from us and back to Asheviere.
+
+### HH2355
+Finally, I’ve burned an opening in these bars. And that oaf of an orc has been too preoccupied with Li’sar to notice! Time to slip away...
+
+### HH2356
+scenario name^A Crisis of Leadership
+
+### HH2357
+Clan Whitefang
+
+### HH2358
+Chief Khargol
+
+### HH2359
+Ga-har
+
+### HH2360
+Aharb
+
+### HH2361
+Arshag
+
+### HH2362
+Rizgab
+
+### HH2363
+Muk-har
+
+### HH2364
+25 gold
+
+### HH2365
+50 gold
+
+### HH2366
+100 gold
+
+### HH2367
+200 gold
+
+### HH2368
+I have the scheming orc locked up, Konrad. My soldiers and I will guard the camp to make sure he doesn’t escape until you safely return.
+
+### HH2369
+Yeah yeah, nice cage. Now, prince — recruit three of your best fighters, and my followers’ wagons will sneak you four into the camp.
+
+### HH2370
+You haven’t seen our camp before, but as long as you stay hidden in my wagons you should be able to freely explore. Once you find the chief, kill him!
+
+### HH2371
+Recruit three units to help Konrad infiltrate the orcish camp
+
+### HH2372
+Find and defeat the Orcish Sovereign
+
+### HH2373
+Konrad can only recruit or recall during this scenario’s first turn. Next turn, Fagh-mok will sneak all your units into the center of the orcish camp.
+
+### HH2374
+Konrad’s soldiers are disguised. They will be permanently revealed after any soldier moves adjacent to an enemy.
+
+### HH2375
+Just you? You’re going alone? ...fine, pick a wagon, get in, and hide under the hay. My goblins will sneak you inside.
+
+### HH2376
+Ready? Pick a wagon, get in, and hide under the hay. Harness your animals to the front. My goblins will sneak you all inside.
+
+### HH2377
+Ready? Pick a wagon, get in, and hide under the hay. Yes, even that big rock thing. My goblins will sneak you all inside.
+
+### HH2378
+Ready? Pick a wagon, get in, and hide under the hay. Err... maybe we can find something less flammable than hay to cover up that fire thing.
+
+### HH2379
+Ready? Pick a wagon, get in, and hide under the hay. My goblins will sneak you all inside.
+
+### HH2380
+Wagons at the gate!
+
+### HH2381
+That you, Razgob? Glad to see you’re bringing pillage with you this time.
+
+### HH2382
+That you, Razgob? Big load of pillage you’ve brought with you this time.
+
+### HH2383
+Wagon Driver
+
+### HH2384
+(shaking) *squeak*
+
+### HH2385
+Stupid runtling, quit trembling! What’re you so afraid of? Go on through and get everything to the stockpiles.
+
+### HH2386
+disguised
+
+### HH2387
+This unit’s mundane exterior conceals assassins within.
+
+### HH2388
+Hey, I think there’s someone hiding inside this wagon! Let’s chase away the driver and break it apart!
+
+### HH2389
+It’s a spy! Which one of you grunts let that worm into our camp?!
+
+### HH2390
+We’re under attack! Check the other wagons! Grab your swords and kill anything that looks out of place!
+
+### HH2391
+Konrad
+
+### HH2392
+They’re getting ready for battle! We have to defeat the chief before we’re overwhelmed.
+
+### HH2393
+Grrrr! Arf!
+
+### HH2394
+Who’s a good girl? Are you a good girl? Are you ready to feast on the bones of our enemies?
+
+### HH2395
+Arf! Arf! Woof!
+
+### HH2396
+Hurry on past, goblin. I don’t want your stench in my nose while I’m trying to eat.
+
+### HH2397
+That last raid was great! I can’t believe the queen is still finding rebel villages for us to plunder!
+
+### HH2398
+Just look at this pile of gold I’ve pillaged! I hope nobody steals my loot while I’m not looking...
+
+### HH2399
+There are caged animals here, many bearing the brand of a chief. They don’t look very well cared for.
+
+### HH2400
+Let us lift the latch on their fence gate, then quietly leave before anybody notices...
+
+### HH2401
+Chief! Chief! Someone opened the pasture gate! Your prize pigs are running free!
+
+### HH2402
+Imbeciles! You three, go guard the pen and find my pigs. When I find out who was responsible...
+
+### HH2403
+Argh, this place is so boring! Why am I stuck guarding this dumb valley instead of going out on raids? I wish something exciting would finally happen...
+
+### HH2404
+Hey, what’re you goblins doing back here? Get lost!
+
+### HH2405
+Look at all those weapons! This must be one of their armories.
+
+### HH2406
+If we can sabotage some without waking that goblin guard, we’ll make it harder for their chief to recruit fighters and respond to our attack.
+
+### HH2407
+The Orcish Sovereign’s gold has been reduced to 0.
+
+### HH2408
+Where’s that useless worm Fagh-Mok? He’s supposed to take orders from me! But he’s been acting suspiciously lately, and now I can’t find him at all.
+
+### HH2409
+I’ll be watching him. He’d better not try anything funny or I’ll chop his head off!
+
+### HH2410
+That must be the orcish chief. He’s the one we need to kill.
+
+### HH2411
+We have reached an orcish keep, but our army is still outside. Any attempt to bring them in would only give the orcs time to deploy more soldiers against us.
+
+### HH2412
+You idiot! What’re you doing back here?! You’re supposed to be fighting the chief!
+
+### HH2413
+Get back in there or our deal’s off!
+
+### HH2414
+You! You’re that wizard from the battle at Dan’Tonk! The one who did the storm and the lightning.
+
+### HH2415
+Bazur always said he wanted a chance to kill you. Now I’ll do what he never could!
+
+### HH2416
+Those were dark days. Today I end your rule as I shall one day end Asheviere’s!
+
+### HH2417
+Hey! Do you see that? That’s the thing the queen told us to watch out for!
+
+### HH2418
+The Sceptre of Fire! Get it!
+
+### HH2419
+Weakling invaders! I’ll kill you all!
+
+### HH2420
+whimper whimper whimper
+
+### HH2421
+You’ll pay for that!
+
+### HH2422
+These foes are beyond my strength!
+
+### HH2423
+Filthy pinkskins!
+
+### HH2424
+Curse you all!
+
+### HH2425
+Gah!!
+
+### HH2426
+Impossible! Arr, how shameful to die at the hands of some stupid assassins...
+
+### HH2427
+Gado-har
+
+### HH2428
+Khargol’s dead! The assassins killed our chief!
+
+### HH2429
+Now is my chance! Set me free, girl, so I can take command of the horde!
+
+### HH2430
+Set you free? Nice try. You’re not getting out of that cage until Konrad returns.
+
+### HH2431
+Stupid girl, you think the other orcs are just going to let him walk out? I must take command. Set me free or your friends all die!
+
+### HH2432
+Rrr... insufferable. I don’t know how Mother stands working with orcs.
+
+### HH2433
+Go. But don’t you dare betray us, or I swear to personally find you and kill you. If you know anything about me, you’ll know that’s a promise I can keep.
+
+### HH2434
+Assassins! I’ll get them!
+
+### HH2435
+You?! What??
+
+### HH2436
+Play dead, you idiot.
+
+### HH2437
+Look, everyone! I have slain the invaders and avenged the murder of our chief!
+
+### HH2438
+As head of Khargol’s personal guard, is only right that I assume the late chief’s duties! Long live chief Fagh-mok the Amazing!
+
+### HH2439
+Akhir
+
+### HH2440
+Fagh-mok? You?! You’re weak! You were nothing more than the chief’s sword-carrier!
+
+### HH2441
+No, I should be chief instead! Khargol respected me most of all! I followed him from the beginning!
+
+### HH2442
+No, I should be chief! My warriors are the bravest, and I am the strongest warrior of all!
+
+### HH2443
+Bovrir
+
+### HH2444
+Strongest?! I could kill both you AND that ingrate Fagh-Mok, with one hand tied behind my back!
+
+### HH2445
+Oh yeah? Come here and try it, you worthless sack of slime!
+
+### HH2446
+I say we kill all three of ’em! Warriors, fight to make me chief and I promise to bathe you all in gold and blood!
+
+### HH2447
+Hail, Li’sar! I return!
+
+### HH2448
+The orcich camp echoes with shouts and screams. I take it Fagh-Mok’s bid to become chief has not gone according to plan?
+
+### HH2449
+Not exactly, no. But at least he held up his end of the bargain, and we ours. Chief Khargol is dead, and until the Whitefangs resolve their succession crisis they’ll be of no aid to Asheviere.
+
+### HH2450
+Then we’ve accomplished what we set out to do. Onwards to the next battle.
+
+### HH2451
+scenario name^Cliffs of Thoria
+
+### HH2452
+Drakes
+
+### HH2453
+There is 80 gold lying in a cove at the bottom of this waterfall!
+
+### HH2454
+All is quiet. Whatever fight was happening here, it ended before we could intervene.
+
+### HH2455
+And the outcome is no mystery — there is a small fleet of boats shattered among the river islands! I shall send a scout to investigate.
+
+### HH2456
+And the outcome is no mystery — there is a small fleet of boats shattered among the river islands! I shall send my familiar to investigate.
+
+### HH2457
+Curious. The wrecks are not of proper ships, but of shallow-draft rafts built only recently; much of their timber is green. Those that were not capsized have been burned. And most curious of all — all flew the banner of Wesnoth.
+
+### HH2458
+Wesnoth! There is only one army of Wesnoth in these lands, and it is the one which I led here to fight you. These must be survivors from the volcano!
+
+### HH2459
+I’m afraid they don’t seem to be survivors any longer, Li’sar.
+
+### HH2460
+Keh Ohn

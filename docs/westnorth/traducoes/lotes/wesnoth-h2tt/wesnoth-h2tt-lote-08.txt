@@ -1,0 +1,370 @@
+### HH866
+The condemned are my friends and allies; rebels who risked everything to oppose the dark queen. Even ignoring our morals, what message would such an act send? Who would still support us after such a display?
+
+### HH867
+If we are to rule Wesnoth, we must prove ourselves better than Asheviere, not equal. We must defeat her before she can carry out her executions.
+
+### HH868
+Konrad speaks wisdom. Risky though it may be, we should march at once to Weldyn. There is no time to spare.
+
+### HH869
+Very well. This is it, then.
+
+### HH870
+Asheviere has left us no time to stop and fight. We must reach Weldyn before she can carry out her executions.
+
+### HH871
+The Elves Besieged
+
+### HH872
+NOTE: ‘Deadly’ difficulty is intended to be a frighteningly difficult challenge for players who already know many of this campaign’s secrets. If this is your first time playing Heir to the Throne, you may want to try a lower difficulty.
+
+### HH873
+In the twenty-eighth year of the reign of Garard II, King of Wesnoth, the kingdom made bitter war against the Orcs of the North.
+
+### HH874
+The Northern host encamped at Galcadar, by the Ford of Abez, and the King led his forces to meet them. Years of war brought Wesnoth to the brink of ruin, but at long last victory was won through the actions of Garard’s arch-mage, Delfador.
+
+### HH875
+Garard’s son, the Crown Prince Eldred, joined in the revelry as the King celebrated his victory. Eldred was bright and driven, and might one day have grown into a wise ruler. Unfortunately for Garard, his son was also ambitious... and treacherous.
+
+### HH876
+At the height of Garard’s triumph, Eldred struck the old King down in cold blood. Seizing the crown for himself, the young prince led his father’s army south towards Weldyn.
+
+### HH877
+Garard’s queen, Asheviere, looked on with glee, having orchestrated much of her son’s treachery. The rule of Eldred would surely satisfy her lust for power far better than her husband’s had.
+
+### HH878
+But Delfador the arch-mage had not fallen alongside his king. Returning from a distant battle, he mustered a force of loyalists to fight the young prince and avenge the King’s death. The loyalist army marched south to meet Eldred.
+
+### HH879
+Eldred made war upon the loyalists with his mother’s advice ringing in his ears: <i>“Fight no one great or small except the old mage, whose head should be severed from his shoulders.”</i>
+
+### HH880
+And Eldred did indeed meet Delfador face-to-face in battle, along the high road to Weldyn. Sword clashed against staff, as the wise old mage fought the brash young warrior.
+
+### HH881
+In the end Delfador’s men were defeated and routed, but Asheviere found her son’s lifeless body, fixed to the ground by the great mage’s staff.
+
+### HH882
+Asheviere herself then took command of the army and led it back to Weldyn. Knowing that the King’s young nephews were next in line to the throne, she ordered them all killed and declared herself Queen of Wesnoth, striking down any lord bold enough to oppose her.
+
+### HH883
+Soon after news of Asheviere’s orders reached Delfador, he secretly entered the palace and stole away Konrad, the youngest of Garard’s nephews, thereby saving him from death.
+
+### HH884
+Fleeing to the Aethenwood beyond the south-western border of Wesnoth, Delfador raised the child Konrad under the protection of the elves, watching sadly as Asheviere’s reign of terror over the land began...
+
+### HH885
+10 gold
+
+### HH886
+A little gold for use in magical experiments. I’m sure it won’t be missed.
+
+### HH887
+Konrad!
+
+### HH888
+Konrad, wake up!
+
+### HH889
+<i>(yawn)</i> What a vivid dream. Asheviere and Eldred, Delfador and Garard, just like in the histories...
+
+### HH890
+Wake up, wake up, wake up! Curse you Konrad, get up and get out here! We’re under attack!
+
+### HH891
+I’m up, I’m up. What’s the “attack” today, Delfador? Orcs in the walls? Magi under my bedsheets?
+
+### HH892
+No, you daft child, nothing like that! Grab your sword and come outside!
+
+### HH893
+Well, I’d better do as he says. Last time I missed battle training, Ethiliel made me spend all week transcribing her poetry. <i>(shudder)</i>
+
+### HH894
+Explore your home
+
+### HH895
+Meet Delfador
+
+### HH896
+No time to rest! Got to train hard if I ever want to be a good king.
+
+### HH897
+Looks like Delfador’s written part of a letter. “<i>Sir Kaylan, I hope this missive finds you well. Lord Maddock’s latest report is worrying: the recent mobilization suggests...</i>”
+
+### HH898
+The letter trails off there.
+
+### HH899
+“<i>The Young Statesman’s Political Primer</i>”
+“<i>Basics of Swordsmanship, feat. Sergeant Mari</i>”
+“<i>An Abridged History of Wesnoth, by Delfador</i>”
+
+### HH900
+My textbooks, courtesy of the Aethenwood. The shelves get fuller every day.
+
+### HH901
+Hi-ya! Take that Eldred! Take that Asheviere!
+
+### HH902
+This is good practice! I’m starting to tire myself out.
+
+### HH903
+Whew... I’m bruised and exhausted. It’s been good training so far, but if I keep throwing myself at this dummy I’m worried I might faint!
+
+### HH904
+Well, time to see what Delfador’s so excited about.
+
+### HH905
+Army of Wesnoth
+
+### HH906
+Aethenwood Elves
+
+### HH907
+60 gold
+
+### HH908
+30 gold
+
+### HH909
+I’m here, Delfador! I thought you were calling me for more training, but there’s smoke rising from the forest. What’s going on?
+
+### HH910
+Trouble from your Queen Asheviere, child! She knows that we sheltered you throughout your youth. Now she comes bearing fiery retribution, and the dawn of a dark age for the Aethenwood.
+
+### HH911
+I have already been injured. I fear she is after you personally, Master Konrad!
+
+### HH912
+They have us nearly surrounded, but we can still flee to the west. I will protect you!
+
+### HH913
+But what about the elves? They are our friends! We have to help fight!
+
+### HH914
+Asheviere is all of our enemy. We will fight the invaders, but you must escape, Konrad. Lord Kalenz has commanded your safety. It is imperative that you escape!
+
+### HH915
+Galdrad is right. Do not throw your life away so easily, Your Highness.
+
+### HH916
+There can be no looking back. We must go quickly!
+
+### HH917
+Move Konrad and Delfador to the west edge of the map
+
+### HH918
+Watch out for the fire!
+
+### HH919
+Konrad, it took you some time to rise this morning. I’m not angry, but I am worried. I won’t always be here to keep you safe!
+
+### HH920
+I know, Delfador, and I’m sorry. This is horrible! How did the fires get so close without me noticing!?
+
+### HH921
+I’ve never seen so many humans all in one place before. I can’t believe you and I are really the same as them...
+
+### HH922
+<i><b>I’m</b></i> sorry you couldn’t have grown up among your own people. Our kind can be a little crude, but we aren’t usually so bad — it’s Asheviere who’s stirred up all this mischief.
+
+### HH923
+And if my suspicions are true, this is merely a small part of the greater whole of her armies! We must get out of this forest so we can see what else is going on.
+
+### HH924
+Surround the enclaves! Don’t let anyone escape!
+
+### HH925
+I am Galdrad. You will have to fight me to get any further!
+
+### HH926
+Leave my home alone, you villain!
+
+### HH927
+You’re just an imposter! Everyone knows the real Prince Konrad died long ago.
+
+### HH928
+Oh no, it’s HIM, it’s Delfador THE GREAT! Get me out of here!
+
+### HH929
+My reputation precedes me.
+
+### HH930
+Only fools dare oppose me.
+
+### HH931
+Wow, you’ve defeated all the invaders and saved the Aethenwood! I didn’t expect this to be possible, so if you’re reading this message in-game you’ve exceeded all expectations! (or you’re cheating to see what happens / using overpowered add-ons)
+
+### HH932
+Unfortunately this breaks the story, so for the rest of the campaign we’re going to have to pretend that this never happened, okay?
+
+### HH933
+Impossible! I must report back to the queen.
+
+### HH934
+Hurry, Delfador! I’m not leaving without you.
+
+### HH935
+Hurry along, Konrad! We leave together, or not at all.
+
+### HH936
+Time to go, Konrad! Come on!
+
+### HH937
+Of course you are right, Delfador. But what will become of our friends here?
+
+### HH938
+The elves will fight. They may even prevail. But I fear things do not bode well for them. Let us not speak of it now. Onward!
+
+### HH939
+Hurry, hurry! We have but a moment left.
+
+### HH940
+General, we’ve seized the western forest and occupied the elf-roads! The rest of the men will be here shortly.
+
+### HH941
+We have run out of time! There can be no more escape...
+
+### HH942
+Quillan
+
+### HH943
+Tanyth
+
+### HH944
+Master Konrad, I am pleased to see that you have escaped! And even more pleased to see that you have returned.
+
+### HH945
+What is the matter, Quillan? We had planned for you to all go into hiding after Konrad and I fled, if you could not defeat the attackers. Yet the fighting continues.
+
+### HH946
+I suspect Elensefar to be under siege as well — I cannot leave Maddock to fight alone, yet neither can I leave you elves to be slaughtered.
+
+### HH947
+Quillan, what’s going on? You were all to have gone into hiding after I fled, if you could not defeat the attackers, but I still see fires and fighting in the distance!
+
+### HH948
+Our lines have been broken; men pour into the Aethenwood. The marshals are coordinating a retreat, but are being harried at every step.
+
+### HH949
+Don’t let them get away! The queen demands a total victory!
+
+### HH950
+Kill any who resist, but take the rest alive. We need prisoners for interrogation and slaves for the mines!
+
+### HH951
+My riders and I are the first to break free of our encirclement! We are swift enough to escape the spears, but our slower brethren may be caught as they retreat.
+
+### HH952
+They will be here soon. Konrad, you must help us all reach safety across the river!
+
+### HH953
+Survive until all elves escape or die ($dead_elves dead so far)
+
+### HH954
+15 or fewer deaths: recruit Elvish Archers
+
+### HH955
+10 or fewer deaths: recruit Elvish Scouts
+
+### HH956
+5 or fewer deaths: recruit Elvish Fighters
+
+### HH957
+The elves are going south across the river, but we must stand our ground and help them escape!
+
+### HH958
+I have reached the southern shore! Scatter into the deep forest!
+
+### HH959
+Will none of you stay and help fight? If we all stand together, surely we can resist the invaders!
+
+### HH960
+To stand together is to fall together, Konrad. We defended our homes in the east as best we could, but now the decision has been made to scatter, not to fight.
+
+### HH961
+The Aethenwood is but a backwater compared to Wesmere or the Lintanir; the might of Wesnoth is beyond our capacity to withstand. We must scatter and hide if we wish any hope of evading your kin.
+
+### HH962
+Be swift, friends. We must cross the river and vanish into the southern woods before our pursuers catch us!
+
+### HH963
+Where are my fencers? They should have started their attack by now.
+
+### HH964
+Aramis
+
+### HH965
+Sorry for the delay, Lieutenant! We’re finally in position, and ready to help intercept the elves.
+
+### HH966
+How many more elves are left to evacuate from the east-halls? We cannot keep fighting forever!
+
+### HH967
+Not many. Galdrad is managing the rest of the retreat — you will see him soon!
+
+### HH968
+Not many. Ethiliel is managing the rest of the retreat — you will see her soon!
+
+### HH969
+Not many. Tanyth is managing the rest of the retreat — you will see her soon!
+
+### HH970
+Konrad, I lead the last of the evacuees — we shall make for the ford at once. But be wary, for the human general comes nipping at our heels!
+
+### HH971
+female^Konrad, I lead the last of the evacuees — we shall make for the ford at once. But be wary, for the human general comes nipping at our heels!
+
+### HH972
+Keep pushing forward — don’t let any more of them escape. Twenty gold pieces for whoever takes the head of their leader!
+
+### HH973
+... is that Konrad? The pretender prince!? He’s returned! We have an opportunity to make up for our previous failure — men, seize him at once!
+
+### HH974
+You should never have attacked my home, you villain!
+
+### HH975
+That’s the last of their leaders defeated! With Wesnoth beaten back, even if only temporarily, the rest of the elves can safely evacuate.
+
+### HH976
+Scatter to the south; scatter to the west! Spread ourselves in hiding across the entire wood, and they shall never be able to root us out.
+
+### HH977
+You have my gratitude, friend Konrad. Without your help, this would surely have been a great slaughter. Allow us to aid you in return.
+
+### HH978
+With so many of our number safely escaped, our archers, fighter, and scouts all stand ready to join you on your journey!
+
+### HH979
+Konrad can now recruit Elvish Archers, Fighters, and Scouts!
+
+### HH980
+Though some of our number have fallen, many have escaped to safety! Our archers and scouts both stand ready to join you on your journey.
+
+### HH981
+Konrad can now recruit Elvish Archers and Scouts!
+
+### HH982
+Though many of our number have fallen, at least some have escaped. Our archers stand ready to join you on your journey.
+
+### HH983
+Konrad can now recruit Elvish Archers!
+
+### HH984
+Yet even with your aid, only a scant few of us elves have escaped. I fear that none of our number can be spared to join you on your journey.
+
+### HH985
+Now, young prince, it is time for us to make our escape as well. Be swift — make for the western forest!
+
+### HH986
+Now it’s time for us to make our escape too. Quick, make for the western forest!
+
+### HH987
+scenario name^Blackwater Port
+
+### HH988
+Mokolo Qimur

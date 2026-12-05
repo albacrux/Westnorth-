@@ -1,0 +1,388 @@
+### TD699
+Destroy hostile cave entrances to prevent enemies from emerging.
+
+### TD700
+RraaaAAARRRGGG!
+
+### TD701
+Ghost!! How’re we supposed to fight something our weapons can barely touch!?
+
+### TD702
+Wha— what’s happening!?
+
+### TD703
+The undead have gone! Thank the gods! It’s finally over.
+
+### TD704
+I’m alive... I can’t believe it...
+
+### TD705
+female^I’m alive... I can’t believe it...
+
+### TD706
+I think we won! ...but how?
+
+### TD707
+female^I think we won! ...but how?
+
+### TD708
+The center crypt’s collapsing! We’ve failed!
+
+### TD709
+We did our best, but the boss ain’t comin’ back out anytime soon. We’d better scram back down south before the same happens to us.
+
+### TD710
+Houses of the Dead
+
+### TD711
+Meanwhile...
+
+### TD712
+Stand and fight me, drake! You and your saurians have caused Wesnoth enough harm. In the name of King Garard, your villainy ends here.
+
+### TD713
+...I suppose we’ll have to do this the hard way.
+
+### TD714
+Find Omaranth
+
+### TD715
+A drakish tomb? This looks ominous...
+
+### TD716
+A ghost! Walking corpses are a great evil, but mastery over spirits is far fouler still. Damned vessels, conscious but enslaved... yet where there are enchantments, there are opportunities.
+
+### TD717
+I must concentrate. The slightest mistake in the casting of this spell could be fatal.
+
+### TD718
+I call upon the name of An-Usrukhar the Great. I invoke the Mirror of Evanescent Time!
+
+### TD719
+I challenge life against death! I invoke freedom against order! I wield light against darkness!
+
+### TD720
+May the coils of servitude be broken! Spirit of the damned, be freed from your master.
+
+### TD721
+My mind... is my own...
+
+### TD722
+Speak, spectre! Tell me of this place. Where is the drake they call the “Great One”?
+
+### TD723
+I do not know. I know nothing of drakes. I am a man. My name is Aethyr... I had almost forgotten. I died long ago, in a great battle...
+
+### TD724
+Aethyr
+
+### TD725
+You’re the spirit of a human? How did you come to roam these drakish halls, so far from the lands of men?
+
+### TD726
+Iliah-Malal brought me here. He made me promises of life renewed, but instead bound me to his will. Perhaps Iliah-Malal will know of your drake.
+
+### TD727
+A necromancer? Troubling. Yes, I should very much like to meet this Iliah-Malal.
+
+### TD728
+Find Iliah-Malal
+
+### TD729
+Delfador can capture hostile ghosts by moving adjacent to them, unless he is polymorphed.
+
+### TD730
+Allied ghosts will not follow you to the next scenario.
+
+### TD731
+Ghost Captured
+
+### TD732
+Sythan
+
+### TD733
+I was once a great lord... I commanded armies! Iliah-Malal promised I would lead again.
+
+### TD734
+It was all a lie. I became only his slave.
+
+### TD735
+Vellin Ka
+
+### TD736
+Your banners were red.
+Your spears were sharp.
+Your hearts were cold.
+
+### TD737
+Iliah-Malal led your army.
+Iliah-Malal burned our Eyrie.
+Iliah-Malal will die.
+
+### TD738
+You’re a drake, and Iliah-Malal razed your home alongside... an army of living men? And what of the drake called Omaranth; how did he survive if the rest of you did not?
+
+### TD739
+Omaranth was Dominant of our Flight.
+Omaranth was strongest in our Eyrie.
+Omaranth’s fate was not seen by I.
+
+### TD740
+A passage to the world above! Oh, how I long to go through and see the sun again...
+
+### TD741
+Focus, spirit. This necromancer Iliah-Malal must have raised these corpses, and now sends them against my allies on the surface. We must not abandon our task here.
+
+### TD742
+Hagha-Tan
+
+### TD743
+The chief called me to war... I knew the attack was risky, but I was willing...
+
+### TD744
+If you’re a recently-dead orc, does that mean you fell in battle against Wesnoth? What can you tell me about your allies’ battle plans? Troop movements?
+
+### TD745
+You are no lord of mine, man of Wesnoth. I serve only my clan.
+
+### TD746
+Melinna
+
+### TD747
+Are you a drake? Do you know anything about Omaranth, or this necromancer Iliah-Malal?
+
+### TD748
+I know only what I knew in life, Delfador. Yes, I recognize you... Garard’s attack dog...
+
+### TD749
+I was once a lady of the court. But the dead found me in the night. Now I find myself here, in a form reflecting my fate. Who helped undead sneak into Wesnoth? Why didn’t you keep us all safe...
+
+### TD750
+There is a gate here, sealed by runic energy. My magic should be able to open it, but we must be prepared for whatever lies beyond.
+
+### TD751
+Only Delfador has the power to open these gates... whatever lies beyond will be most dangerous...
+
+### TD752
+Whatever lurks behind this gate, it will be dangerous. I should make sure I am prepared before I proceed.
+
+### TD753
+Open the gate
+
+### TD754
+Wait
+
+### TD755
+You! With so many undead about I was expecting to find the necromancer... I don’t entirely understand what’s going on here, but I do know that you’re an enemy of Wesnoth, and that’s good enough for me.
+
+### TD756
+YOU INVADE MY HOME.
+YOU SLAY MY SERVANTS.
+YOU UNDERSTAND NOTHING.
+
+### TD757
+NOW, YOU DIE.
+
+### TD758
+Defeat Omaranth
+
+### TD759
+Ah ha, ha ha ha...
+
+### TD760
+Well fought, Delfador! They warned me you were dangerous, but to have found me amidst all the vastness of the north — you have truly exceeded all expectations!
+
+### TD761
+Now the story begins to make sense. The Omaranth I saw was never more than an illusion. You are Iliah-Malal.
+
+### TD762
+You wiped out this flight of drakes, and took the visage of their leader. You led the saurians to join Clan Blackcrest, and you sent them to war against Wesnoth. But why? How does all this fighting benefit a mage?
+
+### TD763
+How does all <i><b>your</b></i> fighting benefit <i><b>you</b></i>? Decades of war, and what has been gained? While you bleed for a failing country and an aging king, your whole life is passing you by. You’re on the wrong side of history, Delfador war-mage.
+
+### TD764
+But you don’t have to be. Walk away! Stop wasting your life in service of an old man, and finally act for yourself! Delfador, I have allies under whose patronage you could live like a king, if you would only accept them!
+
+### TD765
+Like a king? I already serve a king, Iliah-Malal, and am well-loved for it. Protecting Wesnoth is my <b><i>duty</i></b>. King Garard is my <b><i>friend</i></b>. I hope you did not think to break me down so easily.
+
+### TD766
+Bah, remain a fool, then. You will not find me so easily broken either.
+
+### TD767
+Powers of darkness, confound my foes!
+
+### TD768
+Find and defeat Iliah-Malal, before his undead overwhelm you.
+
+### TD769
+Nice try, Delfador! You’ve only destroyed another illusion.
+
+### TD770
+So you have found the real me. No matter. I shall have you yet, Delfador!
+
+### TD771
+Shadows consume you!
+
+### TD772
+I should... have kept... my potion...
+
+### TD773
+Elende’s prophecy rings true once more: <i>“A figure of shadow cloaked in the spirits of the dead”</i>... Good riddance. His meddling in life and death has been the cause of great evil.
+
+### TD774
+I am free... free! You have breathed into me a ravenousness for life anew, life to drain from those who roam unfettered under the pale sun. Take us into your service, Delfador; lead us to your foes! Lead us against the living!
+
+### TD775
+No, no! Do not tempt me, I beg you, for that way madness lies... should I ever start down that dark path I would never become free of it.
+
+### TD776
+No. But you have been of great service today, and for that you shall be rewarded with peace.
+
+### TD777
+Return to your land of calm and quiet, and trouble the living no longer. I shall save my country without your help.
+
+### TD778
+From the dead I came, and to the dead I return...
+
+### TD779
+Rock and dust, bone and stone...
+
+### TD780
+Avenge my flight...
+
+### TD781
+Good luck, Delfador... Don’t trust anyone...
+
+### TD782
+That one has returned to the land of the dead. Maybe I could have captured it, if only I’d had a chance to try.
+
+### TD783
+Elensefar Outskirts
+
+### TD784
+The answer is no. Garard, Elensefar has no interest in joining your little war-clique. You’ve already stirred up enough trouble; trade up the river is failing, and goblins are once again raiding my northern border.
+
+### TD785
+All the more reason to join forces and wipe the orcs out! Think how much territory we could command if the Northlands were fully open to human settlement.
+
+### TD786
+If you were <i>winning</i>, certainly, but then we wouldn’t be speaking together here, would we? You’ve never been one for sharing the spoils.
+
+### TD787
+Now if you’ll excuse me, warmonger, I have a city to govern.
+
+### TD788
+Damn his cowardice! Still no word from Lionel?
+
+### TD789
+(stares)
+
+### TD790
+Speak UP, boy! I raised you to be a killer, not a coward!
+
+### TD791
+You hardly raised me at all...
+
+### TD792
+Oh, confound it. Why did I let those infernal rumors convince me to send away my best general and most loyal soldiers?
+
+Lionel is missing in action, Arand becomes more paranoid by the day, and you still speak softer than a mouse. This is war — Wesnoth needs a warrior prince.
+
+### TD793
+Even reliable Delfador took off months ago on some wild goose chase in the Northlands. Some days it feels like the whole world is moving against me... perhaps it is an omen of things to come.
+
+### TD794
+The coward’s option once more rears its ugly head. Negotiate, capitulate; yield the border to the butchers. Give unto the orcs their pound of flesh.
+
+### TD795
+How many would die? How many have already died to this problem of my own making? I can already feel the kings of old judging me in my failure, my squandering of everything they fought so hard to build...
+
+### TD796
+No. I will not go down in history as a failed king; a weakling, a coward powerless to protect his people against the savages beyond. I have chosen the path of war, and I will see it through to its bloody end.
+
+### TD797
+Riders, summon the reserves. Empty Halstead! Empty Weldyn! I want every child old enough to walk and every elder young enough to stand!
+
+In two weeks time we march across the ford and assault the Blackcrest war-camp. Come hell or high water, we will yet have our victory.
+
+### TD798
+Galcadar
+
+### TD799
+Saurian Defectors
+
+### TD800
+Chief Ghuvog
+
+### TD801
+Saurians of Saurgrath! It is I, your Great One, bringing an even greater warning!
+
+### TD802
+These orcs have, umm, conspired to betray you! You must strike first and kill them all — now hear me and obey!
+
+### TD803
+Can it be? The Great One ssspeaksss to usss! I am not worthy! I am blessed to hear your great voice, unusssual though it may be!
+
+### TD804
+Yesss, the great fiery one has sssaved usss! If the orcsss will betray us, then we mussst ssstrike firssst!
+
+### TD805
+...caution, caution, ssomething isss not right! Where are the ssseven matriarchsss? Why does the Great One ssspeak ssso nasssally?
+
+### TD806
+Do you not sssee her majesssty? It isss not our place to quessstion the great fiery one!
+
+### TD807
+Shut it, all of you! I don’t know why any of youse care what some off-brand dragon says, but don’t forget that you lizards made a deal to fight with us against Wesnoth. Even paid <i>us</i> for the privilege, you dumb little worms!
+
+Now form up and get in line, before I have to beat some discipline into you!
+
+### TD808
+You insssult usss! Worssse, you dare insssult the Great One! Curssses upon you, cursses upon you! We ssshall fight you, we mussst fight you!
+
+### TD809
+Yesss, we mussst fight! Fight the orcsss!
+
+### TD810
+Oh yeah? Try me, you filthy sacks of lizard slime; I’ll teach youse your proper place! To arms, Blackcrests!!
+
+### TD811
+Wesnoth’s foes are thrown into chaos! Iliah-Malal’s illusion magic has done much harm. In my hands, perhaps it can do some good.
+
+### TD812
+This is the great western horde — these tents have been a staging ground for every Blackcrest attack on Wesnoth since they first entered the war, so many years ago.
+
+### TD813
+Every time I tried to lead soldiers across the river, it was these fortifications that pushed me back. ’tis a funny feeling to finally see them from the north side.
+
+### TD814
+But more importantly, this is where the Blackcrest war-chief commands his clan.
+
+### TD815
+With most of the saurians defecting, this is our chance to kill the Blackcrest chief and break their grip on the Abez once and for all. It’s all led up to this! We can end things here and now!
+
+### TD816
+For the sake of all Wesnoth, for the sake of King Garard, we cannot fail.
+
+### TD817
+Defeat Ghuvog, the Blackcrest war-chief
+
+### TD818
+Death of Garard
+
+### TD819
+female^Are you certain you’re prepared for this fight, $companion_name? You’re an outlaw, not a soldier, and your posse has already bled more than I paid you for. I shan’t lie and say your help is unneeded, but neither should I take it for granted.
+
+### TD820
+Are you certain you’re prepared for this fight, $companion_name? You’re an outlaw, not a soldier, and your posse has already bled more than I paid you for. I shan’t lie and say your help is unneeded, but neither should I take it for granted.
+
+### TD821
+...fighting a whole orcish army is a bit more than I signed on for, but you say this is important and I trust you. I’m ready for this if you are.
+
+### TD822
+female^...fighting a whole orcish army is a bit more than I signed on for, but you say this is important and I trust you. I’m ready for this if you are.
+
+### TD823
+And hey, if nothing else, at least I’ve got to admit that adventuring with you pays a lot better than skulkin’ around picking pockets.

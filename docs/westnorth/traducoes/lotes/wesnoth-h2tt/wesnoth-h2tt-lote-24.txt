@@ -1,0 +1,308 @@
+### HH2700
+Congratulations on your entry into the queen’s service, orcs. To earn your first payment, bring me the heads of the rebel leaders.
+
+### HH2701
+You’re a good mage, Mirya. It’s a shame you’re a bad person.
+
+### HH2702
+Ow! I think it’s time to take my leave. No point dying for the cause when I could live for it instead.
+
+### HH2703
+You will not leave. Morium libre vintis!
+
+### HH2704
+My spell is broken!
+
+### HH2705
+Look, to the west! There is a great plume of dust visible just over the horizon.
+
+### HH2706
+That road leads to Dan’Tonk — there must be a column of soldiers marching to my mother’s aid. They’ll be here any moment.
+
+### HH2707
+Your Majesty! So Konrad has come, just as you said he would. My army will make short work of him.
+
+### HH2708
+I’m sorry it had to come to this, Isolde. I respected you.
+
+### HH2709
+You picked the wrong side, princess. I’ll try to capture you alive.
+
+### HH2710
+Don’t surrender, my queen! Do not let my death be in vain!
+
+### HH2711
+I hear the rhythmic beat of war-drums. There is a vast orcish host approaching from the northeast, behind us! They must have come a long way to make war.
+
+### HH2712
+Should’ve taken me up on my offer when you had the chance, Konrad. If I can’t kill the chief, maybe I can still win his favor by killing you!
+
+### HH2713
+Coming here was a poor decision, orc. The dark queen’s reign is at an end. You lash yourself to a sinking ship.
+
+### HH2714
+Yeah yeah. Let’s get on with the fighting!
+
+### HH2715
+Arrrgh! What a waste...
+
+### HH2716
+There is a thunder of approaching hooves in the south! The Horse Clans have come.
+
+### HH2717
+Hail, good Asheviere! We have taken the long road and come around by the south to surprise the rebels!
+
+### HH2718
+More likely you took the long road hoping to miss the worst of the fighting. I expected better, Bayar. We will discuss this after the battle.
+
+### HH2719
+Ignore him. Run them down like dogs.
+
+### HH2720
+No! I am beaten! Perhaps the dark queen truly can be bested...
+
+### HH2721
+Mother, I swore to end your reign of evil, and now I shall.
+
+### HH2722
+Daughter, I built this kingdom for you. It has all been for you!
+
+### HH2723
+Even now, can you not tell the truth? Your greed has corrupted your soul. You are a monster! A murderess! It pains me to kill you, Mother, but you have chosen your own fate. For Wesnoth!
+
+### HH2724
+You have hunted me across the countryside, indeed across the years. Here I am, Dark Queen.
+
+### HH2725
+I was sure I had killed you, yet you haunt me still. Be gone, demon! I banish you, ghost!
+
+### HH2726
+Oh, wretched lady, I am very real. The land has suffered from your greed and ambition. You will now be held to account for your misdeeds. For the young Prince Konrad! For WESNOTH!
+
+### HH2727
+As I destroyed your son, I now destroy you.
+
+### HH2728
+You were always defiant, wizard, and no one has thwarted my plans as determinedly as you.
+
+### HH2729
+I have always been a humble servant of the Crown, and remain such even now.
+
+### HH2730
+Delfador! You utterly disgust me, you sniveling worm. How dare you confront me, your queen?
+
+### HH2731
+How dare I? I, High Provost of the Council of Archmagi...
+
+### HH2732
+... bearer of the staff of An-Usrukhar, guardian of the book of Crelanu ...
+
+### HH2733
+... Mage Protector of The Kingdom Of The Peoples Of The West-North, Chief Advisor to the Crown...
+
+### HH2734
+... and personal counselor to my King and my friend, Garard the Second, whom you most foully betrayed...
+
+### HH2735
+I am Delfador the Great and TODAY YOU MEET YOUR ATONEMENT!
+
+### HH2736
+Treason! The evil ones have slain me!
+
+### HH2737
+For too long has your darkness troubled the world, Asheviere. Your time has come!
+
+### HH2738
+Vengeance for the fallen! Vengeance for Deoran!
+
+### HH2739
+The hand of the Clans strikes you down, witch! Vengeance for my king! Vengeance for Garard!
+
+### HH2740
+Dark queen, your evil ends this day. In the name of the Light, I purge you from this world!
+
+### HH2741
+Here’s for Baldras! Here’s for Delwyn and Dallben!
+
+### HH2742
+Dinnae recognize me, do ye? You sent me to the gibbet, ye milksop, ye coward! Ah’ll cut that lubberworting head right off yer steamin’ corpse!
+
+### HH2743
+Sorry about this! Oh, how did I get caught up in all this?
+
+### HH2744
+For Alduin! For my friends, my apprentices, and my home! Now burn!
+
+### HH2745
+For Alduin! For my friends, my family, and my home! Now burn!
+
+### HH2746
+Dis not personal, queen. But Dosh gonna squash you like frog.
+
+### HH2747
+Oh, such indignity to have the final blow struck by some lowborn grunt...
+
+### HH2748
+And so passes Asheviere, queen of Wesnoth.
+
+### HH2749
+We have won at last! Li’sar! You will be queen!
+
+### HH2750
+Yes, but I won’t ever forget what you have done for me, Konrad. And you, Delfador.
+
+### HH2751
+So much blood. So much death. For what? A title?
+
+### HH2752
+For justice, Elf Lord. We fight because if we do not, evil would prevail. But, I implore you to let the dead have their rest. We have taken victory. Tomorrow is a new day, friends... let us build this kingdom anew.
+
+### HH2753
+We have taken victory. Tomorrow is a new day, friends... let us build this kingdom anew.
+
+### HH2754
+And so the Dark Queen’s reign was ended.
+
+### HH2755
+Li’sar, daughter of Garard II and Heir to the Throne of Wesnoth, was crowned Queen and Bearer of the Sceptre of Fire, which she would pass on to all her successors. Her reign was long, and she undid much of the evil deeds of her mother.
+
+### HH2756
+Delfador became Li’sar’s High Counselor, advising her in the most important matters of state. He lived until a ripe old age and was granted a royal funeral, after which he was buried in the Royal Crypt in Weldyn.
+
+### HH2757
+Chantal ventured into the palace dungeons, where she found her great-grandfather Kalenz among many other prisoners. Together they returned to their home in the north and never again came to the lands of men.
+
+### HH2758
+Kalenz and Chantal returned to their homes in the north, and never again came to the lands of men.
+
+### HH2759
+Kalenz returned to his home in the north and never again came to the lands of men.
+
+### HH2760
+Haldiel — and Kaylan — returned to the Horse Plains. With the queen defeated and her supporters among the the Horse Lords disgraced, the returnees gained much clout within the Horse Clans, and enacted reform.
+
+### HH2761
+Haldiel returned to the Horse Plains. The queen’s supporters were embarrassed by her defeat, but Kaylan’s death left Konrad’s allies with no one to rally behind. Change would be slow.
+
+### HH2762
+Moremirmu lived the rest of his days as a wandering warrior, bringing light and hope wherever he went. When at last he fell, he was buried with honors and laid to rest among the other heroes of his order.
+
+### HH2763
+Harper returned to the Three Sisters, where she led her people back to the mainland, to reclaim their ruined hometowns. Delwyn and Dallben were rebuilt, and prospered.
+
+### HH2764
+With Konrad’s blessing, Ulfdain rallied a company of soldiers — dwarves and men both — and set out to fight for Knalga. They were never heard from again.
+
+### HH2765
+Jeniver swallowed her pride and traveled to Alduin. At Delfador’s insistence she was awarded a professorship, and would go on to contribute greatly to the advancement of alchemy and the training of young minds.
+
+### HH2766
+Seimus returned to Alduin, where he was hailed as a hero by many (and reviled by a few). He presided over the academy for many years, where he was often visited by his friend Delfador.
+
+### HH2767
+His grandparents’ loan was repaid in full, plus interest.
+
+### HH2768
+Inspired by Konrad’s leadership, Elrian forwent his study of magic and instead devoted himself to the study of strategy. In time, he would become one of the Crown’s top generals.
+
+### HH2769
+Dosh returned to the north, where stories of his battle-feats and exceptional intelligence (for a troll) made him a figure of some renown. In time he accrued enough followers to start his own clan, which he ruled wisely as chief.
+
+### HH2770
+Konrad kept his promise to Merle, channeling gold and attention towards the Dulatus hills. That place became known as a home of great craftsmen.
+
+### HH2771
+Jotha eventually returned to his home in the north, this time alongside many other merfolk. The Bay of Jotha (so it came to be called) would grow into a prosperous settlement; a rare jewel of civilization in the northern wildlands.
+
+### HH2772
+Warven, now elevated to Grand Marshal, continued to serve Li’sar loyally for many years. He would one day be crippled in battle, and would retire to teach at Weldyn’s military academy.
+
+### HH2773
+Blackwing the raven, already advanced in age, passed away soon after Asheviere’s demise. He was laid to rest at the Royal Library, in a glass ossuary ornamented with all manner of trinkets and baubles.
+
+### HH2774
+The prisoners Asheviere had threatened were found and freed, none the worse for their ordeal. Most returned to their homes, singing the new Queen’s praises.
+
+### HH2775
+The bones of the infant Prince Konrad were retrieved from the elves and buried in the Royal Crypt in Weldyn, which our Konrad visited to pay homage every week.
+
+### HH2776
+And as for our Konrad himself... the foundling prince became a noble in Li’sar’s court.
+
+### HH2777
+The prince and the queen’s mutual respect grew into friendship, trust, and eventually something more. They were married, and together they had two sons and a daughter.
+
+### HH2778
+They ruled wisely, but some wounds are slow to heal. The croplands surrounding Weldyn would never entirely recover from their razing. The people there grew hard and bitter; that land spawned many outlaws.
+
+### HH2779
+But such was the cost of victory, wasn’t it?
+
+### HH2780
+The prince and the queen’s mutual respect grew into friendship, trust, and eventually something more. They were married, and together they had two sons and a daughter. The kingdom once more prospered under their rule.
+
+### HH2781
+All was well.
+
+### HH2782
+How unfortunate, for both you and your loved ones. I shall have to make an example of you.
+
+### HH2783
+Overlook
+
+### HH2784
+Konrad’s once-ragged band of refugees had grown to a massive army. The young prince strode among the ranks, visiting and encouraging soldiers: both his and Li’sar’s.
+
+### HH2785
+Many had left behind the safety and peace of their homes to make war — his war. The weight of that thought bore on him. Much had changed since the flight from the Aethenwood.
+
+### HH2786
+Although once mortal enemies, the prince and princess had forged an uneasy alliance; perhaps even a friendship. But the question of succession remained. Li’sar held the Sceptre, but Konrad’s claim was strong. The matter could not lie unresolved; not so near to the throne.
+
+### HH2787
+Although once mortal enemies, the prince and princess had forged an uneasy alliance; perhaps even a friendship. But the question of succession remained. Konrad held the Sceptre, but Li’sar’s claim was strong. The matter could not lie unresolved; not so near to the throne.
+
+### HH2788
+At length, the rebel army came to the northern shore of the river Weldyn, and paused there. To look at the city. To make plans for the battle, and to talk.
+
+### HH2789
+—and the outskirts are barely a day’s march away. We should approach along the river, to make use of our merfolk and to cover our flank. She’ll cut off our supply chain if we give her the chance.
+
+### HH2790
+—and the outskirts are barely a day’s march away. We should approach from the northeast, using the river to cover our flank. She’ll cut off our supply chain if we give her the chance.
+
+### HH2791
+The prisoners could be a problem, if she threatens them to try to force our surrender. But I don’t think it will come to that. She knows we’re not so foolish as to give in.
+
+### HH2792
+Delfador, what do you think? You’ve been very quiet recently.
+
+### HH2793
+Weldyn. The great city. The ancient city. The city of evil. The city of good. The city of men.
+
+### HH2794
+I have not looked upon that city for seventeen years, Konrad. Seventeen years ago, when I should have been at the height of my power. But my strength failed me. I failed, and I cannot atone for it.
+
+### HH2795
+You could not defeat Asheviere, I know. But you rescued me. That was no failure.
+
+### HH2796
+You do not understand.
+
+### HH2797
+The battle had been long and hard. We had been defeated. Eldred was slain, but I knew that Asheviere’s wrath would be great. That many innocents would be slain.
+
+### HH2798
+I had to save the monarchy. I had to save the princes. I made haste to Weldyn, before the guards of Asheviere could get there, to carry out their evil orders.
+
+### HH2799
+But I failed. I was too late. I entered the chambers of the youngest prince, Prince Konrad, just as one of the evil ones ran him through.
+
+### HH2800
+All was lost. The heirs were slain. Only Asheviere and her daughter had any claim to the throne.
+
+### HH2801
+I am not dead, Delfador. What is this you’re saying!?
+
+### HH2802
+Of course, you are surprised by this, but it is the truth. In haste, I vanquished the evil ones who had committed this foul deed. Then I took the little prince’s broken body, and away I rode. Far away, to the land of the elves.

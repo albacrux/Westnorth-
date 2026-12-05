@@ -1,0 +1,113 @@
+### U136
+Despite the heavy importance placed on combat prowess by most orcs, very few tribes have any semblance of formal training in any of the warring arts. Because of this, Orcish Bowmen are rather ineffective at wielding longbows pilfered from human or elven archers, instead preferring to arm themselves with more easily handled crossbows. Simplistic but potent, these weapons can still be deadly even when handled roughly by inexperienced warriors.
+
+### U137
+A common misconception about the hierarchy of orcish clans is the notion that orcs only value brute strength. Although the leader of a smaller orcish troop may be the strongest fighter amongst them, the Ruler of a large tribe has the difficult task of stifling internal feuding and in-fighting — something that cannot be accomplished by force alone. Such an orc is inevitably the most shrewd and perceptive among his peers and has won the respect of his brethren through leadership rather than coercion.
+
+### U138
+Orcish swordplay focuses almost strictly on offense, making use of their natural stamina to outlast their opponents through sheer resilience. A more seasoned Orcish Warrior is thus commonly seen wielding two blades, choosing to forgo a shield and instead trade hits with enemies in melee range. Though a rather brutish tactic, it is still quite effective for these fighters, who lack the training and finesse to act on more complex strategies.
+
+### U139
+After years of combat practice, saurians warriors that are the most talented in the skill of spear throwing might advance to the ranks of the Javelineers. With better equipment and exceptional aim, Saurian Javelineers are not to be underestimated.
+
+### U140
+Certain saurians are seen dressed in arcane regalia and covered head to toe in horrifying, esoteric shapes and markings, both with paint and tattoo. Some suspect them to be visionaries, or Oracles amongst their ilk. But whatever ‘societal’ function they may have, they are undeniably powerful in the strange magics their kind possess, and are beings to be wary of if ever seen.
+
+### U141
+Some trolls are born with an exceptional share of the strength and vitality that characterizes their race. In a society where might makes right, those of their ilk revere them as Heroes.
+
+### U142
+Troll Shamans are the mystical leaders of the trolls. Though not as strong or tough as other trolls, their true power lies in their fire magic, which they use to blast enemies with gouts of flame.
+
+### U143
+Describing a troll as a Whelp is something of an oxymoron, given that their bodies are already much hardier than that of a grown man. They are clumsy and not yet capable of walking properly, forced instead to shamble about on all fours, but any difficulty this causes them is more than made up for by the raw strength of their race.
+
+### U144
+The Ghast is a creature taken from humankind’s most primal nightmares. Unlike their lesser cousins, Ghouls and Necrophages, Ghasts are not patient enough to wait for their victim to die from poison before consuming the body. They attack directly with their enormous mouths, trying to rip the flesh straight from their foes. Once their enemy is defeated, they eat the rest of the body, gaining strength in the process.
+
+### U145
+Only the more perverse and sadistic of necromancers know what must be done to turn a person into a Ghoul, and it is a secret they are not telling. The result, however, is all too well known; it is a beast that knows nothing of its days as a human being, a creature that shambles about as naked as the day it was born, and gorges itself on the flesh of the dead.
+
+It is because of such things that necromancy is condemned with an almost primal hatred in all civilized lands.
+
+### U146
+The Necrophage, or ‘devourer of the dead’, is a monstrous, corpulent thing, which bears only a crude resemblance to a man. They appear to be quite rotten in spite of their ability to move; they are rife with disease and poisons of the blood, and have a stench to match. But the most revolting fact about these creatures, apparent only to those who can perceive the traces of foul magic on them, is that they were somehow made from living men — a process about which almost nothing is known, but which can be nothing but nightmarish.
+
+### U147
+wc_variation^Cat
+
+### U148
+The dread inspired by black magic is enhanced by the secrecy and fell rumors which surround it. Dark Sorcerers have begun to unlock the secrets of life and death, the latter of which is all too easy to inflict. This labor gives the first glimmerings of the connection between the soul and inert matter, and the first successful experiments in manipulating this bond. The terrible unknown that lurks beyond death is glimpsed, and will inevitably be fathomed.
+
+Despite any design they may have of using this to wrest their own immortality from nature’s grasp, the first results of their work have immediate, and unpleasant applications. The life they breathe into dead matter can create servants for them, servants which will work, but which will also kill, and will never question their masters. These creations have a loyalty any tyrant would dream of, and it is tempting to those with even the slightest desire for power.
+
+### U149
+A Lich is the physical embodiment of black magic’s first goal: the quest to achieve immortality. Though a great deal is sacrificed in the rebirth, in becoming a Lich one cheats death of that which truly gives it terror. For it is the mind that is retained, and the spirit which follows, though the body may wither away.
+
+It is not known, save perhaps by the inner circles of necromancy, whether life is prolonged indefinitely or simply extended. The fact that this question can be raised at all is a testament to the magnitude of what their order has achieved.
+
+### U150
+A Skeleton Archer is little different from the ‘skeletons’ which often accompany it — it is a sin against nature, a warrior raised from the dead to fight once again. In their masters’ hands, these soldiers will do anything to achieve the tasks laid before them, for death holds no fear for one who is already dead.
+
+### U151
+Sometimes called the ‘hollow men’, Spectres form the right arm of their masters’ powers. They are an unholy terror to the living, for they are quite as deadly as their appearance suggests.
+
+The creation of these is itself no mean feat, but the real danger in encountering one is that it is likely only the harbinger of a much more dangerous force that will follow in its wake.
+
+### U152
+The smallest of woses are called Saplings, and have not yet gained the great strength of their elder kin. While little is known about the life-cycle of these mysterious creatures, many speculate that they grow at a much slower pace than true trees. If true, even their so-called juveniles could be many decades old.
+
+Like most woses, Saplings rarely seek out conflict, although strikes from their thrashing branches can cause some damage.
+
+### U153
+In flooded and humid woodlands, accessible only to their reclusive inhabitants, travelers tell of the mysterious Wose Shamans, who are said to spend centuries mastering the art of commanding forest plants. This strange practice is only inferred from a handful of historical encounters where they use their powers to hinder their enemies in combat, and are generally believed to be different from the magic of elves or merfolk. The details of this craft can only be speculated on by other races.
+
+### U154
+Arcane Enforcer
+
+### U155
+The harsh, violent life of an outlaw does not readily lend itself to magical study. Rogue mages who survive their first few years often do so with the aid of organized bandit gangs, who are more than happy to provide protection in return for muscle and loyalty. Outfitted with stolen crossbows and augmenting their piecemeal armor with scraps of half-remembered magic, these ex-magi brawl with surprising competence, especially under the cover of darkness.
+
+### U156
+female^Arcane Enforcer
+
+### U157
+Rogue Mage
+
+### U158
+Not every student has the skill and temperament to become a mage. Novices often find themselves abandoned by their masters, sometimes for attempting to practice forbidden arts, but more often for mundane transgressions such as theft or embezzlement, or even a simple lack of funds.
+
+While most of these failed wizards switch to other paths, a driven few turn to banditry as a way of continuing to fund their independent studies. Now completely outside the law, Rogue Mages do whatever is necessary to support themselves, and will often dabble in the use of black magic as a result. Although they are rarely as skilled as wizards with more formal training, their spells can still be quite dangerous, and their banditry has resulted in moderate skill with the short sword.
+
+### U159
+female^Rogue Mage
+
+### U160
+Shadow Lord
+
+### U161
+The fruits of the paths of either light or darkness are well known to magi: the brilliance of a white mage or the deep gloom of a necromancer. Much less well known is the art of the Shadow Lord, those few who master a union of both white and black magic. Though decades of zealous study and self-neglect have left them drained of strength, these savants have transcended the need for crude physical weapons, instead channeling their energies into devastatingly accurate magical attacks that undercut their enemies’ defenses.
+
+### U162
+astral blade
+
+### U163
+chill
+
+### U164
+This attack can deal either blade or cold damage, depending on which would be more effective.
+
+### U165
+This unit’s melee attack can deal either blade or cold damage, depending on which would be more effective.
+
+### U166
+female^Shadow Lord
+
+### U167
+Shadow Mage
+
+### U168
+Dabbling in many schools of magic yet not fully embracing any, the impoverished, obsessive study of an independent mage can sometimes yield impressive results. Unrestrained by the structure of formal apprenticeship, Shadow Magi have learned to weave together spell and sword, seizing the secrets of both light and darkness with equal fervor. One of the many fruits of their labor is the unnerving power to vanish and evade seemingly-lethal blows, only to reappear moments later and strike in sudden retaliation.
+
+### U169
+female^Shadow Mage

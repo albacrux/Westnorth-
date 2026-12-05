@@ -1,0 +1,450 @@
+### TS001
+A young knight, Deoran, is dispatched to the southern frontier town of Westin. Thrust quickly into a hapless conflict against marauding bandits, Deoran soon encounters darker forces at play. Rally the South Guard and defend your homes!
+
+<i><b>This is the recommended starting campaign.</b></i>
+
+### TS002
+(Novice level, 6 scenarios.)
+
+### TS003
+The saga continues in
+<i>Of Pearls and Pirates</i>
+
+### TS004
+1x enemies, 70% XP
+
+### TS005
+2x enemies, 90% XP
+
+### TS006
+4x enemies, 100% XP
+
+### TS007
+Hard
+
+### TS008
+Newest Campaign Version Rewrite
+
+### TS009
+Defeat Urza Mathin in <i>Born to the Banner</i>.
+
+### TS010
+Scenario 1: Thug Beater
+
+### TS011
+Defeat Urza Fastik in <i>Proven by the Sword</i>.
+
+### TS012
+Scenario 2: Trapper Trapper
+
+### TS013
+Personally defeat Urza Nalmath in <i>Vale of Tears</i>.
+
+### TS014
+Scenario 3: Thief Slayer
+
+### TS015
+Defeat all enemy units in <i>Choice in the Fog</i>.
+
+### TS016
+Scenario 4: Scorched Earth
+
+### TS017
+Complete <i>The Long March</i> in 10 turns or less.
+
+### TS018
+Scenario 5a: A Short March
+
+### TS019
+Defeat any enemy leader in <i>Pebbles in the Flood</i>.
+
+### TS020
+Scenario 5b: Probably Improbable
+
+### TS021
+Complete the campaign after playing the secret <i>Into the Depths</i> scenario.
+
+### TS022
+Scenario 5c: Rocks Fall, Everyone Dies
+
+### TS023
+Lose <i>Vengeance</i> by defeating your enemy.
+
+### TS024
+Scenario 6a: Oops...
+
+### TS025
+Complete <i>The Tides of War</i> before receiving reinforcements.
+
+### TS026
+Scenario 6b: Man Stands Alone
+
+### TS027
+Choose an officer to accompany Deoran:
+
+### TS028
+Veteran Infantryman
+
+### TS029
+Captain Mari
+
+### TS030
+Veteran Fencer
+
+### TS031
+White Mage
+
+### TS032
+Leave with Sir Gerrick
+
+### TS033
+Leave with Captain Mari
+
+### TS034
+Leave with Minister Hylas
+
+### TS035
+Understood
+
+### TS036
+Disable Tip Popups &amp; Dialogue
+
+### TS037
+Our story begins during a time of great prosperity and peace in Wesnoth. Royal armies had destroyed the undead tombs in the east. The northern orc-forts were quiet and secure. The elves in the western forest kept to their own affairs. In the south, men built new towns and farms.
+
+### TS038
+And from those young towns arose a stout-hearted peasant militia: The South Guard, stewards of peace and order on the southern frontier.
+
+### TS039
+For eight years all was well, the Guard having only to quash the occasional bandit or wild creature. Perhaps the only real unease came from the Aethenwood to the west, where the elves lived in reserved aloofness, indifferent to the doings of man. Traversing their land without permission was forbidden, but the elves rarely entered the lands of men in turn.
+
+### TS040
+Over time, in the absence of pressing danger, the South Guard grew complacent and lazy. Reports to the capital slowed, and in the spring of the ninth year, ceased altogether. Displeased with the Guard’s conduct, the Crown decided to send someone to investigate...
+
+### TS041
+The Author
+
+### TS042
+NOTE: ‘Hard’ difficulty is intended to be a challenge even for experienced players! If you’re new to Wesnoth, you may want to try a lower difficulty.
+
+### TS043
+loyal
+
+### TS044
+Zero upkeep
+
+### TS045
+Lieutenant Deoran, reporting for duty SIR! ...err, ma’am.
+
+### TS046
+Relax, Lieutenant. Fresh from the academy, are we?
+
+### TS047
+Yes ma’am. —sir. And as His Majesty ordered, I’ve brought with me a contingent of fresh soldiers to reinforce Westin’s faltering South Guard!
+
+### TS048
+I’m Mari. Got the same orders as you; guess someone wanted an officer with experience to keep an eye on you and your “fresh” company. Can’t imagine why.
+
+### TS049
+Well, orders are orders. Come on over here, Deoran — let’s get a closer look at you.
+
+### TS050
+On my way!
+
+### TS051
+I know what I’m doing. (Skip tutorial)
+
+### TS052
+Suit yourself. I’m sure you won’t need my help against those bandits anyway.
+
+### TS053
+Move Deoran next to Mari first!
+(press “u” if you need to undo a move)
+
+### TS054
+Move Deoran next to Mari
+
+### TS055
+Get yourself killed
+
+### TS056
+<i>(Bows)</i> A pleasure to make your acquaintance, Captain.
+
+### TS057
+Wondering about those percentages that appear on the ground when you move a unit? That’s your soldiers’ terrain defense — their <i><b>chance to evade</b></i> enemy attacks.
+
+### TS058
+Evading Attacks
+
+### TS059
+In Wesnoth, every attack has a chance to miss.
+
+Units on favorable terrain (such as castles, villages, forest, or hills)
+are more likely to evade attacks, while units on poor terrain (such as
+water, sand, or ice) are much easier to hit.
+
+Different units receive different benefits from terrain. Most infantry,
+for example, have 50% evasion in forest — but cavalry only have 30%.
+For details, <b><i>right-click on a unit and select “Unit Type Description.”</i></b>
+
+For the most advantageous fights, try to <b><i>position your units on good
+terrain</i></b>, and <b><i>attack your enemies while they’re on poor terrain!</i></b>
+
+### TS060
+Amazing, you know how to ride your horse. Now let’s see if you know how to swing your sword.
+
+### TS061
+Behold!
+
+### TS062
+...a quintain? You want me to attack a practice dummy?
+
+### TS063
+You have fifty pounds of armor and a horse, rookie. I’m fairly sure you’ll win.
+
+### TS064
+Attack the dummy first!
+
+### TS065
+Attack the dummy
+
+### TS066
+Hey, this quintain fights back! I’m not about to lose to a dummy — let me attack again!
+
+### TS067
+Nice try, but you already used up your chance to attack. Now it’s the <i>quintain’s</i> turn to act.
+
+### TS068
+The <i>dummy</i> gets a turn?
+
+### TS069
+Why not? It’s a magical quintain, on loan from the wizards’ academy at Alduin. It strikes twice per attack, and will sting something fierce if it hits you. Brace yourself!
+
+### TS070
+To end your turn, click the <b>“End Turn”</b> button in the bottom-right corner of the screen, or press <b>Ctrl+Space</b>.
+
+### TS071
+End your turn
+
+### TS072
+I’m injured; this is more dangerous than I expected. I should retreat to a village, where I can catch my breath and bandage my wounds.
+
+### TS073
+Move to a village first!
+(press “u” if you need to undo a move)
+
+### TS074
+I’m already seriously injured! If I attack now, I am sure to be vanquished. By a dummy, no less.
+
+### TS075
+End your turn on a village
+
+### TS076
+You’ve captured a village, which now flies the red-and-white colors of our banner. Each village we own provides us with some income — and importantly for you, provides a place to rest and recover.
+
+### TS077
+Starting your turn in a village will <b><i>heal you for 8 hitpoints</i></b>. End your turn now.
+
+### TS078
+Congratulations, you ran away from the dummy and licked your wounds in a village. I hope you’re proud.
+
+### TS079
+I’ve had enough of being humiliated by this dummy. Time to recruit some proper soldiers and smash that thing to pieces.
+
+### TS080
+The golden crown above Deoran’s HP bar indicates that he’s a leader: he can <b>recruit</b> new units when standing on a castle’s <b>keep</b> hex.
+
+In most scenarios, you will lose if your leader is killed. Use Deoran enough to build his experience, but not so aggressively that he’s at risk of dying!
+
+### TS081
+Use “Ctrl+R” to recruit a soldier first!
+(press “u” if you need to undo a move)
+
+### TS082
+Recruit some soldiers
+
+### TS083
+Press <b>Ctrl+R</b> to recruit new soldiers. (Or right-click on a keep hex.)
+
+### TS084
+At your service, Commander Deoran! You should still have some gold left — I suggest you keep recruiting more soldiers.
+
+### TS085
+The quintain is repairing itself! Come on men, let’s go finish it off!
+
+### TS086
+In addition to the +8 healing provided by a village, units will also regenerate 2 hitpoints if they spend their turn resting: neither moving nor fighting.
+
+This “rest-healing” stacks with village healing.
+
+### TS087
+Undo
+
+### TS088
+Tip: Press “u” if you ever want to undo a move. Attacks cannot be undone.
+
+### TS089
+Destroy Mari’s quintain
+
+### TS090
+...he’s fine. Just out cold, and of no use to you for the rest of our journey.
+
+### TS091
+Hooray! The dummy is destroyed, and I’ve gained valuable combat experience!
+
+### TS092
+Units gain a small amount of experience when attacking or defending, but gain much more by striking a finishing blow, especially against high-level enemies.
+
+With enough experience, a soldier will advance to a powerful level 2 unit.
+
+### TS093
+Not bad, you’ve smashed it to splinters. ...is it too late to mention that I was supposed to return that after we finished training? Maybe I can find a replacement once we reach Westin.
+
+### TS094
+Of course before we can reach Westin, we’ll first have to fight our way past these bandits.
+
+### TS095
+Are you... actually trying to fight the quintain? We don’t have all day. Hurry up and beat it.
+
+### TS096
+We’re going to have to cut things short, rookie. Look: bandits on the south road!
+
+### TS097
+Bandits! Where?
+
+### TS098
+Oh, what’s this? A lady and her loyal squire travelin’ south on this dangerous road? Tell ya what, we can offer ya protection ’round here for a small fee.
+
+### TS099
+Do you take us for fools? I ride south to reinforce Westin’s venerable South Guard, on orders from the King to ensure the region is kept safe and secure!
+
+### TS100
+The only danger around here is you, and I intend to put an end to it. Men, raise your spears!
+
+### TS101
+Hah, like it would be that easy, child. I’m Urza Mathin, eldest of the four Urza brothers, and these are my thugs. Time to show you who the real power is in these parts!
+
+### TS102
+Death of Mari
+
+### TS103
+Are you going to help fight? We must drive these villains from the road!
+
+### TS104
+Officially, I’m only here as an observer. These ruffians don’t look too dangerous — you and your professional soldiers should be able to make short work of them, even without my sword.
+
+### TS105
+Besides, it only took $quintain_killers.length of you to deal with my dummy. What’s a dozen muscly bandits compared to that?
+
+### TS106
+Oh, <i><b>now</b></i> you want my help? I thought you were too clever to listen to my tutorial.
+
+### TS107
+Look, officially I’m only here as an observer. These ruffians don’t look too dangerous — you and your professional soldiers should be able to make short work of them, even without my sword.
+
+### TS108
+You may toggle tips on or off at any time during the campaign by right-clicking anywhere and selecting “Tips: On/Off” in the menu.
+
+### TS109
+You may toggle tips on or off at any time during the campaign by right-clicking anywhere and selecting “Tips: On/Off” in the menu.
+
+Because you skipped the tutorial, tips are currently off.
+
+### TS110
+Get out of my face!
+
+### TS111
+What happened to being a passive observer?
+
+### TS112
+...self-defense doesn’t count.
+
+### TS113
+Tip Dialogue &amp; Popups Are On
+
+### TS114
+Tip Dialogue &amp; Popups Are Off
+
+### TS115
+Stop right there! Not one hair further or I’ll bash your head in!
+
+### TS116
+Zone of Control
+
+### TS117
+The hexes immediately around a unit
+constitute its <i><b>Zone of Control</b></i>.
+When an enemy unit enters one of those
+hexes, they cannot move further that
+turn.
+
+Making an attack or capturing a village
+will also consume all a unit’s remaining
+movement.
+
+To see which hexes enemies can move to
+on their turn, press <b><i>Ctrl+V</i></b>.
+
+### TS118
+The sun begins to set! Soon these Wesnoth soldiers will falter in the dark, while my thugs and I will fight at our best. Press the attack!
+
+### TS119
+Careful, Deoran. Unless you have overwhelming numbers, you may want to hunker down and hold a defensive position until dawn. Castles and especially villages (because they heal) make for good defensive positions.
+
+### TS120
+Capturing villages will also increase your income, which you can use to recruit more soldiers.
+
+### TS121
+Day has come! We will be strongest in the light — now is the time for us to attack and drive these bandits from our lands. To me, men of the South Guard!
+
+### TS122
+Time of Day
+
+### TS123
+Every turn, the time of day changes,
+affecting how much damage units do.
+
+In this campaign, <i><b>most of your units
+will be deadliest during the day,
+while most of your enemies will
+be deadliest at night.</b></i>
+
+See the current time of day and its
+effects by mousing over the right-side
+panel.
+
+### TS124
+Ha, this will be an easy victory! These soldiers’ young commander must be a fool, for he fights my thugs at night while I am strong and he is weak.
+
+### TS125
+Get a move on, rookie! I’m sure those bandits have called for reinforcements — you’re running out of time to finish them off.
+
+### TS126
+Reinforcements from my brothers! Excellent. These lands belong to the brothers Urza!
+
+### TS127
+We’ve run out of time, and now more enemies have arrived! We’ll have to retreat and bring more soldiers some other time. I really thought Deoran could handle this on his own...
+
+### TS128
+You are beaten, you bloodthirsty, balding bandit! Accosting travelers between Weldyn and Westin; what is the meaning of this? How have you become so bold as to strike at even trained soldiers!?
+
+### TS129
+How... impossible... no! If I die... so will you!
+
+### TS130
+What the—
+
+### TS131
+Gruhh...
+
+### TS132
+Look out!
+
+### TS133
+Undead again. As if losing one arm to these things wasn’t bad enough, now they’re back for my second.
+
+### TS134
+I’ve never seen the like before in my life! That man clearly died, then stood right back up again! You say you’ve fought these things before, Mari?
+
+### TS135
+Yeah, I have. And no, simple bandits aren’t supposed to know how to create them. This reeks of black magic; powerful black magic.

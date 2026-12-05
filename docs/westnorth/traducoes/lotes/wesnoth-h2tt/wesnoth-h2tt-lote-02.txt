@@ -1,0 +1,369 @@
+### HH190
+Well well, aren’t you a squeaky little toy! I wonder what new noises you’ll make after I kill you and raise your corpse.
+
+### HH191
+Can’t you see I’m busy? Stay out of this or you’ll regret it!
+
+### HH192
+Lo! We have cleansed a great evil here today, my friend. Together we shall fight onwards against evil!
+
+### HH193
+With Muff Malal defeated, in time this land may heal. We did a good deed here.
+
+### HH194
+The Three Sisters
+
+### HH195
+Elensefar Reef
+
+### HH196
+I see stormclouds ahead. These boats aren’t built to maneuver in rough weather — if we continue westwards we may have trouble getting back without a fight.
+
+### HH197
+Isle of the Damned
+
+### HH198
+We’re caught in the storm! The wind is blowing us towards that island. Brace!
+
+### HH199
+Whew, we survived... but the boats are smashed to bits. Where is this place?
+
+### HH200
+I suppose we may as well explore while we’re marooned.
+
+### HH201
+Delurin
+
+### HH202
+I’m glad I could help make safe your home, but... why choose to live here, of all places? There must be safer hideouts than foggy islands crawling with undead!
+
+### HH203
+Naw, weren’t always like this. The Three Sisters’ve always been good to us — tough, but fair. These undead be a new thing.
+
+### HH204
+There’s some old crypts on the west side of the island, see? Our leader went down, hunting for weapons, treasure, magic and what have ye. But instead of her coming back out, all we got was hordes of the dead.
+
+### HH205
+Her and some of her girls are still down there, trapped — or dead. If’n you can help, we’d all be in yer debt.
+
+### HH206
+If not... well, there’s our port. I’ve got some ships to take ye back to the mainland. We owe you that much.
+
+### HH207
+Isle of the Damned II
+
+### HH208
+Our leader an’ some o’ her hunters are still down there underground, trapped — or dead. If’n you can help, we’d all be in yer debt.
+
+### HH209
+... a prince? No kiddin’. Never thought I’d be friends with blue blood.
+
+### HH210
+Well. Listen, if you’re fightin’ Asheviere, then me an’ my hunters are with you; we want to help. It’s about time someone did somethin’ ’bout her.
+
+### HH211
+Konrad can now recruit Poachers!
+
+### HH212
+Thank you again fer how much help you’ve been, Konrad! The Three Sisters’re in your debt, now an’ ferever. Go an’ give Asheviere the thrashing she deserves.
+
+### HH213
+Carcyn
+
+### HH214
+There is a small port here, but most of the boats have been seized and sailed away! Those that remain are out in the river, filled with soldiers.
+
+### HH215
+Many of the townsfolk relied on those boats for their livelihood. We have to do something!
+
+### HH216
+Leave it to us, Your Highness!
+
+### HH217
+Now bring the rest of the boats back to port.
+
+### HH218
+There is a small port here, but most of the ships have been seized and sailed away! Those that remain are out in the river, filled with soldiers.
+
+### HH219
+Many of the townsfolk relied on those boats for their livelihood. We have to do something — and with my magical water-walking sandals, maybe I can.
+
+### HH220
+I have chased off the worst of the soldiers, and brought the remaining boats back to port! Doing this by myself was very dangerous and I got very lucky, but I am glad to have taken the risk and helped this town.
+
+### HH221
+There is a small port here, but all of the ships have been seized and sailed away! Some hang just out of reach, as if to taunt us. If only I could reclaim them...
+
+### HH222
+There it be — what’s left of Halstead. You woulda been barely a year or two old, Konrad. It were a nasty fight, but in the end we knocked the whole thing down, Baldras and I did. I miss him something fierce.
+
+### HH223
+Baldras was your uncle, is that right? Is he not back with the others on the Three Sisters?
+
+### HH224
+No. He an’ some o’ the family went off to try and rescue a bunch of slaves, somewhere out eastways. Do a good deed, an’ maybe make us some new friends too, you know? But it’s been years, and not one of thems that went out has come back.
+
+### HH225
+Delurin says they’re probably all dead, but I refuse t’ believe it. My uncle Baldras is tougher than that...
+
+### HH226
+Dallben, my home. Might look like jus’ another ruined town to you, but this place was once full of life an’ adventure!
+
+### HH227
+’course everythin’ fell apart come Asheviere. We had to run fer our lives an’ hide, an’ now all’s left is memories. Lotsa stories like ours these days.
+
+### HH228
+Wait a moment, Konrad. I might still be able to scrounge up a li’l gold for us.
+
+### HH229
+You have gained 25 gold!
+
+### HH230
+Elensefar
+
+### HH231
+Halstead
+
+### HH232
+The Siege of Elensefar
+
+### HH233
+Delfador, I’ve come to Elensefar to help! Together we can fight off the besieging armies!
+
+### HH234
+Don’t be daft, Konrad. You must be kept safe! This battle is too dangerous for you — keep your distance and do your good elsewhere.
+
+### HH235
+Fighting here is a poor decision, Master Konrad. But if you insist on joining the battle, Maddock and I can certainly use your help.
+
+### HH236
+The Silver City
+
+### HH237
+Item for Konrad: <span color='#EFBF04'><b>full movement and 40% defense on water, swamp, & snow</b></span>
+
+### HH238
+Look at all this gold! Tear up the floorboards; don’t let ’em hide a thing.
+
+### HH239
+Leave Elensefar alone, you villains! Rule under Asheviere would have been bad enough, but orcs?!
+
+### HH240
+Don’t try anything stupid, wretch. Your queen gave us this place fair and square, and we’re not givin’ it up so easy!
+
+### HH241
+Get lost, pinkskin! Elensefar is our city now.
+
+### HH242
+Not if my sword has anything to say about it!
+
+### HH243
+Thanks again for saving our city, Konrad! Good luck in your fight against the dark queen — for all our sakes.
+
+### HH244
+Fort Tahn
+
+### HH245
+Weapon for Konrad: <span color='#EFBF04'><b>+3 strikes, <i>slows</i> and <i>arcane</i> specials on bow attacks</b></span>
+
+### HH246
+Incredible craftsmanship! Just incredible! I’ve never seen a bow like this before in my life! From the Aethenwood, you say?
+
+### HH247
+Pulled it out of one of their halls as we was burning it down. When you’ve done testing it, we’re excited to get it back home to Westin along with the rest of our loot.
+
+### HH248
+This archer is holding an Aethenwood Moonbow! It’s a travesty for such a treasure to be even touched by one of Asheviere’s villains, much less pillaged from the ruins of my home! We have to get it back!
+
+### HH249
+Good work, everyone! We have reclaimed a powerful heirloom of the elves, and with the sacking of Fort Tahn we are one step closer to our eventual victory over Asheviere.
+
+### HH250
+Fort Tahn will rebuild in time, but by driving off the garrison we have dealt a small, yet meaningful blow against Asheviere.
+
+### HH251
+Dulatus Hills
+
+### HH252
+Merle
+
+### HH253
+Hullo, stranger. What brings you to these forsaken parts?
+
+### HH254
+I am Konrad, son of Arand and heir to Garard’s throne! I’m on a quest to depose the evil queen Asheviere!
+
+### HH255
+Here in the Dulatus, we don’ want no queen. Don’ much want no prince or king neither, though.
+
+### HH256
+Once, these hills was rich with gold, an’ granite. King Garard took most o’ it to pay fer his wars, an’ his bride Asheviere took the rest. Now we’ve got nothin’ but empty mines an’ dusty vaults.
+
+### HH257
+I’m sorry for your misfortunes, friend. Perhaps we can work together for the benefit of us both.
+
+### HH258
+You have the facilities to store things of value, and we sometimes have more gold and supplies than we wish to carry with us on our march. If you store and guard our excess gold for us now, once I overthrow Asheviere and assume the throne I will be happy to help revitalize the Dulatus.
+
+### HH259
+Hmm... I suppose we’ve got nothin’ else to do. You’re not worried we’re gonna steal it, or sell ye out to the queen?
+
+### HH260
+You yourself said that you have no love for Asheviere. I am no fool ready to squander my earnings, but I would rather take a risk and make a friend than live my life in distrust.
+
+### HH261
+Alright, kid. It’s a deal. We’ll hang onto your extra gold, free of charge.
+
+### HH262
+Welcome back, prince. What business have you here?
+
+### HH263
+So you’s that prince everyone’s so excited about, on his way to fight Asheviere. I don’ want no queen. Don’ much want no prince or king neither, though.
+
+### HH264
+Konrad, we don’t have time to stop and chat with villagers; especially not ones who scoff at the very idea of royalty. Let’s keep moving.
+
+### HH265
+Hullo again, Konrad! I thought you might have trouble getting back to our old hole in the Dulatus, so me an’ some of the boys set up shop here instead.
+
+### HH266
+Welcome back, prince. Soon I might be calling you “king.”
+
+### HH267
+I have $bm_merle_stored_gold gold stored with Merle, and $gold gold in my coffers.
+
+### HH268
+Deposit 10 gold
+
+### HH269
+More than one hundred gold? I ain’t comfortable holdin’ onto all that for you, Konrad. I ain’t gonna steal it, but some o’ the boys aren’t so honest as me, an’ these days there’s bandits in th’ countryside too. You carry around the rest o’ yer coin yerself, alright?
+
+### HH270
+Or, if ye really want, I thinks you’ve got enough money here to hire our whole village into yer army. If that’s the way ye wanted to go, I think most of us’d be willing.
+
+### HH271
+Hire Merle’s village (lose all stored gold, learn to recruit Ruffians)
+
+### HH272
+Alright, then, we’re with you. Whether this works out for us or not, at least it’s better than sittin’ around this old town waiting to rot.
+
+### HH273
+Konrad can now recruit Ruffians!
+
+### HH274
+Leave
+
+### HH275
+Withdraw 10 gold
+
+### HH276
+Gryphon Mountain
+
+### HH277
+I’ve heard stories about the fabled Gryphon Mountain! I would much like a chance to gaze upon the majestic creatures.
+
+### HH278
+Burlin
+
+### HH279
+Ah’m glad we could work together on this, kid. You collected the eggs, an’ now I’ll collect my profits!
+
+### HH280
+Asheviere’s gold has blinded so many people. It’s how she controls the nobles, the army, the orcs... and it’s why peasants starve to death, their harvest all taken for taxes.
+
+### HH281
+That’s why we have to fight her. Not for my sake, but for the sake of all the peoples suffering under the dark queen’s lash.
+
+### HH282
+Gryphon Mountain is at peace once again. I’m glad to see that the matriarch survived, and that her flock is recovering from the fighting...
+
+### HH283
+Gryphon Mountain is at peace once again. If only our fighting hadn’t killed the matriarch and driven away her flock...
+
+### HH284
+Gryphon Mountain stands silent and empty. We got what we needed.
+
+### HH285
+Valley of Death
+
+### HH286
+Item for Konrad: <span color='#EFBF04'><b>Regenerate 1 HP each turn. This value doubles
+(2, 4, 8, etc) for each other magic item that Konrad wields.</b></span>
+
+### HH287
+Brother Kaelor
+
+### HH288
+Press forward, brothers! We must vanquish these abominations and summon aid for our brethren, lest they fall to the darkness below!
+
+### HH289
+Lo! Konrad, a fellow brother of the order stands in need! Shall we answer the call?
+
+### HH290
+Valley of Death II
+
+### HH291
+Sister Myrilell
+
+### HH292
+Gwatharry
+
+### HH293
+Fear not, Gwatharry, for Brother Kaelor has gone south to fetch help. May the Light speed him on his journey.
+
+### HH294
+And may he return soon. The sacred seal continues to weaken, and undead are starting to slip through...
+
+### HH295
+The seal is broken! The texts are burned! Yea, the very Light itself has forsaken us...
+
+### HH296
+Doubt not, brother, for our faith is our shield. The warriors have gone for aid, and aid shall soon come.
+
+### HH297
+Strangers... and do I see Brother Moremirmu among their number? Your are sorely needed, Brother!
+
+### HH298
+Are you the help we have been waiting for, stranger? Your aid would be most welcome.
+
+### HH299
+Our home — and all the living of Irdya — are safe thanks to you, righteous prince. May the Lords of Light shine their blessings down upon you as you journey forth on your quest of inheritance.
+
+### HH300
+Grey Wood
+
+### HH301
+Mya
+
+### HH302
+There is a cloaked figure watching me from the edge of the Grey Woods... Hello! Who’s there?
+
+### HH303
+She’s fled! I’ve no hope of tracking anyone through such an overgrown forest. We need someone who already knows the way...
+
+### HH304
+Konrad, that looked like a Shadow Mage! I heard stories about them, but I never met one. I were too young back then. Only Baldras and Harper really knew them.
+
+### HH305
+Hey, wait! You’re a Shadow Mage! One o’ Helicrom’s. Wait — it’s me, Harper!
+
+### HH306
+Konrad, I’ve told you stories about them Shadow Mages. How they helped Baldras an’ me bring down Halstead?
+
+### HH307
+Little Harper? This is a surprise. You’re marching alongside Prince Konrad?
+
+### HH308
+And now you’ve brought him right to our doorstep. Last I remember, you outlaws were helping us destabilize the crown, not fighting to supplant and restore it.
+
+### HH309
+Hey now, it ain’t as bad as all that. Asheviere is the evil one, not Konrad!
+
+### HH310
+Be that as it may, a strong throne is not in the interest of the Grey Woods. I believe Helicrom made that clear when you and he first met.
+
+### HH311
+I understand that you want to be left alone, and I mean you no harm. Harper has vouched for me. Perhaps we can make a deal?
+
+### HH312
+Help me overthrow Asheviere now, and once I am king I will ensure that none of the crown’s agents interfere with whatever your business is in the Grey Woods. Provided that business causes nobody any harm.
