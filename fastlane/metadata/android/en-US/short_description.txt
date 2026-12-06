@@ -1,1 +1,1 @@
-A turn-based strategy game with a high fantasy theme
+Wesnoth for phones: touch-first UI, HD art, Brazilian Portuguese. Free and open.

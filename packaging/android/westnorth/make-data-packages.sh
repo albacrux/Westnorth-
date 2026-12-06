@@ -25,7 +25,7 @@ repo=$(git rev-parse --show-toplevel)
 CORE_REF=${CORE_REF:?CORE_REF must point at the upstream snapshot commit}
 CORE_GEN=${CORE_GEN:?CORE_GEN must be set}
 BUILD=${BUILD:-0}
-RELEASE_BASE=${RELEASE_BASE:-https://github.com/albacrux/Westnorth-/releases/download}
+RELEASE_BASE=${RELEASE_BASE:-https://github.com/albacrux/westnorth/releases/download}
 
 # Top-level directories the app needs (same list as upstream create_patch.sh).
 DATA_DIRS="data images sounds fonts"

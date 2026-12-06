@@ -1,0 +1,18 @@
+name: Translation / Tradução
+description: Offer to translate a campaign or the interface, or report a wrong translation.
+labels: ["translation"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language / Idioma
+      placeholder: "pt-BR"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to translate or fix? / O que você quer traduzir ou corrigir?
+      description: "A campaign (see docs/westnorth/traducoes), a text of the interface, or a mistake you found."
+    validations:
+      required: true

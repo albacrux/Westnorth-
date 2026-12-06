@@ -1,0 +1,19 @@
+O Westnorth é um fork gratuito e de código aberto de A Batalha por Wesnoth, o clássico jogo de estratégia por turnos com tema de fantasia, redesenhado para celulares e telas de toque.
+
+<b>Feito para o polegar</b>
+• Toque para selecionar, toque de novo para mover, toque no inimigo para atacar, arraste para rolar e use a pinça para dar zoom
+• HUD com o mapa em primeiro lugar: o mapa ocupa a tela, com ouro, menu, minimapa e Terminar Turno na zona do polegar
+• Ataque em formato de duelo, recrutamento em grade de cartões, menus de toque longo com ícones grandes
+• Menus, preferências e diálogos redimensionados para uma tela de 6,7 polegadas: sem botões minúsculos e sem opções só de desktop
+
+<b>Mais bonito de ver</b>
+• Cerca de 460 tipos de unidade redesenhados em HD, retratos novos e texturas de terreno novas
+• Contorno nas unidades e piscar vermelho quando são atingidas, para você sempre ver o que aconteceu
+
+<b>No seu idioma</b>
+• Interface, ajuda e descrições de unidades completas em português do Brasil (campanhas em andamento)
+
+<b>Próximo passo</b>
+• Um sistema de classes estilo jogo de tática, já jogável como protótipo
+
+O Westnorth é um fork não oficial e sem fins comerciais. Todo o mérito do jogo é do projeto Wesnoth; se gostar, apoie também o original. Na primeira abertura ele baixa cerca de 0,5 GB de dados do jogo: use Wi-Fi. Software em alfa: seu retorno é muito bem-vindo.
