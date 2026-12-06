@@ -71,7 +71,7 @@ public class InitActivity extends Activity {
 	// The manifest lists a fixed "core" package (upstream snapshot data) and a
 	// cumulative "patch" package with every data file the fork changed.
 	private final static String MANIFEST_URL =
-		"https://github.com/albacrux/Westnorth-/releases/download/nightly/manifest.txt";
+		"https://github.com/albacrux/westnorth/releases/download/nightly/manifest.txt";
 
 	private File dataDir;
 	private Properties status = new Properties();

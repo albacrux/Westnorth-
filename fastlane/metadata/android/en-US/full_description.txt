@@ -1,5 +1,19 @@
-(Note: This is an alpha release of the 1.19 in-development branch, and works best on a Tablet with large screen space. Consider reaching out to us or file a bug report if you encounter an issue.)
+Westnorth is a free and open-source fork of The Battle for Wesnoth, the classic turn-based fantasy strategy game, redesigned for phones and touchscreens.
 
-The Battle for Wesnoth is an open source, turn-based strategy game with a high fantasy theme. It features both singleplayer and online/hotseat multiplayer combat.
+<b>Made for your thumb</b>
+• Tap to select, tap again to move, tap an enemy to attack, drag to scroll, pinch to zoom
+• A map-first HUD: the map fills the screen, with gold, menu, minimap and End Turn floating in the thumb zone
+• Attacks as a duel screen, recruiting in a card grid, long-press menus with big icons
+• Menus, preferences and dialogs resized for a 6.7-inch screen: no tiny buttons, no desktop-only settings
 
-Explore the world of Wesnoth and take part in its many adventures! Embark on a desperate quest to reclaim your rightful throne... Flee the Lich Lords to a new home across the sea... Delve into the darkest depths of the earth to craft a jewel of fire itself... Defend your kingdom against the ravaging hordes of a foul necromancer... Or lead a straggly band of survivors across the blazing sands to confront an unseen evil.
+<b>Better to look at</b>
+• About 460 unit types redrawn in HD, new portraits and new terrain textures
+• Unit outlines and a red hit flash so you always see what happened
+
+<b>In your language</b>
+• Complete Brazilian Portuguese interface, help and unit descriptions (campaigns in progress)
+
+<b>Coming next</b>
+• A tactics-style class system, already playable as a prototype
+
+Westnorth is an unofficial, non-commercial fork. All credit for the game goes to the Wesnoth project, and if you enjoy it please support the original too. First launch downloads about 0.5 GB of game data: use Wi-Fi. Alpha software: feedback is very welcome.

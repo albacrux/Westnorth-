@@ -1,0 +1,34 @@
+name: Device report / Relato de aparelho
+description: Something looks too small, too big, cut off or hard to tap on your phone.
+labels: ["android", "ui"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Westnorth! / Obrigado por testar o Westnorth!
+        A screenshot is the most useful thing you can attach. / Uma captura de tela é o que mais ajuda.
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version / Aparelho e versão do Android
+      placeholder: "Samsung Galaxy A06, Android 14"
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build / Versão
+      description: "Title screen, or Preferences → About (the ? / i icons at the top right)."
+      placeholder: "1.21.0-dev (0f172d2d)"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: "Which screen, what you tried to tap, what you expected."
+    validations:
+      required: true
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots / Capturas de tela
+      description: "Drag the images here."

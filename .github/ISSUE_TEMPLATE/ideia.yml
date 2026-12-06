@@ -1,0 +1,11 @@
+name: Idea / Ideia
+description: Suggest an improvement for touch controls, menus, art or the class system.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / Sua ideia
+      description: "What problem does it solve, and how would it work with a finger on a 6.7-inch screen?"
+    validations:
+      required: true

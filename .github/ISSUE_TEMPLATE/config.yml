@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and show-and-tell / Dúvidas e novidades
+    url: https://github.com/albacrux/westnorth/discussions
+    about: Ask a question or show your own fork in Discussions.
+  - name: Report a bug in the original game / Bug do jogo original
+    url: https://github.com/wesnoth/wesnoth/issues
+    about: Problems that also happen in the official Wesnoth belong upstream.
