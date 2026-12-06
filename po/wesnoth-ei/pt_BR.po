@@ -111,10 +111,8 @@ msgstr "Testadores da Campanha Reformulada"
 
 #. [about]
 #: data/campaigns/Eastern_Invasion/_main.cfg:141
-#, fuzzy
-#| msgid "Previous Campaign Maintenance"
 msgid "Campaign Maintenance"
-msgstr "Manutenção da Campanha Anterior"
+msgstr "Manutenção da Campanha"
 
 #. [about]
 #: data/campaigns/Eastern_Invasion/_main.cfg:150
@@ -128,15 +126,12 @@ msgstr "Outros"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:33
-#, fuzzy
-#| msgid ""
-#| "Complete the ‘<i>Eastern Invasion</i>’ scenario with at least 10 "
-#| "surviving units."
 msgid ""
 "Complete the <i>Eastern Invasion</i> scenario with at least 10 surviving "
 "units."
 msgstr ""
-"Complete o cenário '<i>Invasão Oriental</i>' com ao menos 10 unidades vivas."
+"Conclua o cenário <i>Invasão Oriental</i> com pelo menos 10 unidades "
+"sobreviventes."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:33
@@ -145,10 +140,8 @@ msgstr "Cenário 1: Retirada Tática"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:35
-#, fuzzy
-#| msgid "Complete ‘<i>The Escape Tunnel</i>’ before the undead arrive."
 msgid "Complete <i>The Escape Tunnel</i> before the undead arrive."
-msgstr "Complete '<i>O Túnel de Fuga</i>' antes dos mortos-vivos chegarem."
+msgstr "Conclua <i>O Túnel de Fuga</i> antes que os mortos-vivos cheguem."
 
 # Acho que o termo "Speedrun" em inglês é mais entendivel do que "Corrida Rápida" dentro da comunidade gamer
 # Essa seria uma tradução literal. Se quisesse algo em português sugeriria "Corrida contra o Tempo".
@@ -159,16 +152,12 @@ msgstr "Cenário 2: Speedrun"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:37
-#, fuzzy
-#| msgid ""
-#| "Complete ‘<i>An Unexpected Appearance</i>’ without killing Mal-Tar, the "
-#| "dark adept."
 msgid ""
 "Complete <i>An Unexpected Appearance</i> without killing Mal-Tar, the dark "
 "adept."
 msgstr ""
-"Complete '<i>Uma aparição inesperada</i>' sem matar Mal-Tar, o aprendiz da "
-"escuridão."
+"Conclua <i>Uma Aparição Inesperada</i> sem matar Mal-Tar, o adepto das "
+"trevas."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:37
@@ -177,26 +166,22 @@ msgstr "Cenário 3: Misericordioso"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:39
-#, fuzzy
-#| msgid ""
-#| "Defeat both the bandit and elven leaders in ‘<i>Elven Interlude</i>’."
 msgid "Defeat both the bandit and elven leaders in <i>Elven Interlude</i>."
 msgstr ""
-"Derrote tanto o líder dos bandidos quanto o dos elfos em '<i>Interrupção "
-"Élfica</i>'."
+"Derrote tanto o líder dos bandidos quanto o dos elfos em <i>Uma Interrupção "
+"Élfica</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:39
 msgid "Scenario 4a: Scorched Earth"
 msgstr "Cenário 4a: Terra Queimada"
 
-# Isso daqui vai dar um problema. Todo mundo vai achar que deveria ser mau rumores. Mas tudo bem.
+# Isso daqui vai dar um problema. Todo mundo vai achar que deveria ser mau
+# rumores. Mas tudo bem.
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:41
-#, fuzzy
-#| msgid "Recruit the dunefolk in ‘<i>Ill Humours</i>’."
 msgid "Recruit the dunefolk in <i>Ill Humours</i>."
-msgstr "Recrute o povo das dunas em '<i>Maus humores</i>'."
+msgstr "Recrute os dunenses em <i>Maus humores</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:41
@@ -205,10 +190,8 @@ msgstr "Cenário 4b: Mercenário"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:43
-#, fuzzy
-#| msgid "Rescue all 6 prisoners from ‘<i>Mal Ravanal’s Capital</i>’."
 msgid "Rescue all 6 prisoners from <i>Mal Ravanal’s Capital</i>."
-msgstr "Resgate todos os 6 prisioneiros da '<i>Capital de Mal Ravanal</i>'."
+msgstr "Resgate todos os 6 prisioneiros de <i>Capital de Mal-Ravanal</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:43
@@ -217,11 +200,8 @@ msgstr "Cenário 4c: Nenhum Homem (ou cavalo) Deixado Para Trás"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:45
-#, fuzzy
-#| msgid "Complete ‘<i>Northern Outpost</i>’ without any peasants dying."
 msgid "Complete <i>Northern Outpost</i> without any peasants dying."
-msgstr ""
-"Complete '<i>Posto Avançado do Norte</i>' sem que nenhum camponês morra."
+msgstr "Conclua <i>Posto Avançado do Norte</i> sem que nenhum camponês morra."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:45
@@ -230,15 +210,11 @@ msgstr "Cenário 5: Herói do Povo"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:47
-#, fuzzy
-#| msgid ""
-#| "Defeat the necromancer in ‘<i>Undead Crossing</i>’ before rescuing "
-#| "Dolburras."
 msgid ""
 "Defeat the necromancer in <i>Undead Crossing</i> before rescuing Dolburras."
 msgstr ""
-"Derrote o necromante em '<i>Travessia dos Mortos-Vivos</i>' antes de "
-"resgatar Dolburras."
+"Derrote o necromante em <i>Travessia dos Mortos-Vivos</i> antes de resgatar "
+"Dolburras."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:47
@@ -247,10 +223,8 @@ msgstr "Cenário 6a: Uma ajudinha aqui?"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:49
-#, fuzzy
-#| msgid "Complete ‘<i>Soradoc</i>’ without killing any enemy leaders."
 msgid "Complete <i>Soradoc</i> without killing any enemy leaders."
-msgstr "Complete ‘<i>Soradoc</i>’ sem matar nenhum líder inimigo."
+msgstr "Conclua <i>Soradoc</i> sem matar nenhum líder inimigo."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:49
@@ -259,10 +233,8 @@ msgstr "Cenário 6b: Ninja"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:51
-#, fuzzy
-#| msgid "Refuse to enslave any ogres in ‘<i>Capturing the Ogres</i>’."
 msgid "Refuse to enslave any ogres in <i>Capturing the Ogres</i>."
-msgstr "Recuse-se a escravizar qualquer ogro em '<i>Capturando os Ogros</i>'."
+msgstr "Recuse-se a escravizar quaisquer ogros em <i>Capturando os Ogros</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:51
@@ -271,10 +243,8 @@ msgstr "Cenário 7a: Defensor dos Direitos dos Ogros"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:53
-#, fuzzy
-#| msgid "Kill 5 enemy leaders in ‘<i>Ogre Crossing</i>’."
 msgid "Kill 5 enemy leaders in <i>Ogre Crossing</i>."
-msgstr "Mate 5 líderes inimigos em '<i>Travessia dos Ogros</i>'."
+msgstr "Mate 5 líderes inimigos em <i>Travessia dos Ogros</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:53
@@ -283,10 +253,8 @@ msgstr "Cenário 7b: Frenético"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:55
-#, fuzzy
-#| msgid "Ally with the dwarves in ‘<i>Xenophobia</i>’."
 msgid "Ally with the dwarves in <i>Xenophobia</i>."
-msgstr "Alie-se com os anões em ‘<i>Xenofobia</i>’."
+msgstr "Alie-se aos anões em <i>Xenofobia</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:55
@@ -295,10 +263,8 @@ msgstr "Cenário 8: E Meu Machado"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:57
-#, fuzzy
-#| msgid "Recruit the wild ogres in ‘<i>Castle in the Ice</i>’."
 msgid "Recruit the wild ogres in <i>Castle in the Ice</i>."
-msgstr "Recrute os ogros selvagens em ‘<i>Castelo no gelo</i>’."
+msgstr "Recrute os ogros selvagens em <i>Castelo no Gelo</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:57
@@ -307,10 +273,8 @@ msgstr "Cenário 9: Guuuh..."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:59
-#, fuzzy
-#| msgid "Find the legendary Staff of Power in ‘<i>Dark Sanctuary</i>’."
 msgid "Find the legendary Staff of Power in <i>Dark Sanctuary</i>."
-msgstr "Encontre o Cajado do Poder lendário em '<i>Santuário Sombrio</i>'."
+msgstr "Encontre o lendário Cajado do Poder em <i>Santuário Sombrio</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:59
@@ -319,10 +283,8 @@ msgstr "Cenário 10: Cérebros"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:61
-#, fuzzy
-#| msgid "Find the Ring of Invisibility in ‘<i>Captured</i>’."
 msgid "Find the Ring of Invisibility in <i>Captured</i>."
-msgstr "Encontre o Anel da Invisibilidade em '<i>Capturado</i>'."
+msgstr "Encontre o Anel da Invisibilidade em <i>Capturado</i>."
 
 # Isso é uma referência ao poema do Um Anel. Há uma tradução oficial para esse verso, então vamos usar ela.
 #. [achievement_group]
@@ -332,10 +294,8 @@ msgstr "Cenário 11: E na Escuridão Aprisoná-los"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:63
-#, fuzzy
-#| msgid "Complete ‘<i>Evacuation</i>’ by defeating all enemy leaders."
 msgid "Complete <i>Evacuation</i> by defeating all enemy leaders."
-msgstr "Complete '<i>Evacuação</i>' derrotando todos os líderes inimigos."
+msgstr "Conclua <i>Evacuação</i> derrotando todos os líderes inimigos."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:63
@@ -344,11 +304,8 @@ msgstr "Cenário 12: Plano B"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:65
-#, fuzzy
-#| msgid "Recruit Gaennell, the dark adept, in ‘<i>Spoils of War</i>’."
 msgid "Recruit Gaennell, the dark adept, in <i>Spoils of War</i>."
-msgstr ""
-"Recrute Gaennell, o aprendiz da escuridão, em '<i>Espólios de Guerra</i>'."
+msgstr "Recrute Gaennell, o adepto das trevas, em <i>Espólios de Guerra</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:65
@@ -357,11 +314,8 @@ msgstr "Cenário 13: Juramento da Redenção"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:67
-#, fuzzy
-#| msgid "Read the story of the Clans’ defeat in ‘<i>The Drowned Plains</i>’."
 msgid "Read the story of the Clans’ defeat in <i>The Drowned Plains</i>."
-msgstr ""
-"Leia a história da derrota dos Clãs em '<i>As Planícies Inundadas</i>'."
+msgstr "Leia a história da derrota dos Clãs em <i>As Planícies Inundadas</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:67
@@ -370,10 +324,8 @@ msgstr "Cenário 14: Historiador"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:69
-#, fuzzy
-#| msgid "Complete ‘<i>Eleventh Hour</i>’ with no recalling and no items."
 msgid "Complete <i>Eleventh Hour</i> with no recalling and no droppable items."
-msgstr "Complete '<i>Hora Decisiva</i>' sem convocações e sem itens."
+msgstr "Conclua <i>Hora Decisiva</i> sem convocações e sem itens largáveis."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:69
@@ -382,11 +334,9 @@ msgstr "Cenário 16: História Alternativa"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:71
-#, fuzzy
-#| msgid "Kill no enemies before defeating Mal-Ravanal in ‘<i>The Duel</i>’."
 msgid "Kill no enemies before defeating Mal-Ravanal in <i>The Duel</i>."
 msgstr ""
-"Não mate nenhum inimigo antes de derrotar Mal-Ravanal em '<i>O Duelo</i>'."
+"Não mate nenhum inimigo antes de derrotar Mal-Ravanal em <i>O Duelo</i>."
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:71
@@ -395,12 +345,9 @@ msgstr "Cenário 17a: Pacifista"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:73
-#, fuzzy
-#| msgid "Kill all enemies before defeating Mal-Ravanal in ‘<i>All-In</i>’."
 msgid "Kill all enemies before defeating Mal-Ravanal in <i>All-In</i>."
 msgstr ""
-"Mate todos os inimigos antes de derrotar Mal-Ravanal em '<i>Tudo ou Nada</"
-"i>'."
+"Mate todos os inimigos antes de derrotar Mal-Ravanal em <i>Tudo ou Nada</i>."
 
 # Ao que parece o termo correto seria Belicista (alguém que defende a guerra como principal meio para alcançar fins), mas dúvido que um leitor comum entenderia o significado disso. Pensei em botar anti-pacifista.
 #. [achievement_group]
@@ -484,30 +431,25 @@ msgstr ""
 "esses intrusos."
 
 #. [part]
-#. The River Guard posts had been built in 470 YW; they were abandoned in 544 YW.
+#. The River Guard posts had been built in 470 YW; they were abandoned in 544
+#. YW.
 #. The wave of colonization had begun around 530 YW.
-#. This intro starts in 625 YW; the king's forces arrive at the outposts in 626 YW.
+#. This intro starts in 625 YW; the king's forces arrive at the outposts in 626
+#. YW.
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:57
-#, fuzzy
-#| msgid ""
-#| "In the days of King Garard I, two strong points had been built along the "
-#| "near bank of the River Weldyn, south of Soradoc, to stop bandits and "
-#| "orcish raiders out of the Estmarks from entering Wesnoth. In later years, "
-#| "the river guard posts had been abandoned as colonists spread into the "
-#| "Estmarks and the orcs were driven in retreat north of the Great River."
 msgid ""
 "In the days of King Garard I, two strong points had been built along the far "
-"bank of the River Weldyn, east of Soradoc, to stop bandits and orcish "
-"raiders out of the Estmarks from entering Wesnoth. In later years, the river "
-"guard posts had been abandoned as colonists spread into the Estmarks and the "
-"orcs were driven in retreat north of the Great River."
+"bank of the River Weldyn, east of Soradoc, to stop bandits and orcish raiders"
+" out of the Estmarks from entering Wesnoth. In later years, the river guard "
+"posts had been abandoned as colonists spread into the Estmarks and the orcs "
+"were driven in retreat north of the Great River."
 msgstr ""
-"No tempo do Rei Garard I, duas fortalezas foram construídas ao longo da "
-"margem próxima do Weldyn, ao sul de Soradoc, para impedir que bandidos e "
-"orcs vindos das Marcas Orientais adentrassem Wesnoth. Nos últimos anos, os "
-"postos da guarda do rio foram sendo abandonados conforme os colonos se "
-"espalharam pelas Marcas Orientais e os orcs foram forçados a se retirar ao "
-"norte do Grande Rio."
+"Nos dias do Rei Garard I, dois pontos fortes haviam sido construídos ao longo"
+" da margem distante do Rio Weldyn, a leste de Soradoc, para impedir que "
+"bandidos e saqueadores orcs das Estmarks entrassem em Wesnoth. Em anos "
+"posteriores, os postos da guarda fluvial foram abandonados à medida que "
+"colonos se espalharam pelas Estmarks e os orcs foram empurrados em retirada "
+"para o norte do Grande Rio."
 
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:61
@@ -690,10 +632,9 @@ msgstr "Vugreddyr"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:296
-#, fuzzy
-#| msgid "Survive until turns run out"
 msgid "Survive until turns run out, then move any unit to 10,15"
-msgstr "Sobreviva até os turnos terminarem"
+msgstr ""
+"Sobreviver até os turnos acabarem e então mover qualquer unidade para 10,15"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:306
@@ -805,10 +746,8 @@ msgstr ""
 #. [message]: speaker=Gweddry
 #. a huge number of undead are spawning
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:676
-#, fuzzy
-#| msgid "Wha- How did so many of them flank us? We’re cut off from Wesnoth!"
 msgid "Wha— How did so many of them flank us? We’re cut off from Wesnoth!"
-msgstr "O qu- Como tantos deles nos flanquearam? Estamos sem acesso a Wesnoth!"
+msgstr "O qu— Como tantos deles nos flanquearam?! Estamos isolados de Wesnoth!"
 
 #. [message]: speaker=Dacyn
 #. Dacyn doesn't really express much and doesn't like to explain himself
@@ -2043,12 +1982,9 @@ msgstr "Encontrei um broto de alswdan e me tornei imune ao veneno do pântano!"
 
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:675
-#, fuzzy
-#| msgid ""
-#| "I’ve found a sprig of alswdan and am now immune to the swamp’s poison!"
 msgid ""
 "female^I’ve found a sprig of alswdan and am now immune to the swamp’s poison!"
-msgstr "Encontrei um broto de alswdan e me tornei imune ao veneno do pântano!"
+msgstr "Encontrei um ramo de alswdan e agora estou imune ao veneno do pântano!"
 
 #. [message]: speaker=Hahid al-Ali
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:727
@@ -2743,12 +2679,10 @@ msgstr ""
 #. [note]
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:299
 msgid "Capture any village to check it for outlaws."
-msgstr ""
+msgstr "Capture qualquer aldeia para verificar se há fora da lei nela."
 
 #. [message]: id=$|unit.id
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:378
-#, fuzzy
-#| msgid "They're here!"
 msgid "They’re here!"
 msgstr "Eles estão aqui!"
 
@@ -3147,32 +3081,20 @@ msgstr ""
 #. [message]: speaker=Dacyn
 #. "you" being Owaec and Gweddry, they're both questioning him
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:1122
-#, fuzzy
-#| msgid ""
-#| "Before we begin our council, I must tell you all the history of this lich "
-#| "we face. He was at first a mage of the realm, like me, and his fall began "
-#| "during the reign of Haldric VII..."
 msgid ""
-"I suppose you have a right to know of the adversary we face. Mal-Ravanal "
-"was, at first, a mage of the realm like me. His fall began during the reign "
-"of our previous king, Haldric VII..."
+"I suppose you have a right to know of the adversary we face. Mal-Ravanal was,"
+" at first, a mage of the realm like me. His fall began during the reign of "
+"our previous king, Haldric VII..."
 msgstr ""
-"Antes de darmos início ao nosso conselho, devo contar a vocês a história "
-"desse lich que enfrentamos. Ele já foi um mago do reino, como eu, e sua "
-"decadência começou durante o reino de Haldric VII..."
+"Suponho que vocês tenham o direito de conhecer o adversário que enfrentamos. "
+"Mal-Ravanal foi, de início, um mago do reino como eu. Sua queda começou "
+"durante o reinado de nosso rei anterior, Haldric VII..."
 
 #. [message]: speaker=Dacyn
 #. this is the same Eryssa from Northern Rebirth, now old
-#. Northern Rebirth happened in 535 YW, while the event being spoken about here happened in 589 YW (it's now 626 YW)
+#. Northern Rebirth happened in 535 YW, while the event being spoken about here
+#. happened in 589 YW (it's now 626 YW)
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:1129
-#, fuzzy
-#| msgid ""
-#| "Late in the reign of Haldric VII, a Sylph of Lintanir forest came to "
-#| "Weldyn and spoke of the emergence of a power that threatened to corrupt "
-#| "Wesnoth’s greatest mages and eventually bring ruin to the entire kingdom. "
-#| "She offered only a small piece of cryptic advice, that avoiding this "
-#| "calamity would require a peerless wisdom to harness the use of tremendous "
-#| "power."
 msgid ""
 "The greatest seer in the land, an elderly Sylph named Eryssa, came to Weldyn "
 "and spoke of the emergence of a power that threatened to corrupt Wesnoth’s "
@@ -3180,27 +3102,18 @@ msgid ""
 "only a small piece of cryptic advice, that avoiding this calamity would "
 "require a peerless wisdom to harness the use of tremendous power."
 msgstr ""
-"No final do reinado de Haldric VII, uma Silfa da floresta de Lintanir veio "
-"para Weldyn e falou da emergência de um poder que ameaçava corromper os "
-"maiores magos de Wesnoth e, eventualmente, trazer a ruína para todo o reino. "
-"Ela ofereceu apenas um pequeno pedaço de conselho enigmático, que evitar "
-"esta calamidade requereria uma sabedoria sem par para dominar o uso de um "
-"tremendo poder."
+"A maior vidente da terra, uma sílfide idosa chamada Eryssa, veio a Weldyn e "
+"falou do surgimento de um poder que ameaçava corromper os maiores magos de "
+"Wesnoth e, por fim, trazer ruína a todo o reino. Ela ofereceu apenas um "
+"pequeno conselho enigmático: evitar tal calamidade exigiria uma sabedoria sem"
+" igual para dominar o uso de um poder tremendo."
 
 #. [message]: speaker=Dacyn
 #. Ravan is also of an unspecified gender, and not assumed to be only human
-#. Same as Mal-Ravanal, translations can prefer plural pronouns or language default pronoun if the former is not possible
+#. Same as Mal-Ravanal, translations can prefer plural pronouns or language
+#. default pronoun if the former is not possible
 #. Happened in 589 YW, it's now 626 YW.
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:1136
-#, fuzzy
-#| msgid ""
-#| "Thus, the King decided to seek this peerless savant. In all the land, "
-#| "there were two magi that clearly stood out from the rest. Myself, and my "
-#| "good friend Ravan, a mage from the east. The King, wishing to choose the "
-#| "best advisor, sent us both before Galdren. Then he conversed with the "
-#| "seer privately. None know what was said, but when he came out he "
-#| "announced that the seer was dead, and he had... chosen... me as his new "
-#| "advisor."
 msgid ""
 "The King endeavoured to seek this peerless savant. In all the land, there "
 "were two magi that clearly stood out from the rest. Myself, and my good "
@@ -3209,30 +3122,25 @@ msgid ""
 "privately. None know what was said, but when he came out he announced that "
 "the seer was dead, and she had... chosen... me as the King’s new advisor."
 msgstr ""
-"Assim, o Rei decidiu procurar esse sábio incomparável. Em toda a terra, "
-"haviam dois magos que claramente se destacavam do resto. Eu, e meu bom amigo "
-"Ravan, um mago vindo do leste. O Rei, desejando escolher o melhor "
-"conselheiro, nos enviou perante Galdren. Então ele conversou em particular "
-"com o vidente. Ninguém sabe o que foi dito, mas quando ele retornou ele "
-"anunciou que o vidente estava morto, e que ele tinha... escolhido... eu como "
-"seu novo conselheiro."
+"O Rei empenhou-se em buscar tal sábio sem igual. Em toda a terra, havia dois "
+"magos que se destacavam claramente dos demais. Eu mesmo, e minha grande "
+"amizade Ravan, do leste. O Rei, desejando escolher o melhor conselheiro, "
+"enviou nós dois diante de Eryssa. Depois conversou com a vidente em "
+"particular. Ninguém sabe o que foi dito, mas quando ele saiu anunciou que a "
+"vidente estava morta e que ela havia... escolhido... a mim como o novo "
+"conselheiro do Rei."
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/05_Northern_Outpost.cfg:1140
-#, fuzzy
-#| msgid ""
-#| "Ravan took this quietly enough, or so I had thought, but it must have "
-#| "been more of a blow than I had realized. We drifted apart for a long "
-#| "while, and several years passed without my seeing my once close friend."
 msgid ""
 "Ravan took this quietly enough, or so I had thought, but it must have been "
 "more of a blow than I had realized. We drifted apart for a long while, and "
 "several years passed without me seeing my once close friend."
 msgstr ""
-"Ravan aceitou isso bem, ou pelo menos foi isso que eu achei, mas deve ter "
-"sido um golpe mais forte do que eu imaginei na época. Nós acabamos nos "
-"afastando ao longo dos anos, e muito tempo se passou sem eu ver quem um dia "
-"foi meu amigo mais próximo."
+"Ravan recebeu isso com bastante serenidade, ou assim eu pensei, mas deve ter "
+"sido um golpe mais duro do que eu imaginava. Afastamo-nos por um longo "
+"período, e vários anos se passaram sem que eu voltasse a ver quem outrora "
+"fora tão próximo de mim."
 
 #. [message]: speaker=Dacyn
 #. Happened in 593 YW, it's now 626 YW. The Listra is a river.
@@ -3985,6 +3893,9 @@ msgid ""
 "That’s almost all the undead leaders defeated! If time remains, we should "
 "introduce Owaec to the city garrison before we continue north."
 msgstr ""
+"Quase todos os líderes mortos-vivos foram derrotados! Se ainda houver tempo, "
+"devemos apresentar Owaec à guarnição da cidade antes de seguirmos para o "
+"norte."
 
 #. [message]: speaker=Gweddry
 #. there were originally 4 of them, and 3 are now defeated
@@ -4236,10 +4147,11 @@ msgid "Ogres"
 msgstr "Ogros"
 
 #. [message]: race=ogre
-#. The ogre is trying to escape, but Gweddry's units keep forcing him to change directions.
+#. The ogre is trying to escape, but Gweddry's units keep forcing him to change
+#. directions.
 #: data/campaigns/Eastern_Invasion/scenarios/07a_Capturing_the_Ogres.cfg:63
 msgid "Gah! Raa! Get out of my way!!"
-msgstr ""
+msgstr "Gah! Raa! Sai da minha frente!!"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/07a_Capturing_the_Ogres.cfg:157
@@ -4407,26 +4319,16 @@ msgstr "Travessia dos Ogros"
 
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:17
-#, fuzzy
-#| msgid ""
-#| "The Ford of Parthyn is second only to Abez in its notoriety. It was here "
-#| "where Iliah-Malal’s ghostly army first wrought its terror, only to be "
-#| "routed by the legendary Delfador. It was here where Malin Keshar cast "
-#| "aside his humanity and began delving into the dark arts. And it was here "
-#| "where Gweddry and his men attempted their escape from Wesnoth and Mal-"
-#| "Ravanal’s undead hordes into the wild northlands."
 msgid ""
 "As the best river crossing for miles in either direction, and the site of "
 "many an old orc-raid, the Ford of Parthyn is second only to Abez in its "
 "notoriety. It is here where Gweddry and his men attempted their escape from "
 "Wesnoth and Mal-Ravanal’s undead hordes into the wild north."
 msgstr ""
-"O Vau de Parthyn perde apenas para Abez em notoriedade. Foi aqui onde o "
-"exército fantasmagórico de Iliah-Malal começou seu terror, apenas para ser "
-"derrotado pelo lendário Delfador. Foi aqui onde Malin Keshar abandonou sua "
-"humanidade e começou a mergulhar nas artes das trevas. E foi aqui onde "
-"Gweddry e seus homens tentaram escapar de Wesnoth e das hordas de mortos-"
-"vivos de Mal-Ravanal em direção as selvagens terras do norte."
+"Como a melhor travessia fluvial em quilômetros em qualquer direção, e palco "
+"de muitas antigas incursões orcs, o Vau de Parthyn só perde para Abez em "
+"notoriedade. Foi aqui que Gweddry e seus homens tentaram escapar de Wesnoth e"
+" das hordas de mortos-vivos de Mal-Ravanal rumo ao norte selvagem."
 
 #. [side]: type=Ogre, id=Grug
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:37
@@ -4460,10 +4362,14 @@ msgid "Reach the north shore before Grug dies"
 msgstr "Chegue a costa norte antes que Grug morra"
 
 #. [note]
-#. "any human" specifically excludes undead, who don't count. It's not possible for the player to control dwarves, merfolk, etc at this point in the campaign.
+#. "any human" specifically excludes undead, who don't count. It's not possible
+#. for the player to control dwarves, merfolk, etc at this point in the
+#. campaign.
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:210
 msgid "The ogres will join you once any human reaches the north shore."
 msgstr ""
+"Os ogros se juntarão a você assim que qualquer humano alcançar a margem "
+"norte."
 
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:256
@@ -4544,23 +4450,20 @@ msgid "Tarek"
 msgstr "Tarek"
 
 #. [message]: speaker=Tarek
-#. It’s a plague staff, giving both a plague attack and the ability to recruit animal walking corpses, but not human walking corpses.
+#. It’s a plague staff, giving both a plague attack and the ability to recruit
+#. animal walking corpses, but not human walking corpses.
 #. The pronoun "we" here is exclusive, meaning "we, not including you".
 #. The speaker is a horseman, a unit type that’s always male.
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:392
-#, fuzzy
-#| msgid ""
-#| "Hail, Owaec and company! We retreat from Soradoc, but Yannic sent me to "
-#| "bring a prize we took from one of the necromancers you slew. The temple "
-#| "healers have blessed it so that it may be used safely."
 msgid ""
-"Hail, Owaec and company! We retreat from Soradoc, but Yannic sent me to "
-"bring a prize we took from one of the necromancers we slew during our "
-"retreat. The temple healers have blessed it so that it may be used safely."
+"Hail, Owaec and company! We retreat from Soradoc, but Yannic sent me to bring"
+" a prize we took from one of the necromancers we slew during our retreat. The"
+" temple healers have blessed it so that it may be used safely."
 msgstr ""
-"Saudações, Owaec e companhia! Nós recuamos de Soradoc, mas Yannic me mandou "
-"aqui para trazer um prêmio que pegamos de um dos necromantes que você matou. "
-"Os curandeiros do templo o abençoaram para que possa ser usado com segurança."
+"Salve, Owaec e companhia! Recuamos de Soradoc, mas Yannic me enviou para "
+"trazer um troféu que tomamos de um dos necromantes que abatemos durante nossa"
+" retirada. Os curandeiros do templo o abençoaram para que possa ser usado com"
+" segurança."
 
 #. [message]: speaker=Dacyn
 #. About the plague staff.
@@ -4640,7 +4543,7 @@ msgstr "Não pense que você conseguirá fugir tão facilmente!"
 #. [message]
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:743
 msgid "Run away!"
-msgstr ""
+msgstr "Fujam!"
 
 #. [message]: speaker=Izziasch
 #: data/campaigns/Eastern_Invasion/scenarios/07b_Ogre_Crossing.cfg:751
@@ -4726,7 +4629,7 @@ msgstr "Xenofobia"
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:27
 msgid "Part II: The Wildlands"
-msgstr ""
+msgstr "Parte II: As Terras Selvagens"
 
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:34
@@ -4786,31 +4689,19 @@ msgstr "Naga"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:270
-#, fuzzy
-#| msgid ""
-#| "Gather as much gold as you can before turns run out.\n"
-#| "300 gold is the suggested minimum, but the more the better.\n"
-#| "<span size='small'><i>(You’ll want as much gold as possible when you try "
-#| "to leave the wildlands!)</i></span>"
 msgid ""
 "Gather as much gold as you can before turns run out.\n"
 "300 gold is the suggested minimum, but the more the better."
 msgstr ""
-"Junto o máximo de ouro que conseguir antes dos turnos acabarem.\n"
-"300 é o mínimo sugerido, mas quanto mais melhor.\n"
-"<span size='small'><i>(Você ira querer o máximo de ouro possível quando "
-"tenta sair das terras selvagens!)</i></span>"
+"Reunir o máximo de ouro possível antes que os turnos acabem.\n"
+"300 de ouro é o mínimo sugerido, mas quanto mais, melhor."
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:272
-#, fuzzy
-#| msgid ""
-#| "(You’ll want as much gold as you can possibly get when you try to leave "
-#| "the wildlands!)"
 msgid ""
 "(You’ll want as much gold as possible when you try to leave the wildlands!)"
 msgstr ""
-"(Você vai querer ter o máximo de ouro possível quando tentar sair das terras "
+"(Você vai querer o máximo de ouro possível quando tentar deixar as terras "
 "selvagens!)"
 
 #. [objective]: condition=win
@@ -4907,18 +4798,15 @@ msgstr ""
 "pouco de comida e bebida para reabastecer nossas provisões."
 
 #. [message]: speaker=Pelathsil
-#. "Never! Not since the days of Relgorn and Delfador have any of our clan helped one of you gangly humans!"
+#. "Never! Not since the days of Relgorn and Delfador have any of our clan
+#. helped one of you gangly humans!"
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:375
-#, fuzzy
-#| msgid ""
-#| "Never! Not since tha days o’ Ulrek and Delfador ha’ any o’ our clan "
-#| "helped one o’ ye gangly humans!"
 msgid ""
 "Never! Not since tha days o’ Relgorn and Delfador ha’ any o’ our clan helped "
 "one o’ ye gangly humans!"
 msgstr ""
-"Nunca! Desde os tempos de Ulrek e Delfador, ningún membro do noso clã axudou "
-"a ningún de vós, esguios humanos!"
+"Nunca! Desde os dias de Relgorn e Delfador nenhum do nosso clã ajudou um de "
+"ocês humanos magricelas!"
 
 #. [message]: speaker=Aleii
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:379
@@ -4986,18 +4874,15 @@ msgstr ""
 
 #. [message]: speaker=Dolburras
 #. to Gweddry
-#. "Ack, that Pelathsil has a skull full of mud. If you get me next to him, I'm sure I can talk some sense into him."
+#. "Ack, that Pelathsil has a skull full of mud. If you get me next to him, I'm
+#. sure I can talk some sense into him."
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:430
-#, fuzzy
-#| msgid ""
-#| "Ack, that Pelathsil ha’ a skull full o’ mud. If ye get me next ta him I’m "
-#| "sure I ken talk some sense into him."
 msgid ""
 "Ack, that Pelathsil ha’ a skull full o’ mud. If ye get me next ta him I’m "
 "sure I can talk some sense into him."
 msgstr ""
-"Buf, este Pelathsil ten a cabeza chea de lama. Se me pões ao seu lado, estou "
-"seguro que lle podo facer entrar en razón."
+"Ack, esse Pelathsil tem a cuca cheia de barro. Se ocê me botar do lado dele, "
+"tenho certeza que consigo botar juízo na cabeça dele."
 
 #. [message]: speaker=Dolburras
 #. start of a discussion between two male dwarves
@@ -5030,18 +4915,15 @@ msgstr ""
 "contra nós!"
 
 #. [message]: speaker=Pelathsil
-#. "A man-friend and a blood-traitor you are... but I suppose I can see your point. We won't fight you any longer."
+#. "A man-friend and a blood-traitor you are... but I suppose I can see your
+#. point. We won't fight you any longer."
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:462
-#, fuzzy
-#| msgid ""
-#| "A man-friend and a blood-traitor ye be... but I suppose I ken see yer "
-#| "point. We won’t be fightin’ ye any longer."
 msgid ""
 "A man-friend and a blood-traitor ye be... but I suppose I can see yer point. "
 "We won’t be fightin’ ye any longer."
 msgstr ""
-"Es un amigo dos homes e un traidor ao sangue... pero supoño que entendo o "
-"teu punto de vista. Non lutaremos máis contra voces."
+"Amigo de humano e traidor de sangue é o que ocê é... mas acho que entendo seu"
+" ponto. Num vamos mais brigar com ocês."
 
 #. [message]: speaker=Dacyn
 #. to Gweddry or the player, but overheard by Owaec
@@ -5099,18 +4981,15 @@ msgid "Excited Grug fight friends help!"
 msgstr "Grug animasse por ajudar na luta dos amigos!"
 
 #. [message]: speaker=Dolburras
-#. "It's a sad day when dwarf fights dwarf... can you not let us pass peacefully?"
+#. "It's a sad day when dwarf fights dwarf... can you not let us pass
+#. peacefully?"
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:553
-#, fuzzy
-#| msgid ""
-#| "It be a sad day when dwarf fights dwarf... ken ye not let us pass "
-#| "peaceable-like?"
 msgid ""
 "It be a sad day when dwarf fights dwarf... can ye not let us pass peaceable-"
 "like?"
 msgstr ""
-"É un día triste cando un anano luta contra outro anano... non podes "
-"deixarnos passar en paz?"
+"É um dia triste quando anão luta contra anão... ocês num podem deixar a gente"
+" passar em paz?"
 
 #. [message]: speaker=second_unit
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:557
@@ -5180,23 +5059,19 @@ msgstr "Estes anões têm uma pilha de 10 peças de ouro!"
 #. [scenario]: id=08_Xenophobia
 #. (said by a dwarf) These dwarves are lazy, having just 10 gold!
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:659
-#, fuzzy
-#| msgid "These dwarves have a pile of 10 gold pieces!"
 msgid "These dwarves be lazy, ’aving just 10 gold!"
-msgstr "Estes anões têm uma pilha de 10 peças de ouro!"
+msgstr "Esses anões são preguiçosos, só têm 10 de ouro!"
 
 #. [scenario]: id=08_Xenophobia
 #. (said by an ogre)
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:661
 msgid "Dwarf have 10 gold!"
-msgstr ""
+msgstr "Anão tem 10 de ouro!"
 
 #. [scenario]: id=08_Xenophobia
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:662
-#, fuzzy
-#| msgid "These dwarves have a pile of 10 gold pieces!"
 msgid "The zombie finds a pile of 10 gold pieces!"
-msgstr "Estes anões têm uma pilha de 10 peças de ouro!"
+msgstr "O zumbi encontra uma pilha de 10 moedas de ouro!"
 
 #. [scenario]: id=08_Xenophobia
 #. [scenario]: id=11_Captured
@@ -5215,20 +5090,18 @@ msgstr "Estes nagas têm uma pilha de 20 peças de ouro!"
 #. (said by a dwarf) Oi, this is 20 gold! Where do these reptiles even get it?
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:667
 msgid "Oi, this be 20 gold! Wher’ do these reptiles even get it?"
-msgstr ""
+msgstr "Ei, tem 20 de ouro aqui! Onde é que esses répteis arranjam isso?"
 
 #. [scenario]: id=08_Xenophobia
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:669
 msgid "Snake have 20 gold!"
-msgstr ""
+msgstr "Cobra tem 20 de ouro!"
 
 #. [scenario]: id=08_Xenophobia
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:670
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:678
-#, fuzzy
-#| msgid "These nagas have a pile of 20 gold pieces!"
 msgid "The zombie finds a pile of 20 gold pieces!"
-msgstr "Estes nagas têm uma pilha de 20 peças de ouro!"
+msgstr "O zumbi encontra uma pilha de 20 moedas de ouro!"
 
 #. [scenario]: id=08_Xenophobia
 #. [scenario]: id=11_Captured
@@ -5238,16 +5111,17 @@ msgid "These orcs have a pile of 20 gold pieces!"
 msgstr "Estes orcs têm uma pilha de 20 peças de ouro!"
 
 #. [scenario]: id=08_Xenophobia
-#. (said by a dwarf) Look at that, 20 gold pieces these orcs have stolen from dwarves!
+#. (said by a dwarf) Look at that, 20 gold pieces these orcs have stolen from
+#. dwarves!
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:675
 msgid "Look a’ that, 20 gold pieces these orcs done steal from dwarves!"
-msgstr ""
+msgstr "Olha só isso, 20 moedas de ouro que esses orcs roubaram dos anões!"
 
 #. [scenario]: id=08_Xenophobia
 #. (said by an ogre)
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:677
 msgid "Orc have 20 gold!"
-msgstr ""
+msgstr "Orc tem 20 de ouro!"
 
 #. [message]: speaker=Bagork
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:693
@@ -5374,19 +5248,14 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/08_Xenophobia.cfg:862
-#, fuzzy
-#| msgid ""
-#| "I only hope we are not too late! We have heard nothing of the undead "
-#| "since they overran us at the outposts. I wish we knew how Weldyn’s armies "
-#| "fare..."
 msgid ""
-"I only hope we are not too late! We have heard nothing of the undead "
-"invasion force since it overran us at the outposts. I wish we knew how "
-"Weldyn’s armies fare..."
+"I only hope we are not too late! We have heard nothing of the undead invasion"
+" force since it overran us at the outposts. I wish we knew how Weldyn’s "
+"armies fare..."
 msgstr ""
-"Eu apenas espero que nós não seja tarde demais! Não temos notícias sobre os "
-"mortos-vivos desde que nos expulsaram dos postos avançados. Eu gostaria de "
-"saber como vão as tropas de Weldyn..."
+"Só espero que não estejamos tarde demais! Não ouvimos nada sobre a força "
+"invasora de mortos-vivos desde que nos sobrepujou nos postos avançados. "
+"Gostaria de saber como estão os exércitos de Weldyn..."
 
 #. [scenario]: id=09_Castle_in_the_Ice
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:4
@@ -5472,18 +5341,15 @@ msgstr "É inverno, o dia é mais curto"
 
 #. [note]
 #. The amount is likely between 1 and 10 per turn.
-#. With the current balancing it’s the same for every difficulty, starting at 1/turn and rising by 1 every 6 turns.
+#. With the current balancing it’s the same for every difficulty, starting at
+#. 1/turn and rising by 1 every 6 turns.
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:464
-#, fuzzy
-#| msgid ""
-#| "Living units take $|frostbite_amount cold damage every turn. Damage "
-#| "increases every 10 turns."
 msgid ""
-"Living units take $|frostbite_amount cold damage every turn. Damage "
-"increases every 6 turns."
+"Living units take $|frostbite_amount cold damage every turn. Damage increases"
+" every 6 turns."
 msgstr ""
-"Unidades vivas recebem $|frostbite_amount dano de frio todo turno. O dano "
-"aumenta a cada 10 turnos."
+"Unidades vivas sofrem $|frostbite_amount de dano de frio a cada turno. O dano"
+" aumenta a cada 6 turnos."
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:479
@@ -5595,10 +5461,11 @@ msgstr ""
 "cenário)</i>"
 
 #. [floating_text]
-#. other units are taking damage from the cold, but this unit is immune (through the elixir or yetiburger)
+#. other units are taking damage from the cold, but this unit is immune
+#. (through the elixir or yetiburger)
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:768
 msgid "resist"
-msgstr ""
+msgstr "resiste"
 
 #. [message]: id=Gweddry,Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:824
@@ -5667,17 +5534,21 @@ msgid ""
 msgstr "Vejam, um castelo arruinado lá longe! É ele que estamos procurando?"
 
 #. [else]
-#. (said by a dwarf) Oi, do you see old castle ruin over there? It’s the one we’re looking for, isn’t it?
+#. (said by a dwarf) Oi, do you see old castle ruin over there? It’s the one
+#. we’re looking for, isn’t it?
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:892
 msgid ""
 "Oi, do ya ken ol’ castle ruin o’er yonder? It be one we lookin’ fer, eh?"
 msgstr ""
+"Ei, ocê tá vendo aquelas ruínas de castelo velho logo ali? É o que a gente tá"
+" procurando, num é?"
 
 #. [else]
-#. (said by an ogre) I see a castle. It is very broken. Does the magic man want the broken castle?
+#. (said by an ogre) I see a castle. It is very broken. Does the magic man want
+#. the broken castle?
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:894
 msgid "Me see castle. Very broken. Magic man want broken castle?"
-msgstr ""
+msgstr "Eu vê castelo. Muito quebrado. Homem mágico quer castelo quebrado?"
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:903
@@ -5925,22 +5796,30 @@ msgstr ""
 "o gelo, mas ainda consigo alcançar $gold peças de ouro."
 
 #. [event]
-#. (said by a dwarf) My beard, a shipwreck full of gold chests! Though only $gold pieces are not under the blasted ice! I have to return here after this war’s over.
+#. (said by a dwarf) My beard, a shipwreck full of gold chests! Though only
+#. $gold pieces are not under the blasted ice! I have to return here after this
+#. war’s over.
 #. circa 25 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1438
 msgid ""
 "Me beard, a shipwreck full o’ gold chests! Tho’ only $gold pieces not under "
 "blasted ice! Hafta return ’ere after this war’s o’er."
 msgstr ""
+"Pelas minhas barbas, um naufrágio cheio de baús de ouro! Mas só $gold moedas "
+"num tão debaixo desse gelo maldito! Tenho que voltar aqui depois que essa "
+"guerra acabar."
 
 #. [event]
-#. (said by an ogre) I see a shipwreck. I see a lot of gold in the ice. I cannot take it. $gold gold pieces are not deep. I can take them.
+#. (said by an ogre) I see a shipwreck. I see a lot of gold in the ice. I
+#. cannot take it. $gold gold pieces are not deep. I can take them.
 #. circa 25 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1441
 msgid ""
 "Me see ship break. Me see in ice lot gold. No can take. $gold gold no deep. "
 "Can take."
 msgstr ""
+"Eu vê barco quebrado. Eu vê muito ouro no gelo. Não dá pra pegar. $gold ouro "
+"não fundo. Dá pra pegar."
 
 #. [event]
 #. circa 25 gold pieces
@@ -5949,6 +5828,8 @@ msgid ""
 "The zombie finds an old shipwreck and manages to scratch out $gold gold "
 "pieces frozen in the ice. The rest of the chests are too deep."
 msgstr ""
+"O zumbi encontra um velho naufrágio e consegue arrancar $gold moedas de ouro "
+"congeladas no gelo. O restante dos baús está fundo demais."
 
 #. [event]
 #. circa 30 gold pieces
@@ -5961,32 +5842,31 @@ msgstr ""
 "$gold peças de ouro."
 
 #. [event]
-#. (said by a dwarf) This town is a ruin, though I’ve found some baubles worth $gold gold.
+#. (said by a dwarf) This town is a ruin, though I’ve found some baubles worth
+#. $gold gold.
 #. circa 30 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1470
 msgid "This town’s a ruin, tho’ I done find some baubles worth $gold gold."
 msgstr ""
+"Esta cidade é uma ruína, mas achei umas bugigangas que valem $gold de ouro."
 
 #. [event]
-#. (said by an ogre) This town is very empty. I have found some shiny things. They are worth $gold gold pieces.
+#. (said by an ogre) This town is very empty. I have found some shiny things.
+#. They are worth $gold gold pieces.
 #. circa 30 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1473
 msgid "Town very empty. Me find shinies. Shinies for $gold gold."
-msgstr ""
+msgstr "Cidade muito vazia. Eu acha brilhos. Brilhos vale $gold ouro."
 
 #. [event]
 #. circa 30 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1475
-#, fuzzy
-#| msgid ""
-#| "This ruined town still has some valuables! I count enough to be worth "
-#| "$gold gold pieces."
 msgid ""
-"The zombie searches the ruined town and finds some valuables worth $gold "
-"gold pieces."
+"The zombie searches the ruined town and finds some valuables worth $gold gold"
+" pieces."
 msgstr ""
-"Esta cidade em ruinas tem alguns objetos de valor! Eu acho que vale umas "
-"$gold peças de ouro."
+"O zumbi vasculha a cidade em ruínas e encontra objetos de valor que valem "
+"$gold moedas de ouro."
 
 #. [event]
 #. circa 15 gold pieces
@@ -5999,26 +5879,30 @@ msgstr ""
 "muito para um tesouro de dragão..."
 
 #. [event]
-#. (said by a dwarf) Meh, this drake got just $gold gold. I would expect more from a bunch of walking furnaces.
+#. (said by a dwarf) Meh, this drake got just $gold gold. I would expect more
+#. from a bunch of walking furnaces.
 #. circa 15 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1502
 msgid ""
 "Meh, this drake got just $gold gold. Woulda expect more from a bunch o’ "
 "walkin’ furnaces."
 msgstr ""
+"Bah, esse draconato só tinha $gold de ouro. Eu esperava mais dum bando de "
+"fornalhas ambulantes."
 
 #. [event]
-#. (said by an ogre) The drake has $gold gold pieces. The drake is mean. I am going to take the gold.
+#. (said by an ogre) The drake has $gold gold pieces. The drake is mean. I am
+#. going to take the gold.
 #. circa 15 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1505
 msgid "Hot lizard have $gold gold. Lizard mean. Me take gold."
-msgstr ""
+msgstr "Lagarto quente tem $gold ouro. Lagarto mau. Eu pega ouro."
 
 #. [event]
 #. circa 15 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1507
 msgid "The zombie finds $gold gold pieces in the drake camp."
-msgstr ""
+msgstr "O zumbi encontra $gold moedas de ouro no acampamento dos draconatos."
 
 #. [message]: type=Yeti
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1528
@@ -6059,7 +5943,7 @@ msgstr "Goblins"
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:261
 msgid "Injured Yeti"
-msgstr ""
+msgstr "Yeti Ferido"
 
 #. [message]: speaker=unit
 #. a significant hint, exploring would take a long time with no reward
@@ -6133,10 +6017,10 @@ msgstr "Sobreviva ao ataque dos orcs"
 
 #. [note]
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:734
-#, fuzzy
-#| msgid "To enter the castle, move Dacyn into the gated area."
 msgid "To enter the castle, move Dacyn into the gated area and end your turn."
-msgstr "Para entrar no castelo, mova Dacyn para a área fechada."
+msgstr ""
+"Para entrar no castelo, mova Dacyn para a área cercada pelo portão e termine "
+"seu turno."
 
 #. [note]
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:740
@@ -6175,10 +6059,8 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:780
-#, fuzzy
-#| msgid "Iliah-Malal? I know that name from the legends..."
 msgid "Iliah-Malal? I know that name from the histories..."
-msgstr "Iliah-Malal? Eu conheço este nome das lendas..."
+msgstr "Iliah-Malal? Conheço esse nome das histórias..."
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:789
@@ -6192,22 +6074,16 @@ msgstr ""
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:793
-#, fuzzy
-#| msgid ""
-#| "Instead, our quest brings us to the lair of one of the most evil beings "
-#| "that ever lived. How can you possibly mean to make use of anything ever "
-#| "possessed by such an evil? As soldiers of Wesnoth we are honor-bound to "
-#| "fight for the Light, not the darkness!"
 msgid ""
 "Instead, our quest brings us to the lair of a necromancer?! How can you "
 "possibly mean to make use of anything ever possessed by such an evil? As "
 "soldiers of Wesnoth we are honor-bound to fight for the Light, not the "
 "darkness!"
 msgstr ""
-"Ao invés disso, nossa missão nos levou até o covil de um dos seres mais "
-"malignos já viveu. Como você pode sequer pensar em usar algo que pertenceu a "
-"um ser tão maligno? Como soldados de Wesnoth, nós somos é nosso dever lutar "
-"pela Luz, não pelas trevas!"
+"Em vez disso, nossa jornada nos traz ao covil de um necromante?! Como você "
+"pode pretender usar qualquer coisa que já tenha pertencido a tamanho mal? "
+"Como soldados de Wesnoth, somos obrigados por honra a lutar pela Luz, não "
+"pelas trevas!"
 
 # Não estou feliz com a tradução.
 #. [message]: speaker=Dacyn
@@ -6468,15 +6344,13 @@ msgstr "Que este lugar profano seja purificado pela Luz!"
 #. [message]: speaker=second_unit
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1205
 msgid "GROWWR!!"
-msgstr ""
+msgstr "GROWWR!!"
 
 #. [message]: speaker=unit
 #. 200, 160, or 130 gold
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1220
-#, fuzzy
-#| msgid "This wyvern was rich! I count $gold gold in its hoard."
 msgid "This yeti was rich! I count $gold gold in its hoard."
-msgstr "Este wyvern era rico! Eu conto $gold peças de ouro em seu tesouro."
+msgstr "Este yeti era rico! Conto $gold de ouro em seu tesouro."
 
 #. [message]: speaker=Hahid al-Ali
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1225
@@ -6660,82 +6534,25 @@ msgstr "Há algumas páginas soltas aqui no chão..."
 # Iliah-Malal é uma referência a campanha "Memórias de Delfador"
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1736
-#, fuzzy
-#| msgid ""
-#| "<i>Journal of Ravan - 13 Blackfire, 588 YW.\n"
-#| "\n"
-#| "This expedition is proving a greater success than I had anticipated. "
-#| "While Dacyn disarms the traps littered around this place, I have been "
-#| "able to conduct extensive research into the other plane beyond the Maw. "
-#| "There is a realm of souls that can be reached from our very own world, "
-#| "one that Iliah-Malal doubtlessly made contact with using the Amulet of "
-#| "the Veil. From time to time, I hear spirits whispering from the other "
-#| "side, but their voices are faint as of yet. I suspect that if I can "
-#| "somehow reach them, they will be able to answer some of the questions I "
-#| "have been pondering. However, there seems to be a piece of the puzzle "
-#| "still missing.</i>"
 msgid ""
 "<i>Journal of Ravan — 13 Blackfire, 588 YW.\n"
 "\n"
-"This expedition is proving a greater success than I had anticipated. While "
-"Dacyn disarms the traps littered around this place, I have been able to "
-"conduct extensive research into the other plane beyond the Maw. There is a "
-"realm of souls that can be reached from our very own world, one that Iliah-"
-"Malal doubtlessly made contact with using the Amulet of the Veil. From time "
-"to time, I hear spirits whispering from the other side, but their voices are "
-"faint as of yet. I suspect that if I can somehow reach them, they will be "
-"able to answer some of the questions I have been pondering. However, there "
-"seems to be a piece of the puzzle still missing.</i>"
+"This expedition is proving a greater success than I had anticipated. While Dacyn disarms the traps littered around this place, I have been able to conduct extensive research into the other plane beyond the Maw. There is a realm of souls that can be reached from our very own world, one that Iliah-Malal doubtlessly made contact with using the Amulet of the Veil. From time to time, I hear spirits whispering from the other side, but their voices are faint as of yet. I suspect that if I can somehow reach them, they will be able to answer some of the questions I have been pondering. However, there seems to be a piece of the puzzle still missing.</i>"
 msgstr ""
-"<i>Diário de Ravan - 13 Blackfire, 588 AW.\n"
+"<i>Diário de Ravan — 13 Fogo Negro, 588 AW.\n"
 "\n"
-"Esta expedição está se provando um sucesso maior do que eu esperava. "
-"Enquanto Dacyn desarma as armadilhas espalhadas ao redor deste lugar, eu "
-"tenho sido capaz de conduzir uma extensa pesquisa sobre o outro plano além "
-"da Boca. Existe um reino de almas que pode ser alcançado através do nosso "
-"mundo, um que Iliah-Malal sem dúvida fez contato usando o Amuleto do Véu. De "
-"tempos em tempos, eu ouço espíritos sussurrando do outro lado, mas suas "
-"vozes ainda são tênues. Eu suspeito que se de alguma forma eu for capaz de "
-"chegar a eles, eles serão capaz de responder algumas das questões que eu "
-"tenho ponderado. Entretanto, parece haver um pedaço do quebra-cabeça "
-"faltando.</i>"
+"Esta expedição está se revelando um sucesso maior do que eu previra. Enquanto Dacyn desarma as armadilhas espalhadas por este lugar, pude conduzir extensas pesquisas sobre o outro plano além das Fauces. Existe um reino de almas que pode ser alcançado a partir do nosso próprio mundo, com o qual Iliah-Malal sem dúvida fez contato usando o Amuleto do Véu. De tempos em tempos, ouço espíritos sussurrando do outro lado, mas suas vozes ainda são fracas. Suspeito que, se eu conseguir alcançá-los de algum modo, eles poderão responder a algumas das perguntas que venho meditando. Contudo, parece ainda faltar uma peça do quebra-cabeça.</i>"
 
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1742
-#, fuzzy
-#| msgid ""
-#| "<i>Journal of Ravan - 21 Whitefire, 589 YW.\n"
-#| "\n"
-#| "I had a dream tonight. Was it a dream? It seemed much more like a vision. "
-#| "I saw a scorching light from twin orbs in the sky, radiating searing "
-#| "brightness over a land teeming with aberrations of constantly shifting "
-#| "flesh. I saw a jewel, no, a key, alight with fire bridging the vast "
-#| "nothingness of the Maw. I saw darkness, merged with light and "
-#| "transfigured, rending the indestructible core of those without form. I "
-#| "hear voices recounting these muddled dreams, yet their words are "
-#| "disjointed, incomprehensible. What are they trying to tell me?</i>"
 msgid ""
 "<i>Journal of Ravan — 21 Whitefire, 589 YW.\n"
 "\n"
-"I had a dream tonight. Was it a dream? It seemed much more like a vision. I "
-"saw a scorching light from twin orbs in the sky, radiating searing "
-"brightness over a land teeming with aberrations of constantly shifting "
-"flesh. I saw a jewel, no, a key, alight with fire bridging the vast "
-"nothingness of the Maw. I saw darkness, merged with light and transfigured, "
-"rending the indestructible core of those without form. I hear voices "
-"recounting these muddled dreams, yet their words are disjointed, "
-"incomprehensible. What are they trying to tell me?</i>"
+"I had a dream tonight. Was it a dream? It seemed much more like a vision. I saw a scorching light from twin orbs in the sky, radiating searing brightness over a land teeming with aberrations of constantly shifting flesh. I saw a jewel, no, a key, alight with fire bridging the vast nothingness of the Maw. I saw darkness, merged with light and transfigured, rending the indestructible core of those without form. I hear voices recounting these muddled dreams, yet their words are disjointed, incomprehensible. What are they trying to tell me?</i>"
 msgstr ""
-"<i>Diário de Ravan - 21 Whitefire, 589 AW.\n"
+"<i>Diário de Ravan — 21 Fogo Branco, 589 AW.\n"
 "\n"
-"Eu tive um sonho esta noite. Será que foi mesmo um sonho? Pareceu-me muito "
-"mais como uma visão. Eu vi uma luz ardente saindo de orbes gêmeos no céu, "
-"irradiando um brilho abrasador sobre uma terra fervilhando com aberrações de "
-"carne em constante transformação. Eu vi uma joia, não, uma chave, acesa com "
-"fogo, sendo uma ponte para o vasto vazio da boca. Vi a escuridão, misturada "
-"com luz e transfigurada, rasgando a indestrutível essência daqueles sem "
-"forma. Eu ouço vozes recontando estes sonhos confusos, mas suas palavras são "
-"desconexas, incompreensíveis. O que eles estão tentando me contar?</i>"
+"Tive um sonho esta noite. Foi um sonho? Pareceu muito mais uma visão. Vi uma luz escaldante vinda de dois orbes gêmeos no céu, irradiando brilho abrasador sobre uma terra repleta de aberrações de carne em constante mutação. Vi uma joia — não, uma chave — ardendo em fogo, ligando o vasto vazio das Fauces. Vi a escuridão, fundida com a luz e transfigurada, rasgando o núcleo indestrutível dos sem forma. Ouço vozes relatando esses sonhos confusos, mas suas palavras são desconexas, incompreensíveis. O que estão tentando me dizer?</i>"
 
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1755
@@ -6748,38 +6565,14 @@ msgstr ""
 
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:1766
-#, fuzzy
-#| msgid ""
-#| "<i>Journal of Ravan - 5 Bleeding Moon, 597 YW.\n"
-#| "\n"
-#| "Nothing is going well. My research has come to a dead end and even the "
-#| "spirits from the other plane no longer speak to me. I can no longer rely "
-#| "on Dacyn either. That stupid man! He decided that playing politics would "
-#| "be a better use of his abilities than helping me decipher this crucial "
-#| "puzzle. As if he could do any good, being the advisor to that half-"
-#| "decrepit old King Haldric. Then again, maybe that is the game Dacyn wants "
-#| "to play. What a shame. I had held him in higher regard than that.</i>"
 msgid ""
 "<i>Journal of Ravan — 5 Bleeding Moon, 597 YW.\n"
 "\n"
-"Nothing is going well. My research has come to a dead end and even the "
-"spirits from the other plane no longer speak to me. I can no longer rely on "
-"Dacyn either. That stupid man! He decided that playing politics would be a "
-"better use of his abilities than helping me decipher this crucial puzzle. As "
-"if he could do any good, being the advisor to that half-decrepit old King "
-"Haldric. Then again, maybe that is the game Dacyn wants to play. What a "
-"shame. I had held him in higher regard than that.</i>"
+"Nothing is going well. My research has come to a dead end and even the spirits from the other plane no longer speak to me. I can no longer rely on Dacyn either. That stupid man! He decided that playing politics would be a better use of his abilities than helping me decipher this crucial puzzle. As if he could do any good, being the advisor to that half-decrepit old King Haldric. Then again, maybe that is the game Dacyn wants to play. What a shame. I had held him in higher regard than that.</i>"
 msgstr ""
-"<i>Diário de Ravan - 5 Bleeding Moon, 597 AW.\n"
+"<i>Diário de Ravan — 5 Lua Sangrenta, 597 AW.\n"
 "\n"
-"Nada está indo bem. Minha pesquisa chegou em um beco sem saída e mesmo os "
-"espíritos do outro plano não mais falam comigo. E também já não posso mais "
-"confiar no Dacyn. Aquele homem estúpido! Ele decidiu que se meter com "
-"política seria um uso melhor de suas habilidades do que me ajudar a decifrar "
-"este enigma crucial. Como se ele pudesse fazer algo de bom, sendo o "
-"conselheiro deste velho e meio decrépito Rei Haldric. Mas, pensando bem, "
-"talvez este seja o jogo que Dacyn queira jogar. Mas que pena. Eu esperava "
-"mais dele.</i>"
+"Nada está indo bem. Minha pesquisa chegou a um beco sem saída e nem mesmo os espíritos do outro plano falam mais comigo. Tampouco posso contar com Dacyn. Aquele homem estúpido! Decidiu que fazer politicagem seria um uso melhor de suas habilidades do que me ajudar a decifrar este enigma crucial. Como se pudesse fazer algum bem servindo de conselheiro para aquele velho Rei Haldric meio decrépito. Por outro lado, talvez esse seja o jogo que Dacyn quer jogar. Que pena. Eu o tinha em mais alta conta do que isso.</i>"
 
 #. [message]: speaker=unit
 #. just flavortext, could be any books that are irrelevant to the story
@@ -6881,16 +6674,12 @@ msgstr "Hah, estava só brincando com você, isso aí é água."
 #. [message]: speaker=second_unit
 #. the player's unit is outside the room with all of this in
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2048
-#, fuzzy
-#| msgid ""
-#| "Look, a key! But it’s guarded by all those goblins... and there are "
-#| "ghasts in cages!"
 msgid ""
-"Look, a key! But it’s guarded by all those goblins... and there are ghouls "
-"in cages!"
+"Look, a key! But it’s guarded by all those goblins... and there are ghouls in"
+" cages!"
 msgstr ""
-"Veja, uma chave! Mas ela está guardada por todos esses góblins... e há "
-"ghasts em celas!"
+"Olhem, uma chave! Mas está guardada por todos aqueles goblins... e há "
+"carniçais em jaulas!"
 
 #. [message]: speaker=second_unit
 #. the player's unit is outside the room with ghasts and goblins in, and there are a lot of campfires in there too
@@ -7031,8 +6820,6 @@ msgstr ""
 
 #. [message]: speaker=Sanctum Guard
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2474
-#, fuzzy
-#| msgid "TRESSPASSERS!"
 msgid "TRESPASSERS!"
 msgstr "INVASORES!"
 
@@ -7143,7 +6930,7 @@ msgstr ""
 #. [dummy]: id=amla_dummy
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2676
 msgid "AMLAs"
-msgstr ""
+msgstr "AANMs"
 
 #. [dummy]: id=amla_dummy
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2677
@@ -7151,6 +6938,8 @@ msgid ""
 "This veteran fighter has advanced one or more times past his maximum level, "
 "gaining increased damage each time."
 msgstr ""
+"Este combatente veterano avançou uma ou mais vezes além de seu nível máximo, "
+"ganhando dano aumentado a cada vez."
 
 #. [message]
 #. Medium-sized groups of orcs are arriving every 2 days to attack the player. This is one message they might say when they arrive.
@@ -7239,22 +7028,16 @@ msgstr ""
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2813
-#, fuzzy
-#| msgid ""
-#| "You are right, Gweddry. I cannot know. But I must try. If I do not, "
-#| "Wesnoth — nay, all of Irdya — will surely fall to ruin. As long as I try, "
-#| "there is still a chance. Sacrificing myself means nothing for the greater "
-#| "good."
 msgid ""
-"You are right, Gweddry. I cannot know. But I must try. If I do not, Wesnoth "
-"— nay, all of Irdya — will surely fall to ruin. As long as I try, there is "
+"You are right, Gweddry. I cannot know. But I must try. If I do not, Wesnoth —"
+" nay, all of Irdya — will surely fall to ruin. As long as I try, there is "
 "still a chance. Sacrificing myself is of no consequence if it is for the "
 "greater good."
 msgstr ""
-"Você está certo, Gweddry. Eu não tenho como saber. Mas eu devo tentar. Se "
-"não tentar, Wesnoth — não, toda Irdya — com certeza irá cair em ruína. "
-"Enquanto eu tentar, ainda há uma chance. Não tenho problema em me sacrificar "
-"pelo bem maior."
+"Você tem razão, Gweddry. Não posso saber. Mas preciso tentar. Se eu não "
+"tentar, Wesnoth — não, toda Irdya — certamente cairá em ruína. Enquanto eu "
+"tentar, ainda há uma chance. Sacrificar a mim mesmo não tem importância se "
+"for pelo bem maior."
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2817
@@ -7327,16 +7110,12 @@ msgstr ""
 
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2974
-#, fuzzy
-#| msgid ""
-#| "<span size='small'><i>I don’t know what these orcs want with us, but we "
-#| "can’t hope to escape with Dacyn so badly hurt.</i></span>"
 msgid ""
 "I don’t know what these orcs want with us, but we can’t hope to escape with "
 "Dacyn so badly hurt."
 msgstr ""
-"<span size='small'><i>Eu não sei o que esses orcs querem da gente, mas não "
-"temos como fugir com o Dacyn nesse estado.</i></span>"
+"Não sei o que estes orcs querem conosco, mas não podemos esperar escapar com "
+"Dacyn tão gravemente ferido."
 
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:2978
@@ -7612,7 +7391,7 @@ msgstr ""
 #. [floating_text]
 #: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:933
 msgid "weapons restored"
-msgstr ""
+msgstr "armas restauradas"
 
 #. [message]: speaker=unit
 #: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:954
@@ -7893,17 +7672,13 @@ msgstr ""
 #. [message]: speaker=Gweddry
 #. "there" being the Horse Clans' plains
 #: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1584
-#, fuzzy
-#| msgid ""
-#| "Wesnoth’s best horses and much of Weldyn’s food is come from there. I’m "
-#| "sure it’s well-defended, despite never having visited there myself."
 msgid ""
 "Wesnoth’s best horses and much of Weldyn’s food comes from there. I’m sure "
 "it’s well-defended, despite never having visited there myself."
 msgstr ""
-"Os melhores cavalos de Wesnoth assim como também muita da comida de Weldyn "
-"vêm de lá. Eu tenho certeza que lá é bem defendido, apesar de nunca ter "
-"estado lá pessoalmente."
+"Os melhores cavalos de Wesnoth e grande parte dos alimentos de Weldyn vêm de "
+"lá. Tenho certeza de que é bem defendida, apesar de eu mesmo nunca ter "
+"visitado o lugar."
 
 #. [message]: speaker=Owaec
 #. "them" being the Horse Clans' plains
@@ -7961,12 +7736,11 @@ msgstr ""
 "Oooh tão brilhante, meu precioso...que maravilhoso presente do Chefe..."
 
 #. [message]: speaker=unit
-#. goblin with a ring of invisibility (although not enough sense to wear it when running away)
+#. goblin with a ring of invisibility (although not enough sense to wear it
+#. when running away)
 #: data/campaigns/Eastern_Invasion/scenarios/11_Captured.cfg:1698
-#, fuzzy
-#| msgid "Aaah! Humans! Run away run away!"
 msgid "Aaah! Who’re you?! Run away run away!"
-msgstr "Aaah! Humanos! Fujam, fujam!"
+msgstr "Aaah! Quem são vocês?! Fujam, fujam!"
 
 #. [message]: speaker=second_unit
 #. unit who discovered the goblin with a ring of invisibility
@@ -7980,6 +7754,8 @@ msgid ""
 "This looks like a disused mineshaft. I don’t feel any fresh air, so we "
 "shouldn’t expect to escape this way."
 msgstr ""
+"Isto parece um poço de mina desativado. Não sinto nenhum ar fresco, então não"
+" devemos esperar escapar por aqui."
 
 #. [message]: speaker=unit
 #. if the disguised unit runs out of the caves alone, without rescuing any other prisoners
@@ -8374,18 +8150,15 @@ msgstr ""
 "trás nessas terras selvagens..."
 
 #. [message]
-#. Said by any left-behind unit except ogres (they can't speak fluently) and Hahid al-Ali (it would be very out of character for him).
+#. Said by any left-behind unit except ogres (they can't speak fluently) and
+#. Hahid al-Ali (it would be very out of character for him).
 #: data/campaigns/Eastern_Invasion/scenarios/12_Evacuation.cfg:702
-#, fuzzy
-#| msgid ""
-#| "At least you three commanders are safe. From here, we must ride swift, "
-#| "ride strong, and ride to save all of Wesnoth!"
 msgid ""
 "At least you three commanders are safe. From here, you must ride swift, ride "
 "strong, and ride to save all of Wesnoth!"
 msgstr ""
-"Ao menos vocês três comandantes estão a salvo. A partir daqui, vocês devem "
-"correr para salvar toda Wesnoth!"
+"Ao menos vocês três comandantes estão a salvo. Daqui, devem cavalgar rápido, "
+"cavalgar forte e cavalgar para salvar toda Wesnoth!"
 
 #. [message]: speaker=Owaec
 #. either got everyone across or left behind at most one L2 or L3 unit
@@ -8456,12 +8229,6 @@ msgstr ""
 #. [message]: speaker=Mortic
 #. to his fellow drakes, and any surviving orcs
 #: data/campaigns/Eastern_Invasion/scenarios/12_Evacuation.cfg:779
-#, fuzzy
-#| msgid ""
-#| "Long has our Honor been stained.\n"
-#| "No longer shall it be.\n"
-#| "Now we reclaim our Aerie,\n"
-#| "And the strength of our Flight."
 msgid ""
 "Long has our Honor been stained.\n"
 "No longer shall it be.\n"
@@ -8469,17 +8236,16 @@ msgid ""
 "And the strength of our Flight."
 msgstr ""
 "Por muito tempo nossa Honra esteve manchada.\n"
-"Não mais ela ficará.\n"
-"Agora nós reclamamos nosso Ninho,\n"
-"E a força de nossa Revoada."
+"Não mais estará.\n"
+"Agora reconquistamos nosso Ninho,\n"
+"E a força da nossa Revoada."
 
 #. [message]: speaker=$found_unit.id
-#. Speaker is an orc, and Mortic is flying towards them. "What? Hey!" *gets killed by Mortic*
+#. Speaker is an orc, and Mortic is flying towards them. "What? Hey!" *gets
+#. killed by Mortic*
 #: data/campaigns/Eastern_Invasion/scenarios/12_Evacuation.cfg:805
-#, fuzzy
-#| msgid "Wha- hey!"
 msgid "Wha— hey!"
-msgstr "O qu- ei!"
+msgstr "O qu— ei!"
 
 # Voo de Mortic fica estranho
 #. [message]: speaker=Mortic
@@ -8584,7 +8350,7 @@ msgstr "Espólios de Guerra"
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/13_Spoils_of_War.cfg:27
 msgid "Part III: Wesnoth at War"
-msgstr ""
+msgstr "Parte III: Wesnoth em Guerra"
 
 #. [part]
 #: data/campaigns/Eastern_Invasion/scenarios/13_Spoils_of_War.cfg:40
@@ -8642,10 +8408,8 @@ msgstr "Carcereiro"
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/13_Spoils_of_War.cfg:482
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:804
-#, fuzzy
-#| msgid "10 gold"
 msgid "150 gold"
-msgstr "10 de ouro"
+msgstr "150 de ouro"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/13_Spoils_of_War.cfg:504
@@ -8717,6 +8481,8 @@ msgid ""
 "Alas, my long days of riding have been for naught. I could not catch the "
 "undead scout before it could report back to its mistress!"
 msgstr ""
+"Ah, meus longos dias cavalgando foram em vão. Não consegui alcançar o batedor"
+" morto-vivo antes que ele relatasse de volta à sua mestra!"
 
 #. [message]: id=Owaec,Terraent
 #: data/campaigns/Eastern_Invasion/scenarios/13_Spoils_of_War.cfg:623
@@ -8725,6 +8491,9 @@ msgid ""
 "she is alerted, and with the rest of our army yet weeks away, she will have "
 "more than enough time to prepare for our arrival."
 msgstr ""
+"Gweddry esperava que pudéssemos pegar esta necromante de surpresa. Mas agora "
+"que ela foi alertada, e com o resto do nosso exército ainda a semanas de "
+"distância, ela terá tempo de sobra para se preparar para nossa chegada."
 
 #. [message]: speaker=Mal-Yrna
 #. speaking to a bat
@@ -9371,32 +9140,24 @@ msgstr "São só mais abominações para nós matarmos!!"
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:800
-#, fuzzy
-#| msgid "10 gold"
 msgid "105 gold"
-msgstr "10 de ouro"
+msgstr "105 de ouro"
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:801
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:805
-#, fuzzy
-#| msgid "10 gold"
 msgid "80 gold"
-msgstr "10 de ouro"
+msgstr "80 de ouro"
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:802
-#, fuzzy
-#| msgid "115 gold"
 msgid "175 gold"
-msgstr "115 de ouro"
+msgstr "175 de ouro"
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:803
-#, fuzzy
-#| msgid "25 gold"
 msgid "55 gold"
-msgstr "25 peças de ouro"
+msgstr "55 de ouro"
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:807
@@ -9538,10 +9299,11 @@ msgid "I’ve lost control of the Amulet! I must-"
 msgstr "Perdi o controle do amuleto! Eu devo-"
 
 #. [message]
-#. up to 6 ghosts or wraiths come out of the chasms, depending on difficulty and how many auto-recalled loyals the player has
+#. up to 6 ghosts or wraiths come out of the chasms, depending on difficulty
+#. and how many auto-recalled loyals the player has
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1067
 msgid "And most importantly..."
-msgstr ""
+msgstr "E o mais importante..."
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1074
@@ -9651,19 +9413,18 @@ msgstr ""
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1283
 msgid ""
-"I agree, yet all is strangely quiet. Perhaps the remaining undead lie "
-"dormant?\n"
+"I agree, yet all is strangely quiet. Perhaps the remaining undead lie dormant?\n"
 "\n"
-"Even if we lack the strength to truly reclaim this place, we should still "
-"take the opportunity to gather what supplies remain. When finally we meet "
-"the shambling hordes responsible for all this destruction, we must not find "
-"our armories wanting."
+"Even if we lack the strength to truly reclaim this place, we should still take the opportunity to gather what supplies remain. When finally we meet the shambling hordes responsible for all this destruction, we must not find our armories wanting."
 msgstr ""
+"Concordo, mas tudo está estranhamente silencioso. Talvez os mortos-vivos restantes estejam adormecidos?\n"
+"\n"
+"Mesmo que nos falte força para realmente reconquistar este lugar, ainda devemos aproveitar a oportunidade para reunir os suprimentos que restarem. Quando finalmente enfrentarmos as hordas cambaleantes responsáveis por toda essa destruição, não podemos deixar nossos arsenais desfalcados."
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1291
 msgid "Gather as much gold as you can before turns run out."
-msgstr ""
+msgstr "Reunir o máximo de ouro possível antes que os turnos acabem."
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1296
@@ -9895,7 +9656,7 @@ msgstr "... Eu prefiro... morrer... do que me render a você... necromante."
 #. [effect]: type=impact
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:1786
 msgid "tail"
-msgstr ""
+msgstr "cauda"
 
 #. [message]: speaker=unit
 #. undead dragon, talking to a memory rather than the unit that triggered him
@@ -10052,38 +9813,21 @@ msgstr ""
 #. [message]
 #. voices from the amulet talking to Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2113
-#, fuzzy
-#| msgid ""
-#| "<span size='small' font-style='italic'>You have a great weapon... and you "
-#| "would simply lock it away?</span>"
 msgid "You have a great weapon... and you would simply lock it away?"
-msgstr ""
-"<span size='small' font-style='italic'>Você tem uma arma incrível... e você "
-"vai simplesmente deixa-la trancada?</span>"
+msgstr "Você tem uma grande arma... e simplesmente a trancaria longe?"
 
 #. [message]
 #. voices from the amulet talking to Dacyn, speaking of Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2120
-#, fuzzy
-#| msgid ""
-#| "<span size='small' font-style='italic'>His intent is good, but his spirit "
-#| "is weak... he would be corrupted...</span>"
 msgid "His intent is good, but his spirit is weak... he would be corrupted..."
 msgstr ""
-"<span size='small' font-style='italic'>A intenção dele é boa, mas seu "
-"espírito é fraco... ele seria corrompido...</span>"
+"A intenção dele é boa, mas seu espírito é fraco... ele seria corrompido..."
 
 #. [message]
 #. voices from the amulet talking to Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2127
-#, fuzzy
-#| msgid ""
-#| "<span size='small' font-style='italic'>Only you can be trusted with this "
-#| "responsibility.</span>"
 msgid "Only you can be trusted with this responsibility."
-msgstr ""
-"<span size='small' font-style='italic'>Apenas você pode ser confiado com "
-"esta responsabilidade.</span>"
+msgstr "Apenas em você se pode confiar esta responsabilidade."
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2131
@@ -10103,9 +9847,12 @@ msgstr "Bem, você é o perito em magia."
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2147
 msgid ""
 "If the Horse Clans have fallen so completely, I fear for Weldyn and the rest "
-"of Wesnoth. We must make the most of our time here; we cannot afford to "
-"tarry too long."
+"of Wesnoth. We must make the most of our time here; we cannot afford to tarry"
+" too long."
 msgstr ""
+"Se os Clãs dos Cavalos caíram de modo tão completo, temo por Weldyn e pelo "
+"resto de Wesnoth. Precisamos aproveitar ao máximo nosso tempo aqui; não "
+"podemos nos dar ao luxo de demorar demais."
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2155
@@ -10113,11 +9860,13 @@ msgid ""
 "So much death. So many of my kinsmen left unavenged. If only we had more "
 "time..."
 msgstr ""
+"Tanta morte. Tantos dos meus parentes deixados sem vingança. Se ao menos "
+"tivéssemos mais tempo..."
 
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2159
 msgid "We have done all we could here."
-msgstr ""
+msgstr "Fizemos tudo o que podíamos aqui."
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/14_The_Drowned_Plains.cfg:2184
@@ -10263,9 +10012,11 @@ msgstr ""
 #. [message]: speaker=Gweddry
 #: data/campaigns/Eastern_Invasion/scenarios/15_Return_to_Wesnoth.cfg:628
 msgid ""
-"Then we must reinforce the city at once. There is a relief tunnel nearby, "
-"its entrance still hidden from the dead. Come on men, follow me!"
+"Then we must reinforce the city at once. There is a relief tunnel nearby, its"
+" entrance still hidden from the dead. Come on men, follow me!"
 msgstr ""
+"Então precisamos reforçar a cidade imediatamente. Há um túnel de socorro por "
+"perto, cuja entrada ainda está oculta dos mortos. Vamos, homens, sigam-me!"
 
 #. [time]: id=indoors
 #: data/campaigns/Eastern_Invasion/scenarios/15_Return_to_Wesnoth.cfg:721
@@ -10888,26 +10639,14 @@ msgstr "Pela luz de tudo que é sagrado, nós não devemos falhar!"
 #. [message]: speaker=Dacyn
 #. speaker is one of the voices from the amulet, speaking to Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/16_Eleventh_Hour.cfg:1558
-#, fuzzy
-#| msgid ""
-#| "<span size='small' font-style='italic'>You see? Mal-Ravanal has grown too "
-#| "powerful. Wesnoth is helpless!</span>"
 msgid "You see? Mal-Ravanal has grown too powerful. Wesnoth is helpless!"
-msgstr ""
-"<span size='small' font-style='italic'>Vê só? Mal-Ravanal se tornou poderoso "
-"demais. Wesnoth está acabada!</span>"
+msgstr "Está vendo? Mal-Ravanal ficou poderoso demais. Wesnoth está indefesa!"
 
 #. [message]: speaker=Dacyn
 #. speaker is one of the voices from the amulet, speaking to Dacyn
 #: data/campaigns/Eastern_Invasion/scenarios/16_Eleventh_Hour.cfg:1566
-#, fuzzy
-#| msgid ""
-#| "<span size='small' font-style='italic'>Use the Amulet. There is no other "
-#| "way! Use us!</span>"
 msgid "Use the Amulet. There is no other way! Use us!"
-msgstr ""
-"<span size='small' font-style='italic'>Use o amuleto. Não há outro jeito! "
-"Nos use!</span>"
+msgstr "Use o Amuleto. Não há outro caminho! Use-nos!"
 
 #. [message]: speaker=Dacyn
 #. after this, Dacyn gets unpoisonable, undrainable, unplagueable and changes to a Fallen Mage
@@ -11026,10 +10765,8 @@ msgstr "Meu antecessor, \"o Grande\". Pretendo ser maior."
 #. [message]: speaker=Mel Guthrak
 #. last breath of Mel Guthrak
 #: data/campaigns/Eastern_Invasion/scenarios/16_Eleventh_Hour.cfg:1887
-#, fuzzy
-#| msgid "Wha- but how?"
 msgid "Wha— but how?"
-msgstr "O qu- mas como?"
+msgstr "O qu— mas como?"
 
 #. [message]: speaker=Gaennell
 #. last breath of Mel Guthrak
@@ -12841,22 +12578,15 @@ msgstr "Formiga-rainha"
 
 #. [unit_type]: id=Ant Queen, gender=female, race=monster
 #: data/campaigns/Eastern_Invasion/units/Ant_Queen.cfg:20
-#, fuzzy
-#| msgid ""
-#| "At the heart of each giant ant burrow lies a queen. Much like their "
-#| "miniature cousins, a well-fed giant ant queen will continually lay eggs, "
-#| "ensuring that the colony never lacks workers for scavenging or soldiers "
-#| "for defense."
 msgid ""
-"At the heart of each giant ant burrow lies a queen. Much like their "
-"miniature cousins, a well-fed giant Ant Queen will continually lay eggs, "
-"ensuring that the colony never lacks workers for scavenging or soldiers for "
-"defense."
+"At the heart of each giant ant burrow lies a queen. Much like their miniature"
+" cousins, a well-fed giant Ant Queen will continually lay eggs, ensuring that"
+" the colony never lacks workers for scavenging or soldiers for defense."
 msgstr ""
-"No coração de cada ninho de formigas gigantes, encontra-se uma rainha. Assim "
-"como suas primas em miniatura, uma formiga-rainha gigante bem alimentada põe "
-"ovos continuamente, garantindo que a colônia nunca terá falta de "
-"trabalhadores para catar alimentos ou soldados para defesa."
+"No coração de cada toca de formigas gigantes há uma rainha. Muito parecida "
+"com suas primas em miniatura, uma Rainha Formiga gigante bem alimentada põe "
+"ovos continuamente, garantindo que a colônia nunca fique sem operárias para "
+"coleta nem sem soldados para defesa."
 
 #. [dummy]
 #: data/campaigns/Eastern_Invasion/units/Ant_Queen.cfg:26
@@ -12875,23 +12605,17 @@ msgstr "Saco de ovos"
 
 #. [unit_type]: id=Egg Sac, race=monster
 #: data/campaigns/Eastern_Invasion/units/Egg_Sac.cfg:17
-#, fuzzy
-#| msgid ""
-#| "Each of these enormous egg sacs contains up to a dozen ant larvae, "
-#| "sheltering and nourishing them while they develop into worker drones. "
-#| "When the burrow is threatened, an ant queen can release pheromones that "
-#| "cause each sac to rapidly develop into a single large warrior ant."
 msgid ""
-"Each of these enormous Egg Sacs contains up to a dozen ant larvae, "
-"sheltering and nourishing them while they develop into worker drones. When "
-"the burrow is threatened, an ant queen can release pheromones that cause "
-"each sac to rapidly develop into a single large warrior ant."
+"Each of these enormous Egg Sacs contains up to a dozen ant larvae, sheltering"
+" and nourishing them while they develop into worker drones. When the burrow "
+"is threatened, an ant queen can release pheromones that cause each sac to "
+"rapidly develop into a single large warrior ant."
 msgstr ""
-"Cada um desses enormes sacos de ovos contém até uma dúzia de larvas "
-"formigas, abrigando e nutrindo eles enquanto se desenvolvem em drones "
-"trabalhadores. Quando o ninho é ameaçado, a formiga-rainha consegue lançar "
-"feromônios que fazem com que cada saco se desenvolva rapidamente em um único "
-"grande guerreiro formiga."
+"Cada um destes enormes Sacos de Ovos contém até uma dúzia de larvas de "
+"formiga, abrigando-as e nutrindo-as enquanto se desenvolvem em operárias. "
+"Quando a toca é ameaçada, uma rainha formiga pode liberar feromônios que "
+"fazem cada saco se desenvolver rapidamente em uma única grande formiga "
+"guerreira."
 
 #. [dummy]
 #: data/campaigns/Eastern_Invasion/units/Egg_Sac.cfg:22
@@ -13182,25 +12906,17 @@ msgstr "Centurião Naga"
 
 #. [unit_type]: id=Naga Centurion, race=naga, gender=male,female
 #: data/campaigns/Eastern_Invasion/units/Naga_Centurion.cfg:20
-#, fuzzy
-#| msgid ""
-#| "The leaders of the naga have mastered the serpentine arts of their kind, "
-#| "striking faster than a lightning bolt and dancing away more gracefully "
-#| "than a forest brook. Undisputed masters of both swordsmanship and "
-#| "leadership, these Naga are honored by their clutch and bestowed the rare "
-#| "title of Centurion."
 msgid ""
 "The leaders of the naga have mastered the serpentine arts of their kind, "
-"striking faster than a lightning bolt and dancing away more gracefully than "
-"a forest brook. Undisputed masters of both swordsmanship and leadership, "
-"these naga are honored by their clutch and bestowed the rare title of "
-"Centurion."
+"striking faster than a lightning bolt and dancing away more gracefully than a"
+" forest brook. Undisputed masters of both swordsmanship and leadership, these"
+" naga are honored by their clutch and bestowed the rare title of Centurion."
 msgstr ""
-"Os líderes dos Naga chegaram ao ápice das artes serpentinas de sua raça, "
-"atacando mais rápido que um raio e dançando para longe do perigo com mais "
-"graça que um riacho na floresta. Mestres incontestáveis tanto em esgrima "
-"quanto em liderança, estes Naga são honrados pela sua ninhada e agraciados "
-"com o raro título de Centurião."
+"Os líderes dos nagas dominaram as artes serpentinas de sua espécie, golpeando"
+" mais rápido que um relâmpago e esquivando-se com mais graça do que um riacho"
+" na floresta. Mestres indiscutíveis tanto da esgrima quanto da liderança, "
+"estes nagas são honrados por sua ninhada e agraciados com o raro título de "
+"Centurião."
 
 #. [attack]: type=blade
 #: data/campaigns/Eastern_Invasion/units/Naga_Centurion.cfg:32
@@ -13224,20 +12940,14 @@ msgstr "Ogro Ancião"
 
 #. [unit_type]: id=Ancient Ogre, race=ogre
 #: data/campaigns/Eastern_Invasion/units/Ogre_Ancient.cfg:30
-#, fuzzy
-#| msgid ""
-#| "Ancient ogres possess legendary strength and stand taller than even many "
-#| "woses. They usually live among their own kind in the wilderness, but can "
-#| "be highly loyal to those few they trust."
 msgid ""
 "Ancient Ogres possess legendary strength and stand taller than even many "
 "woses. They usually live among their own kind in the wilderness, but can be "
 "highly loyal to those few they trust."
 msgstr ""
-"Ogros Anciãos possuem uma força lendária e chegam a ser mais altos que "
-"muitos woses. Eles geralmente vivem entre os outros membros de sua raça nas "
-"regiões selvagens, mas podem ser altamente leais àqueles poucos em quem "
-"confiam."
+"Ogros Anciãos possuem força lendária e são mais altos até do que muitos "
+"woses. Costumam viver entre os seus nas terras selvagens, mas podem ser "
+"extremamente leais aos poucos em quem confiam."
 
 #. [unit_type]: id=Great Ogre, race=ogre
 #: data/campaigns/Eastern_Invasion/units/Ogre_Great.cfg:4
@@ -13414,7 +13124,7 @@ msgstr ""
 #. [attacks]: id=stagger
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:152
 msgid "stagger"
-msgstr ""
+msgstr "cambalear"
 
 #. [attacks]: id=stagger
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:153
@@ -13552,21 +13262,25 @@ msgstr ""
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:524
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:536
 msgid "arcane blessing"
-msgstr ""
+msgstr "bênção arcana"
 
 #. [damage_type]: id=arcane_damage_blessing
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:525
 msgid ""
-"All attacks combine the arcane type with the type of the weapon used, so "
-"that resistance to arcane does not penalize the user."
+"All attacks combine the arcane type with the type of the weapon used, so that"
+" resistance to arcane does not penalize the user."
 msgstr ""
+"Todos os ataques combinam o tipo arcano com o tipo da arma usada, de modo que"
+" a resistência a arcano não penaliza o usuário."
 
 #. [damage_type]: id=arcane_damage_blessing
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:526
 msgid ""
-"This unit’s weapons are treated as arcane instead of the declared damage "
-"type if that would increase the damage."
+"This unit’s weapons are treated as arcane instead of the declared damage type"
+" if that would increase the damage."
 msgstr ""
+"As armas desta unidade são tratadas como arcanas em vez do tipo de dano "
+"declarado caso isso aumente o dano."
 
 #. [damage_type]: id=arcane_damage_ranged_blessing
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:537
@@ -13574,6 +13288,8 @@ msgid ""
 "All bow or crossbow attacks combine the arcane type with the type of the "
 "weapon used, so that resistance to arcane does not penalize the user."
 msgstr ""
+"Todos os ataques de arco ou besta combinam o tipo arcano com o tipo da arma "
+"usada, de modo que a resistência a arcano não penaliza o usuário."
 
 #. [damage_type]: id=arcane_damage_ranged_blessing
 #: data/campaigns/Eastern_Invasion/utils/abilities.cfg:538
@@ -13581,6 +13297,8 @@ msgid ""
 "This unit’s bow or crossbow attacks are treated as arcane instead of the "
 "declared damage type if that would increase the damage."
 msgstr ""
+"Os ataques de arco ou besta desta unidade são tratados como arcanos em vez do"
+" tipo de dano declarado caso isso aumente o dano."
 
 #. [trait]: id=loyal_dummy
 #: data/campaigns/Eastern_Invasion/utils/character-definitions.cfg:16
@@ -13656,10 +13374,8 @@ msgstr "A luz se apaga... Wesnoth, eu falhei com você..."
 
 #. [message]: speaker=Dolburras
 #: data/campaigns/Eastern_Invasion/utils/deaths.cfg:121
-#, fuzzy
-#| msgid "Watch out behind ye- ach!"
 msgid "Watch out behind ye— ach!"
-msgstr "Olhe atrás de vo- ach!"
+msgstr "Cuidado atrás de ocê — ach!"
 
 #. [message]: speaker=Gweddry
 #. [message]: id=Gweddry
@@ -14049,24 +13765,18 @@ msgstr ""
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:502
-#, fuzzy
-#| msgid "You escaped me once before-"
 msgid "You escaped me once before—"
-msgstr "Você escapou de mim uma vez antes-"
+msgstr "Você escapou de mim uma vez antes —"
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:550
-#, fuzzy
-#| msgid "-but NEVER AGAIN!!!"
 msgid "—but NEVER AGAIN!!!"
-msgstr "-mas NUNCA MAIS!!!"
+msgstr "— mas NUNCA MAIS!!!"
 
 #. [message]: speaker=Mal-Ravanal
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:561
-#, fuzzy
-#| msgid "Wha- what is this?!"
 msgid "Wha— what is this?!"
-msgstr "O- o que é isso?!"
+msgstr "O qu— o que é isto?!"
 
 #. [message]: speaker=Mal-Ravanal
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:568
@@ -14125,19 +13835,17 @@ msgstr ""
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:771
-#, fuzzy
-#| msgid "Wha- where am I? What’s happening to me?"
 msgid "Wha— where am I? What’s happening to me?"
-msgstr "O qu- onde estou? O que está acontecendo comigo?"
+msgstr "O qu— onde estou? O que está acontecendo comigo?"
 
 #. [message]: speaker=spirit
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:775
-#, fuzzy
-#| msgid "The mage called Dacyn is dying! It is time for you to be reborn!"
 msgid ""
 "The mage called Dacyn is dying! It is time for you to be reborn under a new "
 "name: Mal-Dak‘an."
-msgstr "O mago chamado Dacyn está morrendo! É chegada a hora de você renascer!"
+msgstr ""
+"O mago chamado Dacyn está morrendo! É hora de você renascer sob um novo nome:"
+" Mal-Dak‘an."
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:779
@@ -14145,13 +13853,16 @@ msgid ""
 "—I... —I am no necromancer! Everything I have done is for the good of "
 "Wesnoth."
 msgstr ""
+"— Eu... — Eu não sou necromante! Tudo o que fiz foi pelo bem de Wesnoth."
 
 #. [message]: speaker=spirit
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:783
 msgid ""
-"Was it? Was it for the good of all Wesnoth when you took Iliah-Malal’s "
-"Amulet of the Veil, turning to the darkness and letting us into your soul?"
+"Was it? Was it for the good of all Wesnoth when you took Iliah-Malal’s Amulet"
+" of the Veil, turning to the darkness and letting us into your soul?"
 msgstr ""
+"Foi mesmo? Foi pelo bem de toda Wesnoth quando você tomou o Amuleto do Véu de"
+" Iliah-Malal, voltando-se para as trevas e deixando-nos entrar em sua alma?"
 
 #. [message]: speaker=spirit
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:787
@@ -14159,15 +13870,17 @@ msgid ""
 "Was it for the good of Wesnoth when you enslaved the seer Eryssa’s senile "
 "mind, so the King would choose you as his advisor over Ravan?"
 msgstr ""
+"Foi pelo bem de Wesnoth quando você escravizou a mente senil da vidente "
+"Eryssa, para que o Rei escolhesse você como conselheiro em vez de Ravan?"
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:791
-#, fuzzy
-#| msgid "I... I needed this power! I had to safeguard Irdya!"
 msgid ""
 "I... I needed that power! I was the only one who could be trusted to "
 "safeguard Irdya!"
-msgstr "Eu... eu precisava deste poder! Eu tinha que proteger Irdya!"
+msgstr ""
+"Eu... eu precisava daquele poder! Eu era o único em quem se podia confiar "
+"para proteger Irdya!"
 
 #. [message]: speaker=spirit
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:795
@@ -14181,10 +13894,8 @@ msgstr ""
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:799
-#, fuzzy
-#| msgid "I... but... I could never choose to-"
 msgid "I... but... I could never choose to—"
-msgstr "Eu... mas... eu nunca conseguiria escolher-"
+msgstr "Eu... mas... eu jamais escolheria —"
 
 #. [message]: speaker=spirit
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:812
@@ -14201,10 +13912,8 @@ msgstr ""
 
 #. [event]
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:816
-#, fuzzy
-#| msgid "Mak-Dak’an"
 msgid "Mal-Dak’an"
-msgstr "Mak-Dak’an"
+msgstr "Mal-Dak’an"
 
 #. [message]: speaker=Dacyn
 #: data/campaigns/Eastern_Invasion/utils/final_battle/final_battle.cfg:836
@@ -14259,19 +13968,15 @@ msgstr "<i>A ESCURIDÃO CONSOME A ALMA</i>"
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:40
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:1117
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:1273
-#, fuzzy
-#| msgid "Take it."
 msgid "Take"
-msgstr "Pegar."
+msgstr "Pegar"
 
 #. [item_dialog]: description={ITEM_DESC}
 #. Button label for 'leave an item'
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:42
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:1118
-#, fuzzy
-#| msgid "Leave it."
 msgid "Leave"
-msgstr "Largar."
+msgstr "Deixar"
 
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:128
 msgid ""
@@ -14288,24 +13993,13 @@ msgstr ""
 "<b></b>"
 
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:133
-#, fuzzy
-#| msgid ""
-#| "<span size='small'><i>This item can <b>NOT</b> be dropped, and can "
-#| "<b>NOT</b> be reused if its user dies.</i></span>\n"
-#| "<span size='small'><i>  Picking up an item consumes your moves and attack."
-#| "</i></span>\n"
-#| "<b></b>"
 msgid ""
-"<span size='small'><i>This item <b>CANNOT</b> be dropped, and <b>CANNOT</b> "
-"be reused if its user dies.</i></span>\n"
-"<span size='small'><i>  Picking up an item consumes your moves and attack.</"
-"i></span>\n"
+"<span size='small'><i>This item <b>CANNOT</b> be dropped, and <b>CANNOT</b> be reused if its user dies.</i></span>\n"
+"<span size='small'><i>  Picking up an item consumes your moves and attack.</i></span>\n"
 "<b></b>"
 msgstr ""
-"<span size='small'><i>Este item <b>NÃO</b> pode ser descartado, e <b>NÃO</b> "
-"pode ser reusado se a unidade morrer.</i></span>\n"
-"<span size='small'><i>  Pegar um item consome seus movimentos e ataque.</i></"
-"span>\n"
+"<span size='small'><i>Este item <b>NÃO PODE</b> ser largado e <b>NÃO PODE</b> ser reutilizado se o portador morrer.</i></span>\n"
+"<span size='small'><i>  Pegar um item consome seus movimentos e ataque.</i></span>\n"
 "<b></b>"
 
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:147
@@ -14423,25 +14117,12 @@ msgid "Baneblade"
 msgstr "Lâmina da Perdição"
 
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:643
-#, fuzzy
-#| msgid ""
-#| "This incorporeal sword resembles those wielded by undead wraiths. Any "
-#| "mortal brave enough to wield it becomes <i><b>chaotic</b></i> and lashes "
-#| "out at their foes with reckless abandon.\n"
-#| "<i><b>6x4 arcane</b></i> damage, <i><b>drains</b></i>, <i><b>berserk</b></"
-#| "i>."
 msgid ""
-"This incorporeal sword resembles those wielded by undead wraiths. Any mortal "
-"brave enough to wield it becomes <i><b>chaotic</b></i> and lashes out at "
-"their foes with reckless abandon.\n"
-"<i><b>6x4 arcane</b></i> damage, <i><b>drains</b></i>, <i><b>berserk</b></"
-"i>. Always used on defense."
+"This incorporeal sword resembles those wielded by undead wraiths. Any mortal brave enough to wield it becomes <i><b>chaotic</b></i> and lashes out at their foes with reckless abandon.\n"
+"<i><b>6x4 arcane</b></i> damage, <i><b>drains</b></i>, <i><b>berserk</b></i>. Always used on defense."
 msgstr ""
-"Esta espada incorpórea aparenta aquelas empunhadas por aparições mortas-"
-"vicas. Qualquer mortal corajoso o suficiente para empunhá-la torna-se "
-"<i><b>caótico</b></i> e ataca seus inimigos sem se preocupar com sua própria "
-"segurança.\n"
-"<i><b>6x4 de dano arcano</b></i>, <i><b>dreno</b></i>, <i><b>berserk</b></i>."
+"Esta espada incorpórea assemelha-se às empunhadas por espectros mortos-vivos. Qualquer mortal corajoso o bastante para empunhá-la torna-se <i><b>caótico</b></i> e investe contra seus inimigos com abandono imprudente.\n"
+"<i><b>6x4 arcano</b></i> de dano, <i><b>drena</b></i>, <i><b>fúria</b></i>. Sempre usada na defesa."
 
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:693
 msgid "Drop Baneblade"
@@ -14513,6 +14194,7 @@ msgstr ""
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:807
 msgid "Do not insult me! No clansman will ever stoop to such black magic."
 msgstr ""
+"Não me insulte! Nenhum membro dos clãs jamais se rebaixará a tal magia negra."
 
 #. [message]: speaker=Gweddry
 #. said by Gweddry, when the player tries to give them a necromancer's staff
@@ -14521,54 +14203,72 @@ msgid ""
 "I already have an army of human soldiers — living soldiers. Let someone else "
 "use this staff."
 msgstr ""
+"Já tenho um exército de soldados humanos — soldados vivos. Deixe que outro "
+"use este cajado."
 
 #. [message]: speaker=Dacyn
 #. said by Dacyn, when the player tries to give them a necromancer's staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:823
 msgid ""
-"Tempting! Most tempting... but I fear it would be unwise for me to wield "
-"such a thing. That privilege passes onto another."
+"Tempting! Most tempting... but I fear it would be unwise for me to wield such"
+" a thing. That privilege passes onto another."
 msgstr ""
+"Tentador! Muito tentador... mas temo que seria insensato da minha parte "
+"empunhar tal coisa. Esse privilégio passa para outro."
 
 #. [message]: speaker=Hahid al-Ali
-#. said by Hahid al-Ali, a Dune Herbalist, when the player tries to give them a necromancer's staff
+#. said by Hahid al-Ali, a Dune Herbalist, when the player tries to give them a
+#. necromancer's staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:831
 msgid ""
 "Ha! Good joke! I’m not about to mess around with any of your foul northerner "
 "magic; necromancy was the cause of all this trouble in the first place."
 msgstr ""
+"Ha! Boa piada! Não vou me meter com nenhuma dessas suas magias imundas do "
+"norte; a necromancia foi a causa de toda essa confusão em primeiro lugar."
 
 #. [message]: speaker=Terraent
-#. said by Terraent, a Paladin, when the player tries to give them a necromancer's staff
+#. said by Terraent, a Paladin, when the player tries to give them a
+#. necromancer's staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:839
 msgid ""
 "I serve the light, not this staff of foul darkness! We should cast away this "
 "thing and be done with it."
 msgstr ""
+"Sirvo à luz, não a este cajado de trevas imundas! Devíamos jogar essa coisa "
+"fora e acabar com isso."
 
 #. [message]: speaker=Konrad
-#. said by King Konrad, when the player tries to give them a necromancer's staff
+#. said by King Konrad, when the player tries to give them a necromancer's
+#. staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:847
 msgid ""
 "...what foul thing is this? Remove it from my presence; necromancy shall not "
 "take root in Wesnoth, not under my watch."
 msgstr ""
+"... que coisa vil é esta? Tire-a da minha presença; a necromancia não criará "
+"raízes em Wesnoth, não sob minha vigília."
 
 #. [message]: speaker=unit
-#. said by a White Mage, Mage of Light, or Paladin, when the player tries to give them a necromancer's staff
+#. said by a White Mage, Mage of Light, or Paladin, when the player tries to
+#. give them a necromancer's staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:858
 msgid ""
 "No. I serve that which is good and light, and will not wield such a dark "
 "magical artifact."
 msgstr ""
+"Não. Sirvo ao que é bom e luminoso, e não empunharei um artefato mágico tão "
+"sombrio."
 
 #. [message]: speaker=unit
 #. said by a dunefolk, when the player tries to give them a necromancer's staff
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:869
 msgid ""
-"Fighting your northerners’ foul magic is bad enough. Don’t expect me to "
-"wield that — civilized cultures don’t mess around with magic."
+"Fighting your northerners’ foul magic is bad enough. Don’t expect me to wield"
+" that — civilized cultures don’t mess around with magic."
 msgstr ""
+"Combater a magia imunda de vocês nortenhos já é ruim o bastante. Não espere "
+"que eu empunhe isso — culturas civilizadas não se metem com magia."
 
 #. [message]: speaker=unit
 #. said by one of the player's units, when the player tries to give them a necromancer's staff
@@ -14847,16 +14547,12 @@ msgstr ""
 
 #. [trait]: id=mercenary
 #: data/campaigns/Eastern_Invasion/utils/traits.cfg:129
-#, fuzzy
-#| msgid ""
-#| "<span color='#00FF00'>+30%</span> base damage when gold is positive.\n"
-#| "<span color='#FF0000'>-30%</span> base damage when gold is 0 or negative."
 msgid ""
 "+30% base damage when gold is positive.\n"
 "-30% base damage when gold is 0 or negative."
 msgstr ""
-"<span color='#00FF00'>+30%</span> de dano base quando o ouro é positivo.\n"
-"<span color='#FF0000'>-30%</span> de dano base quando o ouro é 0 ou negativo."
+"+30% de dano base quando o ouro está positivo.\n"
+"-30% de dano base quando o ouro é 0 ou negativo."
 
 #. [trait]: id=survivor
 #: data/campaigns/Eastern_Invasion/utils/traits.cfg:158
@@ -14889,30 +14585,14 @@ msgstr ""
 
 #. [trait]: id=survivor
 #: data/campaigns/Eastern_Invasion/utils/traits.cfg:163
-#, fuzzy
-#| msgid ""
-#| "<span color='#00FF00'>+1</span> damage to and <span color='#00FF00'>-1</"
-#| "span> damage from undead, necromancers, and bats.\n"
-#| "\n"
-#| "Against all odds, this unit has endured the terrors and tortures of Mal-"
-#| "Ravanal’s prisons and lived to tell the tale. Survivors bear a heavy "
-#| "burden from their time in captivity, but have also learned much of the "
-#| "strengths and weaknesses of their former captors."
 msgid ""
 "+1 damage to and -1 damage from undead, necromancers, and bats.\n"
 "\n"
-"Against all odds, this unit has endured the terrors and tortures of Mal-"
-"Ravanal’s prisons and lived to tell the tale. Survivors bear a heavy burden "
-"from their time in captivity, but have also learned much of the strengths "
-"and weaknesses of their former captors."
+"Against all odds, this unit has endured the terrors and tortures of Mal-Ravanal’s prisons and lived to tell the tale. Survivors bear a heavy burden from their time in captivity, but have also learned much of the strengths and weaknesses of their former captors."
 msgstr ""
-"<span color='#00FF00'>+1</span> de dano contra e <span color='#00FF00'>-1</"
-"span> de dano recebido de mortos-vivos, necromantes e morcegos.\n"
+"+1 de dano contra e -1 de dano recebido de mortos-vivos, necromantes e morcegos.\n"
 "\n"
-"Contra todas as expectativas, esta unidade suportou os terrores e torturas "
-"das prisões de Mal-Ravanal e viveu para contar a história. Os sobreviventes "
-"carregam um fardo pesado de seu tempo em cativeiro, mas eles também "
-"aprenderam muito sobre as forças e fraquezas de seus ex-captores."
+"Contra todas as probabilidades, esta unidade suportou os terrores e torturas das prisões de Mal-Ravanal e sobreviveu para contar a história. Sobreviventes carregam um fardo pesado do tempo em cativeiro, mas também aprenderam muito sobre os pontos fortes e fracos de seus antigos captores."
 
 #~ msgid ""
 #~ "To travel east, collect 6 alswdan herbs and pay Hahid al-Ali $gold_cost "

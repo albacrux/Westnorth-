@@ -90,17 +90,13 @@ msgstr "Design da Campanha"
 
 #. [about]
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:41
-#, fuzzy
-#| msgid "Campaign Maintenance"
 msgid "Current Campaign Maintainer"
-msgstr "Manutenção da Campanha"
+msgstr "Mantenedor Atual da Campanha"
 
 #. [about]
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:47
-#, fuzzy
-#| msgid "Campaign Maintenance"
 msgid "Campaign Maintainers (former)"
-msgstr "Manutenção da Campanha"
+msgstr "Mantenedores da Campanha (anteriores)"
 
 #. [about]
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:56
@@ -1652,32 +1648,21 @@ msgstr "Os xamãs estão a salvo?"
 
 #. [message]: speaker=Affman
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:238
-#, fuzzy
-#| msgid ""
-#| "When we realized that there was no way we could hold the humans off, we "
-#| "sent them east to a place near the Mourned Hills along with most of our "
-#| "women and children. The rest of us remained here to buy them some time."
 msgid ""
 "When we realized that there was no way we could hold the humans off, we sent "
 "them east to a place near the Mourned Hills along with most of our women and "
 "children. The majority of our grunts and archers went with them to ensure "
-"their safety. The rest of us remained here to buy them some time. It has "
-"been three days since their evacuation."
+"their safety. The rest of us remained here to buy them some time. It has been"
+" three days since their evacuation."
 msgstr ""
-"Quando percebemos que não conseguiriamos resistir aos humanos, enviamos os "
-"xamãs ao leste para um lugar perto das Colinas das Lamentações, juntos com a "
-"maioria de nossas mulheres e crianças. O resto de nós permaneceu aqui pra "
-"comprar algum tempo pra eles."
+"Quando percebemos que não havia como segurar os humanos, nós os enviamos para"
+" leste, para um lugar perto das Colinas Lutuosas, junto com a maioria das "
+"nossas mulheres e crianças. A maior parte dos nossos soldados e arqueiros foi"
+" com eles para garantir sua segurança. O resto de nós ficou aqui para ganhar "
+"tempo para eles. Faz três dias desde a evacuação."
 
 #. [message]: speaker=Kapou'e
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:243
-#, fuzzy
-#| msgid ""
-#| "Wise decision. We have actually come to speak to the shamans, but while "
-#| "we are here we must help you out of this scrape. Grüü, hold them while I "
-#| "run to the keep and organize our forces to counterattack. We can’t defeat "
-#| "them by sea without ships, but we can destroy the foothold they have "
-#| "gained on the land."
 msgid ""
 "Wise decision. We have actually come to speak to the shamans, but while we "
 "are here we must help you out of this scrape. Grüü, fight the humans if you "
@@ -1686,11 +1671,13 @@ msgid ""
 "to stay alive. We can’t defeat them by sea without ships, but we can destroy "
 "the foothold they have gained on the land."
 msgstr ""
-"Sábia decisão. Na verdade nós viemos para falar com os xamãs, mas já que "
-"estamos aqui nós devemos ajudar vocês com esse problema. Grüü, segure o "
-"avanço deles enquanto eu corro para organizar as nossas forças para o contra-"
-"ataque. Nós não podemos derrotar eles no mar sem navios, mas podemos "
-"destruir a base de operações que eles estabeleceram na terra."
+"Decisão sábia. Na verdade viemos falar com os xamãs, mas enquanto estamos "
+"aqui precisamos ajudar vocês a sair dessa enrascada. Grüü, lute contra os "
+"humanos se precisar, mas não seja imprudente. Levar-me até a torre de menagem"
+" de Tirigaz para que eu possa reunir nossas forças para o contra-ataque deve "
+"ser nossa primeira prioridade. E preciso que você continue vivo. Não podemos "
+"derrotá-los pelo mar sem navios, mas podemos destruir a cabeça de ponte que "
+"eles conquistaram em terra."
 
 #. [message]: speaker=Grüü
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:248
@@ -1746,6 +1733,9 @@ msgid ""
 "consuming but much safer compared to the direct route through the Desert of "
 "Death."
 msgstr ""
+"Eles muito provavelmente tomaram a rota pelos contrafortes. A jornada consome"
+" tempo, mas é muito mais segura em comparação com a rota direta pelo Deserto "
+"da Morte."
 
 #. [message]: speaker=Pirk
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/06_Black_Flag.cfg:399
@@ -2567,14 +2557,8 @@ msgstr "Espere Inarix chegar pelo sul no quarto turno"
 
 #. [objective]: condition=win
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:48
-#, fuzzy
-#| msgid ""
-#| "In order to recruit saurians later on, bring Inarix and at least four "
-#| "saurians to safety"
 msgid "Escort Inarix and at least four saurians to Prestim."
-msgstr ""
-"Para pode recrutar lagartos depois, leve Inarix e ao menos quatro lagartos "
-"para segurança"
+msgstr "Escoltar Inarix e pelo menos quatro saurianos até Prestim."
 
 #. [note]
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:75
@@ -2583,16 +2567,12 @@ msgstr "Quem destruir a ponte morrerá."
 
 #. [note]
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/10_Saving_Inarix.cfg:78
-#, fuzzy
-#| msgid ""
-#| "In order to recruit saurians later on, bring Inarix and at least four "
-#| "saurians to safety"
 msgid ""
 "In order to recruit saurians later on, bring Inarix and at least four "
 "saurians to safety."
 msgstr ""
-"Para pode recrutar lagartos depois, leve Inarix e ao menos quatro lagartos "
-"para segurança"
+"Para poder recrutar saurianos mais adiante, leve Inarix e pelo menos quatro "
+"saurianos em segurança."
 
 #. [side]: type=Elvish Champion, id=Thelarion
 #. [unit]: type=Elvish Champion, id=Thelarion
@@ -3764,10 +3744,8 @@ msgstr "Joguem-no no lago. Se ele congelar até a morte, melhor ainda."
 
 #. [message]
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/14_Back_Home.cfg:768
-#, fuzzy
-#| msgid "You retrieve $amount_gold of Grüü's leftover gold."
 msgid "You retrieve $amount_gold of Grüü’s leftover gold."
-msgstr "Você recuperou $amount_gold do ouro de Grüü que sobrou."
+msgstr "Você recupera $amount_gold do ouro restante de Grüü."
 
 # Nome de cenário
 #. [scenario]: id=15_Civil_War
@@ -4327,6 +4305,9 @@ msgid ""
 "ensure no messages reached Dwarven Doors. I suppose it was only a matter of "
 "time..."
 msgstr ""
+"Maldição! Ele já está aqui?! Eu subornei os mensageiros da Aliança para "
+"garantir que nenhuma mensagem chegasse às Portas Anãs. Suponho que fosse "
+"apenas uma questão de tempo..."
 
 #. [message]: speaker=Kapou'e
 #: data/campaigns/Son_Of_The_Black_Eye/scenarios/17_The_Human_Attack.cfg:444
@@ -4857,154 +4838,153 @@ msgstr ""
 #. [advancement]: id=wol_amla_hitpoints
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:25
 msgid "Endurance: +8 HP (Hitpoints)"
-msgstr ""
+msgstr "Resistência: +8 PV (Pontos de Vida)"
 
 #. [modify_unit_type]: type=Orcish Warlord
 #. [modify_unit_type]: type=Orcish Sovereign
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:71
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:207
 msgid "Melee: greatsword +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: montante +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Warlord
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:76
 msgid "Ranged: bow +1 damage"
-msgstr ""
+msgstr "À distância: arco +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:91
 msgid "Melee: short sword +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: espada curta +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:97
 msgid "Ranged: crossbow (pierce) +1 damage"
-msgstr ""
+msgstr "À distância: besta (perfuração) +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Slurbow, type=blade, type=pierce, type=fire
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:103
 msgid "Ranged: crossbow (fire) +2 damage"
-msgstr ""
+msgstr "À distância: besta (fogo) +2 de dano"
 
 #. [modify_unit_type]: type=Direwolf Rider
 #. [modify_unit_type]: type=Goblin Pillager
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:117
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:136
 msgid "Melee: fangs +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: presas +1 de dano"
 
 #. [modify_unit_type]: type=Direwolf Rider
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:122
 msgid "Melee: claws +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: garras +1 de dano"
 
 #. [modify_unit_type]: type=Goblin Pillager
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:141
 msgid "Melee: torch +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: tocha +1 de dano"
 
 #. [modify_unit_type]: type=Goblin Pillager
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:146
 msgid "Ranged: net +1 damage"
-msgstr ""
+msgstr "À distância: rede +1 de dano"
 
 #. [modify_unit_type]: type=Troll Warrior
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:160
 msgid "Melee: hammer +2 damage"
-msgstr ""
+msgstr "Corpo a corpo: martelo +2 de dano"
 
 #. [modify_unit_type]: type=Troll Rocklobber
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:174
 msgid "Melee: fist +2 damage"
-msgstr ""
+msgstr "Corpo a corpo: punho +2 de dano"
 
 #. [modify_unit_type]: type=Troll Rocklobber
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:179
 msgid "Melee: sling +4 damage"
-msgstr ""
+msgstr "Corpo a corpo: funda +4 de dano"
 
 #. [modify_unit_type]: type=Great Troll
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:193
 msgid "Melee: hammer +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: martelo +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Sovereign
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:212
 msgid "Ranged: crossbow +1 damage"
-msgstr ""
+msgstr "À distância: besta +1 de dano"
 
 #. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:227
 msgid "Melee: blade +2 damage"
-msgstr ""
+msgstr "Corpo a corpo: lâmina +2 de dano"
 
 #. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:233
 msgid "Melee: kick +2 damage"
-msgstr ""
+msgstr "Corpo a corpo: chute +2 de dano"
 
 #. [modify_unit_type]: type=Orcish Nightblade, type=blade, type=impact
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:238
 msgid "Ranged: throwing knives +1 damage"
-msgstr ""
+msgstr "À distância: facas de arremesso +1 de dano"
 
 #. [modify_unit_type]: type=Saurian Flanker
 #. [modify_unit_type]: type=Saurian Javelineer
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:252
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:271
 msgid "Melee: +1 spear damage"
-msgstr ""
+msgstr "Corpo a corpo: +1 de dano de lança"
 
 #. [modify_unit_type]: type=Saurian Flanker
 #. [modify_unit_type]: type=Saurian Javelineer
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:257
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:276
 msgid "Ranged: +1 spear damage"
-msgstr ""
+msgstr "À distância: +1 de dano de lança"
 
 #. [modify_unit_type]: type=Saurian Prophet
 #. [modify_unit_type]: type=Saurian Seer
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:290
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:309
 msgid "Melee: staff +1 damage"
-msgstr ""
+msgstr "Corpo a corpo: cajado +1 de dano"
 
 #. [modify_unit_type]: type=Saurian Prophet
 #. [modify_unit_type]: type=Saurian Seer
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:295
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:314
 msgid "Ranged: curse +1 damage"
-msgstr ""
+msgstr "À distância: maldição +1 de dano"
 
 #. [message]: speaker=narrator
-#. newlines at the end are deliberate, and function as spacers before the [option]s
+#. newlines at the end are deliberate, and function as spacers before the
+#. [option]s
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:350
 msgid ""
-"Congratulations, your $unit.language_name has leveled up... but they’re "
-"already at their max level!\n"
+"Congratulations, your $unit.language_name has leveled up... but they’re already at their max level!\n"
 "\n"
-"When this happens, <span color='#0D87B6'><b>some campaigns</b></span> — like "
-"this one — allow you to select a minor bonus to hitpoints or damage. These "
-"bonuses are called “AMLAs”: “After Maximum Level Advancements”. If your max-"
-"level units have normal, <span color='#0D87B6'><b>blue experience bars</b></"
-"span>, that means these AMLAs are available.\n"
+"When this happens, <span color='#0D87B6'><b>some campaigns</b></span> — like this one — allow you to select a minor bonus to hitpoints or damage. These bonuses are called “AMLAs”: “After Maximum Level Advancements”. If your max-level units have normal, <span color='#0D87B6'><b>blue experience bars</b></span>, that means these AMLAs are available.\n"
 "\n"
-"<span color='#9608CF'><b><i>Other campaigns</i></b></span> don’t have these "
-"AMLA options, and instead always give max-level units +3 max hp when they "
-"level up. If your max-level units have <span color='#9608CF'><b>purple "
-"experience bars</b></span>, they’ll only get +3 max hp when they level up.\n"
+"<span color='#9608CF'><b><i>Other campaigns</i></b></span> don’t have these AMLA options, and instead always give max-level units +3 max hp when they level up. If your max-level units have <span color='#9608CF'><b>purple experience bars</b></span>, they’ll only get +3 max hp when they level up.\n"
 "\n"
 msgstr ""
+"Parabéns, seu $unit.language_name subiu de nível... mas já está no nível máximo!\n"
+"\n"
+"Quando isso acontece, <span color='#0D87B6'><b>algumas campanhas</b></span> — como esta — permitem que você escolha um pequeno bônus de pontos de vida ou dano. Esses bônus são chamados de “AANMs”: “Avanços Após o Nível Máximo”. Se suas unidades de nível máximo tiverem <span color='#0D87B6'><b>barras de experiência azuis</b></span> normais, isso significa que esses AANMs estão disponíveis.\n"
+"\n"
+"<span color='#9608CF'><b><i>Outras campanhas</i></b></span> não têm essas opções de AANM e, em vez disso, sempre concedem +3 PV máximos às unidades de nível máximo quando sobem de nível. Se suas unidades de nível máximo tiverem <span color='#9608CF'><b>barras de experiência roxas</b></span>, elas receberão apenas +3 PV máximos ao subir de nível.\n"
+"\n"
 
 #. [option]
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:358
 msgid "Ok, continue with the game"
-msgstr ""
+msgstr "Ok, continuar com o jogo"
 
 #. [option]
 #: data/campaigns/Son_Of_The_Black_Eye/utils/1-amla.cfg:361
 msgid "Don’t show this message again"
-msgstr ""
+msgstr "Não mostrar esta mensagem novamente"
 
 #. [message]: speaker=unit
 #: data/campaigns/Son_Of_The_Black_Eye/utils/deaths.cfg:17

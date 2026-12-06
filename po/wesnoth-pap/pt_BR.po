@@ -105,9 +105,11 @@ msgstr "Arte"
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:116
 msgid ""
-"I have so much gold! Unless I’m already winning easily, I should make sure "
-"to take full advantage of our treasury."
+"I have so much gold! Unless I’m already winning easily, I should make sure to"
+" take full advantage of our treasury."
 msgstr ""
+"Tenho tanto ouro! A menos que eu já esteja vencendo com facilidade, devo "
+"aproveitar ao máximo o nosso tesouro."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:120
@@ -115,36 +117,38 @@ msgid ""
 "Many hands make light work, in war as well as peace. Even the most "
 "experienced fighter will fall in the face of numbers."
 msgstr ""
+"Muitas mãos tornam o trabalho leve, tanto na guerra quanto na paz. Mesmo o "
+"combatente mais experiente cairá diante da superioridade numérica."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:135
 msgid "No! Not like this..."
-msgstr ""
+msgstr "Não! Assim não..."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:148
 msgid "What will Thea do without me..."
-msgstr ""
+msgstr "O que Thea fará sem mim..."
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:161
 msgid "Argh! I’ve breathed my last!"
-msgstr ""
+msgstr "Argh! Dei meu último suspiro!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/_main.cfg:174
 msgid "The depths have taken me..."
-msgstr ""
+msgstr "As profundezas me levaram..."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:26
 msgid "Complete <i>Pirates!</i> without losing any units."
-msgstr ""
+msgstr "Conclua <i>Piratas!</i> sem perder nenhuma unidade."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:26
 msgid "Scenario 1: Overprotective"
-msgstr ""
+msgstr "Cenário 1: Superprotetora"
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:27
@@ -152,41 +156,43 @@ msgid ""
 "Defeat an enemy leader before your allies arrive in <i>Swimming with "
 "Serpents</i>."
 msgstr ""
+"Derrote um líder inimigo antes que seus aliados cheguem em <i>Nadando com "
+"Serpentes</i>."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:27
 msgid "Scenario 2: The Best Defense..."
-msgstr ""
+msgstr "Cenário 2: A Melhor Defesa..."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:28
 msgid "Defeat the enemy leader in <i>Desolation</i>."
-msgstr ""
+msgstr "Derrote o líder inimigo em <i>Desolação</i>."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:28
 msgid "Scenario 3: Little Red Riding Hood"
-msgstr ""
+msgstr "Cenário 3: Chapeuzinho Vermelho"
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:29
 msgid "Complete <i>Lee Shore</i> without freeing any slaves."
-msgstr ""
+msgstr "Conclua <i>Costa a Sotavento</i> sem libertar nenhum escravo."
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:29
 msgid "Scenario 4: Tunnel Vision"
-msgstr ""
+msgstr "Cenário 4: Visão de Túnel"
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:30
 msgid "Scenario 5: Vendetta"
-msgstr ""
+msgstr "Cenário 5: Vingança"
 
 #. [achievement_group]
 #: data/campaigns/Of_Pearls_and_Pirates/achievements.cfg:30
 msgid "Strike the final blow in <i>Lady Maudie</i> with Thea."
-msgstr ""
+msgstr "Desfira o golpe final em <i>Lady Maudie</i> com Thea."
 
 #. [scenario]: id=01_Pirates
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:9
@@ -202,16 +208,23 @@ msgid ""
 "clear, and warm even in winter. But its most notable feature is that for "
 "which it is named — abundant beds of oysters and a vast wealth in pearls."
 msgstr ""
+"Muito ao norte de Westin, na costa oeste do Reino de Wesnoth, existe um lugar"
+" chamado Baía das Pérolas. As águas da baía são calmas, límpidas e mornas "
+"mesmo no inverno. Mas sua característica mais notável é aquela que lhe dá "
+"nome — bancos abundantes de ostras e uma vasta riqueza em pérolas."
 
 #. [part]
 #. S01 intro
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:32
 msgid ""
 "Many have tried to claim the bay for their own; sometimes with words, and "
-"sometimes with swords. But in the end the Crown declared it the domain of "
-"the merfolk, those most suited to care for and harvest the bay’s undersea "
+"sometimes with swords. But in the end the Crown declared it the domain of the"
+" merfolk, those most suited to care for and harvest the bay’s undersea "
 "resources."
 msgstr ""
+"Muitos tentaram reivindicar a baía para si; às vezes com palavras, às vezes "
+"com espadas. Mas no fim a Coroa a declarou domínio dos tritões, os mais aptos"
+" a cuidar e colher os recursos submarinos da baía."
 
 #. [part]
 #. S01 intro
@@ -220,6 +233,8 @@ msgid ""
 "Attracted by the temperate climate and easily-accessible wealth, a large and "
 "thriving community of mermen quickly sprang up along the bay’s eastern coast."
 msgstr ""
+"Atraída pelo clima ameno e pela riqueza facilmente acessível, uma grande e "
+"próspera comunidade de tritões logo surgiu ao longo da costa leste da baía."
 
 #. [part]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:39
@@ -229,6 +244,11 @@ msgid ""
 "compared with their merfolk neighbors — the human hamlets afforded a simple, "
 "secure life for those disinterested in the wider kingdom’s hustle and bustle."
 msgstr ""
+"Ao longo da costa oeste, onde as pérolas eram menos abundantes, clãs "
+"resistentes de pescadores e fazendeiros humanos começaram a se estabelecer. "
+"Embora não fossem ricos — ao menos não em comparação com seus vizinhos "
+"tritões —, os vilarejos humanos ofereciam uma vida simples e segura para "
+"aqueles desinteressados na agitação do restante do reino."
 
 #. [part]
 #. S01 intro
@@ -237,6 +257,8 @@ msgid ""
 "But for every man content with a quiet life, there is another who seeks to "
 "take it from him..."
 msgstr ""
+"Mas, para cada homem satisfeito com uma vida tranquila, há outro que busca "
+"tirá-la dele..."
 
 #. [side]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:65
@@ -246,38 +268,42 @@ msgstr ""
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:92
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:111
 msgid "Corsairs"
-msgstr ""
+msgstr "Corsários"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:89
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:85
 msgid "Rochelm"
-msgstr ""
+msgstr "Rochelm"
 
 #. [message]: speaker=narrator
-#. notice that appears at the beginning of the scenario if you select Deadly difficulty
+#. notice that appears at the beginning of the scenario if you select Deadly
+#. difficulty
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:99
 msgid ""
 "NOTE: ‘Deadly’ difficulty is intended to be a moderate challenge even for "
 "experienced players! If you’re new to Wesnoth, I strongly suggest trying a "
 "lower difficulty."
 msgstr ""
+"NOTA: A dificuldade ‘Mortal’ foi pensada para ser um desafio moderado mesmo "
+"para jogadores experientes! Se você é novo em Wesnoth, sugiro fortemente "
+"tentar uma dificuldade menor."
 
 #. [set_menu_item]: id=tutorial_toggle_on
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:109
 msgid "Tip Dialogue &amp; Popups: On"
-msgstr ""
+msgstr "Diálogos de Dicas &amp; Popups: Ligado"
 
 #. [set_menu_item]: id=tutorial_toggle_off
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:121
 msgid "Tip Dialogue &amp; Popups: Off"
-msgstr ""
+msgstr "Diálogos de Dicas &amp; Popups: Desligado"
 
 #. [message]: role=fisher
 #. a peasant is running towards town, calling out to the village leader
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:167
 msgid "Alderman! Alderman Rael!"
-msgstr ""
+msgstr "Vereador! Vereador Rael!"
 
 #. [message]: role=fisher
 #. a peasant is running towards town, calling out to the village leader
@@ -286,22 +312,24 @@ msgid ""
 "(panting) Pirates! Alderman, it’s pirates! Burned my farm... (pant) Stole my "
 "skiff... (pant) Thought you should know..."
 msgstr ""
+"(ofegante) Piratas! Vereador, são piratas! Queimaram minha fazenda... (ofega)"
+" Roubaram meu esquife... (ofega) Achei que devia saber..."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:188
 msgid "Pirates? What, here?!"
-msgstr ""
+msgstr "Piratas? O quê, aqui?!"
 
 #. [event]
 #. this is a fishing boat name, and a pun on the phrase "seize the day"
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:196
 msgid "Seas the Day"
-msgstr ""
+msgstr "Aproveite o Mar"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:198
 msgid "Boryn"
-msgstr ""
+msgstr "Boryn"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:206
@@ -309,14 +337,17 @@ msgid ""
 "Blast! Haven’t seen outlaws in these parts since I were a lad... these ones "
 "even dare to leave their faces uncovered. What do you make of it, Thea?"
 msgstr ""
+"Raios! Não via fora da lei por estas bandas desde que eu era rapaz... estes "
+"aqui até ousam deixar o rosto descoberto. O que acha disso, Thea?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:210
 msgid ""
-"I don’t know, Father. This is a strange thing. These outlaws couldn’t’ve "
-"come from the other villages — the other aldermen won’t stand for "
-"troublemakers."
+"I don’t know, Father. This is a strange thing. These outlaws couldn’t’ve come"
+" from the other villages — the other aldermen won’t stand for troublemakers."
 msgstr ""
+"Não sei, Pai. Isso é muito estranho. Estes fora da lei não podem ter vindo "
+"das outras aldeias — os outros vereadores não toleram encrenqueiros."
 
 #. [message]: speaker=Rael
 #. "waxed" can be substituted with any other kind of routine bow maintenance
@@ -325,12 +356,14 @@ msgid ""
 "Well, it’s a good thing I’ve been keeping my old war-bow waxed. There’s "
 "nothing for it but to drive them off. Constable Elyn, report!"
 msgstr ""
+"Bem, ainda bem que venho mantendo meu velho arco de guerra encerado. Não há "
+"outro jeito senão expulsá-los. Condestável Elyn, apresente-se!"
 
 #. [message]: speaker=Elyn
 #. Elyn has just been woken up, and is getting ready to help fight a battle
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:230
 msgid "(yawn) It’s too early for this, Pa..."
-msgstr ""
+msgstr "(bocejo) É cedo demais para isso, Pai..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:234
@@ -338,6 +371,8 @@ msgid ""
 "I’ll get to our keep and rally the farmers too; get a posse together. It’ll "
 "take more than the three of us to win this fight."
 msgstr ""
+"Vou até nossa torre de menagem e reúno os fazendeiros também; juntar uma "
+"milícia. Vai precisar de mais do que nós três para vencer esta luta."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:240
@@ -345,28 +380,36 @@ msgid ""
 "Well done for taking the initiative, Thea. Let’s show these pirates what we "
 "stand for. What do you say, lads?"
 msgstr ""
+"Muito bem por tomar a iniciativa, Thea. Vamos mostrar a estes piratas do que "
+"somos feitos. O que dizem, rapazes?"
 
 #. [message]: role=fisher
 #. [message]: speaker=Lookout
 #. [message]: race=human
-#. The speaker is shouting a cheer and preparing to attack his enemy. Can be translated into any kind of cheer, but please stay consistent with the other instances of "Rah!"
-#. The speaker is shouting a cheer and preparing to attack his enemy. Can be translated into any kind of cheer, but please stay consistent with the other instances of "Rah!"
-#. The speaker is shouting a cheer and preparing to attack his enemy. Can be translated into any kind of cheer, but please stay consistent with the other instances of "Rah!"
+#. The speaker is shouting a cheer and preparing to attack his enemy. Can be
+#. translated into any kind of cheer, but please stay consistent with the other
+#. instances of "Rah!"
+#. The speaker is shouting a cheer and preparing to attack his enemy. Can be
+#. translated into any kind of cheer, but please stay consistent with the other
+#. instances of "Rah!"
+#. The speaker is shouting a cheer and preparing to attack his enemy. Can be
+#. translated into any kind of cheer, but please stay consistent with the other
+#. instances of "Rah!"
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:245
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:137
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:475
 msgid "Rah!"
-msgstr ""
+msgstr "Hurra!"
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:253
 msgid "Defeat the enemy leader"
-msgstr ""
+msgstr "Derrotar o líder inimigo"
 
 #. [objective]: condition=lose
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:257
 msgid "Death of Thea, Rael, or Elyn"
-msgstr ""
+msgstr "Morte de Thea, Rael ou Elyn"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:278
@@ -374,11 +417,13 @@ msgid ""
 "(whistles) There’s more of them than I expected. We’re going to be "
 "outnumbered until we have the time and gold to rally a larger force."
 msgstr ""
+"(assobia) Há mais deles do que eu esperava. Estaremos em menor número até "
+"termos tempo e ouro para reunir uma força maior."
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:281
 msgid "Fighting from a Disadvantage"
-msgstr ""
+msgstr "Lutando em Desvantagem"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:282
@@ -396,6 +441,18 @@ msgid ""
 "use the time of day to your advantage. <i><b>Slowly build up your army\n"
 "while whittling down the opponent’s.</b></i>"
 msgstr ""
+"Seu inimigo neste cenário começa com muito mais ouro do que você.\n"
+"Pior ainda, suas únicas opções de recrutamento são Camponeses e Lenhadores:\n"
+"combatentes baratos porém frágeis, com armas improvisadas e treinamento \n"
+"mínimo. Camponeses e Lenhadores são unidades de nível 0 e, por isso, \n"
+"não exercem Zona de Controle (inimigos podem se mover livremente ao \n"
+"redor deles sem serem detidos).\n"
+"\n"
+"Felizmente, você é muito mais esperto do que nossa IA (provavelmente), e este \n"
+"cenário tem um limite de turnos generoso. Não sacrifique todo o seu \n"
+"exército logo de cara. Jogue com inteligência — controle aldeias para ganhar ouro e \n"
+"use o período do dia a seu favor. <i><b>Construa seu exército aos poucos\n"
+"enquanto desgasta o do oponente.</b></i>"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:297
@@ -403,86 +460,103 @@ msgid ""
 "We’ll need more experienced fighters, too. You’ve done your best to train me "
 "and Thea, Pa, but most of the farmers are just that... farmers."
 msgstr ""
+"Também vamos precisar de combatentes mais experientes. O senhor fez o melhor "
+"para treinar a mim e a Thea, Pai, mas a maioria dos fazendeiros é apenas "
+"isso... fazendeiros."
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:300
 msgid "Experience Per Kill"
-msgstr ""
+msgstr "Experiência por Abate"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:301
 msgid ""
 "Peasants and Woodsmen may be weak, but they also require little experience\n"
-"to advance to the next level. Units gain 8 XP per level of the opponent "
-"they \n"
-"kill (e.g. 16 XP for killing a level 2 opponent). Killing a level 0 "
-"opponent \n"
+"to advance to the next level. Units gain 8 XP per level of the opponent they \n"
+"kill (e.g. 16 XP for killing a level 2 opponent). Killing a level 0 opponent \n"
 "grants 4 XP.\n"
 "\n"
-"Even if units don’t kill their opponent, they still gain XP just for "
-"attacking:\n"
-"0 XP for attacking a level 0 opponent, 1 XP for attacking a level 1 "
-"opponent, etc."
+"Even if units don’t kill their opponent, they still gain XP just for attacking:\n"
+"0 XP for attacking a level 0 opponent, 1 XP for attacking a level 1 opponent, etc."
 msgstr ""
+"Camponeses e Lenhadores podem ser fracos, mas também exigem pouca experiência\n"
+"para avançar ao próximo nível. Unidades ganham 8 XP por nível do oponente que \n"
+"matam (por exemplo, 16 XP ao matar um oponente de nível 2). Matar um oponente de nível 0 \n"
+"concede 4 XP.\n"
+"\n"
+"Mesmo que não matem o oponente, unidades ainda ganham XP apenas por atacar:\n"
+"0 XP por atacar um oponente de nível 0, 1 XP por atacar um oponente de nível 1, etc."
 
 #. [message]: speaker=Elyn
 #. Elyn has just defeated a bandit
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:327
 msgid "Take that! Don’t mess with Rochelm!"
-msgstr ""
+msgstr "Toma essa! Não mexa com Rochelm!"
 
 #. [message]: speaker=unit
-#. The bandit is dying, and is insulting his killers. "leeches" means that the "pearl-folk" (the people living around the Bay of Pearls) didn't earn the pearls.
+#. The bandit is dying, and is insulting his killers. "leeches" means that the
+#. "pearl-folk" (the people living around the Bay of Pearls) didn't earn the
+#. pearls.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:365
 msgid ""
 "Pfft. You’re just leeches... All you pearl-folk are. You’ll get... what’s "
 "coming to you..."
 msgstr ""
+"Pfft. Vocês não passam de sanguessugas... Todo o pessoal das pérolas é. Vocês"
+" vão ter... o que merecem..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:385
 msgid "Well, that sounded ominous."
-msgstr ""
+msgstr "Bem, isso soou sinistro."
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:391
 msgid "Crier"
-msgstr ""
+msgstr "Arauto"
 
 #. [message]: speaker=Crier
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:395
 msgid "Hear ye! Word from Weldyn! I bring a proclamation from King Garard!"
-msgstr ""
+msgstr "Ouçam! Notícias de Weldyn! Trago uma proclamação do Rei Garard!"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:399
 msgid "Oh? Fortunate timing. Mayhaps this will explain our bandit attack."
-msgstr ""
+msgstr "Oh? Momento oportuno. Talvez isto explique nosso ataque de bandidos."
 
 #. [message]: speaker=Crier
 #. "goodman" is an archaic term of respect, similar to "good sir".
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:404
 msgid "No news of outlaws, goodman. Ahem..."
-msgstr ""
+msgstr "Nenhuma notícia de fora da lei, bom senhor. Ahem..."
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:411
 msgid ""
 "In the interest of common defense and the clearing of new lands, His Majesty "
-"Garard, second of that name, calls forth a force of stout-hearted men to "
-"wage war against the orcs of the north, being those who have long-threatened "
-"our home."
+"Garard, second of that name, calls forth a force of stout-hearted men to wage"
+" war against the orcs of the north, being those who have long-threatened our "
+"home."
 msgstr ""
+"No interesse da defesa comum e da abertura de novas terras, Sua Majestade "
+"Garard, segundo de seu nome, convoca uma força de homens valorosos para "
+"travar guerra contra os orcs do norte, sendo eles os que há muito ameaçam "
+"nosso lar."
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:418
 msgid ""
 "Of-age free men holding in excess of ten acres are obligated to purchase "
-"spear, shield, helmet, and knife, and shall report for muster at the "
-"fortress of Halstead within five weeks time."
+"spear, shield, helmet, and knife, and shall report for muster at the fortress"
+" of Halstead within five weeks time."
 msgstr ""
+"Homens livres maiores de idade que possuam mais de dez acres são obrigados a "
+"adquirir lança, escudo, elmo e faca, e deverão apresentar-se para convocação "
+"na fortaleza de Halstead dentro de cinco semanas."
 
 #. [message]: speaker=narrator
 #. a crier is reading from a scroll
@@ -492,16 +566,20 @@ msgid ""
 "\n"
 "— His Majesty Garard II, King of Wesnoth"
 msgstr ""
+"Ouçam e obedeçam.\n"
+"\n"
+"— Sua Majestade Garard II, Rei de Wesnoth"
 
 #. [message]: speaker=Crier
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:431
 msgid "The message is given. Onwards to the next village."
-msgstr ""
+msgstr "A mensagem está dada. Seguindo para a próxima aldeia."
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:440
 msgid "Ten acres... well, that’d be most of us. Blimey. But it is our duty."
 msgstr ""
+"Dez acres... bem, isso inclui a maioria de nós. Caramba. Mas é o nosso dever."
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:444
@@ -509,6 +587,8 @@ msgid ""
 "You’re leading the village to war? But you’re our only veteran fighter. What "
 "will we do if the outlaws come back?"
 msgstr ""
+"O senhor vai liderar a aldeia para a guerra? Mas é o nosso único combatente "
+"veterano. O que faremos se os fora da lei voltarem?"
 
 #. [message]: speaker=Rael
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:448
@@ -516,6 +596,8 @@ msgid ""
 "I have faith in you, son. Take good care of your sister. The lads and I will "
 "return before you know it."
 msgstr ""
+"Tenho fé em você, filho. Cuide bem da sua irmã. Os rapazes e eu estaremos de "
+"volta antes que você perceba."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:466
@@ -523,6 +605,8 @@ msgid ""
 "This battle is dragging on... if we can’t finish off these pirates soon, we "
 "won’t have enough spare hands to bring in the harvest."
 msgstr ""
+"Esta batalha está se arrastando... se não dermos cabo destes piratas logo, "
+"não teremos braços sobrando para fazer a colheita."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/01_Pirates.cfg:473
@@ -531,6 +615,9 @@ msgid ""
 "dead! Even if we win this battle, we’ll be sure to starve during the "
 "winter..."
 msgstr ""
+"Brr, está começando a nevar e ainda estamos presos lutando. Nossas plantações"
+" morreram todas! Mesmo que vençamos esta batalha, certamente passaremos fome "
+"durante o inverno..."
 
 #. [scenario]: id=02_Swimming_with_Serpents
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:9
@@ -544,18 +631,20 @@ msgid ""
 "But Rael did not return. Autumn turned to winter, winter to spring, and "
 "trouble once again returned to the Peninsula of Pearls."
 msgstr ""
+"Mas Rael não retornou. O outono virou inverno, o inverno virou primavera, e "
+"os problemas voltaram mais uma vez à Península das Pérolas."
 
 #. [side]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:56
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:72
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:115
 msgid "Naga"
-msgstr ""
+msgstr "Nagas"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:88
 msgid "Lookout"
-msgstr ""
+msgstr "Vigia"
 
 #. [message]: speaker=Lookout
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:104
@@ -563,11 +652,13 @@ msgid ""
 "Constable Elyn, sir! Ship on the horizon! I don’t recognize the trim... and "
 "it has black sails!"
 msgstr ""
+"Condestável Elyn, senhor! Navio no horizonte! Não reconheço o acabamento... e"
+" tem velas negras!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:108
 msgid "Pirates again? Why has the Crown not dealt with this!"
-msgstr ""
+msgstr "Piratas de novo? Por que a Coroa não resolveu isso?!"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:112
@@ -576,39 +667,45 @@ msgid ""
 "lords must be too busy to pay any mind to free-holds like us. But maybe the "
 "merfolk—"
 msgstr ""
+"Tenho certeza de que Papai contou ao exército sobre os ladrões que nos "
+"atacaram. Os lordes devem estar ocupados demais para dar atenção a "
+"propriedades livres como a nossa. Mas talvez os tritões —"
 
 #. [message]: speaker=Maudie
-#. Maudie is speaking to adults, not children. "Children" is used in a demeaning way here.
+#. Maudie is speaking to adults, not children. "Children" is used in a
+#. demeaning way here.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:128
 msgid ""
 "Hello, children. This is a shakedown. Empty your treasury or we’ll come and "
 "take the pearls ourselves."
 msgstr ""
+"Olá, crianças. Isto é uma extorsão. Esvaziem o tesouro ou iremos pegar as "
+"pérolas nós mesmos."
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:132
 msgid "Pirate filth. Like hell you will. What do you say, lads?"
-msgstr ""
+msgstr "Escória pirata. Nem por cima do meu cadáver. O que dizem, rapazes?"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:141
 msgid "Charming. My new allies will make short work of you."
-msgstr ""
+msgstr "Encantador. Meus novos aliados darão cabo de vocês num instante."
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:148
 msgid "Pseail"
-msgstr ""
+msgstr "Pseail"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:159
 msgid "Briloss"
-msgstr ""
+msgstr "Briloss"
 
 #. [message]: speaker=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:165
 msgid "Hisss... We are ready, Missstresss."
-msgstr ""
+msgstr "Hisss... Estamosss prontosss, Sssenhora."
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:169
@@ -616,11 +713,13 @@ msgid ""
 "Kill their warriors, then shackle the others and march them north. I’ve more "
 "important places to be. Ta ta!"
 msgstr ""
+"Matem os guerreiros deles, depois acorrentem os outros e marchem com eles "
+"para o norte. Tenho lugares mais importantes onde estar. Tchauzinho!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:179
 msgid "Snake monsters! The pirates have brought naga!"
-msgstr ""
+msgstr "Monstros-serpente! Os piratas trouxeram nagas!"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:183
@@ -628,6 +727,8 @@ msgid ""
 "Curse it all! Thea, rally the farmers and keep yourself safe. I’ve got to "
 "take the old skiff and warn the merfolk that naga are here."
 msgstr ""
+"Maldição! Thea, reúna os fazendeiros e mantenha-se a salvo. Preciso pegar o "
+"velho esquife e avisar os tritões de que há nagas aqui."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:187
@@ -635,30 +736,37 @@ msgid ""
 "Rally the farmers? What farmers? Most of our fighting-age men are away with "
 "Dad."
 msgstr ""
+"Reunir os fazendeiros? Quais fazendeiros? A maioria dos nossos homens em "
+"idade de lutar foi embora com Papai."
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:195
 msgid "Manpower Shortage"
-msgstr ""
+msgstr "Escassez de Mão de Obra"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:196
 msgid ""
 "Peasants and Woodsmen cost twice as much to recruit (but not to recall)."
 msgstr ""
+"Camponeses e Lenhadores custam o dobro para recrutar (mas não para convocar)."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:200
 msgid ""
 "Besides, the army hasn’t helped us. What makes you think the merfolk will?"
 msgstr ""
+"Além disso, o exército não nos ajudou. O que faz você pensar que os tritões "
+"vão ajudar?"
 
 #. [message]: speaker=Elyn
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:204
 msgid ""
-"Merfolk are ancient enemies of the naga, and are part of the kingdom just "
-"the same as us. They’ll help us, but I have to get the word out!"
+"Merfolk are ancient enemies of the naga, and are part of the kingdom just the"
+" same as us. They’ll help us, but I have to get the word out!"
 msgstr ""
+"Os tritões são inimigos antigos dos nagas e fazem parte do reino tanto quanto"
+" nós. Eles vão nos ajudar, mas eu preciso levar a notícia!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:213
@@ -666,22 +774,24 @@ msgid ""
 "First Dad leaves, then my brother... It was nice while it lasted. I guess "
 "it’s up to me now."
 msgstr ""
+"Primeiro Papai parte, depois meu irmão... Foi bom enquanto durou. Acho que "
+"agora depende de mim."
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:221
 msgid ""
 "Survive until reinforcements arrive at the east edge of the map on turn 13"
-msgstr ""
+msgstr "Sobreviver até que reforços cheguem à borda leste do mapa no turno 13"
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:225
 msgid "Then, defeat the enemy leaders"
-msgstr ""
+msgstr "Depois, derrotar os líderes inimigos"
 
 #. [objective]: condition=lose
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:229
 msgid "Death of Thea"
-msgstr ""
+msgstr "Morte de Thea"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:250
@@ -690,17 +800,19 @@ msgid ""
 "land. Don’t fight on the coast. Flee inland if we need to, and then cut them "
 "to pieces!"
 msgstr ""
+"Cuidado, pessoal. Nagas são poderosos na água, mas mais desajeitados do que "
+"nós em terra. Não lutem na costa. Recuem para o interior se precisarmos e "
+"depois façam-nos em pedaços!"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:253
 msgid "Mixed Terrain"
-msgstr ""
+msgstr "Terreno Misto"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:254
 msgid ""
-"Some hexes are <i><b>mixtures of multiple terrain types.</b></i> Bridges, "
-"for example,\n"
+"Some hexes are <i><b>mixtures of multiple terrain types.</b></i> Bridges, for example,\n"
 "count as both shallow water and flat land — whichever is better for the \n"
 "unit passing through.\n"
 "\n"
@@ -708,6 +820,13 @@ msgid ""
 "on a particular hex and want to see exactly what terrains are included,\n"
 "right-click the hex and select <i>Terrain Description</i>."
 msgstr ""
+"Alguns hexágonos são <i><b>misturas de múltiplos tipos de terreno.</b></i> Pontes, por exemplo,\n"
+"contam tanto como água rasa quanto como terreno plano — o que for melhor para a \n"
+"unidade que passa por ali.\n"
+"\n"
+"Se você estiver em dúvida sobre a defesa (chance de esquiva) ou movimento de uma unidade \n"
+"em um hexágono específico e quiser ver exatamente quais terrenos estão incluídos,\n"
+"clique com o botão direito no hexágono e selecione <i>Descrição do Terreno</i>."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:264
@@ -715,11 +834,14 @@ msgid ""
 "But we can’t afford to give up too many villages either. We’ll have a hard "
 "time recovering if our enemies’ gold reserves get out of hand."
 msgstr ""
+"Mas também não podemos nos dar ao luxo de ceder aldeias demais. Teremos "
+"dificuldade para nos recuperar se as reservas de ouro dos nossos inimigos "
+"saírem do controle."
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:267
 msgid "Village Control"
-msgstr ""
+msgstr "Controle de Aldeias"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:268
@@ -733,14 +855,25 @@ msgid ""
 "so capturing just a small handful of villages from your\n"
 "opponents can make a big difference."
 msgstr ""
+"Lembre-se de que cada aldeia que você possui gera 1 de ouro por turno\n"
+"e sustenta o custo de manutenção de 1 unidade. Unidades de nível 2 custam 2\n"
+"de manutenção, unidades de nível 3 custam 3 de manutenção, etc. Mas unidades de nível 0,\n"
+"como Camponeses e Lenhadores, não têm nenhum custo de manutenção.\n"
+"\n"
+"<i><b>Inimigos coletam renda e pagam manutenção exatamente como você</b></i>,\n"
+"portanto capturar apenas um punhado de aldeias dos seus\n"
+"oponentes pode fazer uma grande diferença."
 
 #. [message]: speaker=Thea
-#. Thea is waiting for her brother Elyn to return, bringing merfolk soldiers to help fight
+#. Thea is waiting for her brother Elyn to return, bringing merfolk soldiers to
+#. help fight
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:287
 msgid ""
 "I see movement on the horizon! Something is coming closer... it’ll reach us "
 "in barely an hour. Is Elyn finally back?"
 msgstr ""
+"Vejo movimento no horizonte! Algo está se aproximando... chegará até nós em "
+"menos de uma hora. Será que Elyn finalmente voltou?"
 
 #. [message]: speaker=Diondra
 #. "two-legs" is meant to be a neutral (not insulting) term for humans
@@ -748,11 +881,13 @@ msgstr ""
 msgid ""
 "Hail, two-legs! I see you are imperiled! I knew I smelled the stench of naga."
 msgstr ""
+"Salve, duas-pernas! Vejo que estão em perigo! Eu sabia que tinha sentido o "
+"fedor de nagas."
 
 #. [message]: race=human
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:317
 msgid "Hooray! The merfolk have come! Constable Elyn has brought the merfolk!"
-msgstr ""
+msgstr "Viva! Os tritões chegaram! O Condestável Elyn trouxe os tritões!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:321
@@ -760,13 +895,17 @@ msgid ""
 "Elyn? I know no such man. We come hunting a ship with black sails. It has "
 "been the cause of much mischief in our waters."
 msgstr ""
+"Elyn? Não conheço nenhum homem com esse nome. Viemos caçando um navio de "
+"velas negras. Ele tem causado muitos transtornos em nossas águas."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:325
 msgid ""
-"That’s the same ship that launched this attack on our village. But you say "
-"my brother isn’t with you? What can have happened to him?"
+"That’s the same ship that launched this attack on our village. But you say my"
+" brother isn’t with you? What can have happened to him?"
 msgstr ""
+"É o mesmo navio que lançou este ataque contra nossa aldeia. Mas você diz que "
+"meu irmão não está com você? O que pode ter acontecido com ele?"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:329
@@ -774,11 +913,13 @@ msgid ""
 "This is a matter for after the battle. First, we must aid you against these "
 "vermin!"
 msgstr ""
+"Este é um assunto para depois da batalha. Primeiro, precisamos ajudá-los "
+"contra estes vermes!"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:337
 msgid "New Recruits"
-msgstr ""
+msgstr "Novos Recrutas"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:338
@@ -786,6 +927,8 @@ msgid ""
 "Merman Fighters and Hunters are level 1 units: proper fighters, unlike your "
 "untrained Peasants and Woodsmen."
 msgstr ""
+"Tritões Guerreiros e Caçadores são unidades de nível 1: combatentes de "
+"verdade, diferentemente de seus Camponeses e Lenhadores sem treinamento."
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:340
@@ -793,13 +936,16 @@ msgid ""
 "Compared with level 1 Spearmen and Bowmen, Merman Fighters and Hunters have "
 "improved defense (chance to evade) and speed, but lower damage."
 msgstr ""
+"Em comparação com Lanceiros e Arqueiros de nível 1, Tritões Guerreiros e "
+"Caçadores têm defesa (chance de esquiva) e velocidade melhores, mas dano "
+"menor."
 
 #. [objective]: condition=win
 #. [objectives]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:352
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:355
 msgid "Defeat the enemy leaders"
-msgstr ""
+msgstr "Derrotar os líderes inimigos"
 
 #. [objective]: condition=lose
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:356
@@ -807,17 +953,19 @@ msgstr ""
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:357
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:264
 msgid "Death of Thea or Diondra"
-msgstr ""
+msgstr "Morte de Thea ou Diondra"
 
 #. [message]: speaker=unit
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:411
 msgid "Accursssed mermaid! We are lossst... I mussst essscape..."
-msgstr ""
+msgstr "Sssereia maldita! Essstamos perdidosss... Preciso essscapar..."
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:428
 msgid "Begone! Flee and cower in your dark caves and silent grottos!"
 msgstr ""
+"Fora daqui! Fujam e encolham-se em suas cavernas escuras e grutas "
+"silenciosas!"
 
 #. [message]: race=human
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:436
@@ -826,35 +974,43 @@ msgid ""
 "us are hurt. Our leader is away at war, and our constable is missing — or "
 "dead."
 msgstr ""
+"Obrigada por nos ajudar, sereia da baía! Mas o que fazemos agora? Muitos de "
+"nós estão feridos. Nosso líder está fora na guerra, e nosso condestável está "
+"desaparecido — ou morto."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:440
 msgid ""
-"No, my brother couldn’t be... not like that. It’d take more than a few "
-"snakes to kill Constable Elyn Nicolin. I know we’ll see him again."
+"No, my brother couldn’t be... not like that. It’d take more than a few snakes"
+" to kill Constable Elyn Nicolin. I know we’ll see him again."
 msgstr ""
+"Não, meu irmão não pode estar... não assim. Seria preciso mais do que algumas"
+" serpentes para matar o Condestável Elyn Nicolin. Sei que o veremos "
+"novamente."
 
 #. [message]: race=human
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:448
 msgid ""
-"But he’s not here now. What happens the next time the pirates come, "
-"Constable Thea?"
+"But he’s not here now. What happens the next time the pirates come, Constable"
+" Thea?"
 msgstr ""
+"Mas ele não está aqui agora. O que acontece na próxima vez que os piratas "
+"vierem, Condestável Thea?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:452
 msgid "Constable Thea? I’m not— err..."
-msgstr ""
+msgstr "Condestável Thea? Eu não sou — hum..."
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:454
 msgid "Constable Thea"
-msgstr ""
+msgstr "Condestável Thea"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:457
 msgid "Alright. Mermaid, are you willing to take the fight to these pirates?"
-msgstr ""
+msgstr "Está bem. Sereia, você está disposta a levar a luta até esses piratas?"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:461
@@ -862,6 +1018,8 @@ msgid ""
 "Of course. The fleeing naga follow the coast south and west. I must go in "
 "pursuit!"
 msgstr ""
+"É claro. Os nagas em fuga seguem a costa para o sul e oeste. Devo sair em "
+"perseguição!"
 
 #. [message]: speaker=Thea
 #. "What do you say, lads?" echoes Rael's and Elyn's words earlier
@@ -872,13 +1030,18 @@ msgid ""
 "there, hunt down that pirate lady and put an end to this! What do you say, "
 "lads?"
 msgstr ""
+"Então é para lá que nós vamos também. Não vamos ficar encolhidos de medo até "
+"o próximo ataque, nem esperar por ajuda externa que talvez nunca venha. Vamos"
+" lá fora, caçar aquela dama pirata e pôr fim a isto! O que dizem, rapazes?"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:491
 msgid ""
-"We will not fight here forever, villagers. The black ship is our real "
-"quarry! Let us swiftly vanquish these naga and be done with it."
+"We will not fight here forever, villagers. The black ship is our real quarry!"
+" Let us swiftly vanquish these naga and be done with it."
 msgstr ""
+"Não lutaremos aqui para sempre, aldeões. O navio negro é a nossa verdadeira "
+"presa! Vamos derrotar rapidamente estes nagas e acabar logo com isso."
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/02_Swimming_with_Serpents.cfg:498
@@ -887,6 +1050,9 @@ msgid ""
 "the black ship before it escapes us! You will have to finish this battle "
 "yourselves."
 msgstr ""
+"Não posso mais lutar em nome da sua aldeia, humanos. Preciso perseguir o "
+"navio negro antes que ele nos escape! Vocês terão de terminar esta batalha "
+"sozinhos."
 
 #. [scenario]: id=03_Desolation
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:9
@@ -901,25 +1067,30 @@ msgid ""
 "instructions to keep a watchful eye on the horizon. Should trouble return — "
 "or Constable Elyn — they were to send a messenger immediately."
 msgstr ""
+"Sob o comando de Thea, os aldeões designaram um punhado de guardas com "
+"instruções de manter olhos atentos no horizonte. Caso o perigo voltasse — ou "
+"o Condestável Elyn —, deveriam enviar um mensageiro imediatamente."
 
 #. [part]
 #. S03 intro
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:29
 msgid ""
-"The rest of the militia provisioned themselves and set off on foot. Guided "
-"by the merfolk, they followed the coast, tracking the fleeing naga around "
-"the Peninsula."
+"The rest of the militia provisioned themselves and set off on foot. Guided by"
+" the merfolk, they followed the coast, tracking the fleeing naga around the "
+"Peninsula."
 msgstr ""
+"O restante da milícia recolheu provisões e partiu a pé. Guiados pelos "
+"tritões, seguiram a costa, rastreando os nagas em fuga ao redor da Península."
 
 #. [side]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:68
 msgid "Wild Wolves"
-msgstr ""
+msgstr "Lobos Selvagens"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:95
 msgid "Stuxton"
-msgstr ""
+msgstr "Stuxton"
 
 #. [event]
 #. [event]: id=immobile_derelict
@@ -927,7 +1098,7 @@ msgstr ""
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:279
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:209
 msgid "Great White"
-msgstr ""
+msgstr "Grande Branco"
 
 #. [event]
 #. [event]: id=immobile_derelict
@@ -935,7 +1106,7 @@ msgstr ""
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:284
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:210
 msgid "The Garard"
-msgstr ""
+msgstr "O Garard"
 
 #. [message]: speaker=Diondra
 #. "Your feet are lead" means that Thea is traveling too slowly.
@@ -945,6 +1116,9 @@ msgid ""
 "water when you are bound to land? Have you no swift gryphons or sleek boats "
 "to carry you hence?"
 msgstr ""
+"Seus pés são de chumbo, mulher de Rochelm. Como podemos perseguir criaturas "
+"da água quando você está presa à terra? Não possuem grifos velozes ou barcos "
+"ágeis para levá-los daqui?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:175
@@ -952,6 +1126,8 @@ msgid ""
 "Good mermaid, most of us are farmers, not fishers. Elyn took our best "
 "seaworthy boat, and— well, you know that story..."
 msgstr ""
+"Boa sereia, a maioria de nós é fazendeira, não pescadora. Elyn levou nosso "
+"melhor barco capaz de navegar e — bem, você conhece essa história..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:179
@@ -960,11 +1136,15 @@ msgid ""
 "trouble with pirates too. Even if they aren’t willing to join us, I’m sure "
 "they’ll let us borrow of their fishing fleet."
 msgstr ""
+"Mas estamos quase chegando à aldeia pesqueira de Stuxton. Talvez eles também "
+"tenham tido problemas com piratas. Mesmo que não queiram se juntar a nós, "
+"tenho certeza de que nos emprestarão parte de sua frota pesqueira."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:203
 msgid "What?! Stuxton lies in ruins! Wolves feast on corpses in the streets!"
 msgstr ""
+"O quê?! Stuxton está em ruínas! Lobos se banqueteiam com cadáveres nas ruas!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:207
@@ -973,54 +1153,64 @@ msgid ""
 "of the village humans are unaccounted for. They are certainly not still "
 "living here."
 msgstr ""
+"Houve claramente uma batalha aqui, que deixou vários corpos. Mas a maioria "
+"dos humanos da aldeia desapareceu. Certamente não estão mais vivendo aqui."
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:211
 msgid "Still here, however, are their boats. Get them, Thea."
-msgstr ""
+msgstr "Ainda aqui, porém, estão os barcos deles. Pegue-os, Thea."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:244
 msgid ""
-"I can do that. The two boats still afloat are damaged and taking on water. "
-"We may have to split our forces if we want to claim both before they sink."
+"I can do that. The two boats still afloat are damaged and taking on water. We"
+" may have to split our forces if we want to claim both before they sink."
 msgstr ""
+"Eu dou conta disso. Os dois barcos que ainda flutuam estão danificados e "
+"fazendo água. Talvez tenhamos de dividir nossas forças se quisermos tomar "
+"ambos antes que afundem."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:248
 msgid ""
-"This will be a quick expedition, but that doesn’t mean we should let down "
-"our guard. The forest echoes with the howls of wolves..."
+"This will be a quick expedition, but that doesn’t mean we should let down our"
+" guard. The forest echoes with the howls of wolves..."
 msgstr ""
+"Esta será uma expedição rápida, mas isso não significa que devemos baixar a "
+"guarda. A floresta ecoa com os uivos de lobos..."
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:256
 msgid "Move any unit adjacent to both fishing skiffs"
-msgstr ""
+msgstr "Mover qualquer unidade adjacente a ambos os esquifes de pesca"
 
 #. [message]: speaker=second_unit
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:285
 msgid "What’s this? There’s a living man inside this wolf’s belly!"
-msgstr ""
+msgstr "O que é isto? Há um homem vivo dentro da barriga deste lobo!"
 
 #. [event]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:287
 msgid "Red"
-msgstr ""
+msgstr "Chapeuzinho"
 
 #. [message]: speaker=Red
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:290
 msgid "By Haldric, I’m free!"
-msgstr ""
+msgstr "Por Haldric, estou livre!"
 
 #. [message]: speaker=Red
 #. This is a reference to the "Little Red Riding Hood" fairy tale
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:295
 msgid ""
-"I was supposed to be delivering tea to my poor sick grandmother. “<i>My, "
-"what big teeth you have</i>”, I told her... and then my “grandmother” leapt "
-"out of bed and swallowed me whole!"
+"I was supposed to be delivering tea to my poor sick grandmother. “<i>My, what"
+" big teeth you have</i>”, I told her... and then my “grandmother” leapt out "
+"of bed and swallowed me whole!"
 msgstr ""
+"Eu devia estar levando chá para minha pobre avó doente. “<i>Nossa, que dentes"
+" grandes você tem</i>”, eu disse a ela... e então minha “avó” saltou da cama "
+"e me engoliu inteiro!"
 
 #. [message]: speaker=Red
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:299
@@ -1029,35 +1219,49 @@ msgid ""
 "join you. Perhaps someday I’ll write a popular children’s fable about my "
 "harrowing experience..."
 msgstr ""
+"Enganado por um lobo, hrmph. Acho que não tenho nada melhor para fazer agora "
+"do que me juntar a vocês. Talvez algum dia eu escreva uma fábula infantil "
+"famosa sobre minha experiência angustiante..."
 
 #. [message]: speaker=Thea
-#. The player has defeated the wolf leader, but there may still be wolves on the map, and the scenario has not ended.
+#. The player has defeated the wolf leader, but there may still be wolves on
+#. the map, and the scenario has not ended.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:306
 msgid ""
 "The worst of the wolves are dealt with, but we must still reach the last "
 "boats before they sink."
 msgstr ""
+"Já demos conta do pior dos lobos, mas ainda precisamos alcançar os últimos "
+"barcos antes que afundem."
 
 #. [message]: speaker=$unit.id
-#. The player is trying to reach two damaged skiffs before they sink. The player has reached the first one.
+#. The player is trying to reach two damaged skiffs before they sink. The
+#. player has reached the first one.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:324
 msgid ""
 "I’ve reached the first skiff! The damage doesn’t look bad. I think I can get "
 "it seaworthy again."
 msgstr ""
+"Alcancei o primeiro esquife! O dano não parece grave. Acho que consigo deixá-"
+"lo pronto para navegar de novo."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:340
 msgid "Halfway done, everyone. We’ll need both skiffs to carry us all."
 msgstr ""
+"Metade do caminho feito, pessoal. Precisaremos de ambos os esquifes para "
+"carregar todos nós."
 
 #. [message]: speaker=$unit.id
-#. The player is trying to reach two damaged skiffs before they sink. The player has reached the second one.
+#. The player is trying to reach two damaged skiffs before they sink. The
+#. player has reached the second one.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:353
 msgid ""
 "I’m repairing the second skiff! There’s more bodies inside. It looks like a "
 "family tried to hide here."
 msgstr ""
+"Estou consertando o segundo esquife! Há mais corpos aqui dentro. Parece que "
+"uma família tentou se esconder aqui."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:377
@@ -1065,11 +1269,13 @@ msgid ""
 "Pa used to take me here for festivals, back when. I knew some of these "
 "dead... Was there anything we could have done?"
 msgstr ""
+"Papai costumava me trazer aqui para os festivais, antigamente. Eu conhecia "
+"alguns desses mortos... Será que havia algo que pudéssemos ter feito?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:382
 msgid "Forget it. Come on, everyone. Let’s get away from this dead place."
-msgstr ""
+msgstr "Esqueçam. Vamos, pessoal. Vamos sair deste lugar morto."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:405
@@ -1077,6 +1283,8 @@ msgid ""
 "The boats are taking on too much water. We have to hurry and reach them "
 "before they sink!"
 msgstr ""
+"Os barcos estão fazendo água demais. Precisamos nos apressar e alcançá-los "
+"antes que afundem!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:411
@@ -1084,6 +1292,8 @@ msgid ""
 "The last boat is taking on too much water. We have to hurry and reach it "
 "before it sinks!"
 msgstr ""
+"O último barco está fazendo água demais. Precisamos nos apressar e alcançá-lo"
+" antes que afunde!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:427
@@ -1091,13 +1301,17 @@ msgid ""
 "The last boats have sunk! Without boats we can’t keep up with the merfolk. "
 "You’ll have to go ahead without us, Diondra..."
 msgstr ""
+"Os últimos barcos afundaram! Sem barcos não conseguimos acompanhar os "
+"tritões. Você terá de seguir adiante sem nós, Diondra..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/03_Desolation.cfg:433
 msgid ""
-"The last boat has sunk! Without both boats we can’t keep up with the "
-"merfolk. You’ll have to go ahead without us, Diondra..."
+"The last boat has sunk! Without both boats we can’t keep up with the merfolk."
+" You’ll have to go ahead without us, Diondra..."
 msgstr ""
+"O último barco afundou! Sem ambos os barcos não conseguimos acompanhar os "
+"tritões. Você terá de seguir adiante sem nós, Diondra..."
 
 #. [scenario]: id=04_Lee_Shore
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:9
@@ -1112,6 +1326,9 @@ msgid ""
 "merfolk escorts more than compensated for the inexperience of the sailors, "
 "and the makeshift flotilla made good time around the cape."
 msgstr ""
+"Os aldeões embarcaram em seus novos barcos e zarparam. A destreza de sua "
+"escolta de tritões compensou com folga a inexperiência dos marinheiros, e a "
+"flotilha improvisada fez boa viagem ao contornar o cabo."
 
 #. [part]
 #. S04 intro
@@ -1121,16 +1338,20 @@ msgid ""
 "marred by signs of weeks-old battle. Finally, five days after leaving home, "
 "the villagers and merfolk sighted signs of activity on the coast."
 msgstr ""
+"Passaram por vários outros pequenos vilarejos. Como Stuxton, todos estavam "
+"vazios e marcados por sinais de batalhas de semanas atrás. Finalmente, cinco "
+"dias após deixarem casa, os aldeões e tritões avistaram sinais de atividade "
+"na costa."
 
 #. [leader]: type=Outlaw, id=leader2
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:58
 msgid "Havan"
-msgstr ""
+msgstr "Havan"
 
 #. [leader]: type=Huntsman, id=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:83
 msgid "Rhaddin"
-msgstr ""
+msgstr "Rhaddin"
 
 #. [message]: speaker=leader4
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:257
@@ -1139,6 +1360,9 @@ msgid ""
 "last hovel; the onesss who hurt me. I am sssure they are here to caussse "
 "problemsss."
 msgstr ""
+"Pequenosss barcosss estão vindo! Sssuspeito que sejam ssssobreviventes "
+"daquele último casebre; os mesmosss que me feriram. Tenho certeza de que "
+"vieram caussar problemasss."
 
 #. [message]: speaker=leader3
 #. "The Lady" refers to Lady Maudie, the main villain of this campaign.
@@ -1147,6 +1371,8 @@ msgid ""
 "The Lady won’t be happy if any of our trainees escape, especially not with "
 "the invasion so near."
 msgstr ""
+"A Dama não vai gostar nem um pouco se algum dos nossos aprendizes escapar, "
+"especialmente com a invasão tão próxima."
 
 #. [message]: speaker=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:266
@@ -1154,6 +1380,8 @@ msgid ""
 "Call off the dive! Chattel, back to your quarters. Corsairs, get ready to "
 "fight!"
 msgstr ""
+"Cancelem o mergulho! Escravos, de volta aos alojamentos. Corsários, preparem-"
+"se para lutar!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:302
@@ -1161,6 +1389,8 @@ msgid ""
 "Here are the missing villagers — in chains! Would this have been our fate if "
 "not for your intervention, Diondra?"
 msgstr ""
+"Aqui estão os aldeões desaparecidos — acorrentados! Teria sido este o nosso "
+"destino não fosse sua intervenção, Diondra?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:306
@@ -1168,6 +1398,8 @@ msgid ""
 "I think the prisoners are being forced to... dive for pearls? But there "
 "aren’t any pearls on this part of the coast."
 msgstr ""
+"Acho que os prisioneiros estão sendo forçados a... mergulhar atrás de "
+"pérolas? Mas não há pérolas nesta parte da costa."
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:310
@@ -1175,81 +1407,94 @@ msgid ""
 "Perhaps this is not the slaves’ final home. A grim omen. It sounds almost as "
 "if they mean to conquer the Bay of Pearls itself."
 msgstr ""
+"Talvez este não seja o lar final dos escravos. Um presságio sombrio. Parece "
+"quase que eles pretendem conquistar a própria Baía das Pérolas."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:314
 msgid "Is that possible?!"
-msgstr ""
+msgstr "Isso é possível?!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:318
 msgid ""
 "My city nurtures the continent’s largest and wealthiest merfolk population, "
-"yet most of us are not warriors. With Wesnoth’s army away at war in the "
-"east, I think it unlikely but not impossible for a coordinated group of "
-"corsairs to take control."
+"yet most of us are not warriors. With Wesnoth’s army away at war in the east,"
+" I think it unlikely but not impossible for a coordinated group of corsairs "
+"to take control."
 msgstr ""
+"Minha cidade abriga a maior e mais rica população de tritões do continente, "
+"mas a maioria de nós não é guerreira. Com o exército de Wesnoth longe na "
+"guerra a leste, acho improvável, mas não impossível, que um grupo coordenado "
+"de corsários tome o controle."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:322
 msgid "An invading army. And our neighbors enslaved! We can’t abide this."
 msgstr ""
+"Um exército invasor. E nossos vizinhos escravizados! Não podemos tolerar "
+"isso."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:326
 msgid ""
 "Grab your weapons, everyone. Free every prisoner... but take none ourselves."
 msgstr ""
+"Peguem suas armas, pessoal. Libertem cada prisioneiro... mas não façam "
+"nenhum."
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:352
 msgid "($cages.length remaining)"
-msgstr ""
+msgstr "($cages.length restantes)"
 
 #. [objective]: condition=win
 #. $cages.length will be between 1 and 20
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:352
 msgid "Free the imprisoned slaves"
-msgstr ""
+msgstr "Libertar os escravos aprisionados"
 
 #. [note]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:366
 msgid "Attack and break a cage to free the slave inside."
-msgstr ""
+msgstr "Ataque e quebre uma jaula para libertar o escravo dentro dela."
 
 #. [message]: speaker=second_unit
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:384
 msgid "Hah! You missed me!"
-msgstr ""
+msgstr "Hah! Você me errou!"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:387
 msgid "Elusive Enemies"
-msgstr ""
+msgstr "Inimigos Esquivos"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:388
 msgid ""
-"Not all units are created equal. As you know, fighters like naga or merfolk "
-"have high defense (chance\n"
-"to evade) in water, but pay for that strength by having low defense while on "
-"land.\n"
+"Not all units are created equal. As you know, fighters like naga or merfolk have high defense (chance\n"
+"to evade) in water, but pay for that strength by having low defense while on land.\n"
 "\n"
-"Other units, like the Footpad you just attacked, have abnormally high "
-"defense <b><i>everywhere</i></b>. That’s a major\n"
-"strength, but comes at the cost of poor damage output and vulnerability to "
-"most damage types.\n"
+"Other units, like the Footpad you just attacked, have abnormally high defense <b><i>everywhere</i></b>. That’s a major\n"
+"strength, but comes at the cost of poor damage output and vulnerability to most damage types.\n"
 "\n"
-"To see a unit’s terrain defence and damage resistances/vulnerabilities, "
-"<b><i>right-click on it and select \n"
+"To see a unit’s terrain defence and damage resistances/vulnerabilities, <b><i>right-click on it and select \n"
 "“Unit Type Description.”</i></b>"
 msgstr ""
+"Nem todas as unidades são criadas iguais. Como você sabe, combatentes como nagas ou tritões têm alta defesa (chance\n"
+"de esquiva) na água, mas pagam por essa força tendo baixa defesa enquanto estão em terra.\n"
+"\n"
+"Outras unidades, como o Salteador que você acabou de atacar, têm defesa anormalmente alta <b><i>em todo lugar</i></b>. Essa é uma grande\n"
+"força, mas vem ao custo de baixo dano e vulnerabilidade à maioria dos tipos de dano.\n"
+"\n"
+"Para ver a defesa em terreno e as resistências/vulnerabilidades de dano de uma unidade, <b><i>clique com o botão direito nela e selecione \n"
+"“Descrição do Tipo de Unidade”.</i></b>"
 
 #. [message]: speaker=unit
 #. The player has just freed a slave from his cage.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:407
 msgid "What’s happening? Is that... Thea? Alderman Rael’s daughter?"
-msgstr ""
+msgstr "O que está acontecendo? Aquela é... Thea? A filha do Vereador Rael?"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:411
@@ -1257,12 +1502,14 @@ msgid ""
 "We come to free you from your bonds, human. These pirates took you from your "
 "home. Now take from them their lives."
 msgstr ""
+"Viemos libertar você de suas correntes, humano. Estes piratas tiraram você do"
+" seu lar. Agora tire deles a vida."
 
 #. [message]: speaker=unit
 #. The player has just freed a slave from his cage.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:418
 msgid "They burned my whole village! I want revenge!"
-msgstr ""
+msgstr "Eles queimaram minha aldeia inteira! Eu quero vingança!"
 
 #. [message]: speaker=unit
 #. The player has just freed a slave from his cage.
@@ -1271,40 +1518,45 @@ msgid ""
 "Thank you! These pirates lock us up whenever they aren’t forcing us to "
 "dive..."
 msgstr ""
+"Obrigado! Estes piratas nos trancam sempre que não estão nos forçando a "
+"mergulhar..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:445
 msgid "We’re almost finished. There’s only a few more prisoners left to free."
 msgstr ""
+"Estamos quase terminando. Só faltam mais alguns prisioneiros para libertar."
 
 #. [message]: speaker=unit
 #. An enemy leader is dying.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:463
 msgid "No!"
-msgstr ""
+msgstr "Não!"
 
 #. [message]: speaker=unit
 #. An enemy leader is dying.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:478
 msgid "Urgh..."
-msgstr ""
+msgstr "Urgh..."
 
 #. [message]: speaker=unit
 #. An enemy naga leader is dying.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:493
 msgid "Hisss..."
-msgstr ""
+msgstr "Hisss..."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:518
 msgid ""
 "The outlaw leaders are dead! Time to release the rest of their prisoners."
 msgstr ""
+"Os líderes fora da lei estão mortos! Hora de libertar o restante dos "
+"prisioneiros deles."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:541
 msgid "Well done, everyone! We’ve freed all of the pirates’ prisoners."
-msgstr ""
+msgstr "Muito bem, pessoal! Libertamos todos os prisioneiros dos piratas."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:548
@@ -1312,21 +1564,26 @@ msgid ""
 "With so many new farmers and fishers swelling our ranks, we finally have the "
 "numbers we need to field more human fighters."
 msgstr ""
+"Com tantos novos fazendeiros e pescadores reforçando nossas fileiras, "
+"finalmente temos o número de que precisamos para colocar mais combatentes "
+"humanos em campo."
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:557
 msgid "Additional Manpower"
-msgstr ""
+msgstr "Mão de Obra Adicional"
 
 #. [object]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:558
 msgid "Peasants and Woodsmen no longer cost twice as much to recruit."
-msgstr ""
+msgstr "Camponeses e Lenhadores não custam mais o dobro para recrutar."
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:574
 msgid "What’s this? An unruly mob in place of my orderly divers?"
 msgstr ""
+"O que é isto? Uma multidão desordeira no lugar dos meus mergulhadores "
+"disciplinados?"
 
 #. [message]: speaker=Maudie
 #. "trainees" refers to new slaves. "dispose of them" means to kill them.
@@ -1336,32 +1593,35 @@ msgid ""
 "acquired... but given the present state of affairs, I suppose I’ll have to "
 "dispose of them instead."
 msgstr ""
+"Ora, ora. Que azar. Eu pretendia apresentar alguns novos aprendizes que "
+"adquiri... mas, dado o estado atual das coisas, suponho que terei de me "
+"livrar deles em vez disso."
 
 #. [message]: role=prisoner1
 #. A prisoner is being made to walk the plank (which will kill them).
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:589
 msgid "No, wait—"
-msgstr ""
+msgstr "Não, espere —"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:593
 msgid "Walk the plank!"
-msgstr ""
+msgstr "Ande na prancha!"
 
 #. [message]: role=prisoner2
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:602
 msgid "I can’t swim, please—"
-msgstr ""
+msgstr "Eu não sei nadar, por favor —"
 
 #. [message]: race=human
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:643
 msgid "Look! That’s the constable!"
-msgstr ""
+msgstr "Olhem! Aquele é o condestável!"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:648
 msgid "Elyn! My brother!"
-msgstr ""
+msgstr "Elyn! Meu irmão!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:661
@@ -1369,15 +1629,21 @@ msgid ""
 "Ta ta, dears. This was unfortunate, but really, I had no choice. There’s no "
 "room for freeloaders on my ship."
 msgstr ""
+"Tchauzinho, queridos. Foi lamentável, mas, sinceramente, não tive escolha. "
+"Não há espaço para parasitas no meu navio."
 
 #. [message]: speaker=Maudie
-#. "fish-tailed sweethearts" refers to the merfolk. Maudie doesn't acknowledge the human villagers as a meaningful adversary.
+#. "fish-tailed sweethearts" refers to the merfolk. Maudie doesn't acknowledge
+#. the human villagers as a meaningful adversary.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:666
 msgid ""
 "You see, there’s a new power growing in these parts: me. It’s time for Lady "
 "Maudie to take back what she’s owed. I’ll see you fish-tailed sweethearts "
 "again real soon."
 msgstr ""
+"Vejam bem, há um novo poder crescendo por estas bandas: eu. Chegou a hora de "
+"Lady Maudie tomar de volta o que lhe é devido. Vejo vocês, docinhos de rabo "
+"de peixe, muito em breve."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:676
@@ -1385,6 +1651,8 @@ msgid ""
 "Elyn!! My brother can swim, but not for long in this surf! Diondra, you have "
 "to rescue him! Rescue them all!"
 msgstr ""
+"Elyn!! Meu irmão sabe nadar, mas não por muito tempo nesta arrebentação! "
+"Diondra, você tem de resgatá-lo! Resgate todos eles!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:764
@@ -1392,38 +1660,49 @@ msgid ""
 "I am sorry, Thea. His arms and legs were bound... I’ve retrieved only a "
 "corpse. The pirates must’ve captured him while he sailed in search of help."
 msgstr ""
+"Sinto muito, Thea. Os braços e as pernas dele estavam amarrados... recuperei "
+"apenas um cadáver. Os piratas devem tê-lo capturado enquanto ele navegava em "
+"busca de ajuda."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:768
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:772
 msgid ""
-"Do not let his death be in vain. We must catch this “Maudie” and bring her "
-"to justice. Follow the black ship!"
+"Do not let his death be in vain. We must catch this “Maudie” and bring her to"
+" justice. Follow the black ship!"
 msgstr ""
+"Não deixe que a morte dele seja em vão. Precisamos capturar esta “Maudie” e "
+"levá-la à justiça. Sigam o navio negro!"
 
 #. [message]: speaker=Diondra
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:790
 msgid ""
-"Do not delay, Thea. These pirates are planning something. If we cannot "
-"finish our battle here, I fear they will be reinforced, and us overwhelmed."
+"Do not delay, Thea. These pirates are planning something. If we cannot finish"
+" our battle here, I fear they will be reinforced, and us overwhelmed."
 msgstr ""
+"Não se demore, Thea. Estes piratas estão planejando algo. Se não conseguirmos"
+" encerrar nossa batalha aqui, temo que recebam reforços e sejamos "
+"sobrepujados."
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:804
 msgid "What’s this? An unruly mob harassing my divers?"
-msgstr ""
+msgstr "O que é isto? Uma multidão desordeira importunando meus mergulhadores?"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:808
 msgid ""
-"Now now, we can’t be having that. Luckily for me, you’ve given me enough "
-"time to prepare a whole fleet of warships, all filled to the brim with angry "
+"Now now, we can’t be having that. Luckily for me, you’ve given me enough time"
+" to prepare a whole fleet of warships, all filled to the brim with angry "
 "outlaws."
 msgstr ""
+"Ora, ora, não podemos permitir isso. Felizmente para mim, vocês me deram "
+"tempo suficiente para preparar uma frota inteira de navios de guerra, todos "
+"lotados até a borda de fora da lei furiosos."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/04_Lee_Shore.cfg:816
@@ -1431,6 +1710,8 @@ msgid ""
 "The merfolk aren’t prepared to battle such a large fleet! We have to flee "
 "before we’re destroyed..."
 msgstr ""
+"Os tritões não estão preparados para enfrentar uma frota tão grande! "
+"Precisamos fugir antes de sermos destruídos..."
 
 #. [scenario]: id=05_Lady_Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:6
@@ -1446,6 +1727,9 @@ msgid ""
 "burial at sea. The alderman’s son had always been there for them... until "
 "suddenly he wasn’t."
 msgstr ""
+"Os aldeões realizaram um funeral sombrio a bordo para o Condestável Elyn e o "
+"sepultaram no mar. O filho do vereador sempre estivera ali por eles... até "
+"que de repente não estava mais."
 
 #. [part]
 #. S05 intro. Thea's father left many months ago, along with other villagers.
@@ -1455,13 +1739,19 @@ msgid ""
 "gone to war. She’d heard stories, of course — but experiencing battle and "
 "loss herself was something else entirely."
 msgstr ""
+"Não pela primeira vez, Thea preocupou-se com o pai; com todos aqueles que "
+"haviam partido para a guerra. Ela ouvira histórias, claro — mas vivenciar a "
+"batalha e a perda em primeira mão era algo completamente diferente."
 
 #. [part]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:30
 msgid ""
-"She wondered how her father could so readily return to something so grim. "
-"She wondered what drives “Lady Maudie” to inflict it upon others."
+"She wondered how her father could so readily return to something so grim. She"
+" wondered what drives “Lady Maudie” to inflict it upon others."
 msgstr ""
+"Ela se perguntava como o pai conseguia retornar tão prontamente a algo tão "
+"sombrio. Perguntava-se o que levava “Lady Maudie” a infligir aquilo aos "
+"outros."
 
 #. [part]
 #. S05 intro
@@ -1472,24 +1762,31 @@ msgid ""
 "Maudie’s destination soon became apparent: the wild, unsettled islands known "
 "as the Three Sisters."
 msgstr ""
+"Guiada pelos tritões, a flotilha manteve-se várias dezenas de milhas atrás do"
+" navio de Maudie; lenta demais para alcançá-la, mas rápida o bastante para "
+"não perdê-la de vista. O destino de Maudie logo ficou evidente: as ilhas "
+"selvagens e desabitadas conhecidas como as Três Irmãs."
 
 #. [leader]: type=Assassin, id=leader2, gender=female
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:55
 msgid "Analla"
-msgstr ""
+msgstr "Analla"
 
 #. [leader]: type=Ranger, id=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:81
 msgid "Shipmaster Derryn"
-msgstr ""
+msgstr "Mestre-Naval Derryn"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:161
 msgid ""
-"This island is covered in villages. Even if we don’t need the gold "
-"ourselves, we should still make sure Maudie doesn’t take so many that we "
-"become overwhelmed."
+"This island is covered in villages. Even if we don’t need the gold ourselves,"
+" we should still make sure Maudie doesn’t take so many that we become "
+"overwhelmed."
 msgstr ""
+"Esta ilha está coberta de aldeias. Mesmo que nós mesmos não precisemos do "
+"ouro, ainda devemos garantir que Maudie não tome tantas a ponto de sermos "
+"sobrepujados."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:166
@@ -1497,11 +1794,13 @@ msgid ""
 "To see how much gold and income your enemies have, press <i>Alt+S</i>, or "
 "open the Menu and select “Status Table”."
 msgstr ""
+"Para ver quanto ouro e renda seus inimigos possuem, pressione <i>Alt+S</i> ou"
+" abra o Menu e selecione “Tabela de Status”."
 
 #. [event]: id=immobile_derelict
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:177
 msgid "Makeshift Shipyard"
-msgstr ""
+msgstr "Estaleiro Improvisado"
 
 #. [message]: speaker=Maudie
 #. "fish" is meant to be an insulting way to refer to merfolk
@@ -1510,6 +1809,8 @@ msgid ""
 "Tut-tut, the mermaid followed me all this way? Show some deference, fish. "
 "Soon you’ll be calling me your lord."
 msgstr ""
+"Ora, ora, a sereia me seguiu por todo esse caminho? Mostre algum respeito, "
+"peixe. Logo você estará me chamando de sua senhora."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:232
@@ -1517,16 +1818,19 @@ msgid ""
 "It’s not just merfolk who followed you here. I’m here to avenge my brother, "
 "you soulless murderer!"
 msgstr ""
+"Não foram apenas tritões que seguiram você até aqui. Estou aqui para vingar "
+"meu irmão, sua assassina sem alma!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:236
 msgid "My, such language. Who in the world are you talking about?"
-msgstr ""
+msgstr "Nossa, que linguajar. De quem diabos você está falando?"
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:240
 msgid "My brother! The mustached javelineer you drowned not two days ago?"
 msgstr ""
+"Do meu irmão! O lanceiro de bigode que você afogou nem dois dias atrás?!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:244
@@ -1535,6 +1839,9 @@ msgid ""
 "beaten up about his death, I’d be happy to help you join him. Shipmaster, is "
 "my fleet ready?"
 msgstr ""
+"Desculpe, queridinha, vocês plebeus parecem todos iguais para mim. Mas, se "
+"está tão abalada pela morte dele, terei prazer em ajudar você a se juntar a "
+"ele. Mestre-naval, minha frota está pronta?"
 
 #. [message]: speaker=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:248
@@ -1542,6 +1849,8 @@ msgid ""
 "Not yet, milady. As we’ve discussed, repairing derelicts takes quite some "
 "time. It might still be weeks—"
 msgstr ""
+"Ainda não, milady. Como conversamos, consertar cascos abandonados leva "
+"bastante tempo. Ainda podem faltar semanas —"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:252
@@ -1550,22 +1859,27 @@ msgid ""
 "business with the freed prisoners has given me a terrible headache. I’m "
 "really not in the mood to entertain riff-raff."
 msgstr ""
+"Sim, sim, agora me lembro. Apenas... cuide destes camponeses, sim? Esse "
+"assunto dos prisioneiros libertados me deu uma dor de cabeça terrível. Não "
+"estou mesmo no clima para entreter gentalha."
 
 #. [objective]: condition=win
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:260
 msgid "Defeat Lady Maudie"
-msgstr ""
+msgstr "Derrotar Lady Maudie"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:296
 msgid ""
 "They’re getting closer. Shipmaster, how long until the fleet is finished?!"
 msgstr ""
+"Eles estão chegando mais perto. Mestre-naval, quanto tempo falta para a frota"
+" ficar pronta?!"
 
 #. [message]: speaker=leader3
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:300
 msgid "Madam, I’ve told you, it might still be weeks—"
-msgstr ""
+msgstr "Senhora, eu já disse, ainda podem faltar semanas —"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:306
@@ -1573,6 +1887,8 @@ msgid ""
 "They’re getting closer. And my shipmaster got himself killed... Do I have to "
 "do everything myself?"
 msgstr ""
+"Eles estão chegando mais perto. E meu mestre-naval se deixou matar... Preciso"
+" fazer tudo sozinha?"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:312
@@ -1580,17 +1896,26 @@ msgid ""
 "Fine! Since these ships cannot serve me in any useful capacity, set them "
 "ablaze and send them to run down anything in the water!"
 msgstr ""
+"Ótimo! Já que estes navios não podem me servir para nada útil, ateiem fogo "
+"neles e mandem-nos abalroar tudo o que houver na água!"
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:329
 msgid "Know Thy Enemy"
-msgstr ""
+msgstr "Conheça Seu Inimigo"
 
 #. [display_tip]
-#. knowing about the Fireship specifically isn't that important (although it does make it clear that this isn't a bug). But the Fireship is a good example about how knowing an enemy's weaknesses can make them much easier to fight. This also makes exploiting the Fireships feel less like a mistake ("oh, the AI is dumb"), and makes it clear that making them exploitable like this is a deliberate design choice
+#. knowing about the Fireship specifically isn't that important (although it
+#. does make it clear that this isn't a bug). But the Fireship is a good
+#. example about how knowing an enemy's weaknesses can make them much easier to
+#. fight. This also makes exploiting the Fireships feel less like a mistake
+#. ("oh, the AI is dumb"), and makes it clear that making them exploitable like
+#. this is a deliberate design choice
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:331
 msgid "A unit’s statistics determine the best strategy for fighting them."
 msgstr ""
+"As estatísticas de uma unidade determinam a melhor estratégia para combatê-"
+"la."
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:333
@@ -1599,6 +1924,9 @@ msgid ""
 "melee combat. But their <i>deteriorate</i> ability drains their health\n"
 "every turn, and being ships they cannot chase you onto land."
 msgstr ""
+"Os novos navios incendiários de Maudie, por exemplo, podem causar dano maciço em\n"
+"combate corpo a corpo. Mas sua habilidade <i>deteriorar</i> drena sua vida\n"
+"a cada turno e, por serem navios, não podem perseguir você em terra."
 
 #. [display_tip]
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:337
@@ -1608,12 +1936,17 @@ msgid ""
 "already, consider checking new units’ stats to identify any\n"
 "weaknesses they may have."
 msgstr ""
+"Embora muitas unidades sejam versáteis, outras — como o Navio Incendiário — \n"
+"têm pontos fortes e fracos claros. Se você ainda não faz isso,\n"
+"considere verificar as estatísticas de novas unidades para identificar quaisquer\n"
+"fraquezas que elas possam ter."
 
 #. [message]: speaker=Thea
 #. Princess Bride movie reference
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:358
 msgid "My name is Thea Nicolin. You killed my brother! Prepare to die!!"
 msgstr ""
+"Meu nome é Thea Nicolin. Você matou meu irmão! Prepare-se para morrer!!"
 
 #. [message]: speaker=Maudie
 #. "you're all leeches" echoes the S01 leader's dying words
@@ -1622,6 +1955,8 @@ msgid ""
 "Get away from my ship, you low-born churl! You’re all just leeches! The Bay "
 "should be <i>mine</i>, not yours!"
 msgstr ""
+"Saia de perto do meu navio, sua plebeia desprezível! Vocês todos não passam "
+"de sanguessugas! A Baía devia ser <i>minha</i>, não de vocês!"
 
 #. [message]: speaker=Maudie
 #. "you're all leeches" echoes the S01 leader's dying words
@@ -1630,14 +1965,19 @@ msgid ""
 "Get away from my ship, you filthy fish! You’re all just leeches! The Bay "
 "should be <i>mine</i>, not yours!"
 msgstr ""
+"Saia de perto do meu navio, seu peixe imundo! Vocês todos não passam de "
+"sanguessugas! A Baía devia ser <i>minha</i>, não de vocês!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:389
 msgid ""
 "It belongs to me and my blood by right! My noble ancestors fought our way to "
-"the top, and we would have stayed there if those idiot kings hadn’t stolen "
-"it from us and given it to the merfolk instead."
+"the top, and we would have stayed there if those idiot kings hadn’t stolen it"
+" from us and given it to the merfolk instead."
 msgstr ""
+"Ela pertence a mim e ao meu sangue por direito! Meus nobres ancestrais "
+"lutaram para chegar ao topo, e teríamos permanecido lá se aqueles reis "
+"idiotas não a tivessem roubado de nós e dado aos tritões em vez disso."
 
 #. [message]: speaker=Thea
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:393
@@ -1645,6 +1985,8 @@ msgid ""
 "You’re talking about when the Bay was first awarded to the merfolk? But that "
 "was over three hundred years ago!"
 msgstr ""
+"Você está falando de quando a Baía foi concedida pela primeira vez aos "
+"tritões? Mas isso foi há mais de trezentos anos!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:397
@@ -1652,6 +1994,8 @@ msgid ""
 "And my line <i>has not forgotten</i>! It should have been <i>me</i> who "
 "inherited the pearls!"
 msgstr ""
+"E a minha linhagem <i>não esqueceu</i>! Devia ter sido <i>eu</i> a herdar as "
+"pérolas!"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:399
@@ -1660,6 +2004,9 @@ msgid ""
 "living in a villa instead of a smelly, grungy, fish-smelling pirate ship... "
 "oh, I’m going to be seasick again..."
 msgstr ""
+"Comendo caviar em vez de bolacha dura, servida por escravos em vez de fora da"
+" lei, vivendo em uma vila luxuosa em vez de um navio pirata fedorento, imundo"
+" e com cheiro de peixe... ah, vou enjoar de novo..."
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:409
@@ -1667,17 +2014,21 @@ msgid ""
 "But you’re just a bunch of fish and smallfolk! It’s my right to rule! How— I "
 "mean... well, surely you can’t fault a girl for having ambition?"
 msgstr ""
+"Mas vocês são só um bando de peixes e plebeus! É meu direito governar! Como —"
+" quero dizer... bem, certamente você não pode culpar uma garota por ter "
+"ambição?"
 
 #. [message]: speaker=Maudie
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:433
 msgid "We’re sinking. Someone, stop the sinking! No. No! I can’t swim!!"
 msgstr ""
+"Estamos afundando. Alguém, impeça de afundar! Não. Não! Eu não sei nadar!!"
 
 #. [message]: speaker=Thea
 #. Echoing Maudie's lines from S04 and S02.
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/05_Lady_Maudie.cfg:440
 msgid "(grim) Ta ta."
-msgstr ""
+msgstr "(sombria) Tchauzinho."
 
 #. [scenario]: id=06_Epilogue
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/06_Epilogue.cfg:6
@@ -1693,6 +2044,10 @@ msgid ""
 "pirate shipyard, then set sail once more for their home, where they were "
 "greeted with a resounding cheer."
 msgstr ""
+"Com Maudie derrotada, seus apoiadores sobreviventes dispersaram-se, "
+"perseguidos de perto por Diondra e seus tritões. Os aldeões trabalharam para "
+"desmontar e saquear o estaleiro pirata, depois zarparam mais uma vez para "
+"casa, onde foram recebidos com um estrondoso clamor de alegria."
 
 #. [part]
 #. epilogue intro
@@ -1701,68 +2056,81 @@ msgid ""
 "The neighboring hamlets, briefly pillaged and empty, started to refill with "
 "their newly-freed inhabitants. Many had died in the pirate raids, but many "
 "more had lived, and what remained of Lady Maudie’s fleet now made for rich "
-"plunder. Constable Thea took it upon herself to distribute food and "
-"supplies, and soon became the de-facto leader of the Peninsula’s human "
-"community."
+"plunder. Constable Thea took it upon herself to distribute food and supplies,"
+" and soon became the de-facto leader of the Peninsula’s human community."
 msgstr ""
+"Os vilarejos vizinhos, brevemente saqueados e vazios, começaram a se repovoar"
+" com seus habitantes recém-libertados. Muitos haviam morrido nos ataques "
+"piratas, mas muitos mais sobreviveram, e o que restou da frota de Lady Maudie"
+" rendeu rico espólio. A Condestável Thea encarregou-se de distribuir "
+"alimentos e suprimentos e logo se tornou a líder de fato da comunidade humana"
+" da Península."
 
 #. [part]
-#. epilogue intro. The "next serious threat" is Asheviere's orcs' takeover, as seen in HttT
+#. epilogue intro. The "next serious threat" is Asheviere's orcs' takeover, as
+#. seen in HttT
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/06_Epilogue.cfg:23
 msgid ""
-"Untouched by the fighting, the merfolk city at the Bay of Pearls continued "
-"to prosper. It would be many decades until the next serious threat."
+"Untouched by the fighting, the merfolk city at the Bay of Pearls continued to"
+" prosper. It would be many decades until the next serious threat."
 msgstr ""
+"Intocada pelos combates, a cidade dos tritões na Baía das Pérolas continuou a"
+" prosperar. Passariam-se muitas décadas até a próxima ameaça séria."
 
 #. [part]
 #. epilogue intro
 #: data/campaigns/Of_Pearls_and_Pirates/scenarios/06_Epilogue.cfg:28
 msgid ""
-"Finally, many years later, Alderman Rael and his much-diminished warband "
-"made a weary return to Rochelm, their tour of duty complete. Thea’s father "
-"spoke grimly; of orc and lizard, siege and ambush. But that story — King "
-"Garard’s war — is a tale for another hero..."
+"Finally, many years later, Alderman Rael and his much-diminished warband made"
+" a weary return to Rochelm, their tour of duty complete. Thea’s father spoke "
+"grimly; of orc and lizard, siege and ambush. But that story — King Garard’s "
+"war — is a tale for another hero..."
 msgstr ""
+"Finalmente, muitos anos mais tarde, o Vereador Rael e seu bando de guerra "
+"bastante reduzido fizeram um retorno cansado a Rochelm, cumprido o dever de "
+"serviço. O pai de Thea falava com gravidade; de orcs e lagartos, cercos e "
+"emboscadas. Mas essa história — a guerra do Rei Garard — é um conto para "
+"outro herói..."
 
 #. [unit_type]: id=Cage, race=mechanical
 #: data/campaigns/Of_Pearls_and_Pirates/units/Cage.cfg:5
 msgid "Caged Slave"
-msgstr ""
+msgstr "Escravo Enjaulado"
 
 #. [unit_type]: id=Fishing Boat
 #. [unit_type]: id=Fishing Boat Desolation
 #: data/campaigns/Of_Pearls_and_Pirates/units/Variations.cfg:9
 #: data/campaigns/Of_Pearls_and_Pirates/units/Variations.cfg:25
 msgid "Fishing Boat"
-msgstr ""
+msgstr "Barco de Pesca"
 
 #. [side]
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:21
 msgid "Villagers"
-msgstr ""
+msgstr "Aldeões"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:38
 msgid "Thea"
-msgstr ""
+msgstr "Thea"
 
 #. [trait]: id=loyal_dummy
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:47
 msgid "loyal"
-msgstr ""
+msgstr "leal"
 
 #. [trait]: id=loyal_dummy
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:48
 msgid "Zero upkeep"
-msgstr ""
+msgstr "Sem manutenção"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:58
 msgid "Alderman Rael"
-msgstr ""
+msgstr "Vereador Rael"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:69
 msgid "Constable Elyn"
-msgstr ""
+msgstr "Condestável Elyn"
 
 #: data/campaigns/Of_Pearls_and_Pirates/utils/characters.cfg:80
 msgid "Diondra"
-msgstr ""
+msgstr "Diondra"

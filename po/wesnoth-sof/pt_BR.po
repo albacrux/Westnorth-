@@ -1210,7 +1210,7 @@ msgstr ""
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:308
 msgid "Get back!"
-msgstr ""
+msgstr "Para trás!"
 
 #. [message]: speaker=Pidmer
 #: data/campaigns/Sceptre_of_Fire/scenarios/2p5_Reaching_the_Runecrafter.cfg:317
@@ -1690,20 +1690,21 @@ msgstr ""
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:261
 msgid ""
 "Elves may not challenge us, but I’ve heard of many other dangers lurking in "
-"the far Northlands. Wolves and trolls, but even the snow and ice itself "
-"comes alive! We should be careful!"
+"the far Northlands. Wolves and trolls, but even the snow and ice itself comes"
+" alive! We should be careful!"
 msgstr ""
+"Os elfos podem não nos desafiar, mas já ouvi falar de muitos outros perigos à"
+" espreita no extremo das Terras do Norte. Lobos e trolls, e até a própria "
+"neve e o gelo ganham vida! Devemos ter cuidado!"
 
 #. [message]: speaker=Baglur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:265
-#, fuzzy
-#| msgid "Right. We’ll probably have to fight our way through to his house."
 msgid ""
-"Right, we’ll probably have to fight our way through to his house. But we "
-"need to find it first."
+"Right, we’ll probably have to fight our way through to his house. But we need"
+" to find it first."
 msgstr ""
-"Certo. Nós provavelmente teremos que lutar para abrir caminho até a casa "
-"dele."
+"Certo, provavelmente teremos de abrir caminho lutando até a casa dele. Mas "
+"primeiro precisamos encontrá-la."
 
 #. [unit]: type=Gryphon, id=Krawg
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:285
@@ -1802,20 +1803,21 @@ msgstr "Thursagan"
 #. [message]: speaker=narrator
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:359
 msgid "Ah! Go away!"
-msgstr ""
+msgstr "Ah! Vão embora!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:369
 msgid ""
 "Was that Thursagan? Finding him wasn’t as difficult as I thought it would be."
 msgstr ""
+"Aquele era Thursagan? Encontrá-lo não foi tão difícil quanto eu pensava."
 
 #. [message]: speaker=Baglur
 #. A bit of the accent, to make him more distinct from Rugnur
 #. "Aye, but it doesn't mean much unless he stops running away from us."
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:375
 msgid "Och, but it donna mean much unless he stops running away from us."
-msgstr ""
+msgstr "É, mas isso num significa muito se ele num parar de fugir da gente."
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:392
@@ -1823,35 +1825,42 @@ msgid ""
 "This is just an empty shack, where could that old Runecrafter be hiding... "
 "Wait, this scrap of wood is actually a trap door!"
 msgstr ""
+"Isto é só uma cabana vazia, onde será que aquele velho Criador de Runas está "
+"se escondendo... Espere, este pedaço de madeira na verdade é um alçapão!"
 
 #. [message]: speaker=Baglur
 #. "Come on out, Thursagan!  We need your help with some serious business!"
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:397
 msgid "C’mon out, Thursagan! We need’ya help with some serious business!"
 msgstr ""
+"Sai logo daí, Thursagan! A gente precisa da sua ajuda num assunto sério!"
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:401
 msgid ""
 "It’s no good, he’s not hiding under it, there’s just this collapsed tunnel."
 msgstr ""
+"Não adiantou, ele não está escondido aqui embaixo, há apenas este túnel "
+"desabado."
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:405
 msgid "We have to find him! Fan out!"
-msgstr ""
+msgstr "Precisamos encontrá-lo! Espalhem-se!"
 
 #. [message]: speaker=Alanin
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:409
 msgid "I don’t like this, we should stick together."
-msgstr ""
+msgstr "Não estou gostando disso, devíamos ficar juntos."
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:442
 msgid ""
-"An empty shack... I thought I’d found the Runecrafter, but there’s no sign "
-"of anyone having been here recently."
+"An empty shack... I thought I’d found the Runecrafter, but there’s no sign of"
+" anyone having been here recently."
 msgstr ""
+"Uma cabana vazia... Achei que tinha encontrado o Criador de Runas, mas não há"
+" sinal de ninguém ter estado aqui recentemente."
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:473
@@ -1859,6 +1868,8 @@ msgid ""
 "Another empty shack... But there is this suspicious slab of wood. Let’s see "
 "what’s underneath, shall we?"
 msgstr ""
+"Outra cabana vazia... Mas há esta placa suspeita de madeira. Vamos ver o que "
+"há embaixo, sim?"
 
 #. [message]: speaker=narrator
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:483
@@ -1903,29 +1914,31 @@ msgstr ""
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:507
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:563
 msgid "He just ducked back down underground..."
-msgstr ""
+msgstr "Ele acabou de mergulhar de volta para o subterrâneo..."
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:512
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:568
 msgid "... and collapsed the tunnel. He got away!"
-msgstr ""
+msgstr "... e derrubou o túnel. Ele escapou!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:516
 msgid "He can’t get far, can he?"
-msgstr ""
+msgstr "Ele não pode ir longe, pode?"
 
 #. [message]: speaker=Baglur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:520
 msgid "Aye, the search continues."
-msgstr ""
+msgstr "É, a busca continua."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:529
 msgid ""
 "You are playing a dangerous game! I gave you my answer, now leave me be!"
 msgstr ""
+"Vocês estão brincando com fogo! Já lhes dei minha resposta, agora me deixem "
+"em paz!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:533
@@ -1976,9 +1989,11 @@ msgstr ""
 #. [message]: speaker=narrator
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:577
 msgid ""
-"You people just don’t seem to understand! I’m out here because I want no "
-"part of the nonsense of kings and those who crave power!"
+"You people just don’t seem to understand! I’m out here because I want no part"
+" of the nonsense of kings and those who crave power!"
 msgstr ""
+"Vocês simplesmente não parecem entender! Estou aqui fora porque não quero ter"
+" nada a ver com as bobagens de reis e daqueles que cobiçam poder!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:581
@@ -1995,6 +2010,8 @@ msgid ""
 "The Ruby causes madness, it is said. A magical cage that could protect the "
 "King would help us all."
 msgstr ""
+"O Rubi causa loucura, segundo dizem. Uma gaiola mágica que pudesse proteger o"
+" Rei ajudaria a todos nós."
 
 #. [message]: speaker=Baglur
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:589
@@ -2028,12 +2045,12 @@ msgstr ""
 #. [message]: type=Snow Golem
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:679
 msgid "Ghaaah!"
-msgstr ""
+msgstr "Ghaaah!"
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:683
 msgid "Yikes!"
-msgstr ""
+msgstr "Eita!"
 
 #. [message]: speaker=Thursagan
 #: data/campaigns/Sceptre_of_Fire/scenarios/3_Searching_for_the_Runecrafter.cfg:716
@@ -2327,10 +2344,8 @@ msgstr "Trolls Locais"
 
 #. [side]: type=Gray Bogeyman
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:260
-#, fuzzy
-#| msgid "Intruding Trolls"
 msgid "Intruders"
-msgstr "Trolls Instrusos"
+msgstr "Intrusos"
 
 #. [side]: type=Direwolf Rider, type=Goblin Pillager
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:290
@@ -2363,10 +2378,13 @@ msgstr "Ouro"
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:697
 msgid ""
-"Well, these are the eastern mines, rich in quality minerals, but also home "
-"to trolls and other denizens of the darkness. Mining can take a while, this "
+"Well, these are the eastern mines, rich in quality minerals, but also home to"
+" trolls and other denizens of the darkness. Mining can take a while, this "
 "won’t be easy."
 msgstr ""
+"Bem, estas são as minas orientais, ricas em minérios de qualidade, mas também"
+" lar de trolls e outros habitantes da escuridão. Minerar pode levar algum "
+"tempo, isto não será fácil."
 
 #. [message]: speaker=Thursagan
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:701
@@ -2381,52 +2399,47 @@ msgstr ""
 
 #. [message]: speaker=Baglur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:705
-#, fuzzy
-#| msgid "Also, the only coal that wi’ melt this gold is here."
 msgid ""
 "Aye, these mines yield the needed gold, but also the only coal that wi’ melt "
 "that gold."
-msgstr "Além disso, o único carvão que pode derreter esse ouro fica aqui."
+msgstr ""
+"É, estas minas dão o ouro de que precisamos, mas também o único carvão capaz "
+"de derreter esse ouro."
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:709
-#, fuzzy
-#| msgid ""
-#| "So we’re down here to, what, mine this gold and coal? That should be easy "
-#| "enough."
 msgid ""
 "So we’re down here to get both the gold and coal. Simple enough, even if we "
 "have to fight for it."
 msgstr ""
-"Então nós estamos aqui para que, minerar esse ouro e carvão? Isso parece um "
-"tanto quanto fácil."
+"Então estamos aqui embaixo para pegar tanto o ouro quanto o carvão. Simples o"
+" bastante, mesmo que tenhamos de lutar por isso."
 
 #. [message]: speaker=Thursagan
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:713
-#, fuzzy
-#| msgid ""
-#| "Yes, although we will have to hire the miners — they don’t work for free. "
-#| "But beware, there are trolls and such down here..."
 msgid ""
-"Yes, although we will have to hire the miners — they don’t work for free. "
-"And you need to protect them while they do their work."
+"Yes, although we will have to hire the miners — they don’t work for free. And"
+" you need to protect them while they do their work."
 msgstr ""
-"Sim, embora tenhamos que contratar mineradores — eles não trabalham de "
-"graça. Mas cuidado, há trolls e outras criaturas aqui em baixo..."
+"Sim, embora tenhamos de contratar os mineradores — eles não trabalham de "
+"graça. E você precisa protegê-los enquanto fazem seu trabalho."
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:717
 msgid ""
-"Hrmm, that’s a good point... Well, these are old mines, not frontier "
-"caverns, we should be able to use the rails and carts, if we’re smart about "
-"it."
+"Hrmm, that’s a good point... Well, these are old mines, not frontier caverns,"
+" we should be able to use the rails and carts, if we’re smart about it."
 msgstr ""
+"Hrmm, bem observado... Bem, estas são minas antigas, não cavernas de "
+"fronteira; devemos conseguir usar os trilhos e vagonetas, se formos espertos."
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:741
 msgid ""
 "We’re not facing a united enemy, maybe we can use that to our advantage."
 msgstr ""
+"Não estamos enfrentando um inimigo unido; talvez possamos usar isso a nosso "
+"favor."
 
 #. [message]: speaker=Thursagan
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:762
@@ -3411,21 +3424,14 @@ msgstr ""
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:456
-#, fuzzy
-#| msgid ""
-#| "The country between here and Knalga will be swarming with elves. We had "
-#| "better head back to the abandoned mines north of the Arkan-thoria, where "
-#| "we gathered our gold and coal. At least there Alanin will have some hope "
-#| "of finding us."
 msgid ""
 "The country between here and Knalga will be swarming with elves. We had "
 "better head back to the abandoned mines north of the Arkan-thoria, where we "
 "gathered our gold and coal."
 msgstr ""
-"O território entre aqui e Knalga estará infestado de elfos. Seria melhor "
-"voltármos para as minas abandonadas ao norte de Arkan-thoria, onde coletamos "
-"nosso ouro e carvão. Pelo menos lá Alanin terá alguma chance de nos "
-"encontrar."
+"A região entre aqui e Knalga estará infestada de elfos. É melhor voltarmos às"
+" minas abandonadas ao norte de Arkan-thoria, onde coletamos nosso ouro e "
+"carvão."
 
 #. [message]: speaker=Alanin
 #: data/campaigns/Sceptre_of_Fire/scenarios/6_Towards_the_Caves.cfg:460
@@ -3670,11 +3676,8 @@ msgstr ""
 
 #. [message]: id=Alanin
 #: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:277
-#, fuzzy
-#| msgid "Oh no, more of them? And there I thought I could catch my breath…"
 msgid "Oh no, more of them? And there I thought I could catch my breath..."
-msgstr ""
-"Ah não, mais deles? E eu que achei que poderiaparar para recuperar o fôlego…"
+msgstr "Ah, não, mais deles? E eu achando que poderia recuperar o fôlego..."
 
 #. [message]: role=fighter
 #: data/campaigns/Sceptre_of_Fire/scenarios/7_Outriding_the_Outriders.cfg:282
@@ -3891,19 +3894,14 @@ msgstr "E qual dos grandes dragões é você?"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:398
-#, fuzzy
-#| msgid ""
-#| "I am Khrakrahs, greatest dragon of all time! Haldric killed Shek’kahan my "
-#| "rival, but he was weaker than me, and you will not find me so easy to "
-#| "defeat. Now get out of my volcano!"
 msgid ""
 "I am Khrakrahs, greatest dragon of all time! Haldric killed Shek’kahan my "
 "brother, but he was weaker than me, and you will not find me so easy to "
 "defeat. Now get out of my volcano!"
 msgstr ""
 "Eu sou Khrakrahs, o maior dragão de todos os tempos! Haldric matou "
-"Shek'kahan, meu rival, mas ele era mais fraco que eu, e vocês não vão me "
-"derrotar tão facilmente. Agora, saiam já do meu vulcão!"
+"Shek’kahan, meu irmão, mas ele era mais fraco do que eu, e vocês não acharão "
+"tão fácil me derrotar. Agora saiam do meu vulcão!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:402
@@ -3952,12 +3950,12 @@ msgstr ""
 #. [message]: speaker=Krawg
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:478
 msgid "Aww... Melted, stuck!"
-msgstr ""
+msgstr "Aww... Derreteu, grudou!"
 
 #. [message]: speaker=$unit.id
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:484
 msgid "I can’t pick this up, the gold is stuck!"
-msgstr ""
+msgstr "Não consigo pegar isto, o ouro está grudado!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:490
@@ -3965,6 +3963,8 @@ msgid ""
 "Hrm, I see what you mean. The dragon’s hoard melted into the rock, we can’t "
 "just grab those gold coins. Too bad."
 msgstr ""
+"Hrm, entendo o que quer dizer. O tesouro do dragão derreteu na rocha, não "
+"podemos simplesmente pegar essas moedas de ouro. Que pena."
 
 #. [message]: speaker=Thursagan
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:511
@@ -4063,10 +4063,8 @@ msgstr "Subterrâneo"
 
 #. [unit]: id=Gathor, type=Orcish Warrior
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:116
-#, fuzzy
-#| msgid "Bar'Gathor"
 msgid "Bar’Gathor"
-msgstr "Bar'Gathor"
+msgstr "Bar’Gathor"
 
 #. [side]: type=Troll Warrior, id=Harohk
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:201
@@ -4576,23 +4574,17 @@ msgstr ""
 
 #. [message]: speaker=Gathor
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1427
-#, fuzzy
-#| msgid ""
-#| "Ah ha! I knew it, there are intruders! And yet our damned bridge is "
-#| "broken, it was built by idiots. Come, come, bring planks, we’ve got to "
-#| "get across!"
 msgid ""
 "Ah ha! I knew it, there are intruders! And yet our damned bridge is broken, "
 "it was built by idiots."
 msgstr ""
-"Ah ha! Eu sabia, intrusos! E a nossa ponta está destruída, ela foi "
-"construída por idiotas. Venham, venham, tragam pranchas, precisamos "
-"atravessar para o outro lado!"
+"Ah ha! Eu sabia, há intrusos! E ainda assim nossa maldita ponte está "
+"quebrada; foi construída por idiotas."
 
 #. [message]: speaker=Gathor
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1432
 msgid "Come, come, bring planks, we’ve got to get across!"
-msgstr ""
+msgstr "Venham, venham, tragam tábuas, precisamos atravessar!"
 
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/9_Caverns_of_Flame.cfg:1440
@@ -4949,7 +4941,7 @@ msgstr ""
 #. [unit_type]: id=Gray Bogeyman, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:4
 msgid "Gray Bogeyman"
-msgstr ""
+msgstr "Bicho-Papão Cinzento"
 
 #. [unit_type]: id=Gray Bogeyman, race=monster
 #. [unit_type]: id=Cave Goblin, race=monster
@@ -4958,30 +4950,34 @@ msgstr ""
 msgid ""
 "For reasons long forgotten, some cursed lineage of elves or orcs retreated "
 "into the dark caverns of the deep mines, losing their civilization and "
-"dignity in the process, to subsist as little more than beasts. They have "
-"lost the ability to craft tools or weapons, but their adaptation to the "
-"gloomy caves gives them large, clawed hands with which to dig or hunt."
+"dignity in the process, to subsist as little more than beasts. They have lost"
+" the ability to craft tools or weapons, but their adaptation to the gloomy "
+"caves gives them large, clawed hands with which to dig or hunt."
 msgstr ""
+"Por razões há muito esquecidas, alguma linhagem amaldiçoada de elfos ou orcs "
+"recuou para as cavernas sombrias das minas profundas, perdendo sua "
+"civilização e dignidade no processo, para subsistir como pouco mais do que "
+"feras. Perderam a capacidade de fabricar ferramentas ou armas, mas sua "
+"adaptação às cavernas lúgubres lhes deu mãos grandes e com garras, com as "
+"quais cavam ou caçam."
 
 #. [attack]: type=pierce
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:43
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:38
 msgid "bite"
-msgstr ""
+msgstr "mordida"
 
 #. [attack]: type=blade
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Bogeyman.cfg:55
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:50
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:53
 msgid "claws"
-msgstr ""
+msgstr "garras"
 
 #. [unit_type]: id=Cave Goblin, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Goblin.cfg:4
-#, fuzzy
-#| msgid "Goblins"
 msgid "Cave Goblin"
-msgstr "Góblins"
+msgstr "Goblin das Cavernas"
 
 #. [unit_type]: id=Cave Wyrm, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Cave_Wyrm.cfg:5
@@ -5036,7 +5032,7 @@ msgstr ""
 #. [unit_type]: id=SOF Fire Dragon
 #: data/campaigns/Sceptre_of_Fire/units/Fire_Dragon.cfg:8
 msgid "Legendary Fire Dragon"
-msgstr ""
+msgstr "Dragão de Fogo Lendário"
 
 #. [unit_type]: id=Haldric II, race=human
 #: data/campaigns/Sceptre_of_Fire/units/Haldric_II.cfg:4
@@ -5094,7 +5090,7 @@ msgstr ""
 #. [unit_type]: id=Snow Golem, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:8
 msgid "Snow Golem"
-msgstr ""
+msgstr "Golem de Neve"
 
 #. [unit_type]: id=Snow Golem, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:38
@@ -5105,6 +5101,12 @@ msgid ""
 "weaker Snow Imps. Others say the far north is a hostile land, and these "
 "monsters are simply a manifestation of that danger."
 msgstr ""
+"Golens de Neve são formas vagamente humanoides que vagam pelo norte "
+"congelado, sem qualquer papel aparente na natureza, não sendo predadores nem "
+"presas. Muitos dizem que são construtos esquecidos de batalhas esquecidas, "
+"devido à sua relação com os mais fracos Diabretes de Neve. Outros dizem que o"
+" extremo norte é uma terra hostil, e esses monstros são simplesmente uma "
+"manifestação desse perigo."
 
 #. [unit_type]: id=Snow Golem, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:40
@@ -5115,27 +5117,38 @@ msgid ""
 "become misshapen and their movement thus compromised. This malformation is "
 "most obvious in their hand and arms, which take the most damage."
 msgstr ""
+"Por serem construtos de neve e gelo, podem se reparar e regenerar quando "
+"estão em um ambiente favorável. Contudo, o crescimento gélido parece sujeito "
+"a falhas, de modo que, embora provavelmente tenham sido moldados à imagem de "
+"guerreiros ideais, tornaram-se disformes e seu movimento ficou comprometido. "
+"Essa malformação é mais evidente em suas mãos e braços, que recebem a maior "
+"parte dos danos."
 
 #. [attack]: type=cold
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Golem.cfg:62
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:97
 msgid "snowball"
-msgstr ""
+msgstr "bola de neve"
 
 #. [unit_type]: id=Snow Imp, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:5
 msgid "Snow Imp"
-msgstr ""
+msgstr "Diabrete de Neve"
 
 #. [unit_type]: id=Snow Imp, race=monster
 #: data/campaigns/Sceptre_of_Fire/units/Snow_Imp.cfg:34
 msgid ""
-"Simple beings conjured up from ice and snow, Snow Imps fend for themselves "
-"by spitting globs of frozen sludge with surprising force. Even though they "
-"are slow, fragile, and vulnerable to fire, their resistance to a common "
-"citizen’s improvised blunt weaponry makes them a hazard to inexperienced "
-"wanderers of the frozen northern lands."
+"Simple beings conjured up from ice and snow, Snow Imps fend for themselves by"
+" spitting globs of frozen sludge with surprising force. Even though they are "
+"slow, fragile, and vulnerable to fire, their resistance to a common citizen’s"
+" improvised blunt weaponry makes them a hazard to inexperienced wanderers of "
+"the frozen northern lands."
 msgstr ""
+"Seres simples conjurados de gelo e neve, Diabretes de Neve defendem-se "
+"cuspindo pelotas de lama congelada com força surpreendente. Embora sejam "
+"lentos, frágeis e vulneráveis ao fogo, sua resistência às armas contundentes "
+"improvisadas de um cidadão comum faz deles um perigo para viajantes "
+"inexperientes das terras congeladas do norte."
 
 #. [set_menu_item]: id=sof_minecart_boarding_{VAR}
 #: data/campaigns/Sceptre_of_Fire/utils/cart-utils.cfg:221
@@ -5224,15 +5237,13 @@ msgstr "Aumenta a precisão de armas à distância em 20%"
 
 #. [chance_to_hit]: id=accuracy_20
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:335
-#, fuzzy
-#| msgid "Accuracy"
 msgid "accuracy: +20%"
-msgstr "Precisão"
+msgstr "precisão: +20%"
 
 #. [chance_to_hit]: id=accuracy_20
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:336
 msgid "The accuracy of this weapon is increased by 20%"
-msgstr ""
+msgstr "A precisão desta arma é aumentada em 20%"
 
 #. [option]
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:345
@@ -5278,15 +5289,13 @@ msgstr "Aumenta a precisão de armas à distância em 10%"
 
 #. [chance_to_hit]: id=accuracy_10
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:459
-#, fuzzy
-#| msgid "Accuracy"
 msgid "accuracy: +10%"
-msgstr "Precisão"
+msgstr "precisão: +10%"
 
 #. [chance_to_hit]: id=accuracy_10
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:460
 msgid "The accuracy of this weapon is increased of 10%"
-msgstr ""
+msgstr "A precisão desta arma é aumentada em 10%"
 
 #. [option]
 #: data/campaigns/Sceptre_of_Fire/utils/rune-equip.cfg:499
@@ -5296,7 +5305,7 @@ msgstr "Aumenta o dano de armas corpo-a-corpo em 2"
 #. [terrain_type]: id=sof_barren_shack
 #: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:4
 msgid "Barren Shack"
-msgstr ""
+msgstr "Cabana Abandonada"
 
 #. [terrain_type]: id=sof_ancient_stone_floor
 #: data/campaigns/Sceptre_of_Fire/utils/terrain.cfg:19
@@ -5342,19 +5351,21 @@ msgstr ""
 #. [regenerate]: id=sof_snow_regenerates
 #: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:119
 msgid "cryoregenerates"
-msgstr ""
+msgstr "criorregenera"
 
 #. [regenerate]: id=sof_snow_regenerates
 #: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:120
 msgid "female^cryoregenerates"
-msgstr ""
+msgstr "criorregenera"
 
 #. [regenerate]: id=sof_snow_regenerates
 #: data/campaigns/Sceptre_of_Fire/utils/utils.cfg:121
 msgid ""
-"The unit will heal itself 8 HP per turn if on a frozen base terrain. If it "
-"is poisoned, it will remove the poison instead of healing."
+"The unit will heal itself 8 HP per turn if on a frozen base terrain. If it is"
+" poisoned, it will remove the poison instead of healing."
 msgstr ""
+"A unidade curará a si mesma em 8 PV por turno se estiver em terreno base "
+"congelado. Se estiver envenenada, removerá o veneno em vez de curar."
 
 #~ msgid ""
 #~ "Except for trolls and ogres, right? I’ve heard they live in the far "
