@@ -495,38 +495,26 @@ msgstr ""
 msgid "About Maintenance Tools GUI"
 msgstr "Sobre a GUI da Manutenção das Ferramentas"
 
-#. TRANSLATORS: {0} is a placeholder for Wesnoth's current version, and not meant to be modified.
+#. TRANSLATORS: {0} is a placeholder for Wesnoth's current version, and not
+#. meant to be modified.
 #: data/tools/GUI.pyw:1684
-#, fuzzy, python-brace-format
-#| msgid ""
-#| "© Elvish_Hunter, 2014-2016\n"
-#| "\n"
-#| "Version: {0}\n"
-#| "\n"
-#| "Part of The Battle for Wesnoth project and released under the GNU GPL v2 "
-#| "license\n"
-#| "\n"
-#| "Icons are taken from the Tango Desktop Project (http://tango.freedesktop."
-#| "org), and are released in the Public Domain."
+#, python-brace-format
 msgid ""
 "© Elvish_Hunter, 2014-2025\n"
 "\n"
 "Version: {0}\n"
 "\n"
-"Part of The Battle for Wesnoth project and released under the GNU GPL v2 "
-"license\n"
+"Part of The Battle for Wesnoth project and released under the GNU GPL v2 license\n"
 "\n"
-"Icons are taken from the Tango Desktop Project (http://tango.freedesktop."
-"org), and are released in the Public Domain."
+"Icons are taken from the Tango Desktop Project (http://tango.freedesktop.org), and are released in the Public Domain."
 msgstr ""
-"© Elvish_Hunter, 2014-2016\n"
+"© Elvish_Hunter, 2014-2025\n"
 "\n"
 "Versão: {0}\n"
 "\n"
-"Parte do projeto The Battle for Wesnoth e liberado sob a licença GNU GPL v2\n"
+"Parte do projeto The Battle for Wesnoth e distribuído sob a licença GNU GPL v2\n"
 "\n"
-"ícones foram retirados do Tango Desktop Project (http://tango.freedesktop."
-"org), e são liberados como Domínio Público."
+"Os ícones são do Tango Desktop Project (http://tango.freedesktop.org) e são distribuídos em Domínio Público."
 
 #. TRANSLATORS: Dialogue box title.
 #: data/tools/GUI.pyw:1698

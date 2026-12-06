@@ -62,21 +62,11 @@ msgstr "Lorde"
 
 #. [campaign]: id=The_Rise_of_Wesnoth
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:24
-#, fuzzy
-#| msgid ""
-#| "Lead Prince Haldric through the destruction of the Green Isle and across "
-#| "the Ocean to establish the very kingdom of Wesnoth itself. The "
-#| "confrontation with Lich-Lord Jevyan awaits...\n"
-#| "\n"
 msgid ""
-"Lead Prince Haldric through the destruction of the Green Isle and across the "
-"Ocean to establish the very Kingdom of Wesnoth itself. The confrontation "
-"with Lich-Lord Jevyan awaits...\n"
+"Lead Prince Haldric through the destruction of the Green Isle and across the Ocean to establish the very Kingdom of Wesnoth itself. The confrontation with Lich-Lord Jevyan awaits...\n"
 "\n"
 msgstr ""
-"Lidere o Príncipe Haldric através da destruição da Ilha Verde e da travessia "
-"do oceano até a criação do reino de Wesnoth. O confronto com o Lorde-Lich "
-"Jevyan o aguarda...\n"
+"Conduza o Príncipe Haldric pela destruição da Ilha Verde e através do Oceano para fundar o próprio Reino de Wesnoth. O confronto com o Lorde Lich Jevyan aguarda...\n"
 "\n"
 
 #. [campaign]: id=The_Rise_of_Wesnoth
@@ -4021,7 +4011,7 @@ msgstr "Draconatos"
 #. [side]: type=Drake Flameheart, id=Garash
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:68
 msgid "Garash"
-msgstr ""
+msgstr "Garash"
 
 #. [side]: type=Drake Flameheart, id=Merkush
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:96
@@ -4065,16 +4055,12 @@ msgstr "Eu não acho que diplomacia vai funcionar."
 
 #. [message]: speaker=Garash
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:220
-#, fuzzy
-#| msgid ""
-#| "Ssso humansss, you’ve come to trouble usss again. Prepare to die! For the "
-#| "glory of the Lords of Morogor!"
 msgid ""
-"So, prey, you have come to trouble us again. Prepare to die! For the glory "
-"of Morogor!"
+"So, prey, you have come to trouble us again. Prepare to die! For the glory of"
+" Morogor!"
 msgstr ""
-"Então, humanosss, vocêsss vieram nosss importunar novamente. Preparem -ssse "
-"para morrer! Pela glória dosss Lordes de Morogor!"
+"Então, presa, você voltou para nos incomodar outra vez. Prepare-se para "
+"morrer! Pela glória de Morogor!"
 
 #. [message]: speaker=Lady Jessene
 #: data/campaigns/The_Rise_Of_Wesnoth/scenarios/13_Peoples_in_Decline.cfg:224
@@ -7122,19 +7108,14 @@ msgstr ""
 
 #. [unit_type]: id=Familiar, race=undead
 #: data/campaigns/The_Rise_Of_Wesnoth/units/Familiar.cfg:17
-#, fuzzy
-#| msgid ""
-#| "Powerful magic users sometimes have familiars, creatures which have had a "
-#| "spirit or minor demon drawn into them. A familiar may act as a spy or "
-#| "messenger for its master."
 msgid ""
 "Powerful magic users sometimes have Familiars, creatures which have had a "
 "spirit or minor demon drawn into them. A familiar may act as a spy or "
 "messenger for its master."
 msgstr ""
-"Poderosos usuários de magia as vezes possuem familiares, criaturas possuidas "
-"por um espírito ou um demônio menor. Familiares podem servir como espiões ou "
-"mensageiros para o seu mestre."
+"Usuários poderosos de magia às vezes têm Familiares, criaturas nas quais foi "
+"infundido um espírito ou um demônio menor. Um familiar pode agir como espião "
+"ou mensageiro para seu mestre."
 
 #. [unit_type]: id=Jevyan, race=undead
 #. [unit_type]: id=Jevyan Cloaked, race=undead
@@ -7340,20 +7321,17 @@ msgstr "distrair"
 msgid ""
 "Allies adjacent to this unit are not affected by enemy Zones of Control."
 msgstr ""
+"Aliados adjacentes a esta unidade não são afetados por Zonas de Controle "
+"inimigas."
 
 #. [skirmisher]: id=distract
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-abilities.cfg:8
-#, fuzzy
-#| msgid ""
-#| "This unit is capable of distracting opponents, allowing allied units to "
-#| "trespass their Zones of Control and move unhindered around them."
 msgid ""
 "This unit is capable of distracting opponents, allowing adjacent allies to "
 "ignore enemy Zones of Control."
 msgstr ""
-"Esta unidade é capaz de distrair oponentes, permitindo que unidades aliadas "
-"invadam as Zonas de Controle desses oponentes e movam-se desinpedidamente ao "
-"redor deles."
+"Esta unidade é capaz de distrair oponentes, permitindo que aliados adjacentes"
+" ignorem Zonas de Controle inimigas."
 
 #. [message]: speaker=unit
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:12

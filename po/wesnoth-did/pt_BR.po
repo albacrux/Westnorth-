@@ -5649,18 +5649,15 @@ msgid "Me axe kinna cut tha paper. It be protected by magic!"
 msgstr "Meu machado não corta papel. Tá protegido por magia!"
 
 #. [message]: role=speakinghero
-#. regular english: Yes, but the lich still seems to be hurt. Let's take it and retreat. Maybe the forge can destroy it.
+#. regular english: Yes, but the lich still seems to be hurt. Let's take it and
+#. retreat. Maybe the forge can destroy it.
 #: data/campaigns/Descent_Into_Darkness/scenarios/10_Endless_Night.cfg:1263
-#, fuzzy
-#| msgid ""
-#| "Aye, but the lich still seems ta be hurtin’. Let’s take it ’n retreat. "
-#| "Maybe tha forge ken destroy it."
 msgid ""
 "Aye, but the lich still seems ta be hurtin’. Let’s take it ’n retreat. Maybe "
 "tha forge can destroy it."
 msgstr ""
-"Sim. Mas o lich parece estar com dor. Vamos pegar e recuar. Talvez a forja "
-"consiga destruir ele."
+"É, mas o lich inda parece tá machucado. Vamo pegá isso e recuar. Vai ver a "
+"forja dá conta de destruir ele."
 
 #. [message]: speaker=unit
 #. this orc has bad grammar on purpose
@@ -6086,10 +6083,9 @@ msgstr ""
 #. [message]: role=second
 #. regular english - I don't know. You think the lich's castle can be useful
 #: data/campaigns/Descent_Into_Darkness/scenarios/10_Endless_Night.cfg:1891
-#, fuzzy
-#| msgid "I dinna know. Ye think tha lich’s castle ken be useful?"
 msgid "I dinna know. Ye think tha lich’s castle can be useful?"
-msgstr "Sei não. Se acha q' o castelo do lich pode se' útil?"
+msgstr ""
+"Num sei não. Ocê acha que o castelo do lich pode servir pra alguma coisa?"
 
 #. [message]: role=speakinghero
 #. regular english - Yes. Let's get to work.

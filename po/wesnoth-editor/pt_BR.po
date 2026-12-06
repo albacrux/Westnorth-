@@ -258,7 +258,7 @@ msgstr "Após o Outono"
 #. [editor_group]: id=urban_jungle
 #: data/internal/Urban_Jungle/terrain-groups.cfg:5
 msgid "Urban Jungle (Internal)"
-msgstr ""
+msgstr "Selva Urbana (Interno)"
 
 #. [theme]: id=editor
 #: data/themes/editor.cfg:11
@@ -334,7 +334,7 @@ msgstr "Planejar Especificação de Tempo Local"
 #. [menu]: id=menu-editor-unit
 #: data/themes/editor.cfg:141
 msgid "Unit"
-msgstr ""
+msgstr "Unidade"
 
 #
 # File: data/themes/editor.cfg, line: 125
@@ -463,18 +463,14 @@ msgid "No editor time-of-day found."
 msgstr "Nenhum editor de período do dia foi encontrado."
 
 #: src/editor/controller/editor_controller.cpp:886
-#, fuzzy
-#| msgid "Add-on"
 msgid "Add-on Files"
-msgstr "Add-on"
+msgstr "Arquivos de Extras"
 
 #: src/editor/controller/editor_controller.cpp:899
-#, fuzzy
-#| msgid "Clipboard support not found, contact your packager"
 msgid "Opening files is not supported, contact your packager"
 msgstr ""
-"Suporte para Área de Tranferência não encontrado, entre em contato com o seu "
-"gestor de pacotes"
+"Não há suporte para abrir arquivos; entre em contato com o responsável pelo "
+"pacote"
 
 #
 # File: src/editor/editor_controller.cpp, line: 906
@@ -516,7 +512,6 @@ msgstr ""
 msgid "<span color='red'><span face='DejaVuSans'>✘</span> $msg</span>"
 msgstr ""
 
-#
 # File: src/editor/map/context_manager.cpp, line: 688
 # File: src/editor/map/context_manager.cpp, line: 702
 # File: src/editor/map/context_manager.cpp, line: 680
@@ -524,10 +519,8 @@ msgstr ""
 # File: src/editor/map/context_manager.cpp, line: 680
 # File: src/editor/map/context_manager.cpp, line: 694
 #: src/editor/map/context_manager.cpp:217
-#, fuzzy
-#| msgid "Map loaded from scenario"
 msgid "Load Map or Scenario"
-msgstr "Mapa carregado do cenário"
+msgstr "Carregar Mapa ou Cenário"
 
 #
 # File: src/editor/map/context_manager.cpp, line: 119
@@ -622,15 +615,12 @@ msgstr "Salvar Mapa Como"
 msgid "Error"
 msgstr "Erro"
 
-#
 # File: src/editor/editor_controller.cpp, line: 198
 # File: src/editor/editor_controller.cpp, line: 203
 # File: src/editor/editor_controller.cpp, line: 203
 #: src/editor/map/context_manager.cpp:705
-#, fuzzy
-#| msgid "Do you really want to save $type1 in $type2 folder?"
 msgid "Do you really want to save a map in the scenarios folder?"
-msgstr "Você realmente deseja salvar $type1 na pasta $type2?"
+msgstr "Você tem certeza de que quer salvar um mapa na pasta de cenários?"
 
 #
 # File: src/editor/map/context_manager.cpp, line: 623
@@ -652,15 +642,12 @@ msgstr "Esse mapa já está aberto."
 msgid "Save Scenario As"
 msgstr "Salvar Cenário Como"
 
-#
 # File: src/editor/editor_controller.cpp, line: 198
 # File: src/editor/editor_controller.cpp, line: 203
 # File: src/editor/editor_controller.cpp, line: 203
 #: src/editor/map/context_manager.cpp:754
-#, fuzzy
-#| msgid "Do you really want to save $type1 in $type2 folder?"
 msgid "Do you really want to save a scenario in the maps folder?"
-msgstr "Você realmente deseja salvar $type1 na pasta $type2?"
+msgstr "Você tem certeza de que quer salvar um cenário na pasta de mapas?"
 
 #
 # File: src/editor/map/context_manager.cpp, line: 623
@@ -719,15 +706,12 @@ msgstr ""
 msgid "Scenario saved."
 msgstr "Cenário salvo."
 
-#
 # File: src/editor/map/context_manager.cpp, line: 644
 # File: src/editor/map/context_manager.cpp, line: 636
 # File: src/editor/map/context_manager.cpp, line: 636
 #: src/editor/map/context_manager.cpp:881
-#, fuzzy
-#| msgid "Map saved."
 msgid "Map saved"
-msgstr "Mapa salvo."
+msgstr "Mapa salvo"
 
 #
 # File: src/editor/map/context_manager.cpp, line: 687
@@ -787,74 +771,57 @@ msgid "Empty file"
 msgstr "Arquivo vazio"
 
 #: src/editor/map/map_context.cpp:204
-#, fuzzy
-#| msgid "File does not have .map or .cfg extension"
 msgid "File does not have .map, .cfg, or .mask extension"
-msgstr "O arquivo não tem extensão .map nem .cfg"
+msgstr "O arquivo não tem extensão .map, .cfg ou .mask"
 
 #: src/editor/map/map_context.cpp:227
-#, fuzzy
-#| msgid "Failed to load the scenario, attempting to load only the map."
 msgid ""
 "Failed to load the scenario: $error\n"
 "\n"
 "Attempting to load only the map."
-msgstr "Erro ao carregar o cenário, tentando carregar somente o mapa."
+msgstr ""
+"Falha ao carregar o cenário: $error\n"
+"\n"
+"Tentando carregar apenas o mapa."
 
-#
 # File: src/editor/map/map_context.cpp, line: 119
 # File: src/editor/map/map_context.cpp, line: 121
 # File: src/editor/map/map_context.cpp, line: 121
 #: src/editor/map/map_context.cpp:253
-#, fuzzy
-#| msgid ""
-#| "The map file looks like a scenario, but the map_data value does not point "
-#| "to an existing file"
 msgid ""
 "The file looks like a scenario, but the map_data attribute does not point to "
 "an existing file"
 msgstr ""
-"O arquivo de mapa parece um cenário, mas o valor map_data aponta para um "
-"arquivo não-existente"
+"O arquivo parece ser um cenário, mas o atributo map_data não aponta para um "
+"arquivo existente"
 
-#
 # File: src/editor/map/map_context.cpp, line: 119
 # File: src/editor/map/map_context.cpp, line: 121
 # File: src/editor/map/map_context.cpp, line: 121
 #: src/editor/map/map_context.cpp:268
-#, fuzzy
-#| msgid ""
-#| "The map file looks like a scenario, but the map_file value does not point "
-#| "to an existing file"
 msgid ""
 "The file looks like a scenario, but the map_file attribute does not point to "
 "an existing file"
 msgstr ""
-"O arquivo de mapa parece um cenário, mas o valor map_file não aponta para um "
+"O arquivo parece ser um cenário, mas o atributo map_file não aponta para um "
 "arquivo existente"
 
 #: src/editor/map/map_context.cpp:448
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
-#
 # File: src/editor/map/map_context.cpp, line: 347
 # File: src/editor/map/map_context.cpp, line: 357
 # File: src/editor/map/map_context.cpp, line: 357
 #: src/editor/map/map_context.cpp:835 src/editor/map/map_context.cpp:875
-#, fuzzy
-#| msgid "Could not save the scenario: $msg"
 msgid "Could not save time schedule: $msg"
-msgstr "Não foi possível salvar o cenário: $msg"
+msgstr "Não foi possível salvar a programação de turnos: $msg"
 
-#
 # File: data/themes/editor.cfg, line: 489
 # File: data/themes/editor.cfg, line: 489
 #: src/editor/map/map_context.cpp:869
-#, fuzzy
-#| msgid "Time Schedule Menu"
 msgid "Time schedule saved."
-msgstr "Menu de Período do Dia"
+msgstr "Programação de turnos salva."
 
 #
 # File: src/editor/map/map_context.cpp, line: 347
@@ -908,10 +875,10 @@ msgid "Will not work in game without extra care."
 msgstr "Não vai funcionar no jogo sem cuidados extras."
 
 #: src/editor/palette/item_palette.cpp:33
-#, fuzzy
-#| msgid " | Right-click to remove"
 msgid "Left-click: Place item $item | Right-click to remove"
-msgstr " | Botão-direito para remover"
+msgstr ""
+"Toque (no computador, botão esquerdo): Colocar item $item | Toque e segure "
+"(no computador, botão direito) para remover"
 
 #: src/editor/palette/location_palette.cpp:247
 msgid "Go To"

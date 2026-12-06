@@ -103,21 +103,20 @@ msgid ""
 "<i>Heir to the Throne, Classic</i> optionally includes the old <i>Battle "
 "Training</i> tutorial. Play <i>Battle Training</i>?"
 msgstr ""
+"<i>Herdeiro do Trono, Clássico</i> inclui opcionalmente o antigo tutorial "
+"<i>Treinamento de Batalha</i>. Jogar <i>Treinamento de Batalha</i>?"
 
 #. [option]
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/00_Tutorial_part_1.cfg:113
 msgid "Yes"
-msgstr ""
+msgstr "Sim"
 
-#
 # File: data/campaigns/tutorial/scenarios/1_Tutorial.cfg, line: 1124
 # File: data/campaigns/tutorial/scenarios/1_Tutorial.cfg, line: 1124
 #. [option]
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/00_Tutorial_part_1.cfg:118
-#, fuzzy
-#| msgid "Note"
 msgid "No"
-msgstr "Nota"
+msgstr "Não"
 
 #
 # File: data/campaigns/tutorial/scenarios/1_Tutorial.cfg, line: 151
@@ -2938,7 +2937,7 @@ msgstr "Agh! Agora, quem vai guiá-lo para a vitória?"
 #. [message]: speaker=Galdrad
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/00_Tutorial_part_2.cfg:1506
 msgid "You have beaten the orcs! Well done."
-msgstr ""
+msgstr "Você derrotou os orcs! Muito bem."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/00_Tutorial_part_2.cfg:1511
@@ -2952,7 +2951,7 @@ msgstr ""
 #. [message]: speaker=narrator
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/00_Tutorial_part_2.cfg:1521
 msgid "Now, continue onwards to play “Heir to the Throne, Classic”..."
-msgstr ""
+msgstr "Agora, siga em frente para jogar “Herdeiro do Trono, Clássico”..."
 
 #
 # File: data/campaigns/tutorial/units/Fighter.cfg, line: 4
@@ -3054,21 +3053,13 @@ msgstr ""
 "Não se esqueça que você pode apertar <b>u</b> para desfazer a maioria das "
 "ações caso você faça algo errado sem querer."
 
-#
 # File: data/campaigns/tutorial/scenarios/1_Tutorial.cfg, line: 39
 # File: data/campaigns/tutorial/scenarios/1_Tutorial.cfg, line: 39
 #: data/campaigns/Heir_To_The_Throne_Classic/utils/tutorial_utils.cfg:128
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "\n"
-#| "<big>Click a mouse button or press the spacebar to continue...</big>"
 msgid "Click a mouse button or press the spacebar to continue..."
 msgstr ""
-"\n"
-"\n"
-"<big>Clique com um botão do mouse ou pressione a barra de espaço para "
-"continuar...</big>"
+"Toque na tela para continuar (no computador, clique com o mouse ou pressione "
+"a barra de espaço)..."
 
 #~ msgid "Battle Training"
 #~ msgstr "Treinamento de Batalha"
