@@ -77,7 +77,7 @@ msgstr "(Nível difícil, 20 cenários.)"
 #. [about]
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:29
 msgid "Campaign Design"
-msgstr "Design da Camapanha"
+msgstr "Design da Campanha"
 
 #. [about]
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:35

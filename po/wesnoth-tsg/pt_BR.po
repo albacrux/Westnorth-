@@ -18,12 +18,12 @@ msgstr ""
 #: data/campaigns/The_South_Guard/_main.cfg:32
 #: data/campaigns/The_South_Guard/achievements.cfg:16
 msgid "The South Guard"
-msgstr "A Guarda Sul"
+msgstr "A Guarda do Sul"
 
 #. [campaign]: id=The_South_Guard
 #: data/campaigns/The_South_Guard/_main.cfg:33
 msgid "TSG"
-msgstr "AGS"
+msgstr "GdS"
 
 #. [campaign]: id=The_South_Guard
 #: data/campaigns/The_South_Guard/_main.cfg:43

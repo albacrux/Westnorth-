@@ -17,19 +17,21 @@ msgstr ""
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:12
 #: data/campaigns/Dusk_of_Dawn/achievements.cfg:4
 msgid "Dusk of Dawn"
-msgstr ""
+msgstr "Crepúsculo da Aurora"
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:13
 msgid "DoD"
-msgstr ""
+msgstr "CdA"
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:19
 msgid ""
-"Deep underneath the Heart Mountains, a new tribe of trolls awakens. Help "
-"them grow and eventually fulfill Ougl Firstborn’s biggest dream."
+"Deep underneath the Heart Mountains, a new tribe of trolls awakens. Help them"
+" grow and eventually fulfill Ougl Firstborn’s biggest dream."
 msgstr ""
+"No fundo das Montanhas do Coração, desperta uma nova tribo de trolls. Ajude-a"
+" a crescer e, por fim, a realizar o maior sonho de Ougl Primogênito."
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:21
@@ -37,16 +39,18 @@ msgid ""
 "This is an excerpt from the Book of Crelanu, as transcribed by the Weldyn "
 "Royal Scholars Society."
 msgstr ""
+"Este é um trecho do Livro de Crelanu, conforme transcrito pela Sociedade Real"
+" de Eruditos de Weldyn."
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:23
 msgid "(Novice level, 4 scenarios)"
-msgstr ""
+msgstr "(Nível Novato, 4 cenários)"
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:27
 msgid "Easy"
-msgstr ""
+msgstr "Fácil"
 
 #. [campaign]: id=Dusk_of_Dawn
 #. [unit]: type=Fire Wraith, id=SK
@@ -55,7 +59,7 @@ msgstr ""
 #: data/campaigns/Dusk_of_Dawn/scenarios/02_A_Dream.cfg:54
 #: data/campaigns/Dusk_of_Dawn/scenarios/04_A_Beautiful_World.cfg:407
 msgid "Spark"
-msgstr ""
+msgstr "Fagulha"
 
 #. [campaign]: id=Dusk_of_Dawn
 #. [modify_unit]: id=FE
@@ -63,47 +67,47 @@ msgstr ""
 #: data/campaigns/Dusk_of_Dawn/scenarios/02_A_Dream.cfg:1415
 #: data/campaigns/Dusk_of_Dawn/scenarios/03_Fateful_Day.cfg:1144
 msgid "Flame"
-msgstr ""
+msgstr "Chama"
 
 #. [campaign]: id=Dusk_of_Dawn
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:28
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:31
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:37
 msgid "Prose and Story Editing, Code Preparation"
-msgstr ""
+msgstr "Redação e Edição da História, Preparação do Código"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:43
 msgid "Art - Sprites"
-msgstr ""
+msgstr "Arte – Sprites"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:50
 msgid "Wild and Beast Saurian Sprites"
-msgstr ""
+msgstr "Sprites dos Sáurios Selvagens e Bestiais"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:56
 msgid "Text Proofreading"
-msgstr ""
+msgstr "Revisão de Texto"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:62
 msgid "WML Assistance"
-msgstr ""
+msgstr "Auxílio com WML"
 
 #. [about]
 #: data/campaigns/Dusk_of_Dawn/_main.cfg:68
 msgid "Beta Testing"
-msgstr ""
+msgstr "Testes Beta"
 
 #. [achievement]: id=dod_sbc
 #: data/campaigns/Dusk_of_Dawn/achievements.cfg:8
@@ -179,7 +183,7 @@ msgstr ""
 #. [scenario]: id=00_Being_Born
 #: data/campaigns/Dusk_of_Dawn/scenarios/00_Being_Born.cfg:5
 msgid "Being Born"
-msgstr ""
+msgstr "O Nascimento"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/00_Being_Born.cfg:20
@@ -346,7 +350,7 @@ msgstr ""
 #. [scenario]: id=01_First_Steps
 #: data/campaigns/Dusk_of_Dawn/scenarios/01_First_Steps.cfg:5
 msgid "First Steps"
-msgstr ""
+msgstr "Primeiros Passos"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/01_First_Steps.cfg:27
@@ -511,7 +515,7 @@ msgstr ""
 #. [scenario]: id=02_A_Dream
 #: data/campaigns/Dusk_of_Dawn/scenarios/02_A_Dream.cfg:5
 msgid "A Dream"
-msgstr ""
+msgstr "Um Sonho"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/02_A_Dream.cfg:22
@@ -798,7 +802,7 @@ msgstr ""
 #. [scenario]: id=03_Fateful_Day
 #: data/campaigns/Dusk_of_Dawn/scenarios/03_Fateful_Day.cfg:5
 msgid "Fateful Day"
-msgstr ""
+msgstr "O Dia do Destino"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/03_Fateful_Day.cfg:27
@@ -1200,7 +1204,7 @@ msgstr ""
 #. [scenario]: id=04_A_Beautiful_World
 #: data/campaigns/Dusk_of_Dawn/scenarios/04_A_Beautiful_World.cfg:5
 msgid "A Beautiful World"
-msgstr ""
+msgstr "Um Mundo Belo"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/04_A_Beautiful_World.cfg:20
@@ -1391,7 +1395,7 @@ msgstr ""
 #. [scenario]: id=Secret
 #: data/campaigns/Dusk_of_Dawn/scenarios/Secret.cfg:5
 msgid "Secret"
-msgstr ""
+msgstr "Segredo"
 
 #. [part]
 #: data/campaigns/Dusk_of_Dawn/scenarios/Secret.cfg:20

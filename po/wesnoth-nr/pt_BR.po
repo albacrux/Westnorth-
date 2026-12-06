@@ -2255,7 +2255,7 @@ msgstr "Tervor"
 #. [side]: type=Death Knight, id=Author
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:157
 msgid "Author"
-msgstr "Author"
+msgstr "Autor"
 
 #. [side]: type=Death Knight, id=Boblin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:190

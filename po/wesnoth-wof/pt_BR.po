@@ -23,7 +23,7 @@ msgstr "Ventos do Destino"
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:11
 msgid "WoF"
-msgstr "AdD"
+msgstr "VdD"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:19
