@@ -20,12 +20,12 @@ msgstr ""
 #: data/campaigns/Descent_Into_Darkness/achievements.cfg:6
 #: data/campaigns/Descent_Into_Darkness/scenarios/09_Descent_into_Darkness.cfg:9
 msgid "Descent into Darkness"
-msgstr "Decadência para a Escuridão"
+msgstr "Descida às Trevas"
 
 #. [campaign]: id=Descent_into_Darkness
 #: data/campaigns/Descent_Into_Darkness/_main.cfg:14
 msgid "DiD"
-msgstr "DpE"
+msgstr "DaT"
 
 #. [campaign]: id=Descent_into_Darkness
 #: data/campaigns/Descent_Into_Darkness/_main.cfg:22

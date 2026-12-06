@@ -4492,13 +4492,14 @@ msgstr ""
 msgid "Indeed! Let us go from here!"
 msgstr "Sim! Vamos embora daqui!"
 
-#
-# File: data/campaigns/Heir_To_The_Throne/scenarios/10_Gryphon_Mountain.cfg, line: 4
-# File: data/campaigns/Heir_To_The_Throne/scenarios/10_Gryphon_Mountain.cfg, line: 4
+# File: data/campaigns/Heir_To_The_Throne/scenarios/10_Gryphon_Mountain.cfg,
+# line: 4
+# File: data/campaigns/Heir_To_The_Throne/scenarios/10_Gryphon_Mountain.cfg,
+# line: 4
 #. [scenario]: id=10_Gryphon_Mountain
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/10_Gryphon_Mountain.cfg:4
 msgid "Gryphon Mountain"
-msgstr "Montanha Grifo"
+msgstr "Montanha do Grifo"
 
 #
 # File: data/campaigns/Heir_To_The_Throne/scenarios/10_Gryphon_Mountain.cfg, line: 19
@@ -5475,13 +5476,14 @@ msgstr ""
 "de vários dias de descanso, o grupo partiu mais uma vez para o reino dos "
 "anões..."
 
-#
-# File: data/campaigns/Heir_To_The_Throne/scenarios/13_The_Dwarven_Doors.cfg, line: 4
-# File: data/campaigns/Heir_To_The_Throne/scenarios/13_The_Dwarven_Doors.cfg, line: 4
+# File: data/campaigns/Heir_To_The_Throne/scenarios/13_The_Dwarven_Doors.cfg,
+# line: 4
+# File: data/campaigns/Heir_To_The_Throne/scenarios/13_The_Dwarven_Doors.cfg,
+# line: 4
 #. [scenario]: id=13_The_Dwarven_Doors
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/13_The_Dwarven_Doors.cfg:4
 msgid "The Dwarven Doors"
-msgstr "A Feitoria dos Anões"
+msgstr "As Portas Anãs"
 
 #
 # File: data/campaigns/Heir_To_The_Throne/scenarios/13_The_Dwarven_Doors.cfg, line: 28

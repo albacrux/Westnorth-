@@ -19,12 +19,12 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:56
 #: data/campaigns/Heir_To_The_Throne/achievements.cfg:22
 msgid "Heir to the Throne"
-msgstr ""
+msgstr "Herdeiro do Trono"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:59
 msgid "HttT"
-msgstr ""
+msgstr "HdT"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:67
@@ -40,76 +40,79 @@ msgid ""
 "perilous journey to dismantle the dark queen’s armies and finally end her "
 "reign of terror."
 msgstr ""
+"Você, o último herdeiro legítimo e vivo do antigo rei, deve partir em uma "
+"longa e perigosa jornada para desmantelar os exércitos da rainha sombria e, "
+"enfim, pôr fim ao seu reinado de terror."
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:71
 msgid "(Intermediate level, 14 scenarios.)"
-msgstr ""
+msgstr "(Nível Intermediário, 14 cenários.)"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:73
 msgid "1x enemies, 15 scenarios"
-msgstr ""
+msgstr "Inimigos 1x, 15 cenários"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:73
 msgid "Easy"
-msgstr ""
+msgstr "Fácil"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:74
 msgid "2x enemies, 14 scenarios"
-msgstr ""
+msgstr "Inimigos 2x, 14 cenários"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:74
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:75
 msgid "3x enemies, 13 scenarios"
-msgstr ""
+msgstr "Inimigos 3x, 13 cenários"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:75
 msgid "Hard"
-msgstr ""
+msgstr "Difícil"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:76
 msgid "4x enemies, 12 scenarios"
-msgstr ""
+msgstr "Inimigos 4x, 12 cenários"
 
 #. [campaign]: id=Heir 2 The Throne
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:76
 msgid "Deadly"
-msgstr ""
+msgstr "Mortal"
 
 #. [about]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:88
 msgid "Campaign Design"
-msgstr ""
+msgstr "Design da Campanha"
 
 #. [about]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:94
 msgid "Artwork and Graphics Design"
-msgstr ""
+msgstr "Artwork e Design Gráfico"
 
 #. [about]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:118
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Miscelânea"
 
 #. [dummy]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:172
 msgid "summoned"
-msgstr ""
+msgstr "invocado"
 
 #. [dummy]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:173
 msgid "This elemental will dissipate at the end of the scenario."
-msgstr ""
+msgstr "Este elemental se dissipará no fim do cenário."
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/_main.cfg:232
@@ -725,7 +728,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:143
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:19
 msgid "Flight of the Elves"
-msgstr ""
+msgstr "A Fuga dos Elfos"
 
 #. [message]: race=elf
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:196
@@ -776,7 +779,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:274
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:302
 msgid "Blackwater Port"
-msgstr ""
+msgstr "Porto de Águas Negras"
 
 #. [message]: speaker=Kaylan
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:373
@@ -837,7 +840,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:484
 msgid "The Bay of Pearls"
-msgstr ""
+msgstr "A Baía das Pérolas"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:496
@@ -952,7 +955,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:637
 msgid "The Isle of Alduin"
-msgstr ""
+msgstr "A Ilha de Alduin"
 
 #. [unit]: id=Elrian, type=Mage
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:649
@@ -1126,7 +1129,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:926
 msgid "Muff Malal’s Peninsula"
-msgstr ""
+msgstr "A Península de Muff Malal"
 
 #. [side]: type=Dark Sorcerer, id=Muff Malal
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:935
@@ -1188,7 +1191,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1081
 msgid "Isle of the Damned"
-msgstr ""
+msgstr "A Ilha dos Condenados"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1118
@@ -1255,7 +1258,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1179
 #: data/campaigns/Heir_To_The_Throne/scenarios/08b_Isle_of_the_Damned_part2.cfg:16
 msgid "Isle of the Damned II"
-msgstr ""
+msgstr "A Ilha dos Condenados II"
 
 #. [message]: speaker=Delurin
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1197
@@ -1428,7 +1431,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1526
 #: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:16
 msgid "The Siege of Elensefar"
-msgstr ""
+msgstr "O Cerco de Elensefar"
 
 #. [message]: speaker=Konrad
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1658
@@ -1455,7 +1458,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1709
 #: data/campaigns/Heir_To_The_Throne/scenarios/11_Elensefar_After.cfg:18
 msgid "The Silver City"
-msgstr ""
+msgstr "A Cidade de Prata"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:1713
 msgid ""
@@ -1504,7 +1507,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:10
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:16
 msgid "Fort Tahn"
-msgstr ""
+msgstr "Forte Tahn"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:19
 msgid ""
@@ -1718,7 +1721,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:309
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:314
 msgid "Gryphon Mountain"
-msgstr ""
+msgstr "Montanha do Grifo"
 
 #. [message]: speaker=Konrad
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:335
@@ -1777,7 +1780,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:416
 msgid "Valley of Death"
-msgstr ""
+msgstr "O Vale da Morte"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:420
 msgid ""
@@ -1808,7 +1811,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:482
 msgid "Valley of Death II"
-msgstr ""
+msgstr "O Vale da Morte II"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:491
@@ -2007,7 +2010,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:761
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:781
 msgid "Crossroads"
-msgstr ""
+msgstr "Encruzilhada"
 
 #. [message]: speaker=Lisar
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:803
@@ -2153,7 +2156,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:1075
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1210
 msgid "Dan’Tonk"
-msgstr ""
+msgstr "Dan’Tonk"
 
 #. [message]: speaker=Konrad
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:1091
@@ -2259,7 +2262,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:1177
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:1182
 msgid "The Ford of Abez"
-msgstr ""
+msgstr "O Vau de Abez"
 
 #. [message]: speaker=Dosh
 #: data/campaigns/Heir_To_The_Throne/overworld/00b_central_wesnoth.cfg:1208
@@ -2387,7 +2390,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:19
 msgid "Glamdrol"
-msgstr ""
+msgstr "Glamdrol"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:22
 msgid ""
@@ -2695,7 +2698,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:547
 msgid "An Old Friend"
-msgstr ""
+msgstr "Um Velho Amigo"
 
 #. [message]: speaker=Chantal
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:565
@@ -2957,7 +2960,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:929
 msgid "The Dwarven Doors"
-msgstr ""
+msgstr "As Portas Anãs"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:975
@@ -3022,7 +3025,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1079
 #: data/campaigns/Heir_To_The_Throne/scenarios/28_The_Lost_General.cfg:18
 msgid "The Lost General"
-msgstr ""
+msgstr "O General Perdido"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1083
 msgid ""
@@ -3087,7 +3090,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1187
 #: data/campaigns/Heir_To_The_Throne/scenarios/29_Digging_for_Dwarves.cfg:9
 msgid "Digging for Dwarves"
-msgstr ""
+msgstr "Cavando Atrás de Anões"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1191
 msgid ""
@@ -3457,7 +3460,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/scenarios/30_The_Sceptre_of_Fire.cfg:33
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:196
 msgid "The Sceptre of Fire"
-msgstr ""
+msgstr "O Cetro de Fogo"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:156
 msgid ""
@@ -3579,7 +3582,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:355
 #: data/campaigns/Heir_To_The_Throne/scenarios/31_Plunging_into_Darkness.cfg:5
 msgid "Plunging Into Darkness"
-msgstr ""
+msgstr "Mergulhando nas Trevas"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:383
 msgid "<b>Replacement Weapons</b> — Permanent Modifier"
@@ -3653,7 +3656,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:503
 msgid "The Swamp of Dread"
-msgstr ""
+msgstr "O Pântano do Pavor"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:514
@@ -3694,7 +3697,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:13
 msgid "Snow Plains"
-msgstr ""
+msgstr "Planícies Nevadas"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:16
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:113
@@ -3768,7 +3771,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:110
 msgid "A Crisis of Leadership"
-msgstr ""
+msgstr "Uma Crise de Liderança"
 
 #. [event]
 #. [scenario]
@@ -3929,7 +3932,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:293
 msgid "Cliffs of Thoria"
-msgstr ""
+msgstr "Penhascos de Thoria"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:296
 msgid "New Companion for Li’sar:"
@@ -4007,7 +4010,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:402
 msgid "Underground Channels"
-msgstr ""
+msgstr "Canais Subterrâneos"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:406
 msgid "New Recruit for Delfador:"
@@ -4601,7 +4604,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1103
 msgid "Test of the Clans"
-msgstr ""
+msgstr "A Prova dos Clãs"
 
 #. [message]: speaker=Alric
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1120
@@ -4766,7 +4769,7 @@ msgstr ""
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1459
 msgid "The Battle for Wesnoth"
-msgstr ""
+msgstr "A Batalha por Wesnoth"
 
 #. [message]: speaker=Konrad
 #: data/campaigns/Heir_To_The_Throne/overworld/00e_eastern_wesnoth.cfg:1503
@@ -4791,7 +4794,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:4
 msgid "scenario name^The Great Continent"
-msgstr ""
+msgstr "O Grande Continente"
 
 #. [event]
 #. [message]: role=lisar_skiff
@@ -5750,7 +5753,7 @@ msgstr ""
 #. [scenario]: id=01_The_Elves_Besieged
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:14
 msgid "The Elves Besieged"
-msgstr ""
+msgstr "Os Elfos Sitiados"
 
 #. [part]
 #. notice that appears at the beginning of the scenario if you select Deadly difficulty
@@ -6572,7 +6575,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:15
 msgid "scenario name^Blackwater Port"
-msgstr ""
+msgstr "Porto de Águas Negras"
 
 #. [side]: type=Orcish Warrior, id=Mokolo Qimur
 #: data/campaigns/Heir_To_The_Throne/scenarios/03_Blackwater_Port.cfg:82
@@ -6946,7 +6949,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/04_The_Bay_of_Pearls.cfg:277
 msgid "scenario name^The Bay of Pearls"
-msgstr ""
+msgstr "A Baía das Pérolas"
 
 #. [side]: type=Orcish Crossbowman, id=Dverag-Kukai
 #: data/campaigns/Heir_To_The_Throne/scenarios/04_The_Bay_of_Pearls.cfg:308
@@ -7365,7 +7368,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:10
 msgid "scenario name^The Isle of Alduin"
-msgstr ""
+msgstr "A Ilha de Alduin"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:50
@@ -7758,7 +7761,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/07_Muff_Malals_Peninsula.cfg:18
 msgid "scenario name^Muff Malal’s Peninsula"
-msgstr ""
+msgstr "A Península de Muff Malal"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #: data/campaigns/Heir_To_The_Throne/scenarios/07_Muff_Malals_Peninsula.cfg:229
@@ -8022,7 +8025,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/08a_Isle_of_the_Damned_part1.cfg:8
 msgid "scenario name^Isle of the Damned"
-msgstr ""
+msgstr "A Ilha dos Condenados"
 
 #. [side]: type=Bone Shooter, id=leader3
 #. [side]: type=Necrophage, id=leader4
@@ -9347,7 +9350,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/13_Fort_Tahn.cfg:18
 msgid "scenario name^Fort Tahn"
-msgstr ""
+msgstr "Forte Tahn"
 
 #. [side]: type=Master Bowman, id=leader2
 #: data/campaigns/Heir_To_The_Throne/scenarios/13_Fort_Tahn.cfg:47
@@ -9552,7 +9555,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/14_Gryphon_Mountain.cfg:8
 msgid "scenario name^Gryphon Mountain"
-msgstr ""
+msgstr "Montanha do Grifo"
 
 #. [side]
 #: data/campaigns/Heir_To_The_Throne/scenarios/14_Gryphon_Mountain.cfg:37
@@ -9835,7 +9838,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/15a_Valley_of_Death_part1.cfg:7
 msgid "scenario name^Valley of Death"
-msgstr ""
+msgstr "O Vale da Morte"
 
 #. [side]: type=Shock Trooper, id=Kaelor
 #. [side]
@@ -10076,7 +10079,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/15b_Valley_of_Death_part2.cfg:20
 msgid "scenario name^Valley of Death II"
-msgstr ""
+msgstr "O Vale da Morte II"
 
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/15b_Valley_of_Death_part2.cfg:73
@@ -10505,7 +10508,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/17_Crossroads.cfg:14
 msgid "scenario name^Crossroads"
-msgstr ""
+msgstr "Encruzilhada"
 
 #. [side]: type=Knight, id=knight
 #: data/campaigns/Heir_To_The_Throne/scenarios/17_Crossroads.cfg:58
@@ -10882,7 +10885,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/18_The_Highwaymen.cfg:19
 msgid "scenario name^The Highwaymen"
-msgstr ""
+msgstr "Os Salteadores"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #: data/campaigns/Heir_To_The_Throne/scenarios/18_The_Highwaymen.cfg:181
@@ -11232,7 +11235,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:12
 msgid "scenario name^The Ford of Abez"
-msgstr ""
+msgstr "O Vau de Abez"
 
 #. [side]
 #: data/campaigns/Heir_To_The_Throne/scenarios/20_The_Ford_of_Abez.cfg:38
@@ -11338,7 +11341,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/22_Glamdrol.cfg:18
 msgid "scenario name^Glamdrol"
-msgstr ""
+msgstr "Glamdrol"
 
 #. [side]
 #. [side]: type={TYPE}, id=leader{SIDE}
@@ -12187,7 +12190,7 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/scenarios/23_Northern_Winter.cfg:486
 #: data/campaigns/Heir_To_The_Throne/scenarios/23_Northern_Winter.cfg:555
 msgid "New Attack"
-msgstr ""
+msgstr "Novo Ataque"
 
 #. [object]
 #: data/campaigns/Heir_To_The_Throne/scenarios/23_Northern_Winter.cfg:487
@@ -12365,7 +12368,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/24_An_Old_Friend.cfg:8
 msgid "scenario name^An Old Friend"
-msgstr ""
+msgstr "Um Velho Amigo"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/24_An_Old_Friend.cfg:65
@@ -12568,7 +12571,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:17
 msgid "scenario name^The Dwarven Doors"
-msgstr ""
+msgstr "As Portas Anãs"
 
 #. [message]: role=angry_orc
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:209
@@ -14719,7 +14722,7 @@ msgstr ""
 #. [scenario]: id=32_The_Swamp_of_Dread
 #: data/campaigns/Heir_To_The_Throne/scenarios/32_The_Swamp_of_Dread.cfg:7
 msgid "scenario name^The Swamp of Dread"
-msgstr ""
+msgstr "O Pântano do Pavor"
 
 #. [message]: speaker=narrator
 #: data/campaigns/Heir_To_The_Throne/scenarios/32_The_Swamp_of_Dread.cfg:412
@@ -15712,7 +15715,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/41_Snow_Plains.cfg:10
 msgid "scenario name^Snow Plains"
-msgstr ""
+msgstr "Planícies Nevadas"
 
 #. [side]: type=Orcish Warlord, id=leader2
 #. [side]
@@ -15848,7 +15851,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/42_A_Crisis_of_Leadership.cfg:13
 msgid "scenario name^A Crisis of Leadership"
-msgstr ""
+msgstr "Uma Crise de Liderança"
 
 #. [side]: type={TYPE}, id={ID}
 #. [side]
@@ -16446,7 +16449,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/43_Cliffs_of_Thoria.cfg:21
 msgid "scenario name^Cliffs of Thoria"
-msgstr ""
+msgstr "Penhascos de Thoria"
 
 #. [side]
 #: data/campaigns/Heir_To_The_Throne/scenarios/43_Cliffs_of_Thoria.cfg:49
@@ -16902,7 +16905,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/44_Underground_Channels.cfg:20
 msgid "scenario name^Underground Channels"
-msgstr ""
+msgstr "Canais Subterrâneos"
 
 #. [side]: id=leader3, type=Saurian Javelineer
 #: data/campaigns/Heir_To_The_Throne/scenarios/44_Underground_Channels.cfg:117
@@ -17258,7 +17261,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:8
 msgid "scenario name^Test of the Clans"
-msgstr ""
+msgstr "A Prova dos Clãs"
 
 #. [side]: type=Grand Knight, id={ID}
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:41
@@ -17596,7 +17599,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/48_Dan_Tonk.cfg:10
 msgid "scenario name^Dan’Tonk"
-msgstr ""
+msgstr "Dan’Tonk"
 
 #. [message]: speaker=Lisar
 #: data/campaigns/Heir_To_The_Throne/scenarios/48_Dan_Tonk.cfg:289
@@ -17741,7 +17744,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:11
 msgid "scenario name^The Battle for Wesnoth"
-msgstr ""
+msgstr "A Batalha por Wesnoth"
 
 #. [side]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:144
@@ -18642,7 +18645,7 @@ msgstr ""
 #. [scenario]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:5
 msgid "Overlook"
-msgstr ""
+msgstr "O Mirante"
 
 #. [part]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50x_Overlook.cfg:19
@@ -20895,3 +20898,11 @@ msgstr ""
 msgid ""
 "Delfador is a leader, and can recruit elementals when standing on a keep."
 msgstr ""
+
+#. Westnorth: string added by the fork
+msgid ""
+"Sixteen years ago, the traitor queen Asheviere violently usurped the throne "
+"of Wesnoth. Now she rules tyrannically over her domain."
+msgstr ""
+"Há dezesseis anos, a rainha traidora Asheviere usurpou violentamente o trono "
+"de Wesnoth. Agora ela governa seus domínios com tirania."

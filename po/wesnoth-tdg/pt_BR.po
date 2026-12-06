@@ -23,78 +23,79 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/achievements.cfg:18
 #: data/campaigns/The_Deceivers_Gambit/scenarios/01_Stirrings_of_War.cfg:21
 msgid "The Deceiver’s Gambit"
-msgstr ""
+msgstr "O Gambito do Enganador"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:64
 msgid "1x enemies, 70% XP"
-msgstr ""
+msgstr "Inimigos 1x, 70% de XP"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:64
 msgid "Easy"
-msgstr ""
+msgstr "Fácil"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:65
 msgid "2x enemies, 90% XP"
-msgstr ""
+msgstr "Inimigos 2x, 90% de XP"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:65
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:66
 msgid "3x enemies, 100% XP"
-msgstr ""
+msgstr "Inimigos 3x, 100% de XP"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:66
 msgid "Hard"
-msgstr ""
+msgstr "Difícil"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:67
 msgid "4x enemies, 100% XP"
-msgstr ""
+msgstr "Inimigos 4x, 100% de XP"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:67
 msgid "Deadly"
-msgstr ""
+msgstr "Mortal"
 
 #. [about]
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:74
 msgid "Campaign Design"
-msgstr ""
+msgstr "Design da Campanha"
 
 #. [about]
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:80
 msgid "Setting and Story"
-msgstr ""
+msgstr "Cenário e História"
 
 #. [about]
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:86
 msgid "Miscellaneous Graphics"
-msgstr ""
+msgstr "Gráficos Diversos"
 
 #. [campaign]: id=The Deceivers Gambit 1
 #. [campaign]: id=The Deceivers Gambit 2
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:137
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:165
 msgid "TDG"
-msgstr ""
+msgstr "GdE"
 
 #. [campaign]: id=The Deceivers Gambit 1
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:149
 msgid ""
-"Yearning for adventure, a newly-trained apprentice from the magic academy at "
-"Alduin fights alongside Wesnoth’s king during a major war against the orcs "
-"of the north.\n"
+"Yearning for adventure, a newly-trained apprentice from the magic academy at Alduin fights alongside Wesnoth’s king during a major war against the orcs of the north.\n"
 "\n"
-"Play a pivotal role during this time of turmoil, as despite a string of "
-"battlefield victories Wesnoth seems to be slipping inexorably into chaos...\n"
+"Play a pivotal role during this time of turmoil, as despite a string of battlefield victories Wesnoth seems to be slipping inexorably into chaos...\n"
 "\n"
 msgstr ""
+"Sedento por aventura, um aprendiz recém-formado da academia de magia de Alduin luta ao lado do rei de Wesnoth em uma grande guerra contra os orcs do norte.\n"
+"\n"
+"Assuma um papel decisivo neste período de turbulência, pois, apesar de uma série de vitórias no campo de batalha, Wesnoth parece deslizar inexoravelmente para o caos...\n"
+"\n"
 
 #. [campaign]: id=The Deceivers Gambit 1
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:153
 msgid "(Intermediate level, 7 scenarios.)"
-msgstr ""
+msgstr "(Nível Intermediário, 7 cenários.)"
 
 #. [campaign]: id=The Deceivers Gambit 1
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:155
@@ -102,33 +103,38 @@ msgid ""
 "The saga continues in\n"
 "<i>The Deceiver’s Gambit II</i>"
 msgstr ""
+"A saga continua em\n"
+"<i>O Gambito do Enganador II</i>"
 
 #. [campaign]: id=The Deceivers Gambit 2
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:164
 msgid "The Deceiver’s Gambit II"
-msgstr ""
+msgstr "O Gambito do Enganador II"
 
 #. [campaign]: id=The Deceivers Gambit 2
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:177
 msgid ""
-"As losses continue to mount, Delfador embarks on a dangerous mission behind "
-"enemy lines. The journey will be perilous, but what awaits at its end will "
-"be worse still. What does it truly mean to be a hero?\n"
+"As losses continue to mount, Delfador embarks on a dangerous mission behind enemy lines. The journey will be perilous, but what awaits at its end will be worse still. What does it truly mean to be a hero?\n"
 "    \n"
 msgstr ""
+"Enquanto as perdas se acumulam, Delfador parte em uma missão perigosa atrás das linhas inimigas. A jornada será arriscada, mas o que o aguarda no fim será ainda pior. O que significa, de verdade, ser um herói?\n"
+"    \n"
 
 #. [campaign]: id=The Deceivers Gambit 2
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:179
 msgid "(Intermediate level, 8 scenarios.)"
-msgstr ""
+msgstr "(Nível Intermediário, 8 cenários.)"
 
 #. [campaign]: id=The Deceivers Gambit 2
-#. this campaign is not a direct continuation of the story and characters, but is next chronologically and is the recommended next campaign
+#. this campaign is not a direct continuation of the story and characters, but
+#. is next chronologically and is the recommended next campaign
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:182
 msgid ""
 "The saga continues in\n"
 "<i>Liberty</i>"
 msgstr ""
+"A saga continua em\n"
+"<i>Liberdade</i>"
 
 #. [achievement_group]
 #: data/campaigns/The_Deceivers_Gambit/achievements.cfg:21
@@ -606,7 +612,7 @@ msgstr ""
 #. [scenario]: id=00_Graduation
 #: data/campaigns/The_Deceivers_Gambit/scenarios/00_Graduation.cfg:6
 msgid "Graduation"
-msgstr ""
+msgstr "Formatura"
 
 #. [leader]: type=Delfador L1
 #. [event]
@@ -900,7 +906,7 @@ msgstr ""
 #. [scenario]: id=01_Stirrings_of_War
 #: data/campaigns/The_Deceivers_Gambit/scenarios/01_Stirrings_of_War.cfg:10
 msgid "Stirrings of War"
-msgstr ""
+msgstr "Rumores de Guerra"
 
 #. [part]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/01_Stirrings_of_War.cfg:28
@@ -1262,7 +1268,7 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:87
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:102
 msgid "Fort Garard"
-msgstr ""
+msgstr "Forte Garard"
 
 #. [side]
 #. [side]: type=Goblin Pillager, id=Khavur
@@ -1672,7 +1678,7 @@ msgstr ""
 #. [scenario]: id=03_The_Ambassador
 #: data/campaigns/The_Deceivers_Gambit/scenarios/03_The_Ambassador.cfg:13
 msgid "The Ambassador"
-msgstr ""
+msgstr "O Embaixador"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/03_The_Ambassador.cfg:47
@@ -1867,7 +1873,7 @@ msgstr ""
 #. [scenario]: id=04_The_Sylvan_Seer
 #: data/campaigns/The_Deceivers_Gambit/scenarios/04_The_Sylvan_Seer.cfg:11
 msgid "The Sylvan Seer"
-msgstr ""
+msgstr "O Vidente Silvano"
 
 #. [time]: id=dusk
 #: data/campaigns/The_Deceivers_Gambit/scenarios/04_The_Sylvan_Seer.cfg:16
@@ -2542,7 +2548,7 @@ msgstr ""
 #. [scenario]: id=05_The_Deceiver
 #: data/campaigns/The_Deceivers_Gambit/scenarios/05_The_Deceiver.cfg:11
 msgid "The Deceiver"
-msgstr ""
+msgstr "O Enganador"
 
 #. [part]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/05_The_Deceiver.cfg:21
@@ -2826,7 +2832,7 @@ msgstr ""
 #. [scenario]: id=06_Ring_of_Swords
 #: data/campaigns/The_Deceivers_Gambit/scenarios/06_Ring_of_Swords.cfg:6
 msgid "Ring of Swords"
-msgstr ""
+msgstr "Círculo de Espadas"
 
 #. [side]: type=Orcish Warlord, id=Ghazgir
 #: data/campaigns/The_Deceivers_Gambit/scenarios/06_Ring_of_Swords.cfg:49
@@ -3195,7 +3201,7 @@ msgstr ""
 #. [scenario]: id=07_The_Great_River
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:29
 msgid "The Great River"
-msgstr ""
+msgstr "O Grande Rio"
 
 #. [part]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:40
@@ -3624,7 +3630,7 @@ msgstr ""
 #. [scenario]: id=07x_Weldyn_Court
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07x_Weldyn_Court.cfg:6
 msgid "Weldyn Court"
-msgstr ""
+msgstr "A Corte de Weldyn"
 
 #. [message]: speaker=Garard
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07x_Weldyn_Court.cfg:106
@@ -3708,7 +3714,7 @@ msgstr ""
 #. [scenario]: id=08_Ruins_of_Saurgrath
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:42
 msgid "Ruins of Saurgrath"
-msgstr ""
+msgstr "Ruínas de Saurgrath"
 
 #. [trait]: id=aged2
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:89
@@ -4181,7 +4187,7 @@ msgstr ""
 #. [scenario]: id=08x_Field_Hospital
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08x_Field_Hospital.cfg:6
 msgid "Field Hospital"
-msgstr ""
+msgstr "Hospital de Campanha"
 
 #. [message]: speaker=Lionel
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08x_Field_Hospital.cfg:112
@@ -4286,7 +4292,7 @@ msgstr ""
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:419
 #: data/campaigns/The_Deceivers_Gambit/utils/unified_characters.cfg:197
 msgid "Omaranth"
-msgstr ""
+msgstr "Omaranth"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/09_Omaranth.cfg:45
@@ -4670,7 +4676,7 @@ msgstr ""
 #. [scenario]: id=10_Houses_of_the_Dead
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10_Houses_of_the_Dead.cfg:6
 msgid "Houses of the Dead"
-msgstr ""
+msgstr "Casas dos Mortos"
 
 #. [message]
 #. notice that appears at the beginning of the scenario if you select Brutal difficulty
@@ -5144,7 +5150,7 @@ msgstr ""
 #. [scenario]: id=10x_Elensefar_Outskirts
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:6
 msgid "Elensefar Outskirts"
-msgstr ""
+msgstr "Arredores de Elensefar"
 
 #. [message]: speaker=Maddock
 #: data/campaigns/The_Deceivers_Gambit/scenarios/10x_Elensefar_Outskirts.cfg:99
@@ -5249,7 +5255,7 @@ msgstr ""
 #. [scenario]: id=11_Clan_Blackcrest
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:13
 msgid "Galcadar"
-msgstr ""
+msgstr "Galcadar"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11_Clan_Blackcrest.cfg:51
@@ -5664,7 +5670,7 @@ msgstr ""
 #. [scenario]: id=11x_Revelry
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:6
 msgid "Revelry"
-msgstr ""
+msgstr "Folia"
 
 #. [side]: type=Lieutenant, id=Moreth
 #: data/campaigns/The_Deceivers_Gambit/scenarios/11x_Revelry.cfg:26
@@ -6037,7 +6043,7 @@ msgstr ""
 #. [scenario]: id=12_The_Traitor
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:13
 msgid "The Traitor"
-msgstr ""
+msgstr "O Traidor"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/12_The_Traitor.cfg:32
@@ -6263,7 +6269,7 @@ msgstr ""
 #. [scenario]: id=13_Revelry_Revisited
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:26
 msgid "Revelry, Revisited"
-msgstr ""
+msgstr "Folia Revisitada"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:45
@@ -7124,7 +7130,7 @@ msgstr ""
 #. [scenario]: id=13x_The_King_is_Dead
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13x_The_King_is_Dead.cfg:6
 msgid "The King is Dead"
-msgstr ""
+msgstr "O Rei Está Morto"
 
 #. [message]: speaker=Delfador
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13x_The_King_is_Dead.cfg:112
@@ -7269,7 +7275,7 @@ msgstr ""
 #. [scenario]: id=14_Long_Live_the_Queen
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:19
 msgid "Long Live the Queen"
-msgstr ""
+msgstr "Vida Longa à Rainha"
 
 #. [side]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/14_Long_Live_the_Queen.cfg:38
