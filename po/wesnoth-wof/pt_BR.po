@@ -45,12 +45,12 @@ msgstr ""
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:21
-#, fuzzy
-#| msgid "<i>Features full recall costs and no gold carryover.</i>"
 msgid ""
-"<i>Features XP-based recall costs and frequent scenarios with no turn limits."
-"</i>"
-msgstr "<i>Inclui custo de convocação normal e sem transferência e ouro .</i>"
+"<i>Features XP-based recall costs and frequent scenarios with no turn "
+"limits.</i>"
+msgstr ""
+"<i>Apresenta custos de convocação baseados em XP e cenários frequentes sem "
+"limite de turnos.</i>"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:22
@@ -112,7 +112,7 @@ msgstr "Gráficos"
 #. [about]
 #: data/campaigns/Winds_of_Fate/about.cfg:38
 msgid "Sound"
-msgstr ""
+msgstr "Som"
 
 #. [about]
 #: data/campaigns/Winds_of_Fate/about.cfg:46
@@ -130,13 +130,14 @@ msgid "The Hunt"
 msgstr "A Caçada"
 
 #. [part]
-#. In this campaign, the drake narrator and other drake characters speak with the Morogor dialect, which has some unique syntax and terms.
-#. The file data/campaigns/Winds_of_Fate/story/Morogor_Dialect.txt has details about how these drakes speak in English, as well as a glossary for the campaign.
+#. In this campaign, the drake narrator and other drake characters speak with
+#. the Morogor dialect, which has some unique syntax and terms.
+#. The file data/campaigns/Winds_of_Fate/story/Morogor_Dialect.txt has details
+#. about how these drakes speak in English, as well as a glossary for the
+#. campaign.
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:20
-#, fuzzy
-#| msgid "From the skies above, the glider caste felt the Winds of Fate."
 msgid "From the skies above, the glider caste felt the Winds."
-msgstr "Dos céus, a casta dos planadores sentiu os Ventos do Destino."
+msgstr "Dos céus acima, a casta dos planadores sentiu os Ventos."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:23
@@ -551,18 +552,12 @@ msgstr ""
 
 #. [message]: type=Fire Guardian
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:353
-#, fuzzy
-#| msgid ""
-#| "<span  size='5000' font-style='italic'>Ward thyselves for it has arrived. "
-#| "The grey light that shades the living worlds. The calm wind that snuffs "
-#| "warm souls. The Faerie reached this world.</span>"
 msgid ""
 "Ward thyselves for it has arrived. The grey light that shades the living "
 "worlds. The calm wind that snuffs warm souls. The Faerie reached this world."
 msgstr ""
-"<span  size='5000' font-style='italic'>Protejam-se pois ele chegou. A luz "
-"cinza que encobre os mundos vivos. O vento calmo que extingue almas quentes. "
-"As fatas alcançaram esse mundo.</span>"
+"Protejam-se, pois ela chegou. A luz cinzenta que sombreia os mundos vivos. O "
+"vento calmo que apaga as almas cálidas. A Fada alcançou este mundo."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:357
@@ -1568,28 +1563,16 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:72
-#, fuzzy
-#| msgid ""
-#| "Perilous that way is.\n"
-#| "A wide stretch of sea unexceptional flyers might cross with fortune from "
-#| "the Winds of Fate.\n"
-#| "\n"
-#| "Then only a cluster of shoals to rest them, which might be slid past "
-#| "unnoticed with perilous ease."
 msgid ""
 "Perilous that way is.\n"
-"A wide stretch of sea unexceptional flyers might cross with fortune from the "
-"Winds.\n"
+"A wide stretch of sea unexceptional flyers might cross with fortune from the Winds.\n"
 "\n"
-"Then only a cluster of shoals to rest them, which might be slid past "
-"unnoticed with perilous ease."
+"Then only a cluster of shoals to rest them, which might be slid past unnoticed with perilous ease."
 msgstr ""
-"O leste é um caminho perigoso.\n"
-"Uma vasta imensidão de oceano que voadores não excepcionais podem atravessar "
-"caso sejam afortunados pelos Ventos do Destino.\n"
+"Perigoso é aquele caminho.\n"
+"Um amplo trecho de mar que voadores comuns só atravessariam com a graça dos Ventos.\n"
 "\n"
-"E somente alguns poucos bancos de areia oferecem descanso, os quais podem "
-"facilmente passar desapercebidos."
+"Depois apenas um grupo de baixios para descansarem, pelos quais se poderia passar despercebido com perigosa facilidade."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:80
@@ -1721,10 +1704,8 @@ msgstr "Espectadores"
 
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:206
-#, fuzzy
-#| msgid "Hold all villages at the end of turn 18"
 msgid "Hold more villages at the end of turn 24"
-msgstr "Controle todas as aldeias no final do turno 18"
+msgstr "Manter mais aldeias ao final do turno 24"
 
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:211
@@ -1733,10 +1714,8 @@ msgstr "Derrote Karron"
 
 #. [objective]: condition=lose
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:215
-#, fuzzy
-#| msgid "Not hold all villages at the end of turn 18"
 msgid "Fail to hold more villages at the end of turn 24"
-msgstr "Não controlar todas as aldeias no final do turno 18"
+msgstr "Falhar em manter mais aldeias ao final do turno 24"
 
 #. [objective]: condition=lose
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:219
@@ -4340,14 +4319,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:169
-#, fuzzy
-#| msgid ""
-#| "Speak no more of your fears!\n"
-#| "\n"
-#| "So many challenges have we overcome.\n"
-#| "So many foes vanquished.\n"
-#| "Yet still you feel not how we shift the Winds of Fate by the force of our "
-#| "Will."
 msgid ""
 "Speak no more of your fears!\n"
 "\n"
@@ -4355,12 +4326,11 @@ msgid ""
 "So many foes vanquished.\n"
 "Yet still you feel not how we shift the Winds by the force of our Will."
 msgstr ""
-"Não fale mais dos seus medos!\n"
+"Não fale mais de seus temores!\n"
 "\n"
-"Tantos obstáculos superados.\n"
-"Tantos inimigos derrotados.\n"
-"E ainda assim você não sente como mudamos os Ventos do Destino pela força de "
-"nossa Vontade."
+"Tantos desafios superamos.\n"
+"Tantos inimigos vencidos.\n"
+"E ainda assim você não sente como moldamos os Ventos pela força de nossa Vontade."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:178
@@ -4376,19 +4346,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:185
-#, fuzzy
-#| msgid ""
-#| "Nay!\n"
-#| "\n"
-#| "We are not merely tossed about by the Winds of Fate.\n"
-#| "We <b>shape</b> them.\n"
-#| "\n"
-#| "We fumble not for a Windpath.\n"
-#| "We make it.\n"
-#| "\n"
-#| "Feel the world as it should be with all the fire of your heart.\n"
-#| "With no room left for <i>fear</i>.\n"
-#| "With all your Willful heart, make that world be!"
 msgid ""
 "Nay!\n"
 "\n"
@@ -4404,16 +4361,15 @@ msgid ""
 msgstr ""
 "Não!\n"
 "\n"
-"Nós não somos simplesmente jogados de um lado para o outro pelos Ventos do "
-"Destino.\n"
-"Nós <b>moldamos</b> eles.\n"
+"Não somos meramente arrastados pelos Ventos.\n"
+"Nós os <b>moldamos</b>.\n"
 "\n"
-"Nós não tateamos em busca de um Caminho-do-vento.\n"
-"Nós fazemos o nosso próprio.\n"
+"Não tateamos em busca de uma Rota do Vento.\n"
+"Nós a criamos.\n"
 "\n"
-"Sinta o mundo como ele deve ser com o fogo em seu coração.\n"
-"Sem espaço para o <i>medo</i>.\n"
-"Com toda a Vontade de seu ser, faça o mundo de deseja habitar!"
+"Sinta o mundo como ele deve ser com todo o fogo do seu coração.\n"
+"Sem espaço algum para o <i>medo</i>.\n"
+"Com todo o seu coração Resoluto, faça esse mundo existir!"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:200
@@ -4703,31 +4659,18 @@ msgstr ""
 
 #. [message]: speaker=Salennea
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:373
-#, fuzzy
-#| msgid ""
-#| "This is my castle Saethrania — the Castle of Sharing.\n"
-#| "\n"
-#| "You may make an abode of castle Gliinoler — the Castle of Caring.\n"
-#| "\n"
-#| "My attendants will bestow whatever form of floral nourishment you most "
-#| "desire. Mayhap Bread of the Locust Fruit softened with Milk of the Hazel "
-#| "and sweetened with Sap of the Birch?"
 msgid ""
 "This is my castle Saethrania — the Castle of Virtue.\n"
 "\n"
 "You may make an abode of castle Gliinoler — the Castle of Sacrifice.\n"
 "\n"
-"My attendants will bestow whatever form of floral nourishment you most "
-"desire. Mayhap Bread of the Locust Fruit softened with Milk of the Hazel and "
-"sweetened with Sap of the Birch?"
+"My attendants will bestow whatever form of floral nourishment you most desire. Mayhap Bread of the Locust Fruit softened with Milk of the Hazel and sweetened with Sap of the Birch?"
 msgstr ""
-"Este é o meu castelo Saethrania — o Castelo dor Compartilhar.\n"
+"Este é meu castelo Saethrania — o Castelo da Virtude.\n"
 "\n"
-"Vocês podem se instalar no Castelo Gliinoler — o Castelo do Cuidar.\n"
+"Vocês podem fazer morada no castelo Gliinoler — o Castelo do Sacrifício.\n"
 "\n"
-"Meus servos irão lhes conferir quaisquer tipo de nutrição floral que vocês "
-"desejarem. Que tal um Pão de Fruta Locusta amaciado com Leite de Avelã e "
-"adocicado com Seiva de Bétula?"
+"Meus servos lhes oferecerão qualquer forma de alimento floral que mais desejarem. Talvez Pão de Alfarroba amaciado com Leite de Avelã e adoçado com Seiva de Bétula?"
 
 #. [message]: speaker=Salennea
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:383
@@ -4851,88 +4794,42 @@ msgstr ""
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:465
-#, fuzzy
-#| msgid ""
-#| "28th day of Greenleaf\n"
-#| "\n"
-#| "...now that I have found a powerful ally in Lord Vanar of the far side, "
-#| "the days of Lady Dionli are nigh over. I need only complete a single "
-#| "small ritual for him, the details of which he shall provide to me after I "
-#| "gather the necessary elements. I list them here so as not to forget:\n"
-#| "— A slab of cold black granite.\n"
-#| "— One of my fair young handmaidens.\n"
-#| "— A twisted metal dagger that menaces with spikes of..."
 msgid ""
 "28th day of Greenleaf\n"
 "\n"
-"...now that I have found a powerful ally in Lord Zhangor of the far side, "
-"the days of Lady Dionli are nigh over. I need only complete a single small "
-"ritual for him, the details of which he shall provide to me after I gather "
-"the necessary elements. I list them here so as not to forget:\n"
+"...now that I have found a powerful ally in Lord Zhangor of the far side, the days of Lady Dionli are nigh over. I need only complete a single small ritual for him, the details of which he shall provide to me after I gather the necessary elements. I list them here so as not to forget:\n"
 "— A slab of cold black granite.\n"
 "— One of my fair young handmaidens.\n"
 "— A twisted metal dagger that menaces with spikes of..."
 msgstr ""
-"Vigésimo oitavo dia do Verdejar\n"
+"28º dia de Folha Verde\n"
 "\n"
-"...agora que eu consegui um poderoso aliado no Lorde Valnar na parte mais "
-"distante, os dias da Dama Dionli estão contados. Eu somente preciso "
-"completar um ritualzinho para ele, cujos detalhes ele me dará depois deu "
-"reunir os elementos necessários. Eu vou listar eles aqui para não esquecer:\n"
-"— Uma placa de granito negro frio.\n"
-"— Uma das minhas servas jovens.\n"
-"— Uma adaga de metal retorcida ameaçadora com espinhos de..."
+"... agora que encontrei um aliado poderoso em Lorde Zhangor do lado distante, os dias de Lady Dionli estão quase no fim. Preciso apenas concluir um único pequeno ritual para ele, cujos detalhes ele me fornecerá depois que eu reunir os elementos necessários. Listo-os aqui para não esquecer:\n"
+"— Uma laje de granito negro frio.\n"
+"— Uma de minhas belas jovens aias.\n"
+"— Uma adaga de metal retorcido que ameaça com espinhos de..."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:474
-#, fuzzy
-#| msgid ""
-#| "29th day of Greenleaf\n"
-#| "\n"
-#| "...how was I to know Vanar’s ritual would involve blood sacrifice?! Oh, "
-#| "if only the wicked “Lady” Dionli had not put me in this unenviable "
-#| "position. Now I shall need another unsalaried novice handmaiden willing "
-#| "to work for “experience”..."
 msgid ""
 "29th day of Greenleaf\n"
 "\n"
-"...how was I to know Zhangor’s ritual would involve blood sacrifice?! Oh, if "
-"only the wicked “Lady” Dionli had not put me in this unenviable position. "
-"Now I shall need another unsalaried novice handmaiden willing to work for "
-"“experience”..."
+"...how was I to know Zhangor’s ritual would involve blood sacrifice?! Oh, if only the wicked “Lady” Dionli had not put me in this unenviable position. Now I shall need another unsalaried novice handmaiden willing to work for “experience”..."
 msgstr ""
-"Vigésimo nono dia do Verdejar\n"
+"29º dia de Folha Verde\n"
 "\n"
-"...Como que eu deveria saber que o ritual de Vanar precisaria de um "
-"sacrifício de sangue?! Ah, se ao menos a perversa \"Dama\" Dionli não "
-"tivesse me colocado nessa posição nem um pouco invejável. Agora eu vou "
-"precisar encontrar outra noviça não assalariada que esteja disposta a "
-"trabalhar por \"experiência\"..."
+"... como eu iria saber que o ritual de Zhangor envolveria sacrifício de sangue?! Ah, se ao menos a perversa “Lady” Dionli não tivesse me colocado nesta posição invejável a ninguém. Agora precisarei de outra aia noviça não remunerada disposta a trabalhar por “experiência”..."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:480
-#, fuzzy
-#| msgid ""
-#| "1st day of Leaffall\n"
-#| "\n"
-#| "...still more of these dreadful rituals must be completed before Vanar "
-#| "can place a curse upon my usurper. Yet if I stop now, everything I have "
-#| "sacrificed— <i>everyone</i> I have sacrificed —shall have been in vain! I "
-#| "owe it to them to continue..."
 msgid ""
 "1st day of Leaffall\n"
 "\n"
-"...still more of these dreadful rituals must be completed before Zhangor can "
-"place a curse upon my usurper. Yet if I stop now, everything I have "
-"sacrificed— <i>everyone</i> I have sacrificed —shall have been in vain! I "
-"owe it to them to continue..."
+"...still more of these dreadful rituals must be completed before Zhangor can place a curse upon my usurper. Yet if I stop now, everything I have sacrificed— <i>everyone</i> I have sacrificed —shall have been in vain! I owe it to them to continue..."
 msgstr ""
-"Primeiro dia de Leaffall\n"
+"1º dia de Queda das Folhas\n"
 "\n"
-"...e ainda mais desses terríveis rituais precisam ser concluídos antes que "
-"Vanar possa colocar uma maldição em minha usurpadora. Mas, se eu parar "
-"agora, tudo o que eu sacrifiquei — <i>todos</i> que eu sacrifiquei — terão "
-"sido em vão! Eu devo a eles continuar com isso..."
+"... ainda mais desses rituais terríveis precisam ser concluídos antes que Zhangor possa lançar uma maldição sobre minha usurpadora. Contudo, se eu parar agora, tudo o que sacrifiquei — <i>todos</i> os que sacrifiquei — terá sido em vão! Devo a eles continuar..."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:486
@@ -4953,34 +4850,14 @@ msgstr ""
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:493
-#, fuzzy
-#| msgid ""
-#| "31st day of Leaffall\n"
-#| "\n"
-#| "...those saurians may smell of the swamp they crawl from, but they shall "
-#| "make a worthy sacrifice to Vanar! I have extended a formal invitation to "
-#| "Arinexis, a saurian ambassador, or what passes for one amongst their "
-#| "primitive and malodorous kind. I shall show this saurian and its "
-#| "entourage every courtesy and tempt them with all the delights of elvish "
-#| "cuisine— seasoned with Shavings of the Yew..."
 msgid ""
 "31st day of Leaffall\n"
 "\n"
-"...those saurians may smell of the swamp they crawl from, but they shall "
-"make a worthy sacrifice to Zhangor! I have extended a formal invitation to "
-"Arinexis, a saurian ambassador, or what passes for one amongst their "
-"primitive and malodorous kind. I shall show this saurian and its entourage "
-"every courtesy and tempt them with all the delights of elvish cuisine— "
-"seasoned with Shavings of the Yew..."
+"...those saurians may smell of the swamp they crawl from, but they shall make a worthy sacrifice to Zhangor! I have extended a formal invitation to Arinexis, a saurian ambassador, or what passes for one amongst their primitive and malodorous kind. I shall show this saurian and its entourage every courtesy and tempt them with all the delights of elvish cuisine— seasoned with Shavings of the Yew..."
 msgstr ""
-"Trigésimo primeiro dia de Leaffall\n"
+"31º dia de Queda das Folhas\n"
 "\n"
-"...aqueles lagartos podem cheirar igualzinho ao pântano de onde eles saíram, "
-"mas eles serão um ótimo sacrifício para Vanar! Eu fiz um convite formal para "
-"Arinexis, um embaixador dos lagartos, ou o que mais se aproxima de um entre "
-"esses seres primitivos e mal cheirosos. Eu vou mostrar para esse lagarto e "
-"sua comitiva toda minha cortesia e tenta-los com todos os deleites da "
-"cozinha élfica— temperado com Rebarbas de Teixo..."
+"... aqueles saurianos podem cheirar ao pântano de onde rastejam, mas serão um sacrifício digno para Zhangor! Estendi um convite formal a Arinexis, um embaixador sauriano, ou o que quer que passe por isso entre sua espécie primitiva e malcheirosa. Mostrarei a este sauriano e à sua comitiva toda cortesia e os tentarei com todas as delícias da culinária élfica — temperadas com Lascas de Teixo..."
 
 #. [message]: speaker=Salennea
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:511
@@ -5168,7 +5045,7 @@ msgstr "Criaturas Estranhas"
 #. [leader]: id=Lich-Lord Selmar, type=Ancient Lich
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:72
 msgid "Lich-Lord Selmar"
-msgstr ""
+msgstr "Senhor Lich Selmar"
 
 #. [side]
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:105
@@ -5201,6 +5078,8 @@ msgid ""
 "Recruits and recalled veterans which exit before Gorlack does will survive, "
 "the rest will die"
 msgstr ""
+"Recrutas e veteranos convocados que saírem antes de Gorlack sobreviverão; o "
+"restante morrerá"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:238
@@ -5412,92 +5291,55 @@ msgstr ""
 #. [message]: speaker=narrator
 #. "Lodestone Mines of Golden Wolf Clan"
 #. "Year of Work 368, 7th Month"
-#. "Those elves were back in the mushroom farm again, making empty threats to the boys in that fancy language of theirs. Said they would attack if we gather any more wood to feed our mushrooms, it does not even matter if it be just the pine!"
+#. "Those elves were back in the mushroom farm again, making empty threats to
+#. the boys in that fancy language of theirs. Said they would attack if we
+#. gather any more wood to feed our mushrooms, it does not even matter if it be
+#. just the pine!"
 #. "Had the boys put up gates to keep those elves out for now.
-#. "If they do come back with an army we cannot handle, we have flashpowder (gunpowder) kegs around the load bearing walls. Those elves are so impressed with that cute "magic" of theirs— think of the looks on their faces when they see dwarven knowhow at work!"
-#. "Still, our woodcutters cannot harvest any more mushroom fodder out of the forest without elves chipping away at them and the lodestone mines are nearly to the end of their (ore) veins.
-#. "Maybe I should trade this cave to that strange "lich" creature after all. Whatever it be I do not care; if the elves ever come back then they can deal with it."
+#. "If they do come back with an army we cannot handle, we have flashpowder
+#. (gunpowder) kegs around the load bearing walls. Those elves are so impressed
+#. with that cute "magic" of theirs— think of the looks on their faces when
+#. they see dwarven knowhow at work!"
+#. "Still, our woodcutters cannot harvest any more mushroom fodder out of the
+#. forest without elves chipping away at them and the lodestone mines are
+#. nearly to the end of their (ore) veins.
+#. "Maybe I should trade this cave to that strange "lich" creature after all.
+#. Whatever it be I do not care; if the elves ever come back then they can deal
+#. with it."
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:525
-#, fuzzy
-#| msgid ""
-#| "Lodestane Mines of Gyldanwolf Clan\n"
-#| "\n"
-#| "Year of Wirk 368, 7th Month\n"
-#| "\n"
-#| "They elves wur back in the mushroom croft again, making dolly threats tae "
-#| "the laddies in that fancy tongue of thairs. Said thay wid attack if we "
-#| "gather ony mair wood tae feed oor mushrooms, it does nae even maiter if "
-#| "it be juist the pine!\n"
-#| "\n"
-#| "Hud the laddies pat up gates tae keep they elves oot fur now.\n"
-#| "\n"
-#| "If thay dae come back with an airmie we cannae handle, we hae flashpowder "
-#| "kegs aroond the load bearing walls. They elves ur sae impressed with that "
-#| "cute “magic” of thairs— think of the looks oan thair faces whin thay see "
-#| "dwarven kencraft at wirk!\n"
-#| "\n"
-#| "Still, oor woodcutters cannae harvest ony mair mushroom fodder oot of the "
-#| "forest withoot elves chipping away at thaim and the lodestane mines ur "
-#| "nearly tae the end of thair veins.\n"
-#| "\n"
-#| "Mibbie ah shuid trade this cave tae that streenge “Nova” cratur efter "
-#| "all. Whit ever it be ah dae nae care; if the elves ever come back then "
-#| "thay kin deal with it."
 msgid ""
 "Lodestane Mines of Gyldanwolf Clan\n"
 "\n"
 "Year of Wirk 368, 7th Month\n"
 "\n"
-"They elves wur back in the mushroom croft again, making dolly threats tae "
-"the laddies in that fancy tongue of thairs. Said thay wid attack if we "
-"gather ony mair wood tae feed oor mushrooms, it does nae even maiter if it "
-"be juist the pine!\n"
+"They elves wur back in the mushroom croft again, making dolly threats tae the laddies in that fancy tongue of thairs. Said thay wid attack if we gather ony mair wood tae feed oor mushrooms, it does nae even maiter if it be juist the pine!\n"
 "\n"
 "Hud the laddies pat up gates tae keep they elves oot fur now.\n"
 "\n"
-"If thay dae come back with an airmie we cannae handle, we hae flashpowder "
-"kegs aroond the load bearing walls. They elves ur sae impressed with that "
-"cute “magic” of thairs— think of the looks oan thair faces whin thay see "
-"dwarven kencraft at wirk!\n"
+"If thay dae come back with an airmie we cannae handle, we hae flashpowder kegs aroond the load bearing walls. They elves ur sae impressed with that cute “magic” of thairs— think of the looks oan thair faces whin thay see dwarven kencraft at wirk!\n"
 "\n"
-"Still, oor woodcutters cannae harvest ony mair mushroom fodder oot of the "
-"forest withoot elves chipping away at thaim and the lodestane mines ur "
-"nearly tae the end of thair veins.\n"
+"Still, oor woodcutters cannae harvest ony mair mushroom fodder oot of the forest withoot elves chipping away at thaim and the lodestane mines ur nearly tae the end of thair veins.\n"
 "\n"
-"Mibbie ah shuid trade this cave tae that streenge “lich” cratur efter all. "
-"Whit ever it be ah dae nae care; if the elves ever come back then thay kin "
-"deal with it."
+"Mibbie ah shuid trade this cave tae that streenge “lich” cratur efter all. Whit ever it be ah dae nae care; if the elves ever come back then thay kin deal with it."
 msgstr ""
 "Minas de Magnetita do Clã Gyldanwolf\n"
 "\n"
-"Ano 368 do Trabajo, Mens 7\n"
+"Ano de Trabalho 368, 7º Mês\n"
 "\n"
-"Ses elvos retornaran novamente pra fazenda di cogumelos, lançando ameaças "
-"vazias pros rapazes naquela língua engraçadinha d'les. Dizeram que von noz "
-"atacar se colletarmos mais madera pr' os nozos cogumelos. Mesmo se pegarmos "
-"só mais um pinhãozinho!\n"
+"Aqueles elfos voltaram à plantação de cogumelos de novo, fazendo ameaças vazias pros rapazes naquela língua empolada deles. Disseram que iam atacar se a gente juntasse mais madeira pra alimentar nossos cogumelos, nem importa se for só pinheiro!\n"
 "\n"
-"Mandei os rapazes erguer um portão pra que os elvos non volten.\n"
+"Mandei os rapazes erguerem portões pra manter aqueles elfos fora por enquanto.\n"
 "\n"
-"Si el's retornarem con um exército que non sejamos capazes de derrotar, nós "
-"temos barris de pólvora ao redor das pilastras di sustentaçon. Ses elvos "
-"acham sua magia ton maravilhosa— quero ver a cara deles quando veren do que "
-"nos anonos somos capazes!\n"
+"Se eles voltarem com um exército que a gente num aguente, temos barris de pólvora relâmpago em volta das paredes de sustentação. Aqueles elfos ficam tão impressionados com aquela “magia” bonitinha deles — imagina a cara deles quando virem a engenhosidade anã em ação!\n"
 "\n"
-"Bon, isso non muda nossa situaçon; nossos lenhadores non podem mais coletar "
-"forragen pos nossos cogumelos sen os elvos tentaren fazer espetinho deles, e "
-"essas minas eston no extremo de nossos veios.\n"
+"Ainda assim, nossos lenhadores num conseguem colher mais forragem de cogumelo na floresta sem os elfos ficarem enchendo o saco, e as minas de magnetita tão quase no fim dos veios.\n"
 "\n"
-"Talvez devesse aceitar a proposta daquela estranha criatura \"Nova\" e "
-"trocar esta caverna. O que ela quer com a caverna non é problema meu. Se os "
-"elvos voltarem, ela que se vire."
+"Talvez eu devesse trocar esta caverna com aquela criatura estranha chamada “lich”, afinal. Seja lá o que for, eu num tô nem aí; se os elfos voltarem algum dia, que se virem com ele."
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:575
-#, fuzzy
-#| msgid "Is that you again, Khrakrahs?"
 msgid "Come to test your luck again, Khrakrahs?"
-msgstr "É você de novo, Khrakrahs?"
+msgstr "Veio testar sua sorte de novo, Khrakrahs?"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:579
@@ -5511,13 +5353,18 @@ msgid ""
 "shall all make fine additions to my new legion. The only question is — will "
 "you serve willingly?"
 msgstr ""
+"Tanto melhor, então. Ah, e ele trouxe muitos amigos, pelo que vejo. Todos "
+"vocês serão excelentes adições à minha nova legião. A única questão é — "
+"servirão por vontade própria?"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:589
 msgid ""
-"We sssaurians will never ssserve the likesss of a human monssster or your "
-"elf massstersss!"
+"We sssaurians will never ssserve the likesss of a human monssster or your elf"
+" massstersss!"
 msgstr ""
+"Nós sssaurianos jamais ssserviremos a um monssstro humano ou aos seus "
+"messstres elfosss!"
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:595
@@ -5529,6 +5376,11 @@ msgid ""
 "Wesmere. No living thing will remain standing between me and the Ruby of "
 "Fire."
 msgstr ""
+"Mestres elfos? Sapo tolo e insignificante, não atravessei metade deste mundo "
+"ao chamado de meros senhores das árvores. Eles têm algo que deveria ser meu, "
+"e estou aqui para reivindicá-lo. Com a chegada da lua nova, meu portal para a"
+" terra dos gigantes se abrirá e sua torrente varrerá os elfos de Wesmere. "
+"Nenhuma criatura viva permanecerá de pé entre mim e o Rubi de Fogo."
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:599
@@ -5536,6 +5388,8 @@ msgid ""
 "You hatched your plan too late, human. We already sssacked Wesssmere, the "
 "elves are dealt with."
 msgstr ""
+"Você chocou seu plano tarde demais, humano. Nós já sssaqueamos Wesssmere; os "
+"elfos já foram resolvidos."
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:605
@@ -5543,6 +5397,8 @@ msgid ""
 "You could never have done such a feat with even tenfold your motley warband. "
 "Wait... what is all that clamour behind you...?"
 msgstr ""
+"Você jamais conseguiria realizar tal feito nem com dez vezes esse seu bando "
+"maltrapilho. Espere... que alarido é esse atrás de você...?"
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:611
@@ -5551,6 +5407,9 @@ msgid ""
 "plan will become clear to them if they so much as glimpse my unfinished "
 "portal with their faerie sight."
 msgstr ""
+"Tolos, vocês trouxeram toda a hoste de Wesmere até este lugar isolado! Meu "
+"plano ficará claro para eles se sequer vislumbrarem meu portal inacabado com "
+"sua visão feérica."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:615
@@ -5570,38 +5429,30 @@ msgstr ""
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:625
 msgid ""
-"It is a thing far beyond your crude comprehension; a world of powerful "
-"magics with minds all their own. And right now, you have their full "
-"attention, so begone! Leave the way you came and they may yet follow you "
-"away from my lair!"
+"It is a thing far beyond your crude comprehension; a world of powerful magics"
+" with minds all their own. And right now, you have their full attention, so "
+"begone! Leave the way you came and they may yet follow you away from my lair!"
 msgstr ""
+"É algo muito além de sua compreensão grosseira; um mundo de magias poderosas "
+"com vontades próprias. E agora mesmo vocês têm toda a atenção deles, então "
+"fora daqui! Voltem por onde vieram e talvez eles ainda os sigam para longe do"
+" meu covil!"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:629
-#, fuzzy
-#| msgid ""
-#| "Gorlack, it is an ancient terror that hunts us.\n"
-#| "You must get our flight through this mountain at any cost."
 msgid ""
 "Gorlack, it is an ancient foe that hunts us.\n"
 "You must get our flight through this mountain at any cost."
 msgstr ""
-"Gorlack, um antigo terror nos persegue.\n"
-"Você precisa fazer com que a revoada saia dessa montanha, custe o que custar."
+"Gorlack, é um inimigo antigo que nos caça.\n"
+"Você deve levar nossa revoada através desta montanha a qualquer custo."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:634
-#, fuzzy
-#| msgid ""
-#| "I shall have passage through this mountain.\n"
-#| "\n"
-#| "You are advised to move aside."
 msgid ""
 "I shall have passage through this mountain. You are advised to move aside."
 msgstr ""
-"Eu atravessarei esta montanha.\n"
-"\n"
-"Lhe é aconselhado que saia do caminho."
+"Eu terei passagem através desta montanha. Aconselho você a sair do caminho."
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:640
@@ -5609,6 +5460,8 @@ msgid ""
 "Proceed any further and you shall pass only to the land of the dead, where I "
 "am lord and master."
 msgstr ""
+"Avance mais um passo e passará apenas para a terra dos mortos, onde sou "
+"senhor e mestre."
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:644
@@ -5631,6 +5484,9 @@ msgid ""
 "all, may your worst plans reach fruition so your descendants remember you "
 "with shame!"
 msgstr ""
+"Vocês, intrometidos que cospem fogo, são um incômodo em qualquer século. "
+"Maldição sobre todos vocês; que seus piores planos se concretizem para que "
+"seus descendentes se lembrem de vocês com vergonha!"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:701
@@ -5693,10 +5549,8 @@ msgstr "Resha..."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:815
-#, fuzzy
-#| msgid "My wings catch the Winds of Fate..."
 msgid "My wings catch the Winds..."
-msgstr "Minhas asas encontraram os Ventos do Destino..."
+msgstr "Minhas asas alcançam os Ventos..."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:23
@@ -5866,28 +5720,14 @@ msgstr ""
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:353
-#, fuzzy
-#| msgid ""
-#| "I know you are here, weakling Shek’kahan! You know better than to intrude "
-#| "upon my domain! Even if I must search this entire valley, I will find "
-#| "your hiding place.\n"
-#| "\n"
-#| "Fly, my pets! Sweep this place of every scaleless beast so I will have no "
-#| "distraction."
 msgid ""
-"I know you are here, weakling Shek’kahan! You know better than to intrude "
-"upon my domain, Brother! Even if I must search this entire valley, I will "
-"find your hiding place.\n"
+"I know you are here, weakling Shek’kahan! You know better than to intrude upon my domain, Brother! Even if I must search this entire valley, I will find your hiding place.\n"
 "\n"
-"Fly, my pets! Sweep this place of every scaleless beast so I will have no "
-"distraction."
+"Fly, my pets! Sweep this place of every scaleless beast so I will have no distraction."
 msgstr ""
-"Eu sei quem você é, fraco Shek’kahan! Você sabe que não deveria invadir meu "
-"domínio! Mesmo que eu tenha que procurar por este vale inteiro, eu vou "
-"encontrar o seu esconderijo.\n"
+"Sei que está aqui, fracote Shek’kahan! Você sabe muito bem que não deve invadir meu domínio, Irmão! Mesmo que eu tenha de vasculhar este vale inteiro, encontrarei seu esconderijo.\n"
 "\n"
-"Voem, meus pets! Acabem com todas as feras sem escamas para que eu não tenha "
-"mais distrações."
+"Voem, meus bichinhos! Limpem este lugar de toda fera sem escamas para que eu não tenha distrações."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:359
@@ -5896,10 +5736,8 @@ msgstr "É... um Antepassado..."
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:363
-#, fuzzy
-#| msgid "Shek'kahan, do you not recognize Khrakrahs...?"
 msgid "Shek’kahan, do you not recognize Khrakrahs...?"
-msgstr "Shek'kahan, você não reconhece Khrakrahs...?"
+msgstr "Shek’kahan, você não reconhece Khrakrahs...?"
 
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:367
@@ -5928,10 +5766,8 @@ msgstr "Eu voltarei."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:466
-#, fuzzy
-#| msgid "Show yourself!"
 msgid "Show yourself, Brother!"
-msgstr "Apareça!"
+msgstr "Mostre-se, Irmão!"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:470
@@ -5940,10 +5776,8 @@ msgstr "Khrakrahs, ele está aqui..."
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:486
-#, fuzzy
-#| msgid "Behold, mighty Shek'kahan!"
 msgid "Behold, mighty Shek’kahan!"
-msgstr "Observem, o poderoso Shek'kahan!"
+msgstr "Contemple, poderoso Shek’kahan!"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:492
@@ -5952,22 +5786,14 @@ msgstr "Você é ousado apresentando um impostor!"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:496
-#, fuzzy
-#| msgid ""
-#| "Impossster?!\n"
-#| "\n"
-#| "I am elder of Green Swamp Clan and all my years Shek'kahan protected "
-#| "usss. I could never missstake sssome impossster for him!"
 msgid ""
 "Impossster?!\n"
 "\n"
-"I am elder of Green Swamp Clan and all my years Shek’kahan protected usss. I "
-"could never missstake sssome impossster for him!"
+"I am elder of Green Swamp Clan and all my years Shek’kahan protected usss. I could never missstake sssome impossster for him!"
 msgstr ""
 "Impossstor?!\n"
 "\n"
-"Eu vou o ancião do Clã do Pântano Verde, e em todosss osss meusss anosss "
-"Shek'kahan nosss protegeu. Eu jamaisss confundiria ele com um impossstor!"
+"Sou ancião do Clã Pântano Verde e por todos os meus anos Shek’kahan nos protegeu. Eu jamais confundiria algum impossstor com ele!"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:502
@@ -6002,29 +5828,19 @@ msgstr ""
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:528
-#, fuzzy
-#| msgid "<span color='cyan'>Zedrix, your Heart shall Reveal its Truth.</span>"
 msgid "Zedrix, your Heart shall Reveal its Truth."
-msgstr "<span color='cyan'>Zedrix, o seu Coração irá Revelar a Verdade.</span>"
+msgstr "Zedrix, seu Coração Revelará sua Verdade."
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:539
-#, fuzzy
-#| msgid ""
-#| "Khrakrahs... Shek’kahan is dead. He fell protecting his domain and humble "
-#| "sssubjectsss...\n"
-#| "\n"
-#| "... of which I am all that is left."
 msgid ""
-"Khrakrahs... your brother is dead. He fell protecting his domain and humble "
-"sssubjectsss...\n"
+"Khrakrahs... your brother is dead. He fell protecting his domain and humble sssubjectsss...\n"
 "\n"
 "... of which I am all that is left."
 msgstr ""
-"Khrakrahs... Shek’kahan essstá morto. Ele morreu protegendo seu domínio e "
-"ssseus humildesss sssúditosss...\n"
+"Khrakrahs... seu irmão está morto. Ele caiu protegendo seu domínio e seus humildesss sssúditosss...\n"
 "\n"
-"... dosss quaisss eu sssou o único que resta."
+"... dos quais eu sou tudo o que resta."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:547
@@ -6033,25 +5849,18 @@ msgstr "Então essa é a verdade..."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:553
-#, fuzzy
-#| msgid ""
-#| "It was nigh every season he would intrude upon my domain or me his. Each "
-#| "time, there was such a glorious battle between us as to impart even the "
-#| "clouds with fright. I must not have challenged him enough that he grew "
-#| "weak, vulnerable. Now another great battle between us there will never "
-#| "be. Now there is only me."
 msgid ""
 "It was nigh every season he would intrude upon my domain or me his. Each "
 "time, there was such a glorious battle between us, the sons of Drugis, as to "
 "impart even the clouds with fright. I must not have challenged him enough "
-"that he grew weak, vulnerable. Now another great battle between us there "
-"will never be. Now there is only me."
+"that he grew weak, vulnerable. Now another great battle between us there will"
+" never be. Now there is only me."
 msgstr ""
-"Em quase todas as estações ele invadia o meu território, ou eu o dele. Todas "
-"as vezes resultava em uma batalha tão gloriosa entre nós que até mesmo as "
-"nuvens tremiam de medo. Eu não devo tê-lo desafiado o suficiente, pois ele "
-"ficou fraco, vulnerável. Agora, jamais haverá outra grandiosa batalha entre "
-"nós. Agora, só resta eu."
+"Era quase toda estação que ele invadia meu domínio ou eu o dele. A cada vez, "
+"havia uma batalha tão gloriosa entre nós, os filhos de Drugis, capaz de "
+"assustar até as nuvens. Devo não tê-lo desafiado o bastante, para que ficasse"
+" fraco, vulnerável. Agora outra grande batalha entre nós jamais haverá. Agora"
+" só resto eu."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:562
@@ -6060,26 +5869,19 @@ msgstr "Eu me vou."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:570
-#, fuzzy
-#| msgid ""
-#| "Ancestor, you spoke that Shek'kahan grew weak...\n"
-#| "\n"
-#| "Yet to his last breath, he was fearless."
 msgid ""
 "Ancestor, you spoke that Shek’kahan grew weak...\n"
 "\n"
 "Yet to his last breath, he was fearless."
 msgstr ""
-"Antepassado, você disse que Shek'kahan se tornou fraco...\n"
+"Ancestral, você disse que Shek’kahan ficou fraco...\n"
 "\n"
-"Mas até o seu último suspiro, ele não teve medo."
+"Contudo, até seu último suspiro, ele foi destemido."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:578
-#, fuzzy
-#| msgid "Yes, Shek'kahan was fearless."
 msgid "Yes, Shek’kahan was fearless."
-msgstr "Sim, Shek'kahan jamais teve medo."
+msgstr "Sim, Shek’kahan era destemido."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:584
@@ -6138,14 +5940,8 @@ msgstr "Sobreviva por 18 turnos"
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:307
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:195
-#, fuzzy
-#| msgid ""
-#| "The new eyrie doubles village income and support and trains veteran "
-#| "recruits"
 msgid "The presence of our new eyrie doubles village income and support"
-msgstr ""
-"O novo aviário dobra a receita e a capacidade de suporte das aldeias, e "
-"treina unidades veteranas"
+msgstr "A presença de nosso novo ninho dobra a renda e o sustento das aldeias"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:310
@@ -6985,12 +6781,12 @@ msgstr "E ainda assim eu sinto todos os anos em meus ossos!"
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:531
 msgid "???"
-msgstr ""
+msgstr "???"
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:545
 msgid "Thisss ssstone has drake markingsss, maybe one of them can read it."
-msgstr ""
+msgstr "Esssta pedra tem marcasss de draconato, talvez um deles consiga lê-la."
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:562
@@ -7472,48 +7268,18 @@ msgstr "Caravela"
 
 #. [unit_type]: id=Caravel, race=mechanical
 #: data/campaigns/Winds_of_Fate/units/Caravel.cfg:8
-#, fuzzy
-#| msgid ""
-#| "The sturdy and reliable caravel is the mainstay of human oceanic "
-#| "exploration, shipping and projection of influence. More seaworthy than "
-#| "lighter vessels, one might yet be spied navigating deeper rivers, where "
-#| "the maneuverabilty and shallow draft somewhat compensate for the tonnage "
-#| "of the vessel.\n"
-#| "\n"
-#| "While its modest speed compared to the vessels of other races makes "
-#| "evasion difficult, its tall fore and aft castles hold a powerful arsenal "
-#| "of ballistae to fend against pirate and sea monster alike.\n"
-#| "\n"
-#| "The caravel can dock at coastal villages, though this makes it entirely "
-#| "vulnerable."
 msgid ""
-"The sturdy and reliable Caravel is the mainstay of human oceanic "
-"exploration, shipping and projection of influence. More seaworthy than "
-"lighter vessels, one might yet be spied navigating deeper rivers, where the "
-"maneuverabilty and shallow draft somewhat compensate for the tonnage of the "
-"vessel.\n"
+"The sturdy and reliable Caravel is the mainstay of human oceanic exploration, shipping and projection of influence. More seaworthy than lighter vessels, one might yet be spied navigating deeper rivers, where the maneuverabilty and shallow draft somewhat compensate for the tonnage of the vessel.\n"
 "\n"
-"While its modest speed compared to the vessels of other races makes evasion "
-"difficult, its tall fore and aft castles hold a powerful arsenal of "
-"ballistae to fend against pirate and sea monster alike.\n"
+"While its modest speed compared to the vessels of other races makes evasion difficult, its tall fore and aft castles hold a powerful arsenal of ballistae to fend against pirate and sea monster alike.\n"
 "\n"
-"The Caravel can dock at coastal villages, though this makes it entirely "
-"vulnerable."
+"The Caravel can dock at coastal villages, though this makes it entirely vulnerable."
 msgstr ""
-"A resistente e confiável caravela é a principal embarcação utilizada na "
-"exploração oceânica pelos humanos, servindo de transporte e projetando sua "
-"influência. Mais capaz de navegar em diferentes corpos de água do que "
-"embarcações mais leves, elas também podem ser avistadas navegando em rios "
-"fundos, onde a sua alta manobrabilidade e calado raso compensam, em parte, a "
-"tonelagem da embarcação.\n"
+"A resistente e confiável Caravela é o pilar da exploração oceânica humana, do transporte marítimo e da projeção de influência. Mais apta ao mar do que embarcações mais leves, ainda pode ser vista navegando rios mais profundos, onde a manobrabilidade e o calado raso compensam de certa forma a tonelagem da embarcação.\n"
 "\n"
-"Enquanto que a sua modesta velocidade, se comparada a embarcações de outras "
-"raças, dificulta que ela evite combate, sua alta proa e poderosa popa contêm "
-"um arsenal de balistas prontas para rechaçar tanto piratas quanto monstros "
-"marinhos.\n"
+"Embora sua velocidade modesta em comparação com as embarcações de outras raças dificulte a esquiva, seus altos castelos de proa e popa abrigam um poderoso arsenal de balistas para enfrentar tanto piratas quanto monstros marinhos.\n"
 "\n"
-"A caravela pode atracar em aldeias costeiras, porém ficará vulnerável se o "
-"fizer."
+"A Caravela pode atracar em aldeias costeiras, embora isso a torne completamente vulnerável."
 
 #. [attack]: type=pierce
 #: data/campaigns/Winds_of_Fate/units/Caravel.cfg:56
@@ -7626,13 +7392,20 @@ msgstr "Ave de Estínfalo"
 #: data/campaigns/Winds_of_Fate/units/Stymphalian.cfg:8
 msgid ""
 "Stymphalians are vicious and fiendish-tempered carnivorous birds that fly "
-"through the skies in search of their prey, which can range from small rats "
-"to large humans. Their piercing, bronzy beak can chew through even the "
-"hardest bone, and their mighty wingspans are covered in blade-sharp feathers "
-"which they can fling en masse towards their victims. Most humans would run "
-"from this bird’s call, though some drakes use their superior strength to "
-"hunt them."
+"through the skies in search of their prey, which can range from small rats to"
+" large humans. Their piercing, bronzy beak can chew through even the hardest "
+"bone, and their mighty wingspans are covered in blade-sharp feathers which "
+"they can fling en masse towards their victims. Most humans would run from "
+"this bird’s call, though some drakes use their superior strength to hunt "
+"them."
 msgstr ""
+"Estinfálidas são aves carnívoras ferozes e de temperamento diabólico que "
+"cortam os céus em busca de presas, que podem variar de pequenos ratos a "
+"grandes humanos. Seu bico perfurante e bronzeado pode mastigar até o osso "
+"mais duro, e suas envergaduras poderosas são cobertas por penas afiadas como "
+"lâminas que podem lançar em massa contra suas vítimas. A maioria dos humanos "
+"fugiria ao ouvir o grito desta ave, embora alguns draconatos usem sua força "
+"superior para caçá-las."
 
 #. [attack]: type=pierce
 #: data/campaigns/Winds_of_Fate/units/Stymphalian.cfg:73
@@ -7708,17 +7481,13 @@ msgstr "Meu dragão, eu falhei..."
 
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:80
-#, fuzzy
-#| msgid "Intendant"
 msgid "fighter intendant"
-msgstr "Intendente"
+msgstr "intendente guerreiro"
 
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:108
-#, fuzzy
-#| msgid "Intendant"
 msgid "clasher intendant"
-msgstr "Intendente"
+msgstr "intendente chocador"
 
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:209

@@ -877,16 +877,12 @@ msgstr "(<i>Tropeço</i>) <i>Oof!</i>"
 #. [message]: role=Supporter
 #. sarcasm about the idea of entering the mines where this scenario takes place
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:300
-#, fuzzy
-#| msgid ""
-#| "Great idea, Tallin. It's so dark I probably couldn’t even fight a bat "
-#| "down here."
 msgid ""
 "Great idea, Tallin. It’s so dark I probably couldn’t even fight a bat down "
 "here."
 msgstr ""
-"Brilhante ideia, Tallin. Está tão escuro que eu acho que eu nem conseguiria "
-"derrotar um morcego aqui embaixo."
+"Ótima ideia, Tallin. Está tão escuro que eu provavelmente não conseguiria nem"
+" lutar contra um morcego aqui embaixo."
 
 #. [message]: type=Blood Bat
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:314
@@ -1050,63 +1046,43 @@ msgstr "Destruam eles!"
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:548
-#, fuzzy
-#| msgid ""
-#| "Hey look, it’s an ancient door. It seems the trolls were too stupid to "
-#| "figure out how to open it."
 msgid "An ancient gate... it seems the trolls were unable to open it."
-msgstr ""
-"Ei, vejam só, é uma porta antiga. Pelo visto os trolls eram burros demais "
-"para descobrir como abri-la."
+msgstr "Um portão antigo... parece que os trolls não conseguiram abri-lo."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:554
-#, fuzzy
-#| msgid ""
-#| "Hey look, it’s an ancient door. It seems the trolls were too stupid to "
-#| "figure out how to open it."
 msgid ""
-"Hey look, it’s an ancient gate. It seems the trolls were too stupid to "
-"figure out how to open it."
+"Hey look, it’s an ancient gate. It seems the trolls were too stupid to figure"
+" out how to open it."
 msgstr ""
-"Ei, vejam só, é uma porta antiga. Pelo visto os trolls eram burros demais "
-"para descobrir como abri-la."
+"Ei, olhem, é um portão antigo. Parece que os trolls eram burros demais para "
+"descobrir como abri-lo."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:571
-#, fuzzy
-#| msgid ""
-#| "Hey look, it’s an ancient door. It seems the skeletons were too stupid to "
-#| "find out how to open it."
 msgid "An ancient gate... it seems the skeletons did not bother opening it."
 msgstr ""
-"Ei, vejam só, é uma porta antiga. Pelo visto os esqueletos eram burros "
-"demais para descobrir como abri-la."
+"Um portão antigo... parece que os esqueletos não se deram ao trabalho de "
+"abri-lo."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:577
-#, fuzzy
-#| msgid ""
-#| "Hey look, it’s an ancient door. It seems the skeletons were too stupid to "
-#| "find out how to open it."
 msgid ""
 "Hey look, it’s an ancient gate. It seems the skeletons were too stupid to "
 "find out how to open it."
 msgstr ""
-"Ei, vejam só, é uma porta antiga. Pelo visto os esqueletos eram burros "
-"demais para descobrir como abri-la."
+"Ei, olhem, é um portão antigo. Parece que os esqueletos eram burros demais "
+"para descobrir como abri-lo."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:594
-#, fuzzy
-#| msgid "Well, let’s see what’s behind it."
 msgid "Let’s see what lies behind it..."
-msgstr "Bem, vamos ver o que tem do outro lado."
+msgstr "Vamos ver o que há por trás dele..."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:599
 msgid "Ugh... It’s stuck. I’ll have to kick it down then."
-msgstr ""
+msgstr "Ugh... Está emperrado. Vou ter de arrombá-lo no chute, então."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:605
@@ -1122,10 +1098,8 @@ msgstr ""
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:615
-#, fuzzy
-#| msgid "Well, just kick it down then."
 msgid "Just kick it down then."
-msgstr "Bem, tente chutar ela então."
+msgstr "Apenas arrombe-o no chute, então."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:620
@@ -1135,31 +1109,27 @@ msgstr "... Certo."
 #. [message]: speaker=narrator
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:657
 msgid "The old gate opens, revealing a narrow tunnel."
-msgstr ""
+msgstr "O velho portão se abre, revelando um túnel estreito."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:683
 msgid "Another gate... I guess I’ll kick it down like the other one."
-msgstr ""
+msgstr "Outro portão... Acho que vou arrombá-lo no chute como o outro."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:689
-#, fuzzy
-#| msgid "On the end of the passage is another door. I try to open it."
 msgid "On the end of the passage is another gate. I will try to open it."
-msgstr "Do outro lado da passagem há uma outra porta. Eu tento abri-la."
+msgstr "No fim da passagem há outro portão. Vou tentar abri-lo."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:703
 msgid "Another one. I’ll kick this one down too."
-msgstr ""
+msgstr "Mais um. Vou arrombar este aqui também."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:709
-#, fuzzy
-#| msgid "Here is a similar door as the one before. I try to open it."
 msgid "Here is a similar gate to the one before. I will try to open it."
-msgstr "Aqui está uma porta igual à anterior. Eu tento abri-la."
+msgstr "Aqui há um portão semelhante ao anterior. Vou tentar abri-lo."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:750
@@ -1167,6 +1137,8 @@ msgid ""
 "Hmm... the wall here looks very thin and damaged. Let’s bring it down, it "
 "could offer us a faster way to navigate these caves."
 msgstr ""
+"Hmm... a parede aqui parece muito fina e danificada. Vamos derrubá-la; pode "
+"nos oferecer um caminho mais rápido para percorrer estas cavernas."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:756
@@ -1174,18 +1146,20 @@ msgid ""
 "Look, the wall here seems to be very thin and damaged. We might be able to "
 "bring it down."
 msgstr ""
+"Olhem, a parede aqui parece muito fina e danificada. Talvez consigamos "
+"derrubá-la."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:760
 msgid "Do it. It can give us a faster way to traverse through these caves."
 msgstr ""
+"Faça isso. Pode nos dar um caminho mais rápido para atravessar estas "
+"cavernas."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:780
-#, fuzzy
-#| msgid "A large section of wall crumbles away."
 msgid "A large section of the wall collapses."
-msgstr "Uma grande parte da parede da caverna desmorrona."
+msgstr "Uma grande seção da parede desaba."
 
 #. [message]: role=Supporter
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:790
@@ -1508,18 +1482,13 @@ msgstr ""
 
 #. [message]: speaker=Hamel
 #: data/campaigns/Northern_Rebirth/scenarios/02_02_Meeting_With_Dwarves.cfg:116
-#, fuzzy
-#| msgid ""
-#| "Thank you, human. And you, Camerin. It is likewise a great relief to see "
-#| "that our allies of old have managed to break their bonds, and live as "
-#| "free men once again."
 msgid ""
-"Thank you, human. It is likewise a great relief to see that our allies of "
-"old have managed to break their bonds, and live as free men once again."
+"Thank you, human. It is likewise a great relief to see that our allies of old"
+" have managed to break their bonds, and live as free men once again."
 msgstr ""
-"Obrigado, humanos. E você também, Camerin. Ficamos muito felizes, também, em "
-"saber que nossos antigos aliados conseguiram se liberar de suas amarras e "
-"viverem novamente em liberdade."
+"Obrigado, humano. É igualmente um grande alívio ver que nossos antigos "
+"aliados conseguiram quebrar suas correntes e voltar a viver como homens "
+"livres."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_02_Meeting_With_Dwarves.cfg:123
@@ -2719,7 +2688,7 @@ msgstr "Não me diga."
 #. [message]: speaker=Abhai
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1029
 msgid "Be careful companions! There was a drake in this cage!"
-msgstr ""
+msgstr "Cuidado, companheiros! Havia um draconato nesta jaula!"
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1035
@@ -2740,16 +2709,12 @@ msgstr "(<i>Choro</i>)"
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1052
-#, fuzzy
-#| msgid ""
-#| "Bright Gods, such a fierce creature whimpering! What the heck have they "
-#| "done to it?"
 msgid ""
 "Bright Gods, such a fierce creature whimpering! What in the world have they "
 "done to it?"
 msgstr ""
-"Deuses da luz, uma criatura tão feroz quanto essa choramingando! Mas o que "
-"será que eles fizeram com ela?"
+"Deuses luminosos, uma criatura tão feroz ganindo assim! O que diabos fizeram "
+"com ele?"
 
 #. [message]: speaker=Camerin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1057
@@ -2769,7 +2734,7 @@ msgstr "Eu não sei, veja se aquilo fala."
 #. [message]: speaker=Abhai
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1086
 msgid "Have no fear, drake. We have no intentions to hurt you."
-msgstr ""
+msgstr "Não tenha medo, draconato. Não temos intenção alguma de machucá-lo."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1092
@@ -2793,16 +2758,12 @@ msgstr "É \"ele\", e sim, eles são criaturas muito inteligentes."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1114
-#, fuzzy
-#| msgid ""
-#| "Hush, I am trying to talk to him. Nope, we’ll never hurt you. But if you "
-#| "want to you can hurt some skeletons."
 msgid ""
-"Hush, I am trying to talk to him. Nope, we’ll never hurt you. But if you "
-"want to, you can hurt some skeletons."
+"Hush, I am trying to talk to him. Nope, we’ll never hurt you. But if you want"
+" to, you can hurt some skeletons."
 msgstr ""
-"Quieto, eu estou tentando falar com ele. Não, nós nunca te machucaríamos. "
-"Mas se você quiser, você pode machucar alguns esqueletos."
+"Psiu, estou tentando conversar com ele. Não, nunca vamos machucar você. Mas, "
+"se quiser, você pode machucar alguns esqueletos."
 
 #. [message]: speaker=Krash
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:1119
@@ -3286,21 +3247,17 @@ msgstr "(<i>Revirando os olhos</i>) Ah, a perigosa vida de um esqueleto."
 #. Krash has landed in one of the hexes of a small underground lake
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2043
 msgid "Wet."
-msgstr ""
+msgstr "Molhado."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2049
-#, fuzzy
-#| msgid "Hey, an underground lake."
 msgid "An underground lake."
-msgstr "Ei, um lago subterrâneo."
+msgstr "Um lago subterrâneo."
 
 #. [message]: speaker=Krash
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2074
-#, fuzzy
-#| msgid "Monsters"
 msgid "Monster! Kill!"
-msgstr "Monstros"
+msgstr "Monstro! Matar!"
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2080
@@ -3360,10 +3317,8 @@ msgstr "Quem é que ouza se aventurar nestes túneis?"
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2157
-#, fuzzy
-#| msgid "Tallin"
 msgid "I am Tallin."
-msgstr "Tallin"
+msgstr "Eu sou Tallin."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2163
@@ -3502,7 +3457,7 @@ msgstr "Ótimo. Homens,em frente!"
 #. [message]: speaker=Krash
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2269
 msgid "Corpse here... It stinks."
-msgstr ""
+msgstr "Cadáver aqui... Fede."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2275
@@ -3513,12 +3468,12 @@ msgstr "Eca, um corpo. E ele— (<i>nojo</i>) — fede!"
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2296
 msgid ""
 "Yet more bodies... I’ve noticed them drifting down the river as of late."
-msgstr ""
+msgstr "Ainda mais corpos... Tenho notado vários descendo o rio ultimamente."
 
 #. [message]: speaker=Krash
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2308
 msgid "More bodies. Float down river?"
-msgstr ""
+msgstr "Mais corpos. Boiam rio abaixo?"
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2314
@@ -3531,15 +3486,13 @@ msgstr ""
 
 #. [message]: speaker=Abhai
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2338
-#, fuzzy
-#| msgid "(<i>Sigh</i>) There doesn’t seem to be anything down this tunnel."
 msgid "There doesn’t seem to be anything this way other than another body."
-msgstr "(<i> Suspiro </i>) Pelo visto não há nada nesse túnel."
+msgstr "Não parece haver nada por aqui além de outro corpo."
 
 #. [message]: speaker=Krash
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2350
 msgid "Grrr... Cold. Wet. Mad."
-msgstr ""
+msgstr "Grrr... Frio. Molhado. Furioso."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2356
@@ -3693,7 +3646,7 @@ msgstr ""
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2850
 msgid "HAHAHAHA, THAT WEAPON CANNOT HARM ME!"
-msgstr ""
+msgstr "HAHAHAHA, ESSA ARMA NÃO PODE ME FERIR!"
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2855
@@ -3713,12 +3666,12 @@ msgstr "Caramba, como vamos matar ele? Essa arma é ineficiente!"
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2880
 msgid "YOUR WEAPONS CANNOT HARM ME, FOOLS!"
-msgstr ""
+msgstr "SUAS ARMAS NÃO PODEM ME FERIR, TOLOS!"
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2885
 msgid "We’ll have to try something else. Perhaps magic will help."
-msgstr ""
+msgstr "Teremos de tentar outra coisa. Talvez magia ajude."
 
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2895
@@ -3738,23 +3691,25 @@ msgstr "Vamos tentar usar alguma coisa diferente nele."
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2915
 msgid "HAHAHAHA, FOOL! THE COLD IS MY DOMAIN!"
-msgstr ""
+msgstr "HAHAHAHA, TOLO! O FRIO É O MEU DOMÍNIO!"
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2920
 msgid "I suppose we should’ve known better than to try freezing a Lich."
-msgstr ""
+msgstr "Acho que devíamos ter pensado melhor antes de tentar congelar um Lich."
 
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2930
 msgid "FOOLS! I FREED MYSELF OF WEAKNESS LONG AGO!"
-msgstr ""
+msgstr "TOLOS! LIVREI-ME DAS FRAQUEZAS HÁ MUITO TEMPO!"
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2935
 msgid ""
 "Even arcane weapons have no effect on him! We need an expert in white magic."
 msgstr ""
+"Nem mesmo armas arcanas têm efeito sobre ele! Precisamos de um especialista "
+"em magia branca."
 
 #. [message]: speaker=Malifor
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2950
@@ -3963,21 +3918,18 @@ msgid "Great! How about the weapons and armor?"
 msgstr "Ótimo! E quanto as armas e armaduras?"
 
 #. [message]: speaker=Hamel
-#. As you can see, Tallin there are a lot of them ready to be born into battle. Some of us dwarves are experts in the sword, mace, and bow and can aid your veterans in teaching others.
+#. As you can see, Tallin there are a lot of them ready to be born into battle.
+#. Some of us dwarves are experts in the sword, mace, and bow and can aid your
+#. veterans in teaching others.
 #: data/campaigns/Northern_Rebirth/scenarios/05a_02_Dealings.cfg:164
-#, fuzzy
-#| msgid ""
-#| "As ye ken see, Tallin, there be muckle heaps o’ them, all ready to be "
-#| "borne inta battle. And, some o’ us dwarves be experts in the sword, mace, "
-#| "and bow and ken aid yer veterans in teaching others."
 msgid ""
 "As ye can see, Tallin, there be muckle heaps o’ them, all ready to be borne "
 "inta battle. And, some o’ us dwarves be experts in the sword, mace, and bow "
 "and can aid yer veterans in teaching others."
 msgstr ""
-"Como pode ver, Tallin, temos pilhas e mais pilhas delas, todas prontas para "
-"verem combate. E, alguns dos ananos que são peritos com a espada, a maça e o "
-"arco, e estão interessados em ensinar outros guerreiros."
+"Como ocê pode ver, Tallin, tem um montão deles prontinho pra ir pra batalha. "
+"E alguns de nós anões somos mestres na espada, na maça e no arco, e podemos "
+"ajudar seus veteranos a ensinar os outros."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_02_Dealings.cfg:169
@@ -5669,22 +5621,18 @@ msgstr ""
 "em frente com esse ataque, é imperativo que sejamos rápidos."
 
 #. [story]
-#. My shinsplitters are invaluable for this kind of job. They are brave warriors and don't stop fighting until either they or their opponent lies dead. No fortress can stand against them.
+#. My shinsplitters are invaluable for this kind of job. They are brave
+#. warriors and don't stop fighting until either they or their opponent lies
+#. dead. No fortress can stand against them.
 #: data/campaigns/Northern_Rebirth/scenarios/08a_Elvish_Princess.cfg:73
-#, fuzzy
-#| msgid ""
-#| "My Shinsplitters be invaluable for this kind o’ job. They be braw "
-#| "warriors and dinna stop their assault till either they or their opponent "
-#| "lie dae. Nae a fortress ken stand against them."
 msgid ""
 "My Shinsplitters be invaluable for this kind o’ job. They be braw warriors "
 "and dinna stop their assault till either they or their opponent lie dae. Nae "
 "a fortress can stand against them."
 msgstr ""
-"Meus Rachacanelas são inestimáveis para esse tipo de trabalho. Eles não "
-"ferozes e nunca recuam, e só param de atacar quando eles ou os seus "
-"oponentes morrem. Nenhuma fortaleza consegue resistir contra eles por muito "
-"tempo."
+"Meus Rachadores de Canela não têm preço pra esse tipo de serviço. São "
+"guerreiros bravos e num param o ataque até que eles ou o inimigo caiam "
+"mortos. Nenhuma fortaleza aguenta contra eles."
 
 #. [story]
 #: data/campaigns/Northern_Rebirth/scenarios/08a_Elvish_Princess.cfg:75
@@ -6017,19 +5965,14 @@ msgstr ""
 
 #. [message]: speaker=Elenia
 #: data/campaigns/Northern_Rebirth/scenarios/09a_Introductions.cfg:252
-#, fuzzy
-#| msgid ""
-#| "Then Tallin and his band hunted down Malifor and destroyed him. Now Lord "
-#| "Tallin is building an alliance of humans, dwarves, dead mages and "
-#| "whatever critters he can find to crush the orcs."
 msgid ""
 "Then Lord Tallin and his band hunted down Malifor and destroyed him. He is "
-"now building an alliance of humans, dwarves, dead mages and whatever "
-"critters he can find to crush the orcs."
+"now building an alliance of humans, dwarves, dead mages and whatever critters"
+" he can find to crush the orcs."
 msgstr ""
-"E então Tallin e seu bando caçaram Malifor e o destruíram. Agora, Lorde "
-"Tallin está construindo uma aliança de humanos, anões, magos mortos e "
-"quaisquer criaturas que ele consiga encontrar para esmagar os orcs."
+"Então Lorde Tallin e seu bando caçaram Malifor e o destruíram. Agora ele está"
+" construindo uma aliança de humanos, anões, magos mortos e quaisquer "
+"criaturas que consiga encontrar para esmagar os orcs."
 
 #. [message]: speaker=Eryssa
 #: data/campaigns/Northern_Rebirth/scenarios/09a_Introductions.cfg:257
@@ -7684,19 +7627,14 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Northern_Rebirth/scenarios/12a_Get_the_Gold.cfg:88
-#, fuzzy
-#| msgid ""
-#| "The torrent of childhood memories and the depth of her grief left her "
-#| "unable to speak. She and Tallin sat together silently holding each-other "
-#| "for some time."
 msgid ""
 "The torrent of childhood memories and the depth of her grief left her unable "
 "to speak. She and Tallin sat together silently holding each other for some "
 "time."
 msgstr ""
-"A enchente de lembranças da infância e a profundidade de sua dor a deixou "
-"incapacitada de falar. Ela e Tallin ficaram sentados juntos em silêncio "
-"abraçados por algum tempo."
+"A torrente de lembranças da infância e a profundidade de sua dor a deixaram "
+"incapaz de falar. Ela e Tallin permaneceram sentados em silêncio, abraçados "
+"por algum tempo."
 
 #. [part]
 #: data/campaigns/Northern_Rebirth/scenarios/12a_Get_the_Gold.cfg:91

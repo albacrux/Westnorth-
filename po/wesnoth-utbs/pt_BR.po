@@ -116,7 +116,7 @@ msgstr "Soldado"
 #. [campaign]: id=Under_the_Burning_Suns
 #: data/campaigns/Under_the_Burning_Suns/_main.cfg:31
 msgid "Apocalyptic"
-msgstr ""
+msgstr "Apocalíptico"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Desert_Champion.cfg, line: 4
@@ -282,7 +282,7 @@ msgstr "Mal"
 #. [side]
 #: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg:114
 msgid "Animals"
-msgstr ""
+msgstr "Animais"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 119
@@ -620,24 +620,22 @@ msgstr ""
 "Eu já te disse, o céu esta limpo e vazio. Agora venha rápido, seu bobo, "
 "outros podem precisar de nossa ajuda."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 245
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 245
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg,
+# line: 245
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg,
+# line: 245
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg:293
-#, fuzzy
-#| msgid ""
-#| "What’s happened? Oh Eloh, the craters are everywhere, everything is gone, "
-#| "ruined. I can hardly recognize our village. I didn’t think it could be "
-#| "this bad."
 msgid ""
 "What’s happened? Oh Eloh! The craters are everywhere. Everything is gone, "
 "ruined! I can hardly recognize our village. I didn’t think it could be this "
 "bad."
 msgstr ""
-"O que aconteceu? Por Eloh, tem crateras pra todos os lados, tudo foi "
-"destruido, só restam ruínas. Eu mal posso reconhecer nossa aldeia. Eu não "
-"achei que a situação fosse tão ruim."
+"O que aconteceu? Oh, Eloh! Há crateras por toda parte. Tudo se foi, "
+"arruinado! Mal consigo reconhecer nossa aldeia. Não pensei que pudesse ser "
+"tão terrível."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 249
@@ -1104,7 +1102,7 @@ msgstr ""
 #. [message]: speaker=unit
 #: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg:874
 msgid "Wandering Dustboks... A pity they only come to us now."
-msgstr ""
+msgstr "Dustboks Errantes... Uma pena que só venham até nós agora."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 808
@@ -2101,6 +2099,7 @@ msgstr ""
 msgid ""
 "It’s a pack of Wandering Scarabs! They must’ve been burrowed under the sand."
 msgstr ""
+"É um bando de Escaravelhos Errantes! Devem ter ficado enterrados sob a areia."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/02_Across_the_Harsh_Sands.cfg, line: 587
@@ -2679,6 +2678,8 @@ msgid ""
 "Phew, thank goodness that this oasis is here! I was beginning to worry that "
 "it might have been a mirage, but it appears to be real!"
 msgstr ""
+"Ufa, ainda bem que este oásis está aqui! Eu estava começando a me preocupar "
+"que pudesse ser uma miragem, mas parece real!"
 
 #. [message]: speaker=Nym
 #: data/campaigns/Under_the_Burning_Suns/scenarios/02_Across_the_Harsh_Sands.cfg:1501
@@ -2687,16 +2688,18 @@ msgid ""
 "who’s to say we might not have encountered a mirage under some other "
 "conditions?"
 msgstr ""
+"De fato, sua cautela era justificada; o oásis pode ser real desta vez, mas "
+"quem garante que não encontraríamos uma miragem em outras condições?"
 
 #. [message]: speaker=Zhul
 #: data/campaigns/Under_the_Burning_Suns/scenarios/02_Across_the_Harsh_Sands.cfg:1506
 msgid "It has been known to happen before."
-msgstr ""
+msgstr "Já se sabe que isso aconteceu antes."
 
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/02_Across_the_Harsh_Sands.cfg:1510
 msgid "I don’t even want to think about something like that. Onwards!"
-msgstr ""
+msgstr "Não quero nem pensar em algo assim. Avante!"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/02_Across_the_Harsh_Sands.cfg, line: 1564
@@ -7481,21 +7484,14 @@ msgstr ""
 "avançando. Eles devem pensar que a lava vai nos deter. Bom, vamos mostrar a "
 "eles. Vai ser necessário mais do que um pouco de calor para nos deter!"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg, line: 1003
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg, line: 1003
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg,
+# line: 1003
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg,
+# line: 1003
 #. [message]: speaker=narrator
 #: data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg:957
-#, fuzzy
-#| msgid ""
-#| "Any unit that ends its turn on a lava hex, except those who can fly over "
-#| "the lava, will take 25 damage at the beginning of the next turn. This "
-#| "lava damage can kill units. Flying units will just take $heat_damage "
-#| "damage per turn when flying over lava, though they too can die if they "
-#| "spend too much time over it. Also because of the heat in the cavern, all "
-#| "units on cave floor hexes will take $heat_damage damage at the start of "
-#| "each turn. This heat damage can reduce a unit to 1 hit point, but it "
-#| "can’t kill it."
 msgid ""
 "Any unit that ends its turn on a lava hex, except those who can fly over the "
 "lava, will take $lava_damage damage at the beginning of the next turn. This "
@@ -7503,15 +7499,11 @@ msgid ""
 "per turn when flying over lava, though they too can die if they spend too "
 "much time over it."
 msgstr ""
-"Qualquer unidade que terminar o seu turno em um hexágono de lava, exceto "
-"unidades que podem voar sobre a lava, receberá 25 pontos de dano no início "
-"do próximo turno. O dano da lava pode matar unidades. Unidades voadoras só "
-"levarão $heat_damage de dano por turno que estejam voajando por sobre a "
-"lava, embora elas também morram se passar muito tempo na lava. Além disso, "
-"por conta do calor da caverna, todas as unidades em hexágonos de piso de "
-"caverna levarão $heat_damage de dano no começo de cada turno. Este dano por "
-"conta do calor pode reduzir a vida da unidade a 1 ponto de vida, mas não "
-"matá-la."
+"Qualquer unidade que termine seu turno em um hexágono de lava, exceto aquelas"
+" capazes de voar sobre a lava, sofrerá $lava_damage de dano no início do "
+"próximo turno. Este dano de lava pode matar unidades. Unidades voadoras "
+"sofrerão apenas $heat_damage de dano por turno ao voar sobre a lava, embora "
+"também possam morrer se passarem tempo demais sobre ela."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg:962
@@ -7521,6 +7513,10 @@ msgid ""
 "reduce a unit to 1 hit point, but, unlike the lava damage, the heat damage "
 "can’t kill the unit."
 msgstr ""
+"Além disso, por causa do calor na caverna, todas as unidades em hexágonos de "
+"piso de caverna sofrerão $heat_damage de dano no início de cada turno. Este "
+"dano de calor pode reduzir uma unidade a 1 ponto de vida, mas, diferentemente"
+" do dano de lava, o dano de calor não pode matar a unidade."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/06a_In_the_Tunnels_of_Trolls.cfg, line: 1102
@@ -18583,12 +18579,12 @@ msgstr "Kelur"
 #. [side]: type=Orcish Shaman, id=Zoldak
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:164
 msgid "Zoldak"
-msgstr ""
+msgstr "Zoldak"
 
 #. [side]: type=Saurian Seer, id=Tchoyob
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:311
 msgid "Tchoyob"
-msgstr ""
+msgstr "Tchoyob"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 325
@@ -18699,6 +18695,8 @@ msgid ""
 "The jungle here doesn’t want to answer me, as if afraid of indescribable "
 "horrors within it. As much as I love nature, this place frightens me."
 msgstr ""
+"A selva aqui não quer me responder, como se temesse horrores indescritíveis "
+"dentro dela. Por mais que eu ame a natureza, este lugar me assusta."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 533
@@ -18737,6 +18735,8 @@ msgid ""
 "The trees themselves seem against my presence here. They give me an ominous "
 "feeling as if something bad is going to happen if I stay here."
 msgstr ""
+"As próprias árvores parecem contrárias à minha presença aqui. Elas me dão uma"
+" sensação sinistra, como se algo ruim fosse acontecer se eu ficar aqui."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 555
@@ -18834,12 +18834,15 @@ msgid ""
 "This thing... instead of speaking to nature, it controls it! Destroy it, "
 "quickly!"
 msgstr ""
+"Essa coisa... em vez de falar com a natureza, ela a controla! Destruam-na, "
+"depressa!"
 
 #. [message]: speaker=Zhul
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:751
 msgid ""
 "This alien thing... Indescribable, yet so vile. It can’t be anything good."
 msgstr ""
+"Essa coisa alienígena... Indescritível, porém tão vil. Não pode ser nada bom."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 630
@@ -18983,104 +18986,101 @@ msgid ""
 "straight away. In any case, feel free to make use of our camp as it seems "
 "that we have common enemies."
 msgstr ""
+"Bem-vindos. Eu já sabia que vocês viriam, mas não esperava que chegassem tão "
+"depressa. De qualquer forma, sintam-se à vontade para usar nosso acampamento,"
+" já que parece que temos inimigos em comum."
 
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:996
 msgid "Thank you Shaman. We will do so. Now, I wonder where the merfolk are?"
 msgstr ""
+"Obrigado, Xamã. Faremos isso. Agora, pergunto-me onde estão os tritões?"
 
 #. [message]: speaker=Graghht
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1007
 msgid ""
-"Since you entered our fort, use it for your troops. Get them here quickly "
-"and help us."
+"Since you entered our fort, use it for your troops. Get them here quickly and"
+" help us."
 msgstr ""
+"Já que vocês entraram em nosso forte, usem-no para suas tropas. Tragam-nas "
+"para cá depressa e ajudem-nos."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 705
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 705
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 705
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 705
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1011
-#, fuzzy
-#| msgid ""
-#| "I have captured the keep. This castle is somewhat ruined, but it will "
-#| "serve our purposes. Now, I wonder where the merfolk are?"
 msgid ""
 "Thank you, Sovereign. They will come here soon. Now, I wonder where the "
 "merfolk are?"
 msgstr ""
-"Eu capturei a torre de menagem. Este castelo está está caindo aos pedaços, "
-"mas servirá para os nossos propósitos. Agora, me pergunto, onde será que "
-"estão os merfolks?"
+"Obrigado, Soberano. Eles virão para cá em breve. Agora, pergunto-me onde "
+"estão os tritões?"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 705
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 705
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 705
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 705
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1018
-#, fuzzy
-#| msgid ""
-#| "I have captured the keep. This castle is somewhat ruined, but it will "
-#| "serve our purposes. Now, I wonder where the merfolk are?"
 msgid ""
-"I have captured the keep. The castle is not in good condition but at least "
-"it will serve our purposes. Now, I wonder where the merfolk are?"
+"I have captured the keep. The castle is not in good condition but at least it"
+" will serve our purposes. Now, I wonder where the merfolk are?"
 msgstr ""
-"Eu capturei a torre de menagem. Este castelo está está caindo aos pedaços, "
-"mas servirá para os nossos propósitos. Agora, me pergunto, onde será que "
-"estão os merfolks?"
+"Capturei a torre de menagem. O castelo não está em boas condições, mas ao "
+"menos servirá aos nossos propósitos. Agora, pergunto-me onde estão os "
+"tritões?"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 726
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 726
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 726
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 726
 #. [message]: race=merman
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1042
-#, fuzzy
-#| msgid ""
-#| "Fear not, here we are! We have explored the southern half of the island. "
-#| "And except for those lizards you found, and some abandoned villages, it "
-#| "seem to be empty. We captured those villages for you, to help support "
-#| "your troops."
 msgid ""
 "Fear not, here we are! We have explored the southern half of the island. And "
 "we found lizards living there, and some abandoned villages."
 msgstr ""
-"Não tema, aqui estamos nós! Nós exploramos a parte sul da ilha. E exceto "
-"pelos lagartos que vocês encontraram, e algumas aldeias abandonadas, tudo "
-"parece vazio. Nós capturamos aquelas aldeias para vocês, para ajudar as suas "
-"tropas."
+"Não temam, aqui estamos! Exploramos a metade sul da ilha. E encontramos "
+"lagartos vivendo lá, além de algumas aldeias abandonadas."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 737
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 737
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 737
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 737
 #. [message]: speaker=Nym
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1047
-#, fuzzy
-#| msgid "Thanks, I think we’re going to need all the support we can get."
 msgid ""
-"Thanks, I think that villages are important but right now we’re going to "
-"need all the support we can get to help our new allies here."
+"Thanks, I think that villages are important but right now we’re going to need"
+" all the support we can get to help our new allies here."
 msgstr ""
-"Obrigado, acho que precisaremos de toda a ajuda que pudermos conseguir."
+"Obrigado, acho que aldeias são importantes, mas agora vamos precisar de todo "
+"o apoio que pudermos conseguir para ajudar nossos novos aliados aqui."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 791
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 791
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 791
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 791
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1100
-#, fuzzy
-#| msgid ""
-#| "Now that we’ve set up a base of operations we should make our way to the "
-#| "black citadel in the mountains at the center of the island. I bet it’s "
-#| "somewhere in the middle of that dark jungle."
 msgid ""
 "Now that we’ve set up a base of operations we should make our way to the "
 "black citadel in the mountains at the center of the island. It should be not "
 "too far away."
 msgstr ""
-"Agora que montamos uma base de operações, está na hora de irmos para a "
-"cidadela negra nas montanhas no centro da ilha. Aposto que fica em algum "
-"lugar no meio desta selva sombria."
+"Agora que estabelecemos uma base de operações, devemos seguir para a cidadela"
+" negra nas montanhas no centro da ilha. Não deve ficar muito longe."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 858
@@ -19090,15 +19090,16 @@ msgstr ""
 msgid "Feel the cold touch of death!"
 msgstr "Sinta o toque gelado da morte!"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 877
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 877
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 877
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 877
 #. [message]: speaker=Tchoyob
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1168
-#, fuzzy
-#| msgid "I will slaughter you all and bathe in your blood!"
 msgid "I will slaughter you all and feast upon your bodies!"
-msgstr "Eu matarei todos vocês e me banharei em seu sangue!"
+msgstr "Vou massacrar todos vocês e me banquetear com seus corpos!"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/12_The_Final_Confrontation.cfg, line: 821
@@ -19122,26 +19123,29 @@ msgid ""
 "We won’t be controlled any more! We will reclaim this island as rightfully "
 "ours! Destroy the false god! Rebuild the legacy of our ancestors!"
 msgstr ""
+"Não seremos mais controlados! Reivindicaremos esta ilha como legitimamente "
+"nossa! Destruam a falsa deusa! Reconstruam o legado de nossos ancestrais!"
 
 #. [message]: speaker=Graghht
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1229
 msgid "Protect the shaman that gave us freedom! Slaughter our enemies!"
-msgstr ""
+msgstr "Protejam o xamã que nos deu liberdade! Massacrem nossos inimigos!"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/05_A_Subterranean_Struggle.cfg, line: 480
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/05_A_Subterranean_Struggle.cfg, line: 480
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/05_A_Subterranean_Struggle.cfg,
+# line: 480
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/05_A_Subterranean_Struggle.cfg,
+# line: 480
 #. [message]: speaker=Nym
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1234
-#, fuzzy
-#| msgid "What are they like?"
 msgid "What are they doing here?"
-msgstr "E como são eles?"
+msgstr "O que eles estão fazendo aqui?"
 
 #. [message]: speaker=Graghht
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1255
 msgid "Graaaaaaaaaaaaaaaaaaaaaghht!"
-msgstr ""
+msgstr "Graaaaaaaaaaaaaaaaaaaaaghht!"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 897
@@ -19155,36 +19159,34 @@ msgstr ""
 "Chegamos ao que parece ser a cidadela, mas ela está cercada por uma enorme "
 "muralha de obsidiana polida. Eu não consigo achar nenhuma entrada."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 908
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 908
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 908
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 908
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1296
-#, fuzzy
-#| msgid ""
-#| "There’s got to be something here. The orc and skeleton must have been "
-#| "guarding some sort of entrance."
 msgid ""
 "There’s got to be something here. The saurian and skeleton must have been "
 "guarding some sort of entrance."
 msgstr ""
-"Tem que haver alguma coisa aqui. O orc e o esqueleto deviam estar guardando "
+"Tem que haver algo aqui. O sauriano e o esqueleto deviam estar guardando "
 "algum tipo de entrada."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 914
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 914
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 914
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 914
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1302
-#, fuzzy
-#| msgid ""
-#| "Are you sure? Search carefully. The orc and skeleton must have been "
-#| "guarding some sort of entrance."
 msgid ""
 "Are you sure? Search carefully. The saurian and skeleton must have been "
 "guarding some sort of entrance."
 msgstr ""
-"Você tem certeza? Procure atentamente. O orc e o esqueleto deviam estar "
+"Tem certeza? Procurem com cuidado. O sauriano e o esqueleto deviam estar "
 "guardando algum tipo de entrada."
 
 #
@@ -19201,43 +19203,39 @@ msgstr ""
 "nenhuma forma de abrí-la. Tudo o que vejo são duas minúsculas fechaduras na "
 "pedra. Agora, onde será que encontraremos as chaves corretas?"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 933
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 933
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 933
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 933
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1322
-#, fuzzy
-#| msgid ""
-#| "Hey, what about the two keys that we found on the bodies of the undead "
-#| "and orc leaders?"
 msgid ""
 "Hey, what about the two keys that we found on the bodies of the undead and "
 "saurian leaders?"
 msgstr ""
-"Ei, e aquelas duas chaves que encontramos nos corpos dos líderes dos mortos-"
-"vivos e dos orcs?"
+"Ei, e as duas chaves que encontramos nos corpos dos líderes morto-vivo e "
+"sauriano?"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 946
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 946
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 946
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 946
 #. [message]: speaker=Kaleh
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1329
-#, fuzzy
-#| msgid ""
-#| "I have an idea. I bet Eloh has given them to those she trusts most. And "
-#| "one orc and one skeleton were guarding the door. The keys must be being "
-#| "held by one of each faction. I bet the leaders would be in charge of such "
-#| "valuable objects."
 msgid ""
 "I have an idea. I bet Eloh has given them to those she trusts most. And one "
 "saurian and one skeleton were guarding the door. The keys must be being held "
-"by one of each faction. I bet the leaders would be in charge of such "
-"valuable objects."
+"by one of each faction. I bet the leaders would be in charge of such valuable"
+" objects."
 msgstr ""
-"Eu tenho uma ideia. Aposto que Eloh as deu para aqueles que ela mais confia. "
-"E um orc e um esqueleto estavam protegendo a porta. Cada facção deve estar "
-"em pose de uma das chaves. Aposto que objetos tão valiosos quanto estes "
-"estariam na pose dos líderes."
+"Tenho uma ideia. Aposto que Eloh as entregou àqueles em quem mais confia. E "
+"um sauriano e um esqueleto estavam guardando a porta. As chaves devem estar "
+"com alguém de cada facção. Aposto que os líderes ficariam encarregados de "
+"objetos tão valiosos."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 994
@@ -19638,17 +19636,17 @@ msgstr ""
 #. [message]: speaker=Graghht
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1820
 msgid "I am going in to help too!"
-msgstr ""
+msgstr "Vou entrar para ajudar também!"
 
 #. [message]: speaker=Zoldak
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1836
 msgid "Go after them. We will stay here and protect the entrance."
-msgstr ""
+msgstr "Vão atrás deles. Ficaremos aqui e protegeremos a entrada."
 
 #. [message]: speaker=Zoldak
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1854
 msgid "We will stay here and protect the entrance."
-msgstr ""
+msgstr "Ficaremos aqui e protegeremos a entrada."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 1459
@@ -21341,28 +21339,23 @@ msgstr "Acho que teremos que ir até lá para descobrir. Vamos!"
 msgid "Human Commander"
 msgstr "Comandante Humano"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/units/humans/Human_Commander.cfg, line: 37
-# File: data/campaigns/Under_the_Burning_Suns/units/humans/Human_Commander.cfg, line: 37
+# File: data/campaigns/Under_the_Burning_Suns/units/humans/Human_Commander.cfg,
+# line: 37
+# File: data/campaigns/Under_the_Burning_Suns/units/humans/Human_Commander.cfg,
+# line: 37
 #. [unit_type]: id=Human Commander, race=human
 #: data/campaigns/Under_the_Burning_Suns/units/humans/Human_Commander.cfg:31
-#, fuzzy
-#| msgid ""
-#| "In this new harsh world, might often makes right and these commanders are "
-#| "strong enough to rise to positions of leadership. Leading small groups of "
-#| "warriors, commanders rally their troops around them and show no mercy to "
-#| "their enemies, striking fiercely with both sword and bow."
 msgid ""
 "In this new harsh world, might often makes right and these Commanders are "
 "strong enough to rise to positions of leadership. Leading small groups of "
 "warriors, Commanders rally their troops around them and show no mercy to "
 "their enemies, striking fiercely with both sword and bow."
 msgstr ""
-"Neste severo mundo novo, a força é a lei, e estes comandantes são fortes o "
-"suficiente para chegarem em posições de liderança. Liderando pequenos grupos "
-"de guerreiros, comandantes organizam suas tropas ao seu redor, e não mostram "
-"piedade para seus inimigos, atacando ferozmente tanto com a espada quanto "
-"com o arco."
+"Neste novo mundo implacável, a força muitas vezes dita o direito, e estes "
+"Comandantes são fortes o suficiente para ascender a posições de liderança. "
+"Liderando pequenos grupos de guerreiros, Comandantes reúnem suas tropas ao "
+"redor de si e não mostram piedade aos inimigos, golpeando ferozmente tanto "
+"com espada quanto com arco."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/monsters/Alien_Body.cfg, line: 5
@@ -21594,15 +21587,14 @@ msgstr "um Diabo de Poeira mais forte"
 msgid "a taller Dust Devil"
 msgstr "um Diabo de Poeira mais alto"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg, line: 82
-# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg, line: 82
+# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg,
+# line: 82
+# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg,
+# line: 82
 #. [advancement]: id=Dust3
 #: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg:162
-#, fuzzy
-#| msgid "a stronger Dust Devil"
 msgid "a bigger Dust Devil"
-msgstr "um Diabo de Poeira mais forte"
+msgstr "um Demônio da Poeira maior"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg, line: 4
@@ -21612,30 +21604,24 @@ msgstr "um Diabo de Poeira mais forte"
 msgid "Flesh Golem"
 msgstr "Golem de Carne"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg, line: 25
-# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg, line: 25
+# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg,
+# line: 25
+# File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg,
+# line: 25
 #. [unit_type]: id=Flesh Golem, race=monster
 #: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg:25
-#, fuzzy
-#| msgid ""
-#| "Incredibly strong constructs, flesh golems are created by powerful "
-#| "necromancers from the bodies of fallen warriors. Though these golems "
-#| "dutifully follow every command, and attack their enemies with ceaseless "
-#| "rage, the madness that possesses them has occasionally caused them to "
-#| "turn on their masters."
 msgid ""
 "Incredibly strong constructs, Flesh Golems are created by powerful "
 "necromancers from the bodies of fallen warriors. Though these Golems "
-"dutifully follow every command, and attack their enemies with ceaseless "
-"rage, the madness that possesses them has occasionally caused them to turn "
-"on their masters."
+"dutifully follow every command, and attack their enemies with ceaseless rage,"
+" the madness that possesses them has occasionally caused them to turn on "
+"their masters."
 msgstr ""
-"Constructos incrívelmente fortes, golens de carne são criadospor poderosos "
-"necromantes a partir dos corpos de guerreiros mortos. Embora estes golens "
-"obedientemente sigam os comandos que lhes são dados e ataquem os seus "
-"inimigos com fúria incessante, a loucura que toma conta deles de vez em "
-"quando faz com que eles se virem contra os seus mestres."
+"Construtos incrivelmente fortes, Golens de Carne são criados por necromantes "
+"poderosos a partir dos corpos de guerreiros caídos. Embora esses Golens "
+"cumpram obedientemente cada ordem e ataquem seus inimigos com fúria "
+"incessante, a loucura que os possui ocasionalmente faz com que se voltem "
+"contra seus mestres."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg, line: 30
@@ -21773,28 +21759,19 @@ msgstr "Quesnoth Arqueiro"
 
 #. [unit_type]: id=Quenoth Archer, race=quenoth
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Archer.cfg:22
-#, fuzzy
-#| msgid ""
-#| "With the open sands providing much less protection than the old forests "
-#| "did, the wide ranks of elvish archers that once formed the core of the "
-#| "elvish military have all but disappeared. Instead, the few who still "
-#| "dedicate themselves to the traditional weapon of their ancestors practice "
-#| "the art from the saddle, allowing them to more easily avoid the perils of "
-#| "melee combat."
 msgid ""
 "With the open sands providing much less protection than the old forests did, "
 "the wide ranks of Elvish Archers that once formed the core of the elvish "
 "military have all but disappeared. Instead, the few who still dedicate "
-"themselves to the traditional weapon of their ancestors practice the art "
-"from the saddle, allowing them to more easily avoid the perils of melee "
-"combat."
+"themselves to the traditional weapon of their ancestors practice the art from"
+" the saddle, allowing them to more easily avoid the perils of melee combat."
 msgstr ""
-"Com as areias do deserto oferecendo muito menos proteção do que as antigas "
-"florestas ofereciam, as vastas fileiras de arqueiros élficos que um dia "
-"formaram o núcleo dos exércitos élficos desapareceu. Ao contrário de "
-"antigamente, os poucos que ainda se dedicam as tradicionais armas de seus "
-"ancestrais praticam a arte a partir da sela, o que lhes permite a evitar os "
-"perigos do combate corpo-a-corpo com maior facilidade."
+"Com as areias abertas oferecendo muito menos proteção do que as antigas "
+"florestas ofereciam, as vastas fileiras de Arqueiros Élficos que outrora "
+"formavam o núcleo do exército élfico praticamente desapareceram. Em vez "
+"disso, os poucos que ainda se dedicam à arma tradicional de seus ancestrais "
+"praticam a arte montados, permitindo-lhes evitar mais facilmente os perigos "
+"do combate corpo a corpo."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Desert_Champion.cfg, line: 4
@@ -21843,27 +21820,21 @@ msgstr "glaive"
 msgid "Corrupted Elf"
 msgstr "Elfo Corrompido"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/units/elves/Corrupted_Elf.cfg, line: 18
-# File: data/campaigns/Under_the_Burning_Suns/units/elves/Corrupted_Elf.cfg, line: 18
+# File: data/campaigns/Under_the_Burning_Suns/units/elves/Corrupted_Elf.cfg,
+# line: 18
+# File: data/campaigns/Under_the_Burning_Suns/units/elves/Corrupted_Elf.cfg,
+# line: 18
 #. [unit_type]: id=Corrupted Quenoth Elf, race=quenoth
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Corrupted_Elf.cfg:19
-#, fuzzy
-#| msgid ""
-#| "Imbued with a dark spirit these corrupted elves combine unhuman strength "
-#| "with potent magics to create formidable opponents. Though the elvish body "
-#| "often decays quickly, these abominations are potent weapons of the undead "
-#| "lords."
 msgid ""
-"Imbued with a dark spirit these Corrupted Elves combine unhuman strength "
-"with potent magics to create formidable opponents. Though the elvish body "
-"often decays quickly, these abominations are potent weapons of the undead "
-"lords."
+"Imbued with a dark spirit these Corrupted Elves combine unhuman strength with"
+" potent magics to create formidable opponents. Though the elvish body often "
+"decays quickly, these abominations are potent weapons of the undead lords."
 msgstr ""
-"Imbuído com um espírito malígno, estes elfos corrompidos combinam força "
-"sobrehumana com magias fortes para criar oponentes formidáveis. Embora o "
-"corpo élfico se decomponha rapidamente, estas abominações são armas "
-"poderosas para os lordes mortos-vivos."
+"Imbuídos de um espírito sombrio, estes Elfos Corrompidos combinam força "
+"desumana com magias potentes para criar oponentes formidáveis. Embora o corpo"
+" élfico frequentemente se decomponha depressa, essas abominações são armas "
+"potentes dos senhores mortos-vivos."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Corrupted_Elf.cfg, line: 32
@@ -21965,33 +21936,22 @@ msgstr "Póquixu"
 
 #. [unit_type]: id=Quenoth Dustbok, race=monster
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Dustbok.cfg:19
-#, fuzzy
-#| msgid ""
-#| "Dustboks are nimble, graceful creatures whose timid and peaceful nature "
-#| "stands in sharp contrast to the harsh land in which they live. Because "
-#| "the scorched land cannot support herds or even territorial neighbors, "
-#| "dustboks are solitary wanderers and yet still social, curious, and "
-#| "willing to cooperate with anyone if it leads to food. While this behavior "
-#| "has led to the death of many a foolish dustbok, it has made them "
-#| "excellent partners to the Quenoth Elves, who value their speed and "
-#| "agility."
 msgid ""
 "Dustboks are nimble, graceful creatures whose timid and peaceful nature "
 "stands in sharp contrast to the harsh land in which they live. Because the "
 "scorched land cannot support herds or even territorial neighbors, Dustboks "
 "are solitary wanderers and yet still social, curious, and willing to "
-"cooperate with anyone if it leads to food. While this behavior has led to "
-"the death of many a foolish Dustbok, it has made them excellent partners to "
-"the Quenoth Elves, who value their speed and agility."
+"cooperate with anyone if it leads to food. While this behavior has led to the"
+" death of many a foolish Dustbok, it has made them excellent partners to the "
+"Quenoth Elves, who value their speed and agility."
 msgstr ""
-"Poquíxus são criaturas ágeis e elegantes cuja natureza tímida e pacífica é "
-"um grande contraste com a terra cruél que eles habitam. Por conta da terra "
-"não ser capaz de sustentar rebanhos ou até territórios vizinhos, poquíxus "
-"vagam sozinhos, mas ainda assim são criaturas sociais, curiosas e sempre "
-"dispostas à cooperar com qualquer um que os levará até a comida. Embora este "
-"comportamento tenha levado à morte de muitos poquíxus, ele faz com que eles "
-"sejam ótimos parceiros para os Elfos de Quesnoth, os quais apreciam a "
-"velocidade e agilidade deles."
+"Dustboks são criaturas ágeis e graciosas cuja natureza tímida e pacífica "
+"contrasta fortemente com a terra implacável em que vivem. Como a terra "
+"abrasada não suporta rebanhos nem sequer vizinhos territoriais, os Dustboks "
+"são errantes solitários e, ainda assim, sociais, curiosos e dispostos a "
+"cooperar com qualquer um se isso levar a alimento. Embora esse comportamento "
+"tenha levado à morte de muitos Dustboks incautos, fez deles excelentes "
+"parceiros dos Elfos Quenoth, que valorizam sua velocidade e agilidade."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Desert_Fighter.cfg, line: 5
@@ -22040,15 +22000,6 @@ msgstr "Quenoth Flanqueador"
 
 #. [unit_type]: id=Quenoth Flanker, race=quenoth
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Flanker.cfg:23
-#, fuzzy
-#| msgid ""
-#| "Some fighters find that their true talents lie not within rigid spear "
-#| "ranks, but out in the sands, striking at the flanks and rear of enemy "
-#| "forces. Fast and nimble, these elves make use of the weaknesses in enemy "
-#| "formations to disrupt their lines and sow chaos on the battlefield. In "
-#| "more cutthroat conflicts, Flankers even rely on the use of poison — a "
-#| "tool whose use was frowned on by their ancestors — to cripple their foes "
-#| "before charging in for the finish."
 msgid ""
 "Some Fighters find that their true talents lie not within rigid spear ranks, "
 "but out in the sands, striking at the flanks and rear of enemy forces. Fast "
@@ -22058,13 +22009,13 @@ msgid ""
 "frowned on by their ancestors — to cripple their foes before charging in for "
 "the finish."
 msgstr ""
-"Alguns guerreiros descobrem que seu talento não se encontra em fileiras "
-"imóveis de lanças, mas sim nas areias do deserto, atacando os flancos e a "
-"retaguarda das forças inimigas. Rápidos e ágeis, estes elfos se aproveitam "
-"dos pontos fracos na formação inimiga para romper suas linhas e plantar o "
-"caos no campo de batalha. Em conflitos mais mortais, Flanqueadores até mesmo "
-"fazem uso de venenos — uma ferramenta a qual seus ancestrais desaprovavam o "
-"uso — para enfraquecer seus inimigos antes deles derrotá-los."
+"Alguns Guerreiros descobrem que seus verdadeiros talentos não estão em "
+"fileiras rígidas de lanças, mas nas areias abertas, golpeando os flancos e a "
+"retaguarda das forças inimigas. Rápidos e ágeis, esses elfos aproveitam as "
+"fraquezas nas formações inimigas para romper suas linhas e semear o caos no "
+"campo de batalha. Em conflitos mais impiedosos, Flanqueadores chegam a "
+"recorrer ao veneno — uma ferramenta malvista por seus ancestrais — para "
+"debilitar seus inimigos antes de avançar para o golpe final."
 
 #. [attack]: type=pierce
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Flanker.cfg:46
@@ -22355,12 +22306,12 @@ msgstr "areia"
 #. [advancement]: id=natures_aid
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Shyde.cfg:127
 msgid "Connection with Nature"
-msgstr ""
+msgstr "Conexão com a Natureza"
 
 #. [advancement]: id=extra_natures_aid
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Shyde.cfg:175
 msgid "Nature Aid"
-msgstr ""
+msgstr "Auxílio da Natureza"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Desert_Sentinel.cfg, line: 114
@@ -22728,10 +22679,8 @@ msgstr "Espadachim"
 
 #. [advancement]: id=strength_training
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:146
-#, fuzzy
-#| msgid "Stamina Training"
 msgid "Strength Training"
-msgstr "Treinamento de Estamina"
+msgstr "Treinamento de Força"
 
 #. [advancement]: id=bowmanship_training
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:158
@@ -22741,20 +22690,18 @@ msgstr "Treino com Arco"
 
 #. [advancement]: id=strong_shots
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:175
-#, fuzzy
-#| msgid "Strong Strikes"
 msgid "Strong Shots"
-msgstr "Ataques Fortes"
+msgstr "Tiros Fortes"
 
 #. [advancement]: id=Bowman
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:187
 msgid "Bowman"
-msgstr ""
+msgstr "Arqueiro"
 
 #. [advancement]: id=piercing_shot
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:207
 msgid "Piercing Shot"
-msgstr ""
+msgstr "Tiro Perfurante"
 
 #. [advancement]: id=stronger_grip
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:233
@@ -22815,17 +22762,22 @@ msgstr "Lento"
 msgid "Opportunist"
 msgstr "Oportunista"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 657
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 676
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 657
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg, line: 676
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 657
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 676
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 657
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg,
+# line: 676
 #. [advancement]: id=leading
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:386
-#, fuzzy
-#| msgid "Leader"
 msgid "Leading"
-msgstr "Líder"
+msgstr "Liderança"
 
 #. [advancement]: id=accurate_strikes
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:423
@@ -22871,7 +22823,7 @@ msgstr "Flechas Gêmeas"
 #. [advancement]: id=snipe
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:570
 msgid "Snipe"
-msgstr ""
+msgstr "Tiro Preciso"
 
 #. [advancement]: id=footwork
 #: data/campaigns/Under_the_Burning_Suns/units/quenoth/Youth.cfg:617
@@ -23124,26 +23076,21 @@ msgstr ""
 msgid "Spider Lich"
 msgstr "Lich Aracnídeo"
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg, line: 18
-# File: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg, line: 18
+# File: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg,
+# line: 18
+# File: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg,
+# line: 18
 #. [unit_type]: id=Spider Lich, race=undead
 #: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg:18
-#, fuzzy
-#| msgid ""
-#| "No one is quite sure how spider liches are created, but they are a "
-#| "horrific sight to behold. Crawling around on huge skeletal legs, and "
-#| "wielding huge magical staves, these abominations are fearsome undead "
-#| "foes. "
 msgid ""
 "No one is quite sure how Spider Liches are created, but they are a horrific "
 "sight to behold. Crawling around on huge skeletal legs, and wielding huge "
 "magical staves, these abominations are fearsome undead foes."
 msgstr ""
-"Ninguém sabe ao certo como liches aracnídeos são criados, mas todos sabem "
-"que eles são seres horríveis. Rastejando com suas enormes pernas "
-"esqueléticas, e empunhando enormes varinhas, estas abominações são temíveis "
-"oponentesmortos-vivos. "
+"Ninguém tem muita certeza de como Liches Aranha são criados, mas são uma "
+"visão horrenda de se contemplar. Rastejando sobre enormes pernas esqueléticas"
+" e empunhando enormes cajados mágicos, essas abominações são temíveis "
+"inimigos mortos-vivos."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/elves/Kaleh.cfg, line: 340
@@ -23187,20 +23134,12 @@ msgstr "Desconhecida"
 
 #. [race]: id=hidden_race
 #: data/campaigns/Under_the_Burning_Suns/units/units.cfg:22
-#, fuzzy
-#| msgid ""
-#| "\n"
-#| "\n"
-#| "The race of this unit cannot be revealed yet. You must discover it in the "
-#| "game to be allowed to see its description."
 msgid ""
 "The race of this unit cannot be revealed yet. You must discover it in the "
 "game to be allowed to see its description."
 msgstr ""
-"\n"
-"\n"
-"A raça desta unidade ainda não pode ser revelada. Você primeiro precisa "
-"descobri-lá dentro do jaogo para poder ver a sua descrição."
+"A raça desta unidade ainda não pode ser revelada. Você precisa descobri-la no"
+" jogo para poder ver sua descrição."
 
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:40
 msgid ""
@@ -23334,29 +23273,26 @@ msgstr ""
 "Esta unidade possui ataques que afetam uma grande área ao redor do "
 "conjurador."
 
-#
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/09_Blood_is_Thicker_Than_Water.cfg, line: 178
-# File: data/campaigns/Under_the_Burning_Suns/scenarios/09_Blood_is_Thicker_Than_Water.cfg, line: 178
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/09_Blood_is_Thicker_Than_Water.cfg,
+# line: 178
+# File:
+# data/campaigns/Under_the_Burning_Suns/scenarios/09_Blood_is_Thicker_Than_Water.cfg,
+# line: 178
 #. [dummy]: id=blast
 #. weapon special
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:472
-#, fuzzy
-#| msgid "Alastra"
 msgid "blast"
-msgstr "Alastra"
+msgstr "explosão"
 
 #. [dummy]: id=blast
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:473
-#, fuzzy
-#| msgid ""
-#| "This weapon, when used offensively, deals damage to all units adjacent to "
-#| "the caster when it hits."
 msgid ""
-"This weapon, when used offensively, deals damage to all units adjacent to "
-"the enemy when it hits."
+"This weapon, when used offensively, deals damage to all units adjacent to the"
+" enemy when it hits."
 msgstr ""
-"Esta arma, quando usada ofensivamente, danifica todas as unidades ao redor "
-"do seu conjurador quando ela acertar o ataque."
+"Esta arma, quando usada ofensivamente, causa dano a todas as unidades "
+"adjacentes ao inimigo quando acerta."
 
 #. [dummy]: id=blast
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:475
@@ -23420,7 +23356,7 @@ msgstr "propulsão à vento +"
 #. [chance_to_hit]: id=parry_offense_only_{VALUE}
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:693
 msgid "parry offense only: + $sub%"
-msgstr ""
+msgstr "aparar apenas no ataque: + $sub%"
 
 #. [chance_to_hit]: id=parry_offense_only_{VALUE}
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:694
@@ -23428,16 +23364,19 @@ msgid ""
 "This unit sees its defense reinforced by $sub% when this weapon is used "
 "offensively"
 msgstr ""
+"Esta unidade tem sua defesa reforçada em $sub% quando esta arma é usada "
+"ofensivamente"
 
 #. [chance_to_hit]: id=parry{VALUE}
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:705
 msgid "parry: + ($sub)"
-msgstr ""
+msgstr "aparar: + ($sub)"
 
 #. [chance_to_hit]: id=parry{VALUE}
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:706
 msgid "This unit sees its defense reinforced by $sub% when this weapon is used"
 msgstr ""
+"Esta unidade tem sua defesa reforçada em $sub% quando esta arma é usada"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/undead/Ethereal_Ghost.cfg, line: 18
@@ -23659,12 +23598,12 @@ msgstr "Estupefada"
 #. [chance_to_hit]: id=self_dazed
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1024
 msgid "accuracy:"
-msgstr ""
+msgstr "precisão:"
 
 #. [chance_to_hit]: id=self_dazed
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1025
 msgid "Because this unit is dazed, its accuracy is decreased by 10%"
-msgstr ""
+msgstr "Por estar atordoada, a precisão desta unidade é reduzida em 10%"
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/units/monsters/Alien_Spire.cfg, line: 4
@@ -23712,21 +23651,15 @@ msgid "cooldown 2"
 msgstr "recarga 2"
 
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1422
-#, fuzzy
-#| msgid "After using this attack, you can't use it during your next turn."
 msgid "After using this attack, you can’t use it during your next turn."
 msgstr ""
-"Depois de usar este ataque, você não pode usá-lo novamente no seu próximo "
-"turno."
+"Após usar este ataque, você não poderá usá-lo durante o seu próximo turno."
 
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1425
-#, fuzzy
-#| msgid ""
-#| "After using this attack, you can't use it during your next two turns."
 msgid "After using this attack, you can’t use it during your next two turns."
 msgstr ""
-"Depois de usar este ataque, você não pode usá-lo novamente pelos seus "
-"próximos dois turnos."
+"Após usar este ataque, você não poderá usá-lo durante os seus próximos dois "
+"turnos."
 
 #. [dummy]: id=pierce
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1486
@@ -23785,16 +23718,18 @@ msgid ""
 "decreases the chance of being hit by them by 10% each, until the end of the "
 "fight."
 msgstr ""
+"No ataque, cada acerto bem-sucedido aumenta a chance de acertar o oponente e "
+"reduz a chance de ser acertado por ele em 10% cada, até o final da luta."
 
 #. [heals]: id=natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1842
 msgid "nature’s aid +2"
-msgstr ""
+msgstr "auxílio da natureza +2"
 
 #. [heals]: id=natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1843
 msgid "female^nature’s aid +2"
-msgstr ""
+msgstr "auxílio da natureza +2"
 
 #. [heals]: id=natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1844
@@ -23802,6 +23737,8 @@ msgid ""
 "All units on this unit’s side, regardless of distance, will heal themselves "
 "for 2 HP when starting their turn in forest or fungus."
 msgstr ""
+"Todas as unidades do lado desta unidade, independentemente da distância, "
+"curarão a si mesmas em 2 PV ao iniciar seu turno em floresta ou fungo."
 
 #. [heals]: id=natures_aid
 #. [heals]: id=extra_natures_aid
@@ -23811,28 +23748,27 @@ msgid ""
 "This ability will not cure an affected unit of poison, however, only delay "
 "its effect."
 msgstr ""
+"Esta habilidade, porém, não cura uma unidade afetada de veneno, apenas "
+"retarda seu efeito."
 
-#
 # File: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg, line: 75
 # File: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg, line: 75
 #. [heals]: id=natures_aid
 #. [heals]: id=extra_natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1846
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1873
-#, fuzzy
-#| msgid " This unit is capable of basic healing and slowing dehydration."
 msgid "This unit is capable of basic healing and slowing dehydration."
-msgstr " Esta unidade é capaz de curar e impedir que desidratação piore."
+msgstr "Esta unidade é capaz de cura básica e de retardar a desidratação."
 
 #. [heals]: id=extra_natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1869
 msgid "nature’s aid +4"
-msgstr ""
+msgstr "auxílio da natureza +4"
 
 #. [heals]: id=extra_natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1870
 msgid "female^nature’s aid +4"
-msgstr ""
+msgstr "auxílio da natureza +4"
 
 #. [heals]: id=extra_natures_aid
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1871
@@ -23840,16 +23776,18 @@ msgid ""
 "All units on this unit’s side, regardless of distance, will heal themselves "
 "for 4 HP when starting their turn in forest or fungus."
 msgstr ""
+"Todas as unidades do lado desta unidade, independentemente da distância, "
+"curarão a si mesmas em 4 PV ao iniciar seu turno em floresta ou fungo."
 
 #. [dummy]: id=corrupting_influence
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1893
 msgid "corrupting influence"
-msgstr ""
+msgstr "influência corruptora"
 
 #. [dummy]: id=corrupting_influence
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1894
 msgid "female^corrupting influence"
-msgstr ""
+msgstr "influência corruptora"
 
 #. [dummy]: id=corrupting_influence
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1895
@@ -23857,6 +23795,8 @@ msgid ""
 "Controls nature to deal 1 point of damage to enemy units standing in forest "
 "or fungus at the beginning of their turn."
 msgstr ""
+"Controla a natureza para causar 1 ponto de dano a unidades inimigas que "
+"estejam em floresta ou fungo no início de seu turno."
 
 #. [dummy]: id=corrupting_influence
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1896
@@ -23864,31 +23804,30 @@ msgid ""
 "Cannot kill a unit, does not grant XP but stacks with other abilities with "
 "the same name."
 msgstr ""
+"Não pode matar uma unidade, não concede XP, mas acumula com outras "
+"habilidades de mesmo nome."
 
-#
 # File: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg, line: 75
 # File: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg, line: 75
 #. [dummy]: id=corrupting_influence
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1897
-#, fuzzy
-#| msgid " This unit is capable of basic healing and slowing dehydration."
 msgid "This unit is capable of control over nature."
-msgstr " Esta unidade é capaz de curar e impedir que desidratação piore."
+msgstr "Esta unidade é capaz de controlar a natureza."
 
 #. [extra_attack]: id=intercept
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1939
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1940
-#, fuzzy
-#| msgid "pierce"
 msgid "intercept"
-msgstr "perfurar"
+msgstr "interceptar"
 
 #. [extra_attack]: id=intercept
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1941
 msgid ""
-"When an enemy unit enters an adjacent space, the wielder immediately "
-"executes an uncountered intercepting strike with this weapon."
+"When an enemy unit enters an adjacent space, the wielder immediately executes"
+" an uncountered intercepting strike with this weapon."
 msgstr ""
+"Quando uma unidade inimiga entra em um espaço adjacente, o portador executa "
+"imediatamente um golpe de interceptação sem contra-ataque com esta arma."
 
 #. [extra_attack]: id=intercept
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1942
@@ -23896,6 +23835,8 @@ msgid ""
 "Delivers a full-power, uncountered attack when enemies move to an adjacent "
 "space. Activates once per turn."
 msgstr ""
+"Desfere um ataque de força total e sem contra-ataque quando inimigos se movem"
+" para um espaço adjacente. Ativa-se uma vez por turno."
 
 #
 # File: data/campaigns/Under_the_Burning_Suns/scenarios/01_The_Morning_After.cfg, line: 26
