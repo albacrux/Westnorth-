@@ -19,43 +19,30 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Poedit 3.6\n"
 
-#
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 11
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 11
 #. [campaign]: id=Heir_To_The_Throne_Classic
 #. [achievement_group]
 #: data/campaigns/Heir_To_The_Throne_Classic/_main.cfg:12
 #: data/campaigns/Heir_To_The_Throne_Classic/achievements.cfg:3
-#, fuzzy
-#| msgid "Heir to the Throne"
 msgid "Heir to the Throne, Classic"
-msgstr "Herdeiro do Trono"
+msgstr "Herdeiro do Trono, Clássico"
 
-#
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 12
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 12
 #. [campaign]: id=Heir_To_The_Throne_Classic
 #: data/campaigns/Heir_To_The_Throne_Classic/_main.cfg:15
-#, fuzzy
-#| msgid "HttT"
 msgid "HttTC"
-msgstr "HdT"
+msgstr "HdTC"
 
-#
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 19
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 19
 #. [campaign]: id=Heir_To_The_Throne_Classic
 #: data/campaigns/Heir_To_The_Throne_Classic/_main.cfg:23
-#, fuzzy
-#| msgid ""
-#| "Fight to regain the throne of Wesnoth, of which you are the legitimate "
-#| "heir.\n"
-#| "\n"
 msgid ""
 "Fight to regain the throne of Wesnoth, of which you are the legitimate heir."
 msgstr ""
-"Lute para recuperar o trono de Wesnoth, do qual você é o herdeiro legítimo.\n"
-"\n"
+"Lute para recuperar o trono de Wesnoth, do qual você é o herdeiro legítimo."
 
 #. [campaign]: id=Heir_To_The_Throne_Classic
 #: data/campaigns/Heir_To_The_Throne_Classic/_main.cfg:25
@@ -64,6 +51,9 @@ msgid ""
 "historical reasons. Also optionally includes the old <i>Battle Training</i> "
 "tutorial."
 msgstr ""
+"Esta é a versão original desta campanha clássica, preservada por razões "
+"históricas. Também inclui opcionalmente o antigo tutorial <i>Treinamento de "
+"Batalha</i>."
 
 #
 # File: data/campaigns/Heir_To_The_Throne/_main.cfg, line: 21
@@ -158,12 +148,12 @@ msgstr "Miscelânea"
 #. [achievement]: id=completed
 #: data/campaigns/Heir_To_The_Throne_Classic/achievements.cfg:7
 msgid "Trained for Battle"
-msgstr ""
+msgstr "Treinado para a Batalha"
 
 #. [achievement]: id=completed
 #: data/campaigns/Heir_To_The_Throne_Classic/achievements.cfg:8
 msgid "Complete the old <i>Battle Training</i> tutorial."
-msgstr ""
+msgstr "Conclua o antigo tutorial <i>Treinamento de Batalha</i>."
 
 #
 # File: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg, line: 4
@@ -12310,21 +12300,18 @@ msgstr ""
 "Maldita. Seu exército está se deparando com a morte neste exato momento. Os "
 "Clãs chegaram para destroná-la, impostora!"
 
-#
-# File: data/campaigns/Heir_To_The_Throne/scenarios/24_Battle_for_Wesnoth.cfg, line: 243
-# File: data/campaigns/Heir_To_The_Throne/scenarios/24_Battle_for_Wesnoth.cfg, line: 243
+# File: data/campaigns/Heir_To_The_Throne/scenarios/24_Battle_for_Wesnoth.cfg,
+# line: 243
+# File: data/campaigns/Heir_To_The_Throne/scenarios/24_Battle_for_Wesnoth.cfg,
+# line: 243
 #. [message]: speaker=Li'sar
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/24_Battle_for_Wesnoth.cfg:237
-#, fuzzy
-#| msgid ""
-#| "Surrender, mother. The land’s blood is spent. I have come to take my "
-#| "rightful place."
 msgid ""
-"Surrender, Mother. The land’s blood is spent. I have come to take my "
-"rightful place."
+"Surrender, Mother. The land’s blood is spent. I have come to take my rightful"
+" place."
 msgstr ""
-"Renda-se, mãe. O sangue da terra está esgotado. Eu vim para tomar o meu "
-"lugar de direito."
+"Renda-se, Mãe. O sangue desta terra já foi derramado demais. Vim reivindicar "
+"o lugar que é meu por direito."
 
 #
 # File: data/campaigns/Heir_To_The_Throne/scenarios/24_Battle_for_Wesnoth.cfg, line: 247
@@ -12916,18 +12903,10 @@ msgstr ""
 msgid "Sea Orc"
 msgstr "Orc Marinho"
 
-#
 # File: data/campaigns/Heir_To_The_Throne/units/Sea_Orc.cfg, line: 17
 # File: data/campaigns/Heir_To_The_Throne/units/Sea_Orc.cfg, line: 17
 #. [unit_type]: id=Sea Orc, race=orc
 #: data/campaigns/Heir_To_The_Throne_Classic/units/Sea_Orc.cfg:32
-#, fuzzy
-#| msgid ""
-#| "While often viewed as inferior to their land-loving counterparts, Sea "
-#| "Orcs represent a great leap for all goblins as they have adapted to "
-#| "aquatic environments. With their curved swords they are competent "
-#| "fighters, although their lack of a ranged attack and poor defense on land "
-#| "do represent strategic weaknesses."
 msgid ""
 "While often viewed as inferior to their land-loving counterparts, Sea Orcs "
 "represent a great leap for all orcs and goblins as they have adapted to "
@@ -12935,11 +12914,11 @@ msgid ""
 "although their lack of a ranged attack and poor defense on land do represent "
 "strategic weaknesses."
 msgstr ""
-"Embora geralmente vistos como inferiores ao seus homólogos amantes da terra, "
-"Orcs Marinhos representam um grande salto para todos os hóblins por eles "
-"terem se adaptado a ambientes aquáticos. Com suas espadas curvas eles são "
-"guerreiros competentes, apesar de sua falta de ataque à distância e pouca "
-"defesa em terra representem fraquezas estratégicas."
+"Embora muitas vezes sejam vistos como inferiores aos seus parentes "
+"terrestres, os Orcs Marinhos representam um grande avanço para todos os orcs "
+"e goblins por terem se adaptado a ambientes aquáticos. Com suas espadas "
+"curvas, são lutadores competentes, embora a falta de ataque à distância e a "
+"defesa fraca em terra firme representem fraquezas estratégicas."
 
 #
 # File: data/campaigns/Heir_To_The_Throne/units/Sleeping_Gryphon.cfg, line: 4
@@ -12974,14 +12953,16 @@ msgstr ""
 #. [firststrike]: id=initiative
 #: data/campaigns/Heir_To_The_Throne_Classic/utils/abilities.cfg:8
 msgid "first strike"
-msgstr ""
+msgstr "primeiro ataque"
 
 #. [firststrike]: id=initiative
 #: data/campaigns/Heir_To_The_Throne_Classic/utils/abilities.cfg:9
 msgid ""
-"When under initiative influence, this unit always strikes first when "
-"attacked by melee weapon, even if they are defending."
+"When under initiative influence, this unit always strikes first when attacked"
+" by melee weapon, even if they are defending."
 msgstr ""
+"Sob a influência de iniciativa, esta unidade sempre ataca primeiro quando "
+"atacada por uma arma corpo a corpo, mesmo quando está defendendo."
 
 #. [firststrike]: id=initiative
 #: data/campaigns/Heir_To_The_Throne_Classic/utils/abilities.cfg:10

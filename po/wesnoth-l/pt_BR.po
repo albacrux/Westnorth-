@@ -23,7 +23,7 @@ msgstr "Liberdade"
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:20
 msgid "1x enemies"
-msgstr ""
+msgstr "1x inimigos"
 
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:20
@@ -33,7 +33,7 @@ msgstr "Fácil"
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:21
 msgid "2x enemies"
-msgstr ""
+msgstr "2x inimigos"
 
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:21
@@ -43,12 +43,12 @@ msgstr "Normal"
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:22
 msgid "3x enemies"
-msgstr ""
+msgstr "3x inimigos"
 
 #. [campaign]: id=Liberty
 #: data/campaigns/Liberty/_main.cfg:22
 msgid "Hard"
-msgstr ""
+msgstr "Difícil"
 
 #. [campaign]: id=Liberty
 #. "marchlander" is archaic English for an inhabitant of a border region, not to be confused with "marshlander"
@@ -72,12 +72,15 @@ msgid "(Novice level, 7 scenarios.)"
 msgstr "(Nível Novato, 7 cenários.)"
 
 #. [campaign]: id=Liberty
-#. this campaign is not a direct continuation of the story and characters, but is next chronologically and is the recommended next campaign
+#. this campaign is not a direct continuation of the story and characters, but
+#. is next chronologically and is the recommended next campaign
 #: data/campaigns/Liberty/_main.cfg:31
 msgid ""
 "The saga continues in\n"
 "<i>Heir to the Throne</i>"
 msgstr ""
+"A saga continua em\n"
+"<i>Herdeiro do Trono</i>"
 
 #. [about]
 #: data/campaigns/Liberty/_main.cfg:35
@@ -106,24 +109,19 @@ msgstr "Dê-me Liberdade ou Dê-me Morte!"
 
 #. [achievement]: id=liberty_or_death
 #: data/campaigns/Liberty/achievements.cfg:8
-#, fuzzy
-#| msgid "Complete Civil Disobedience with at least 3 peasants remaining."
 msgid "Complete <i>Civil Disobedience</i> with at least 3 peasants remaining."
-msgstr "Complete Desobediência Civil com pelo menos 3 camponeses vivos."
+msgstr ""
+"Conclua <i>Desobediência Civil</i> com pelo menos 3 camponeses restantes."
 
 #. [achievement]: id=liberty_nameless
 #: data/campaigns/Liberty/achievements.cfg:14
-#, fuzzy
-#| msgid "The Nameless General"
 msgid "The Nameless Guard"
-msgstr "O general sem nome"
+msgstr "O Guarda Sem Nome"
 
 #. [achievement]: id=liberty_nameless
 #: data/campaigns/Liberty/achievements.cfg:15
-#, fuzzy
-#| msgid "Find out the name of the general in Unlawful Orders."
 msgid "Discover the name of the royal guard in <i>Unlawful Orders</i>."
-msgstr "Descubra o nome do general em Ordens Caóticas."
+msgstr "Descubra o nome do guarda real em <i>Ordens Ilícitas</i>."
 
 #. [achievement]: id=liberty_iron
 #: data/campaigns/Liberty/achievements.cfg:21
@@ -132,10 +130,8 @@ msgstr "Harper vs. Golias"
 
 #. [achievement]: id=liberty_iron
 #: data/campaigns/Liberty/achievements.cfg:22
-#, fuzzy
-#| msgid "Defeat an Iron Mauler with Harper in Hide and Seek."
 msgid "Defeat an Iron Mauler with Harper in <i>Hide and Seek</i>."
-msgstr "Derrote um Demolidor de Ferro com Harper em Esconde-esconde."
+msgstr "Derrote um Demolidor de Ferro com Harper em <i>Esconde-Esconde</i>."
 
 #. [achievement]: id=liberty_hunter
 #. this is the achievement for the scenario The Hunters
@@ -145,10 +141,8 @@ msgstr "Caçador Perfeito"
 
 #. [achievement]: id=liberty_hunter
 #: data/campaigns/Liberty/achievements.cfg:30
-#, fuzzy
-#| msgid "Complete The Hunters with no losses"
 msgid "Complete <i>The Hunters</i> with no losses."
-msgstr "Complete Os Caçadores sem nenhuma perda"
+msgstr "Conclua <i>Os Caçadores</i> sem perdas."
 
 #. [achievement]: id=liberty_army
 #: data/campaigns/Liberty/achievements.cfg:36
@@ -157,10 +151,8 @@ msgstr "Força Bruta é Inútil Sem Estratégia"
 
 #. [achievement]: id=liberty_army
 #: data/campaigns/Liberty/achievements.cfg:37
-#, fuzzy
-#| msgid "On Challenging difficulty, defeat Dommel in Glory."
 msgid "On Challenging difficulty, defeat Dommel in <i>Glory</i>."
-msgstr "Na dificuldade Desafiador, derrote Dommel em Glória."
+msgstr "Na dificuldade Desafiadora, derrote Dommel em <i>Glória</i>."
 
 #. [scenario]: id=01_The_Raid
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:4
@@ -314,7 +306,7 @@ msgstr "Gorokh"
 #. [event]
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:173
 msgid "Gruk"
-msgstr ""
+msgstr "Gruk"
 
 #. [message]: speaker=Fal Khag
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:195
@@ -527,21 +519,17 @@ msgstr "Góblin bobo."
 
 #. [message]: speaker=unit
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:406
-#, fuzzy
-#| msgid ""
-#| "Hey, someone left their pack here. I could use it to carry some more "
-#| "rocks."
 msgid ""
 "Hey, someone left their pack here. I could use it to carry some heavier "
 "rocks."
 msgstr ""
-"Ei, alguém esqueceu a sua mochila aqui. Eu posso usar ela pra carregar mais "
-"pedras."
+"Ei, alguém deixou uma mochila aqui. Posso usar isso para carregar pedras mais"
+" pesadas."
 
 #. [message]: speaker=narrator
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:433
 msgid "Your footpad has gained +1 ranged damage!"
-msgstr ""
+msgstr "Seu salteador ganhou +1 de dano à distância!"
 
 #. [message]: speaker=unit
 #: data/campaigns/Liberty/scenarios/01_The_Raid.cfg:445
@@ -894,7 +882,7 @@ msgstr "Sim, foras-da-lei."
 #. [message]: speaker=narrator
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:527
 msgid "Your units — formerly <i>neutral</i> — are now <i>chaotic</i>!"
-msgstr ""
+msgstr "Suas unidades — antes <i>neutras</i> — agora são <i>caóticas</i>!"
 
 #. [message]: speaker=Reinforcement Knight
 #: data/campaigns/Liberty/scenarios/02_Civil_Disobedience.cfg:561
@@ -1193,7 +1181,7 @@ msgstr "Água fresca e deliciosa!"
 #. [message]: speaker=narrator
 #: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:445
 msgid "Your unit has gained +1 maximum hitpoints!"
-msgstr ""
+msgstr "Sua unidade ganhou +1 de pontos de vida máximos!"
 
 #. [message]: speaker=Urk Delek
 #: data/campaigns/Liberty/scenarios/03_A_Strategy_Of_Hope.cfg:461
@@ -1308,10 +1296,8 @@ msgstr "Elensefar"
 
 #. [objective]: condition=win
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:194
-#, fuzzy
-#| msgid "Defeat both enemy leaders"
 msgid "Defeat the enemy leader"
-msgstr "Derrote os líderes inimigos"
+msgstr "Derrote o líder inimigo"
 
 #. [objective]: condition=lose
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:206
@@ -1319,17 +1305,18 @@ msgid "Death of Maddock"
 msgstr "Morte de Maddock"
 
 #. [event]
-#. "Daneth" is the name of Lord Maddock's late son. This ship also appears in HttT's S10, with the same name.
+#. "Daneth" is the name of Lord Maddock's late son. This ship also appears in
+#. HttT's S10, with the same name.
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:255
 msgid "The Daneth"
-msgstr ""
+msgstr "O Daneth"
 
 #. [event]
 #. [unit]: type=Skiff, id=Skiff
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:256
 #: data/campaigns/Liberty/scenarios/05_Hide_and_Seek.cfg:330
 msgid "Mary’s Minnow"
-msgstr ""
+msgstr "Peixinho de Mary"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:315
@@ -1357,48 +1344,40 @@ msgstr ""
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:328
-#, fuzzy
-#| msgid ""
-#| "That was partially my fault, since I was not able to send a messenger to "
-#| "you in time. I shall have to inform you now. Five weeks ago, at the Ford "
-#| "of Abez, Queen Asheviere’s men allied themselves with the northern orcs "
-#| "and betrayed King Garard II."
 msgid ""
 "That was partially my fault, since I was not able to send a messenger to you "
-"in time. I shall have to inform you now. Five weeks ago, at the Ford of "
-"Abez, King Garard II of Wesnoth was murdered."
+"in time. I shall have to inform you now. Five weeks ago, at the Ford of Abez,"
+" King Garard II of Wesnoth was murdered."
 msgstr ""
-"Nisto eu sou parcialmente culpado, pois não fui capaz de enviar um "
-"mensageiro para você a tempo. Tenho que lhe informar agora. Cinco semanas "
-"atrás, no Forde de Abez, os homens da Rainha Asheviere se aliaram aos orcs "
-"do norte e traíram o Rei Garand II."
+"Isso foi em parte culpa minha, já que não consegui enviar um mensageiro a "
+"tempo. Terei de informar você agora. Há cinco semanas, no Vau de Abez, o Rei "
+"Garard II de Wesnoth foi assassinado."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:332
 msgid ""
 "Officially, one of his captains committed the crime. Unofficially, it is "
 "rumored that Queen Asheviere and her son Eldred were involved. Either way, "
-"Prince Eldred fell in battle not long after, upon which Asheviere claimed "
-"the throne."
+"Prince Eldred fell in battle not long after, upon which Asheviere claimed the"
+" throne."
 msgstr ""
+"Oficialmente, um de seus capitães cometeu o crime. Extraoficialmente, corre o"
+" boato de que a Rainha Asheviere e seu filho Eldred estavam envolvidos. De "
+"qualquer forma, o Príncipe Eldred caiu em batalha pouco depois, e então "
+"Asheviere tomou o trono."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:336
-#, fuzzy
-#| msgid ""
-#| "Since Prince Eldred died in the battle, the Queen took the throne and has "
-#| "been consolidating her power. Part of that has been bringing the elders "
-#| "from the local villages here, forcing them to swear allegiance to her. "
-#| "That was the purpose of that patrol."
 msgid ""
 "The Queen is not popular. She is at war with supporters of the old king, and "
-"searches far and wide for new conscripts. Part of that has been taking "
-"elders from the local villages, forcing them to swear allegiance to her. "
-"That was the purpose of that patrol."
+"searches far and wide for new conscripts. Part of that has been taking elders"
+" from the local villages, forcing them to swear allegiance to her. That was "
+"the purpose of that patrol."
 msgstr ""
-"Como o Príncipe Eldred morreu na batalha, a Rainha assumiu o trono e veio "
-"consolidando o seu poder. Ela tem trazido os anciões das aldeias locais para "
-"cá, onde os força a jurar lealdade para ela. Este era o objetivo da patrulha."
+"A Rainha não é popular. Ela está em guerra contra os apoiadores do antigo rei"
+" e procura novos recrutas por toda parte. Parte disso envolve levar anciãos "
+"das aldeias locais, obrigando-os a jurar lealdade a ela. Esse era o propósito"
+" daquela patrulha."
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:340
@@ -1428,11 +1407,16 @@ msgstr ""
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:352
 msgid ""
-"They will not come. I do not intend to pick a side in Wesnoth’s conflict, "
-"and the Queen knows better than to try to force my hand. It is true that she "
+"They will not come. I do not intend to pick a side in Wesnoth’s conflict, and"
+" the Queen knows better than to try to force my hand. It is true that she "
 "maintains a large garrison south at the great fortress of Halstead, but even "
 "should they mobilize all their troops, I doubt they could take Elensefar."
 msgstr ""
+"Eles não virão. Não pretendo escolher um lado no conflito de Wesnoth, e a "
+"Rainha sabe bem demais que não deve tentar forçar minha mão. É verdade que "
+"ela mantém uma grande guarnição ao sul, na grande fortaleza de Halstead, mas "
+"mesmo que mobilizassem todas as tropas, duvido que conseguissem tomar "
+"Elensefar."
 
 #. [message]: speaker=Harper
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:356
@@ -1446,12 +1430,17 @@ msgstr ""
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:360
 msgid ""
-"Yes, I am aware of Queen Asheviere’s propensity for hiring orcs to "
-"supplement her forces. I have begun expanding my army as well, although I "
-"think hostilities are unlikely. But the population of Elensefar is small, "
-"and we are not in the habit of maintaining a large standing army. It will "
-"take time to assemble mercenaries of the right caliber."
+"Yes, I am aware of Queen Asheviere’s propensity for hiring orcs to supplement"
+" her forces. I have begun expanding my army as well, although I think "
+"hostilities are unlikely. But the population of Elensefar is small, and we "
+"are not in the habit of maintaining a large standing army. It will take time "
+"to assemble mercenaries of the right caliber."
 msgstr ""
+"Sim, estou ciente da tendência da Rainha Asheviere de contratar orcs para "
+"reforçar suas forças. Também comecei a expandir meu exército, embora ache "
+"improváveis hostilidades diretas. Mas a população de Elensefar é pequena, e "
+"não temos o hábito de manter um grande exército permanente. Levará tempo para"
+" reunir mercenários do calibre certo."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:364
@@ -1462,6 +1451,11 @@ msgid ""
 "wizard and his rebels have suffered several defeats. I have some concessions "
 "that I shall have to make..."
 msgstr ""
+"O tratado entre Elensefar e Wesnoth é antigo, e não acredito que Sua "
+"Majestade pretenda rompê-lo. Mas não posso me dar ao luxo de fazer inimigos "
+"em Weldyn, como você certamente entende. Asheviere parece estar vencendo sua "
+"guerra civil. O mago e seus rebeldes sofreram várias derrotas. Terei de fazer"
+" algumas concessões..."
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:368
@@ -1475,6 +1469,9 @@ msgid ""
 "arise. I am already in covert communication with— ...listen, there is a "
 "bigger picture here, Baldras."
 msgstr ""
+"Não coloque palavras na minha boca. Estou mais do que disposto a agir caso "
+"seja necessário. Já estou em comunicação secreta com— ...escute, há um quadro"
+" maior aqui, Baldras."
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:376
@@ -1513,16 +1510,12 @@ msgstr "Olha só! Tesouros enterrados!"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:440
-#, fuzzy
-#| msgid ""
-#| "It says, “Here lies Daneth, child of the Light, loyal defender of Lord "
-#| "and Land.” Whoever that was."
 msgid ""
 "It says, “Here lies Daneth, child of the Light, loyal defender of Lord and "
 "Land.”"
 msgstr ""
-"Está escrito, \"Aqui jaz Daneth, filho da Luz, Leal defensor do Senhor e da "
-"Terra.\" Seja lá quem seja."
+"Está escrito: “Aqui jaz Daneth, filho da Luz, defensor leal de seu Senhor e "
+"de sua Terra.”"
 
 #. [message]: speaker=Baldras
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:444
@@ -1614,10 +1607,8 @@ msgstr ""
 
 #. [modify_unit]
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:890
-#, fuzzy
-#| msgid "General Kestrel"
 msgid "Kestrel"
-msgstr "General Kestrel"
+msgstr "Kestrel"
 
 #. [message]: speaker=second_unit
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:897
@@ -1626,23 +1617,15 @@ msgstr "Quem é você? O quê é você?"
 
 #. [message]: speaker=Kestrel
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:901
-#, fuzzy
-#| msgid ""
-#| "We... are accursed. We were the soldiers of Prince Eldred, the King’s son "
-#| "and betrayer... when the Prince was slain at the hands of the mage "
-#| "Delfador, those of us who bore witness to it were warped into these "
-#| "twisted forms. Now, our mortal bodies pass... into another plane of "
-#| "hellish existence..."
 msgid ""
-"We... are accursed. We were the soldiers of Prince Eldred, the King’s son "
-"and betrayer... when the Prince stooped to black magic, we were damned... "
-"those of us who bore witness were warped into these twisted forms."
+"We... are accursed. We were the soldiers of Prince Eldred, the King’s son and"
+" betrayer... when the Prince stooped to black magic, we were damned... those "
+"of us who bore witness were warped into these twisted forms."
 msgstr ""
-"Nós... fomos amaldiçoados. Nós eramos os soldados do Príncipe Eldred, o "
-"filho e traidor do Rei... quando o Príncipe morreu pelas mãos do mago "
-"Delfador, aqueles que nós que presenciamos o ato fomos transformados nesta "
-"forma asquerosa. Agora, nossos corpos mortais passam... para um outro plano "
-"deturpado de existência..."
+"Nós... somos amaldiçoados. Éramos os soldados do Príncipe Eldred, filho e "
+"traidor do Rei... quando o Príncipe se rebaixou à magia negra, fomos "
+"condenados... aqueles de nós que testemunharam tudo foram deformados nestas "
+"formas retorcidas."
 
 #. [message]: speaker=Kestrel
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:905
@@ -1650,6 +1633,8 @@ msgid ""
 "The Queen sent us away... sent us west. Now, our mortal bodies pass... into "
 "another plane of hellish existence..."
 msgstr ""
+"A Rainha nos mandou embora... nos mandou para o oeste. Agora, nossos corpos "
+"mortais passam... para outro plano de existência infernal..."
 
 #. [message]: speaker=Lord Maddock
 #: data/campaigns/Liberty/scenarios/04_Unlawful_Orders.cfg:928
@@ -2874,13 +2859,13 @@ msgstr "Às suas ordens, milorde."
 
 #. [message]: speaker=Sir Gwydion
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:394
-#, fuzzy
-#| msgid ""
-#| "Ready thy lances! Let us trample the armies of Weldyn beneath our steeds!"
 msgid ""
 "Lo, Knights of Elensefar, the battle hath begun ere our arrival. Ready thy "
 "lances! Let us trample the armies of Weldyn beneath our steeds!"
-msgstr "Preparais vossas lanças! Vamos destruir os exércitos de Weldyn!"
+msgstr ""
+"Eis que, Cavaleiros de Elensefar, a batalha já teve início antes de nossa "
+"chegada. Preparai vossas lanças! Esmaguemos os exércitos de Weldyn sob as "
+"patas de nossos corcéis!"
 
 #. [message]: role=farseer
 #: data/campaigns/Liberty/scenarios/07_Glory.cfg:407
@@ -3094,25 +3079,17 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/08_Epilogue.cfg:22
-#, fuzzy
-#| msgid ""
-#| "I’m sure them Wesnothians will come back in time and with Maddock holed "
-#| "up in his stupid tower, they’ll eventually siege Elensefar and take the "
-#| "city... but that don’t be my problem anymore. I has me a village to worry "
-#| "about. I need to get back, consult myself with Relana and figure out what "
-#| "to do next. We gots some more time now, but we can’t wait forever."
 msgid ""
-"I’m sure them Wesnothians will come back in time. Maddock sounded like he "
-"had a plan... we’ll see. But that don’t be my problem anymore. I has me a "
+"I’m sure them Wesnothians will come back in time. Maddock sounded like he had"
+" a plan... we’ll see. But that don’t be my problem anymore. I has me a "
 "village to worry about. I need to get back, consult myself with Relana and "
 "figure out what to do next. We gots some more time now, but we can’t wait "
 "forever."
 msgstr ""
-"Não tenho dúvida que os Wesnothianos um dia vão volta e, com Maddock preso "
-"naquela torre idiota dele, vão sitia e conquista Elensefar... mas isso não "
-"vai se meu problema. Eu tenho minha vila pra me preocupa. Tenho que volta, "
-"conversa com Relana e decidi o que faze. Nós tem tempo, mas não todo tempo "
-"do mundo."
+"Tenho certeza de que esses wesnothianos vão voltar uma hora. Maddock pareceu "
+"ter um plano... vamo ver. Mas isso num é mais problema meu. Eu tenho uma vila"
+" pra cuidar. Preciso voltar, conversar com Relana e decidir o que fazer "
+"agora. Ganhamos um pouco mais de tempo, mas num dá pra esperar pra sempre."
 
 #. [part]
 #: data/campaigns/Liberty/scenarios/08_Epilogue.cfg:25
@@ -3228,22 +3205,28 @@ msgstr ""
 
 #. [unit_type]: id=Lord of Elensefar, race=human
 #: data/campaigns/Liberty/units/Maddock.cfg:4
-#, fuzzy
-#| msgid "Port of Elensefar"
 msgid "Lord of Elensefar"
-msgstr "Porto de Elensefar"
+msgstr "Lorde de Elensefar"
 
 #. [unit_type]: id=Lord of Elensefar, race=human
 #: data/campaigns/Liberty/units/Maddock.cfg:7
 msgid ""
 "The grand city-state of Elensefar is the wealthiest human settlement on the "
-"Great Continent, commanding a reputation and power that belies its "
-"relatively small population. Unlike the more war-minded inland nobles, "
-"Elensefar’s governors master the art of commerce and the skill of sailing, "
-"and are known to be particularly agreeable. Yet behind that merchant charm "
-"lies a fierce independence, a trait that sometimes puts them at odds with "
-"the aristocrats of other regions."
+"Great Continent, commanding a reputation and power that belies its relatively"
+" small population. Unlike the more war-minded inland nobles, Elensefar’s "
+"governors master the art of commerce and the skill of sailing, and are known "
+"to be particularly agreeable. Yet behind that merchant charm lies a fierce "
+"independence, a trait that sometimes puts them at odds with the aristocrats "
+"of other regions."
 msgstr ""
+"A grande cidade-estado de Elensefar é o assentamento humano mais rico do "
+"Grande Continente, ostentando uma reputação e um poder que contrastam com sua"
+" população relativamente pequena. Diferente dos nobres do interior, mais "
+"voltados para a guerra, os governantes de Elensefar dominam a arte do "
+"comércio e a perícia da navegação, sendo conhecidos por seu trato "
+"particularmente afável. Ainda assim, por trás desse charme mercantil há uma "
+"independência feroz, traço que às vezes os coloca em atrito com os "
+"aristocratas de outras regiões."
 
 #. [unit_type]: id=Thug_Peasant
 #: data/campaigns/Liberty/units/Villagers.cfg:20

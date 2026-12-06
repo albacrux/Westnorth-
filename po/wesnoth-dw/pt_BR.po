@@ -99,37 +99,16 @@ msgstr "Difícil"
 msgid "Triton"
 msgstr "Tritão"
 
-#
 # File: data/campaigns/Dead_Water/_main.cfg, line: 20
 # File: data/campaigns/Dead_Water/_main.cfg, line: 20
 # File: data/campaigns/Dead_Water/_main.cfg, line: 20
 #. [campaign]: id=Dead_Water
 #: data/campaigns/Dead_Water/_main.cfg:24
-#, fuzzy
-#| msgid ""
-#| "You are Kai Krellis, son and heir of the last merman king but only a "
-#| "child. A necromancer is turning your subjects into undead slaves! Lead "
-#| "your people on a mission to convince a powerful mer-sorceress to help you "
-#| "repel the invasion. The oceans near the Northern Lands are perilous, so "
-#| "you will need cunning and bravery to survive. But first you need to gain "
-#| "the respect of your troops!\n"
-#| "\n"
 msgid ""
-"You are Kai Krellis, son and heir of the last merman king but only a child. "
-"A necromancer is turning your subjects into undead slaves! Lead your people "
-"on a mission to convince a powerful mer-sorceress to help you repel the "
-"invasion. The oceans near the Far North are perilous, so you will need "
-"cunning and bravery to survive. But first you need to gain the respect of "
-"your troops!\n"
+"You are Kai Krellis, son and heir of the last merman king but only a child. A necromancer is turning your subjects into undead slaves! Lead your people on a mission to convince a powerful mer-sorceress to help you repel the invasion. The oceans near the Far North are perilous, so you will need cunning and bravery to survive. But first you need to gain the respect of your troops!\n"
 "\n"
 msgstr ""
-"Você é Kai Krellis, filho e herdeiro do último rei tritão, mas você ainda "
-"não passa de uma criança. Um necromante está transformando os seus servos em "
-"escravos mortos-vivos! Lidere o seu povo em uma missão para convencer uma "
-"poderosa sereia-feitiçeira a ajudar a repelir a invasão. Os oceanos próximos "
-"as Terras do Norte são perigosos, então você precisará de astúcia e bravura "
-"se quiser sobreviver. Mas, em primeiro lugar, você rpecisa ganhar o respeito "
-"das suas tropas!\n"
+"Você é Kai Krellis, filho e herdeiro do último rei tritão, mas ainda uma criança. Um necromante está transformando seus súditos em escravos mortos-vivos! Lidere seu povo em uma missão para convencer uma poderosa feiticeira sereia a ajudar você a repelir a invasão. Os oceanos perto do Extremo Norte são perigosos, então você precisará de astúcia e bravura para sobreviver. Mas antes precisa conquistar o respeito das suas tropas!\n"
 "\n"
 
 #
@@ -3421,17 +3400,17 @@ msgstr "Ache Caladon, o mago"
 #. [objective]: condition=win
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:82
 msgid "Move a merfolk unit to Caladon’s shack and talk to him"
-msgstr ""
+msgstr "Mova uma unidade de tritões até a cabana de Caladon e fale com ele"
 
 #. [objective]: condition=win
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:92
 msgid "You can also visit Caladon with Keshan"
-msgstr ""
+msgstr "Você também pode visitar Caladon com Keshan"
 
 #. [objective]: condition=win
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:105
 msgid "You can also visit Caladon with Inky"
-msgstr ""
+msgstr "Você também pode visitar Caladon com Inky"
 
 #
 # File: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg, line: 489
@@ -3536,45 +3515,45 @@ msgstr "Neep, neep, neep!"
 #. [message]: speaker=Caladon
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:458
 msgid "Another of these ACCURSED bats! BEGONE!"
-msgstr ""
+msgstr "Outro desses morcegos MALDITOS! FORA DAQUI!"
 
 #. [floating_text]
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:478
 msgid "SHRIEK!"
-msgstr ""
+msgstr "GUINCHO!"
 
 #. [message]: speaker=Cylanna
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:503
 msgid "Caladon does not seem to be very happy about the bat infestation."
-msgstr ""
+msgstr "Caladon não parece nada feliz com a infestação de morcegos."
 
 #. [message]: speaker=Cylanna
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:503
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:574
 msgid "He might be more welcoming of one of our people."
-msgstr ""
+msgstr "Talvez ele seja mais receptivo com alguém do nosso povo."
 
 #. [message]: speaker=Kai Krellis
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:507
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:578
 msgid "Let’s go, men!"
-msgstr ""
+msgstr "Vamos lá, rapazes!"
 
 #. [label]
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:511
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:582
 msgid "Caladon’s shack"
-msgstr ""
+msgstr "Cabana de Caladon"
 
 #. [message]: speaker=Caladon
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:536
 msgid "What kind of abomination is THAT!?!"
-msgstr ""
+msgstr "Que tipo de abominação é ESSA!?!"
 
 #. [message]: speaker=Cylanna
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:574
 msgid "It appears that Caladon does not want to deal with the undead."
-msgstr ""
+msgstr "Parece que Caladon não quer lidar com mortos-vivos."
 
 #
 # File: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg, line: 507
@@ -3588,7 +3567,7 @@ msgstr "Tem alguém aqui."
 #. [message]: speaker=unit
 #: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg:630
 msgid "Gllllbbbg!"
-msgstr ""
+msgstr "Gllllbbbg!"
 
 #
 # File: data/campaigns/Dead_Water/scenarios/09_The_Mage.cfg, line: 511
@@ -5121,26 +5100,20 @@ msgstr ""
 msgid "Warrior King"
 msgstr "Rei Guerreiro"
 
-#
 # File: data/campaigns/Dead_Water/units/Warrior_King.cfg, line: 29
 # File: data/campaigns/Dead_Water/units/Warrior_King.cfg, line: 29
 # File: data/campaigns/Dead_Water/units/Warrior_King.cfg, line: 29
 #. [unit_type]: id=Merman Warrior King, race=merman
 #: data/campaigns/Dead_Water/units/Warrior_King.cfg:20
-#, fuzzy
-#| msgid ""
-#| "Warrior kings often become legendary in their own time. Their skill and "
-#| "strength allows them to be truly formidable in battle. They are also fast "
-#| "despite their heavy armor. Even skilled soldiers look upon them with awe."
 msgid ""
 "Warrior Kings often become legendary in their own time. Their skill and "
 "strength allows them to be truly formidable in battle. They are also fast "
 "despite their heavy armor. Even skilled soldiers look upon them with awe."
 msgstr ""
-"Reis guerreiros muitas vezes tornam-se lendas vivas em seus próprios tempos. "
-"Sua habilidade e força lhes permitem ser verdadeiramente formidáveis em "
-"batalha. Eles também são rápidos, apesar de usarem armaduras pesadas. Até "
-"mesmo soldados habilidosos olham para eles com admiração."
+"Reis Guerreiros muitas vezes se tornam lendários em sua própria época. Sua "
+"habilidade e força os tornam verdadeiramente formidáveis em batalha. Eles "
+"também são rápidos, apesar da armadura pesada. Até soldados experientes os "
+"observam com admiração."
 
 #
 # File: data/campaigns/Dead_Water/units/Young_King.cfg, line: 4
@@ -5151,25 +5124,19 @@ msgstr ""
 msgid "Young King"
 msgstr "Rei Jovem"
 
-#
 # File: data/campaigns/Dead_Water/units/Young_King.cfg, line: 29
 # File: data/campaigns/Dead_Water/units/Young_King.cfg, line: 29
 # File: data/campaigns/Dead_Water/units/Young_King.cfg, line: 29
 #. [unit_type]: id=Merman Young King, race=merman
 #: data/campaigns/Dead_Water/units/Young_King.cfg:20
-#, fuzzy
-#| msgid ""
-#| "A young king with some battle experience will be treated with some "
-#| "respect. Common citizens will be inspired to do their utmost when the "
-#| "king is nearby, but battle-hardened veterans will be less impressed."
 msgid ""
 "A Young King with some battle experience will be treated with some respect. "
 "Common citizens will be inspired to do their utmost when the king is nearby, "
 "but battle-hardened veterans will be less impressed."
 msgstr ""
-"Um rei jovem com alguma experiência de batalha será tratado com respeito. "
-"Civis são inspirados a dar o melhor de si quando o rei está por perto, mas "
-"veteranos de incontáveis batalhas não ficam muito impressionados."
+"Um Jovem Rei com alguma experiência de batalha será tratado com certo "
+"respeito. Cidadãos comuns se sentem inspirados a dar o seu melhor quando o "
+"rei está por perto, mas veteranos calejados ficam menos impressionados."
 
 #. shown in the status table
 #: data/campaigns/Dead_Water/utils/dw-utils.cfg:73
