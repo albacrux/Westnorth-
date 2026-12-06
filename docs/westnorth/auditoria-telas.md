@@ -49,3 +49,10 @@ rótulos de checkbox e valores a 22 px.
 3. Opções avançadas que só fazem sentido no desktop.
 4. **Editor de mapas** com tema próprio para o celular (menu e barra de ferramentas maiores).
 5. Barras de rolagem: no toque a rolagem é por arrasto; as barras servem só de indicador.
+
+## 3. Capturas (1600×720, Celes, fontes do Android, pt-BR)
+
+| Tela | Antes | Depois |
+|---|---|---|
+| Preferências › Som | `capturas/ui11-prefs-som-antes.jpg` | `capturas/ui11-prefs-som-depois.jpg` |
+| Preferências › Resolução e animações | `capturas/ui11-prefs-tela-antes.jpg` | `capturas/ui11-prefs-tela-depois.jpg` |
