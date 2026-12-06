@@ -9843,7 +9843,7 @@ msgstr "Limpar Atalho"
 #. [label]
 #: data/gui/themes/default/dialogs/preferences/03_display.cfg:23
 msgid "Window size:"
-msgstr "Tamanho da ajnela:"
+msgstr "Tamanho da janela:"
 
 #
 # File: src/game_preferences_display.cpp, line: 291

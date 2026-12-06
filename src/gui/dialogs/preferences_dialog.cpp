@@ -59,6 +59,8 @@
 #include "gui/widgets/toggle_button.hpp"
 #include "gui/widgets/window.hpp"
 
+#include <cstdlib>
+
 #include "serialization/markup.hpp"
 #include "wml_exception.hpp"
 
@@ -79,6 +81,20 @@ template<typename W>
 void disable_widget_on_toggle_inverted(window& window, widget& w, const std::string& id)
 {
 	window.find_widget<W>(id).set_active(!dynamic_cast<selectable_item&>(w).get_value_bool());
+}
+
+/**
+ * Westnorth: whether this is the phone build, or the desktop one emulating it
+ * (WESTNORTH_ANDROID, see gui/gui.cpp), so the captures show what the phone shows.
+ */
+bool westnorth_phone()
+{
+#ifdef __ANDROID__
+	return true;
+#else
+	const char* emulate_android = std::getenv("WESTNORTH_ANDROID");
+	return emulate_android && *emulate_android && *emulate_android != '0';
+#endif
 }
 
 } // end anon namespace
@@ -1115,6 +1131,15 @@ void preferences_dialog::pre_show()
 	gui2::bind_default_status_label(find_widget<slider>("max_saves_slider"));
 	gui2::bind_default_status_label(find_widget<slider>("turbo_slider"));
 	gui2::bind_default_status_label(find_widget<slider>("pixel_scale_slider"));
+
+	// Westnorth: the phone has a fixed full-screen window with its own pixel density, so the
+	// window size, full screen, VSync and pixel scale settings only take room there.
+	if(westnorth_phone()) {
+		for(const char* id : {"window_size_label", "resolution_set", "fullscreen", "vsync",
+				"pixel_scale_label", "pixel_scale_slider_label", "pixel_scale_slider", "auto_pixel_scale"}) {
+			find_widget<widget>(id).set_visible(widget::visibility::invisible);
+		}
+	}
 }
 
 // Special fullscreen callback
