@@ -1,0 +1,32 @@
+# Westnorth: pt-BR for the leftovers of "wesnoth-wc" (World Conquest): untranslated entries and
+# fuzzy ones whose old text was wrong (female^ traits are the same word as the male ones).
+T = {
+"Map Generator Settings": "Configurações do gerador de mapas",
+"Players:": "Jogadores:",
+"Scenario:": "Cenário:",
+"Map:": "Mapa:",
+"Map Size:": "Tamanho do mapa:",
+"Village Density:": "Densidade de aldeias:",
+"Keep Size:": "Tamanho da torre de menagem:",
+"Iterations:": "Iterações:",
+"Terrain Factor:": "Fator de terreno:",
+"Island Factor:": "Fator de ilha:",
+"Number of Keeps:": "Número de torres de menagem:",
+"Close": "Fechar",
+"$name|’s pet": "Mascote de $name|",
+"Average remaining gold: ": "Média de ouro restante: ",
+"Scenario ": "Cenário ",
+"female^forcefield": "campo de força",
+"female^fury": "fúria",
+"female^darkness": "escuridão",
+"female^corruption": "corrupção",
+"female^banner": "estandarte",
+"female^distract": "distrair",
+"female^tenacity": "tenacidade",
+"WC1p": "WC1p",
+"WC2p": "WC2p",
+"WC3p": "WC3p",
+"WC4p": "WC4p",
+"A randomly generated cooperative campaign for 4 players. It has 6 levels of difficulty.\n(Expert level, 5 scenarios.)":
+    "Uma campanha cooperativa gerada aleatoriamente para 4 jogadores. Possui 6 níveis de dificuldade.\n(Nível Experiente, 5 cenários.)",
+}

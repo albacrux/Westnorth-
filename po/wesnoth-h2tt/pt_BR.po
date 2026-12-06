@@ -532,8 +532,8 @@ msgstr ""
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:105
 msgid "(expires after playing any other scenario)"
 msgid_plural "(expires after playing $seasons_remaining other scenarios)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(expira após jogar qualquer outro cenário)"
+msgstr[1] "(expira após jogar outros $seasons_remaining cenários)"
 
 #. [lua]: wesnoth.wml_actions.display_scenario_preview
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:212
@@ -20414,17 +20414,23 @@ msgid ""
 "magic item that Konrad wields."
 msgstr ""
 
-#. $magic_item_count controls gettext's plural selection. $regen will equal 2^$magic_item_count
+#. $magic_item_count controls gettext's plural selection. $regen will equal
+#. 2^$magic_item_count
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:536
 msgid ""
 "Konrad currently has 1 other magic item, and will heal himself $regen HP per "
 "turn. If poisoned, he will remove the poison instead of healing."
 msgid_plural ""
 "Konrad currently has $magic_item_count other magic items, and will heal "
-"himself $regen HP per turn. If poisoned, he will remove the poison instead "
-"of healing."
+"himself $regen HP per turn. If poisoned, he will remove the poison instead of"
+" healing."
 msgstr[0] ""
+"Konrad tem atualmente 1 outro item mágico e se curará $regen HP por turno. Se"
+" estiver envenenado, removerá o veneno em vez de se curar."
 msgstr[1] ""
+"Konrad tem atualmente $magic_item_count outros itens mágicos e se curará "
+"$regen HP por turno. Se estiver envenenado, removerá o veneno em vez de se "
+"curar."
 
 #. [regenerate]: id=amulet_regen
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:558

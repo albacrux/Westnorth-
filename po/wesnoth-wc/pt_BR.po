@@ -318,87 +318,67 @@ msgstr "Não"
 
 #. [label]: id=title
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:48
-#, fuzzy
-#| msgid "Map Settings"
 msgid "Map Generator Settings"
-msgstr "Configurações do mapa"
+msgstr "Configurações do gerador de mapas"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:57
-#, fuzzy
-#| msgid " players: "
 msgid "Players:"
-msgstr " jogadores: "
+msgstr "Jogadores:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:58
-#, fuzzy
-#| msgid "Scenario"
 msgid "Scenario:"
-msgstr "Cenário"
+msgstr "Cenário:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:59
 msgid "Map:"
-msgstr ""
+msgstr "Mapa:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:60
 msgid "Map Size:"
-msgstr ""
+msgstr "Tamanho do mapa:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:61
-#, fuzzy
-#| msgid "village density"
 msgid "Village Density:"
-msgstr "densidade de aldeias"
+msgstr "Densidade de aldeias:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:62
-#, fuzzy
-#| msgid "keep size"
 msgid "Keep Size:"
-msgstr "tamanho da torre de menagem"
+msgstr "Tamanho da torre de menagem:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:63
-#, fuzzy
-#| msgid "iterations"
 msgid "Iterations:"
-msgstr "iterações"
+msgstr "Iterações:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:64
-#, fuzzy
-#| msgid "terrain factor"
 msgid "Terrain Factor:"
-msgstr "fator de terreno"
+msgstr "Fator de terreno:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:65
-#, fuzzy
-#| msgid "island factor"
 msgid "Island Factor:"
-msgstr "fator de ilha"
+msgstr "Fator de ilha:"
 
 #. [grid]
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:66
-#, fuzzy
-#| msgid "number of keeps"
 msgid "Number of Keeps:"
-msgstr "número de torres de menagem"
+msgstr "Número de torres de menagem:"
 
 #. [button]: id=ok
 #: data/campaigns/World_Conquest/gui/settings_dialog.cfg:76
 msgid "Close"
-msgstr ""
+msgstr "Fechar"
 
 #: data/campaigns/World_Conquest/lua/campaign/enemy_themed.lua:5
-#, fuzzy
-#| msgid "$name|'s pet"
 msgid "$name|’s pet"
-msgstr "$name|'s pet"
+msgstr "Mascote de $name|"
 
 #: data/campaigns/World_Conquest/lua/campaign/objectives.lua:6
 msgid "Defeat all enemy leaders and commanders"
@@ -421,7 +401,7 @@ msgstr ""
 #. [lua]: carryover.remaining_gold_message
 #: data/campaigns/World_Conquest/lua/campaign/scenario.lua:87
 msgid "Average remaining gold: "
-msgstr ""
+msgstr "Média de ouro restante: "
 
 #: data/campaigns/World_Conquest/lua/era/era.lua:12
 msgid "Tell me how my recruit works"
@@ -2672,10 +2652,8 @@ msgstr "Começo"
 
 #. [lua]: wc_ii_generate_scenario
 #: data/campaigns/World_Conquest/lua/map/main.lua:127
-#, fuzzy
-#| msgid "Scenario"
 msgid "Scenario "
-msgstr "Cenário"
+msgstr "Cenário "
 
 #. [lua]: wc_ii_generate_scenario
 #: data/campaigns/World_Conquest/lua/map/main.lua:129
@@ -3194,8 +3172,6 @@ msgstr "campo de força"
 
 #. [leadership]: id=forcefield
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:250
-#, fuzzy
-#| msgid "forcefield"
 msgid "female^forcefield"
 msgstr "campo de força"
 
@@ -3492,10 +3468,8 @@ msgstr "fúria"
 
 #. [berserk]: id=wct_fury
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:625
-#, fuzzy
-#| msgid "female^heroic"
 msgid "female^fury"
-msgstr "heroica"
+msgstr "fúria"
 
 #. [berserk]: id=wct_fury
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:626
@@ -3555,8 +3529,6 @@ msgstr "escuridão"
 
 #. [illuminates]: id=darkness
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:675
-#, fuzzy
-#| msgid "darkness"
 msgid "female^darkness"
 msgstr "escuridão"
 
@@ -3579,8 +3551,6 @@ msgstr "corrupção"
 
 #. [dummy]: id=wc2_corruption
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:682
-#, fuzzy
-#| msgid "corruption"
 msgid "female^corruption"
 msgstr "corrupção"
 
@@ -3681,10 +3651,8 @@ msgstr "estandarte"
 
 #. [leadership]: id=banner
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:785
-#, fuzzy
-#| msgid "female^trained"
 msgid "female^banner"
-msgstr "treinada"
+msgstr "estandarte"
 
 #. [leadership]: id=banner
 #: data/campaigns/World_Conquest/resources/data/artifacts.cfg:786
@@ -3913,8 +3881,6 @@ msgstr "tenacidade"
 
 #. [skirmisher]: id=distract
 #: data/campaigns/World_Conquest/resources/data/training.cfg:404
-#, fuzzy
-#| msgid "distract"
 msgid "female^distract"
 msgstr "distrair"
 
@@ -3927,10 +3893,8 @@ msgstr ""
 
 #. [resistance]: id=tenacity
 #: data/campaigns/World_Conquest/resources/data/training.cfg:428
-#, fuzzy
-#| msgid "female^legendary"
 msgid "female^tenacity"
-msgstr "lendária"
+msgstr "tenacidade"
 
 #. [resistance]: id=tenacity
 #: data/campaigns/World_Conquest/resources/data/training.cfg:429
@@ -4030,19 +3994,19 @@ msgstr "Conquistando o Mundo 4j"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:17
 msgid "WC1p"
-msgstr ""
+msgstr "WC1p"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:20
 msgid "WC2p"
-msgstr ""
+msgstr "WC2p"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:23
 msgid "WC3p"
-msgstr ""
+msgstr "WC3p"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:26
 msgid "WC4p"
-msgstr ""
+msgstr "WC4p"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:29
 msgid ""
@@ -4074,18 +4038,11 @@ msgstr ""
 "(Nível Experiente, 5 cenários.)"
 
 #: data/campaigns/World_Conquest/scenarios/WC_II_scenario.cfg:41
-#, fuzzy
-#| msgid ""
-#| "A randomly generated cooperative campaign for 2 players. It has 6 levels "
-#| "of difficulty.\n"
-#| "(Expert level, 5 scenarios.)"
 msgid ""
-"A randomly generated cooperative campaign for 4 players. It has 6 levels of "
-"difficulty.\n"
+"A randomly generated cooperative campaign for 4 players. It has 6 levels of difficulty.\n"
 "(Expert level, 5 scenarios.)"
 msgstr ""
-"Uma campanha gerada aleatoriamente para 2 jogadores. Possui 6 níveis de "
-"dificuldade.\n"
+"Uma campanha cooperativa gerada aleatoriamente para 4 jogadores. Possui 6 níveis de dificuldade.\n"
 "(Nível Experiente, 5 cenários.)"
 
 #. [campaign]: id=WC_II_{PLAYERS}p, description={WC_II_CAMPAIGN_DESC_{PLAYERS}P}, type=mp
