@@ -274,3 +274,19 @@ regras do layout de celular). Documentos detalhados: `diagnostico-toque.md` (eve
 - Dentro de blocos `[lua] code=<<...>>` os argumentos de macro WML (`{MODE}`) **não** são
   expandidos e `io` não existe: passe valores por variável (`{VARIABLE nome valor}` e
   `wml.variables["nome"]`) e imprima com `std_print`.
+
+## Revisão de telas (UI-11, 2026-12-06)
+
+- **Capturas saem em inglês** se os `.mo` do pt_BR não estiverem compilados (`po/` → `translations/`; ficam
+  fora do git). Compile antes de capturar telas para o dono.
+- **A GUI2 não tem atributo WML `visible`**: para esconder um widget só no celular, use
+  `set_visible(widget::visibility::invisible)` no C++ (ver `westnorth_phone()` em
+  `preferences_dialog.cpp`). IDs de widget duplicados (havia dois `help_text`) quebram esse tipo de busca.
+- **O Celes só sobrescreve alguns widgets** (botões, menus, painéis, slider, toggle, rótulos). `text_box`,
+  `scrollbar`, `tab_container` e `listbox` vêm do tema `default`; ajuste de tamanho para o celular nesses
+  vai em `data/gui/themes/default` com `#ifdef ANDROID`.
+- **`tab_container` vertical centraliza a lista de abas**; com linhas mais altas ela corta em cima e embaixo.
+  Use `vertical_alignment = "top"`.
+- **Macro dentro de aspas leva o espaço do `#enddef`**: `#define X⏎50 #enddef` vale `"50 "`, e
+  `w = "{X}"` falha no validador (`f_unsigned`). Use `"({X})"` (fórmula) ou escreva a macro sem espaço antes do `#enddef`.
+  O erro só aparece no `run_wml_tests` (strict), não no jogo.
