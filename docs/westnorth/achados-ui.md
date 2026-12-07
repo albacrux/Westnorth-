@@ -290,3 +290,5 @@ regras do layout de celular). Documentos detalhados: `diagnostico-toque.md` (eve
 - **Macro dentro de aspas leva o espaço do `#enddef`**: `#define X⏎50 #enddef` vale `"50 "`, e
   `w = "{X}"` falha no validador (`f_unsigned`). Use `"({X})"` (fórmula) ou escreva a macro sem espaço antes do `#enddef`.
   O erro só aparece no `run_wml_tests` (strict), não no jogo.
+
+- **O celular com tela/arte antigas não é bug de UI: confira o download dos dados.** O app lê `manifest.txt` do release `nightly` na URL de `InitActivity.MANIFEST_URL`; se ela der 404 (nome de repositório errado, D141) o app segue com os dados que já tinha, sem avisar. Teste: `curl -sIL <url do manifesto>` e `curl -sL <url> | head` (as URLs de `patch.url`/`core.url` também).

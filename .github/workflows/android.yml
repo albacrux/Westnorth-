@@ -47,7 +47,10 @@ jobs:
               --notes "Upstream Wesnoth data at $CORE_REF, used by the Android app. Do not delete."
           fi
       - name: Patch package and manifest
-        env: { BUILD: "${{ github.run_number }}" }
+        # The URLs in the manifest must name the repository that really serves the release.
+        env:
+          BUILD: "${{ github.run_number }}"
+          RELEASE_BASE: "${{ github.server_url }}/${{ github.repository }}/releases/download"
         run: |
           packaging/android/westnorth/make-data-packages.sh patch out
           packaging/android/westnorth/make-data-packages.sh manifest out
