@@ -62,6 +62,7 @@ jobs:
           python3 -c "import PIL, numpy" 2>/dev/null || python3 -m pip install --break-system-packages pillow numpy \
             || (apt-get update && apt-get install -y python3-pil python3-numpy)
           python3 utils/westnorth/validate_terrain.py
+          python3 utils/westnorth/validate_props.py --override
 
   build-and-test:
     runs-on: ubuntu-latest
