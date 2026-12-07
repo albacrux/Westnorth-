@@ -70,8 +70,11 @@ public class InitActivity extends Activity {
 	// SourceForge, so that WML/theme changes reach the phone without a new APK.
 	// The manifest lists a fixed "core" package (upstream snapshot data) and a
 	// cumulative "patch" package with every data file the fork changed.
+	// The repository is still named "Westnorth-" (VIS-1 pointed this at "westnorth", which does not
+	// exist yet: every manifest request answered 404 and the phone kept stale data). After the
+	// planned rename GitHub redirects release downloads from the old name, so this stays valid.
 	private final static String MANIFEST_URL =
-		"https://github.com/albacrux/westnorth/releases/download/nightly/manifest.txt";
+		"https://github.com/albacrux/Westnorth-/releases/download/nightly/manifest.txt";
 
 	private File dataDir;
 	private Properties status = new Properties();
