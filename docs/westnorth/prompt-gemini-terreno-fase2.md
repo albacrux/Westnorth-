@@ -86,6 +86,8 @@ SE TIVER DÚVIDA: pergunte. Não renomeie arquivos nem mude os tamanhos do canva
 
 ## Depois da entrega (agente)
 
+**Feito (D139):** entrega validada com `validate_props.py` e integrada por `gen_props.py` (87 imagens de `forest/`); captura em `capturas/terreno-fase2-florestas-antes-depois.jpg` (esquerda: upstream, direita: nova). Os passos abaixo ficam como registro do plano.
+
 1. Baixar os zips de `entregas`, validar (alfa real, 3 tamanhos, base em y = 85%, sem halo).
 2. Escrever `utils/westnorth/gen_props.py`: espalha os props dentro do hexágono (sombra desenhada pelo script) e gera as imagens de floresta com os mesmos nomes do upstream em `data/westnorth/override/images/terrain/forest`, mantendo o alfa e os nomes (mesmo mecanismo do `gen_terrain.py`).
 3. Capturas no editor 1600x720 (antes/depois) e PR; reverter = apagar a pasta `forest` do override.
