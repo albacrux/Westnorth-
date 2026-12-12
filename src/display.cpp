@@ -855,10 +855,15 @@ gui::button::TYPE string_to_button_type(const std::string& type)
 
 namespace
 {
-/** Westnorth: the phone HUD's buttons at the right edge (data/themes/westnorth.cfg). */
-const std::array<std::string, 5> westnorth_right_buttons {
+/**
+ * Westnorth: the phone HUD's buttons at the right edge that tuck away while a terrain hex is
+ * selected (data/themes/westnorth.cfg). End Turn is deliberately not in the list: with it gone
+ * the only way to finish the turn was to select a unit or a castle hex first, and nothing on
+ * the screen said so (owner's A06 report: "the end turn button does not react", D142).
+ */
+const std::array<std::string, 4> westnorth_right_buttons {
 	"button-westnorth-recruit", "button-westnorth-undo", "button-westnorth-next-unit",
-	"button-westnorth-danger", "button-endturn"
+	"button-westnorth-danger"
 };
 }
 
